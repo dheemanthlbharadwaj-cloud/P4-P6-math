@@ -13,7 +13,8 @@ import { fileURLToPath } from "node:url";
 import { googleClient, loadServiceAccount } from "../../backend/scripts/gcp.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.join(HERE, "output");
+const GRADE = process.env.GRADE || "P3"; const g = GRADE.toLowerCase();
+const OUT = path.join(HERE, "..", `extract-${g}`, "output");
 const DB = "https://firestore.googleapis.com/v1/projects/primary-math-sg/databases/default/documents";
 const ROUNDS = process.argv.includes("--rounds") ? Number(process.argv[process.argv.indexOf("--rounds") + 1]) : 1;
 const P6_COUNT = 3547; // the P6 bank before the P3 work (26 Sep 2026 count, unchanged since)
@@ -53,24 +54,24 @@ async function check(url, want) {
 
 for (let round = 1; round <= ROUNDS; round++) {
   const problems = [];
-  const live = await listAll("questions_p3");
+  const live = await listAll(`questions_${g}`);
   for (const [id, q] of Object.entries(local)) {
     const d = live[id];
-    if (!d) { problems.push(`${id}: missing in questions_p3`); continue; }
+    if (!d) { problems.push(`${id}: missing in questions_${g}`); continue; }
     for (const f of FIELDS) if (norm(q[f]) !== norm(d[f])) problems.push(`${id}: field ${f} differs`);
     const lvl = q.question_type === "mcq" ? "LV1" : ((q.question_parts?.length ?? 0) > 1 || (q.topics?.length ?? 1) > 1) ? "LV3" : "LV2";
-    if (d.difficulty !== lvl || d.access_key !== `${d.topic_primary}|${d.difficulty}` || d.grade !== "P3") problems.push(`${id}: level/access_key/grade`);
+    if (d.difficulty !== lvl || d.access_key !== `${d.topic_primary}|${d.difficulty}` || d.grade !== GRADE) problems.push(`${id}: level/access_key/grade`);
     if (q.has_figure) {
       const ref = q.figure_ref || q.id;
-      if (!d.figure_url || !d.figure_url.includes(`p6maths/p3/figures/${ref}`)) problems.push(`${id}: figure_url wrong (${d.figure_url})`);
+      if (!d.figure_url || !d.figure_url.includes(`p6maths/${g}/figures/${ref}`)) problems.push(`${id}: figure_url wrong (${d.figure_url})`);
       else if (!(await check(d.figure_url, "image"))) problems.push(`${id}: figure_url not reachable`);
     } else if (d.figure_url) problems.push(`${id}: has figure_url but has_figure false`);
     if (!d.source_pdf_url || !(await check(d.source_pdf_url, "pdf"))) problems.push(`${id}: source_pdf_url not reachable`);
   }
-  for (const id of Object.keys(live)) if (!local[id]) problems.push(`${id}: extra doc in questions_p3`);
+  for (const id of Object.keys(live)) if (!local[id]) problems.push(`${id}: extra doc in questions_${g}`);
   const p6 = await listAll("questions", ["id"]);
-  const p3inP6 = Object.keys(p6).filter((i) => i.includes("_P3_"));
-  if (p3inP6.length) problems.push(`P6 bank contains ${p3inP6.length} P3 ids`);
+  const p3inP6 = Object.keys(p6).filter((i) => /_P[345]_/.test(i));
+  if (p3inP6.length) problems.push(`P6 bank contains ${p3inP6.length} P3-P5 ids`);
   if (Object.keys(p6).length !== P6_COUNT) problems.push(`P6 bank count ${Object.keys(p6).length} (expected ${P6_COUNT})`);
   console.log(`round ${round}: ${Object.keys(live).length} live / ${Object.keys(local).length} local, ${urlOk.size} urls checked, P6 ${Object.keys(p6).length} — ${problems.length} problem(s)`);
   for (const p of problems.slice(0, 30)) console.log("  " + p);

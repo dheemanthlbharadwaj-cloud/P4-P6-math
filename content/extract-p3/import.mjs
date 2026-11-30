@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Imports the extracted P3 questions into the editor project's OWN collection `questions_p3` (owner decision 26 Nov 2026;
+// GRADE env (P3 default, P4, P5). Imports the extracted questions of that grade into the editor project's OWN collection `questions_p3` (owner decision 26 Nov 2026;
 // the P6 `questions` collection and the game's sync are not touched).
 //
 //   node content/extract-p3/import.mjs --pdfs <dir with {year}-P3-Maths-EOY-{School}.pdf> [--dry]
@@ -21,12 +21,13 @@ import { fileURLToPath } from "node:url";
 import { googleClient, loadServiceAccount } from "../../backend/scripts/gcp.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.join(HERE, "output");
+const GRADE = process.env.GRADE || "P3"; const g = GRADE.toLowerCase();
+const OUT = path.join(HERE, "..", `extract-${g}`, "output"); // P3: content/extract-p3/output, P4: content/extract-p4/output ...
 const ROOT = path.join(HERE, "..", "..");
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
 const PDFS = args.includes("--pdfs") ? args[args.indexOf("--pdfs") + 1] : null;
-const COLLECTION = "questions_p3";
+const COLLECTION = `questions_${g}`;
 const DB = "https://firestore.googleapis.com/v1/projects/primary-math-sg/databases/default/documents";
 const CLOUD = "n9gn4u6k";
 const CKEY = process.env.CLOUDINARY_KEY ?? "465242564664612";
@@ -41,7 +42,7 @@ const dropped = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(OUT, "d
 const papers = fs.readdirSync(OUT).filter((d) => /^\d{4}_/.test(d) && !dropped.has(d) && fs.existsSync(path.join(OUT, d, "questions.json")));
 const level = (q) => q.question_type === "mcq" ? "LV1"
   : ((q.question_parts?.length ?? 0) > 1 || (q.topics?.length ?? 1) > 1) ? "LV3" : "LV2";
-const pdfName = (paper) => { const [y, s] = [paper.slice(0, 4), paper.slice(5)]; return `${y}-P3-Maths-EOY-${s}.pdf`; };
+const pdfName = (paper) => { const [y, s] = [paper.slice(0, 4), paper.slice(5)]; return `${y}-${GRADE}-Maths-EOY-${s}.pdf`; };
 
 const map = fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, "utf8")) : { figures: {}, pdfs: {} };
 const saveMap = () => fs.writeFileSync(MAP_FILE, JSON.stringify(map, null, 1));
@@ -90,7 +91,7 @@ for (const paper of papers) {
       figure: { required: !!figId, filename: figId ? `${figId}.png` : null },
       figure_url: null, source_pdf: pdf, source_pdf_url: null,
       verified: false, verified_by: null, has_error: false,
-      last_edited_by: "p3-import", last_edited_at: now,
+      last_edited_by: `${g}-import`, last_edited_at: now,
       verification_notes: `extraction: confidence ${confidence ?? "?"}; ${answer_check ?? ""}`.slice(0, 500),
       _fig: figId, _pdf: pdf,
     });
@@ -127,12 +128,12 @@ if (collisions.length) throw new Error(`refusing: ${collisions.length} ids alrea
 for (const pdf of pdfJobs) {
   const file = path.join(PDFS, pdf);
   if (!fs.existsSync(file)) throw new Error(`source PDF missing: ${file}`);
-  map.pdfs[pdf] = await cloudUpload(file, `p6maths/p3/pdfs/${pdf}`, "raw"); saveMap();
+  map.pdfs[pdf] = await cloudUpload(file, `p6maths/${g}/pdfs/${pdf}`, "raw"); saveMap();
   console.log("pdf", pdf);
 }
 let n = 0;
 for (const j of figureJobs) {
-  map.figures[j.id] = await cloudUpload(j.file, `p6maths/p3/figures/${j.id}`, "image"); saveMap();
+  map.figures[j.id] = await cloudUpload(j.file, `p6maths/${g}/figures/${j.id}`, "image"); saveMap();
   if (++n % 50 === 0) console.log(`figures ${n}/${figureJobs.length}`);
   await new Promise((res) => setTimeout(res, 150));
 }
@@ -145,7 +146,7 @@ const toFs = (v) => v === null || v === undefined ? { nullValue: null }
   : Array.isArray(v) ? { arrayValue: { values: v.map(toFs) } }
   : { mapValue: { fields: Object.fromEntries(Object.entries(v).map(([k, x]) => [k, toFs(x)])) } };
 const written = [];
-const undoFile = path.join(ROOT, "content", "reports", `p3-import-undo-${Date.now()}.json`);
+const undoFile = path.join(ROOT, "content", "reports", `${g}-import-undo-${Date.now()}.json`);
 for (let i = 0; i < records.length; i += 400) {
   const chunk = records.slice(i, i + 400).map((r) => {
     const { _fig, _pdf, ...doc } = r;

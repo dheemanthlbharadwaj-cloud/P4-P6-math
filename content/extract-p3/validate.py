@@ -9,8 +9,14 @@ must be ＄), has_figure questions have a crop file. Duplicates: papers whose qu
 import json, os, re, sys
 from difflib import SequenceMatcher
 
-TOPICS = {"Whole Numbers", "Addition and Subtraction", "Multiplication and Division", "Money", "Length, Mass and Volume",
-          "Time", "Fractions", "Area and Perimeter", "Angles", "Perpendicular and Parallel Lines", "Bar Graphs"}
+GRADE = os.environ.get("GRADE", "P3")
+TOPIC_LISTS = {"P3": {"Whole Numbers", "Addition and Subtraction", "Multiplication and Division", "Money", "Length, Mass and Volume",
+          "Time", "Fractions", "Area and Perimeter", "Angles", "Perpendicular and Parallel Lines", "Bar Graphs"},
+    "P4": {"Whole Numbers", "Factors and Multiples", "Four Operations", "Fractions", "Decimals", "Money", "Time", "Area and Perimeter",
+           "Angles", "Rectangles and Squares", "Line Symmetry", "Tables and Line Graphs"},
+    "P5": {"Whole Numbers", "Fractions", "Decimals", "Percentage", "Ratio", "Rate", "Area of Triangle", "Volume of Cube and Cuboid",
+           "Angles", "Triangles", "Parallelogram, Rhombus and Trapezium", "Average"}}
+TOPICS = TOPIC_LISTS[GRADE]
 work = sys.argv[1]
 DROPPED = set(json.load(open(os.path.join(work, "..", "duplicates.json")))["dropped"]) if os.path.exists(os.path.join(work, "..", "duplicates.json")) else set()
 problems, papers = {}, {}
@@ -29,9 +35,9 @@ for folder in sorted(os.listdir(work)):
     nums = []
     for q in qs:
         n = q.get("question_no"); nums.append(n)
-        want = f"{year}_P3_{school}_EOY_Q{int(n):02d}" if isinstance(n, int) else None
+        want = f"{year}_{GRADE}_{school}_EOY_Q{int(n):02d}" if isinstance(n, int) else None
         if q.get("id") != want: p.append(f"id {q.get('id')} != {want}")
-        if q.get("grade") != "P3" or str(q.get("year")) != year: p.append(f"{q.get('id')}: grade/year")
+        if q.get("grade") != GRADE or str(q.get("year")) != year: p.append(f"{q.get('id')}: grade/year")
         if q.get("topic_primary") not in TOPICS: p.append(f"{q.get('id')}: topic {q.get('topic_primary')!r}")
         if not (q.get("question") or "").strip(): p.append(f"{q.get('id')}: empty question")
         if q.get("question_type") == "mcq":
