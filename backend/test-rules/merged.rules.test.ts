@@ -3,7 +3,7 @@
 // the report rules. Run with: npm run test:rules
 import { readFileSync } from "node:fs";
 import { assertFails, assertSucceeds, initializeTestEnvironment, type RulesTestEnvironment } from "@firebase/rules-unit-testing";
-import { doc, getDoc, setDoc, updateDoc } from "firebase/firestore";
+import { deleteDoc, doc, getDoc, setDoc, updateDoc } from "firebase/firestore";
 import { afterAll, beforeAll, beforeEach, describe, it } from "vitest";
 // @ts-expect-error plain ESM script without types
 import { mergeRules } from "../scripts/rules-merge.mjs";
@@ -29,6 +29,8 @@ beforeEach(async () => {
     await setDoc(doc(db, "volunteers/vera"), { username: "vera", active: true, keys: ["Fractions|LV2"] });
     await setDoc(doc(db, "questions/2023_X_P2_Q05"), { id: "2023_X_P2_Q05", chapter: "Fractions", difficulty: "LV2", access_key: "Fractions|LV2" });
     await setDoc(doc(db, "questions/2023_X_P2_Q09"), { id: "2023_X_P2_Q09", chapter: "Algebra", difficulty: "LV2", access_key: "Algebra|LV2" });
+    await setDoc(doc(db, "questions_p3/2025_P3_X_EOY_Q01"), { id: "2025_P3_X_EOY_Q01", topic_primary: "Fractions", difficulty: "LV2", access_key: "Fractions|LV2", last_edited_by: "p3-import" });
+    await setDoc(doc(db, "questions_p3/2025_P3_X_EOY_Q02"), { id: "2025_P3_X_EOY_Q02", topic_primary: "Time", difficulty: "LV2", access_key: "Time|LV2", last_edited_by: "p3-import" });
     await setDoc(doc(db, "question_reports/2023_X_P2_Q05__alice"), report());
     await setDoc(doc(db, "question_reports/2023_X_P2_Q09__alice"), report({ question_id: "2023_X_P2_Q09", access_key: "Algebra|LV2" }));
     await setDoc(doc(db, "users/alice"), { uid: "alice", fullName: "Alice", school: "", grade: "P6", topicsLearnt: [], psleDate: "", cat: { name: "Mochi", colorId: "color-black", hatId: null }, friendCode: "ABCD2345" });
@@ -45,6 +47,34 @@ describe("editor keeps working", () => {
     await assertSucceeds(getDoc(doc(as("vera"), "questions/2023_X_P2_Q05")));
     await assertFails(getDoc(doc(as("vera"), "questions/2023_X_P2_Q09")));
     await assertSucceeds(getDoc(doc(as("boss"), "volunteer_secrets/vera")));
+  });
+});
+
+describe("P3 bank (questions_p3) behaves like questions", () => {
+  const q1 = "questions_p3/2025_P3_X_EOY_Q01", q2 = "questions_p3/2025_P3_X_EOY_Q02";
+  const edit = (over: object = {}) => ({ id: "2025_P3_X_EOY_Q01", topic_primary: "Fractions", difficulty: "LV2", access_key: "Fractions|LV2", last_edited_by: "vera", ...over });
+  it("master reads, saves, creates and deletes", async () => {
+    await assertSucceeds(getDoc(doc(as("boss"), q2)));
+    await assertSucceeds(setDoc(doc(as("boss"), q2), edit({ id: "2025_P3_X_EOY_Q02", topic_primary: "Time", access_key: "Time|LV2", last_edited_by: "boss" })));
+    await assertSucceeds(setDoc(doc(as("boss"), "questions_p3/new"), edit({ id: "new" })));
+    await assertSucceeds(deleteDoc(doc(as("boss"), "questions_p3/new")));
+  });
+  it("volunteer reads only inside their keys and saves with the key in step", async () => {
+    await assertSucceeds(getDoc(doc(as("vera"), q1)));
+    await assertFails(getDoc(doc(as("vera"), q2)));
+    await assertSucceeds(setDoc(doc(as("vera"), q1), edit()));
+  });
+  it("volunteer cannot change topic, break access_key, sign as someone else, create or delete", async () => {
+    await assertFails(setDoc(doc(as("vera"), q1), edit({ topic_primary: "Time", access_key: "Time|LV2" })));
+    await assertFails(setDoc(doc(as("vera"), q1), edit({ access_key: "Fractions|LV1" })));
+    await assertFails(setDoc(doc(as("vera"), q1), edit({ last_edited_by: "boss" })));
+    await assertFails(setDoc(doc(as("vera"), "questions_p3/new"), edit({ id: "new" })));
+    await assertFails(deleteDoc(doc(as("vera"), q1)));
+  });
+  it("students and revoked volunteers are out", async () => {
+    await assertFails(getDoc(doc(as("alice"), q1)));
+    await env.withSecurityRulesDisabled((ctx) => updateDoc(doc(ctx.firestore(), "volunteers/vera"), { active: false }));
+    await assertFails(getDoc(doc(as("vera"), q1)));
   });
 });
 

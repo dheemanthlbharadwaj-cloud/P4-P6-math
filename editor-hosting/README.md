@@ -10,5 +10,8 @@ people change it too. This folder keeps what this repo prepared for it:
   "Full refresh" button (also automatic weekly). See `delta-v6/CHANGES.md` for the diff, read estimates, the needed
   composite index (`firestore.indexes.add.json`) and the deploy + test checklist.
 
+- `delta-v7/`: **P3 bank in the editor, prepared 30 Nov 2026, NOT deployed**: "P6 | P3" switch, collection `questions_p3`, own topics/years,
+  separate sync cache; needs a Firestore rule (volunteers) and an index first. See `delta-v7/CHANGES.md` (base = live files of 30 Nov 2026).
+
 Before deploying: download the live files again and diff them against `live-2026-10-17/` (merge anything others
 changed), deploy the index first and wait until it's ready, then hosting.

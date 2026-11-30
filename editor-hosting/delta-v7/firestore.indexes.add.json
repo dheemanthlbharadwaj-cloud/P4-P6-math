@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "questions_p3",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "access_key", "order": "ASCENDING" },
+        { "fieldPath": "last_edited_at", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
