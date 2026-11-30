@@ -1,3 +1,9 @@
+> **Deployed 30 Nov 2026 without the rules fragment (decision):** P3 stays master-only for now. The live rules already allow
+> the master everything through the `match /{other}/{docid}` catch-all and deny volunteers by default (checked with
+> `test/rules-api-check.mjs` against the live ruleset: master cases pass, volunteer cases deny). A P6 volunteer key such
+> as "Fractions|LV2" would otherwise also open P3 "Fractions" questions, which the owner hasn't asked for.
+> `firestore.rules.p3.fragment` + `deploy-p3-rules.mjs` are kept for when volunteers should get P3 access.
+
 # Editor P3 bank (app.v6.js -> app.v7.js)
 
 Owner request (30 Nov 2026): the question editor shows and edits the P3 questions (collection `questions_p3`, 1,659 docs,
