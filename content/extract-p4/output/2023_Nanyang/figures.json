@@ -1,0 +1,334 @@
+{
+ "2023_P4_Nanyang_EOY_Q04": {
+  "bbox": [
+   700,
+   640,
+   1500,
+   990
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q06": {
+  "bbox": [
+   964,
+   540,
+   1483,
+   1135
+  ],
+  "size": [
+   519,
+   595
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   416,
+   1696
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Nanyang_EOY_Q10": {
+  "bbox": [
+   634,
+   1477,
+   1929,
+   1772
+  ],
+  "size": [
+   1295,
+   295
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   1318,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Nanyang_EOY_Q11": {
+  "bbox": [
+   520,
+   515,
+   1995,
+   715
+  ],
+  "bboxes": [
+   [
+    520,
+    515,
+    1995,
+    715
+   ],
+   [
+    500,
+    940,
+    1670,
+    3040
+   ]
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q12": {
+  "bbox": [
+   651,
+   736,
+   1909,
+   1225
+  ],
+  "size": [
+   1258,
+   489
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   460,
+   1896
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Nanyang_EOY_Q13": {
+  "bbox": [
+   510,
+   1970,
+   2190,
+   2215
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q14": {
+  "bbox": [
+   600,
+   700,
+   2100,
+   3070
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": [
+   [
+    600,
+    1850,
+    2100,
+    1975
+   ]
+  ]
+ },
+ "2023_P4_Nanyang_EOY_Q15": {
+  "bbox": [
+   419,
+   803,
+   1814,
+   1835
+  ],
+  "size": [
+   1395,
+   1032
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   474,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Nanyang_EOY_Q22": {
+  "bbox": [
+   870,
+   2416,
+   1537,
+   2646
+  ],
+  "size": [
+   667,
+   230
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   2254,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Nanyang_EOY_Q24": {
+  "bbox": [
+   500,
+   1150,
+   1780,
+   1925
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q25": {
+  "bbox": [
+   985,
+   2330,
+   1425,
+   2900
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q28": {
+  "bbox": [
+   570,
+   1000,
+   2130,
+   1700
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q29": {
+  "bbox": [
+   656,
+   2112,
+   1306,
+   2979
+  ],
+  "size": [
+   650,
+   867
+  ],
+  "whited_words": [
+   "figure",
+   "ZMPS."
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   2061,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Nanyang_EOY_Q30": {
+  "bbox": [
+   840,
+   760,
+   1650,
+   1575
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q31": {
+  "bbox": [
+   900,
+   2000,
+   1620,
+   3040
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q32": {
+  "bbox": [
+   291,
+   650,
+   1791,
+   1559
+  ],
+  "size": [
+   1500,
+   909
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   454,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Nanyang_EOY_Q35": {
+  "bbox": [
+   946,
+   656,
+   1654,
+   1466
+  ],
+  "size": [
+   708,
+   810
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   392,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Nanyang_EOY_Q38": {
+  "bbox": [
+   570,
+   660,
+   1780,
+   1160
+  ],
+  "page": 21,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Nanyang_EOY_Q39": {
+  "bbox": [
+   420,
+   597,
+   2013,
+   1430
+  ],
+  "size": [
+   1593,
+   833
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   413,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

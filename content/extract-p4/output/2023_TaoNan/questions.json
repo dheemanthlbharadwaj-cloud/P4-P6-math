@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "2023_P4_TaoNan_EOY_Q01",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$30\\,000 + 4000 + 200 + 8 =$ ______",
+  "options": {
+   "1": "34 280",
+   "2": "34 208",
+   "3": "34 028",
+   "4": "30 428"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q02",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a multiple of 6?",
+  "options": {
+   "1": "30",
+   "2": "2",
+   "3": "28",
+   "4": "16"
+  },
+  "answer_key": "1",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q03",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$\\frac{1}{3}$ $+$ $\\frac{1}{9}$ $=$ ______",
+  "options": {
+   "1": "$\\frac{1}{27}$",
+   "2": "$\\frac{2}{3}$",
+   "3": "$\\frac{2}{12}$",
+   "4": "$\\frac{4}{9}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q04",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The digit 8 in 9.283 stands for 8 ______.",
+  "options": {
+   "1": "ones",
+   "2": "tens",
+   "3": "tenths",
+   "4": "hundredths"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q05",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following decimals is the smallest?",
+  "options": {
+   "1": "3.07",
+   "2": "3.15",
+   "3": "3.038",
+   "4": "3.304"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'3.18' -> '3.15' (image)"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q06",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure, which angle is greater than a right angle?",
+  "options": {
+   "1": "$\\angle a$",
+   "2": "$\\angle b$",
+   "3": "$\\angle c$",
+   "4": "$\\angle d$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral with angles a, b, c, d marked",
+  "ocr_fixes": [
+   "options read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q07",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Laura clocked 6804 steps on Friday. She clocked 2 times as many steps on Saturday as on Friday. How many steps did she clock on both days?",
+  "options": {
+   "1": "6806",
+   "2": "10 206",
+   "3": "13 608",
+   "4": "20 412"
+  },
+  "answer_key": "4",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "noise in options removed"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q08",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Square S and rectangle R have the same perimeter. Find the length of each side of square S.",
+  "options": {
+   "1": "6 cm",
+   "2": "12 cm",
+   "3": "24 cm",
+   "4": "48 cm"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square S and rectangle R (19 cm by 5 cm)",
+  "ocr_fixes": [
+   "'1g@cm' and '@cm' -> 19 cm, 6 cm (image)"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q09",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The total mass of a papaya and a durian is 8.2 kg. The total mass of the papaya and a watermelon is 11.4 kg. The watermelon weighs 3 times as heavy as the papaya. What is the mass of the durian?",
+  "options": {
+   "1": "2.85 kg",
+   "2": "4.4 kg",
+   "3": "5.35 kg",
+   "4": "6.6 kg"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'What Is' -> 'What is'; '44kg' -> '4.4 kg'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q10",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "At an animal shelter, there were dogs, cats and rabbits. $\\frac{1}{3}$ of the animals were dogs. There were 38 more cats than dogs. The remaining 56 animals were rabbits. How many animals were there altogether?",
+  "options": {
+   "1": "282",
+   "2": "206",
+   "3": "141",
+   "4": "130"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q11",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet B",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Round 2818 to the nearest ten.",
+  "answer": "2820",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q12",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet B",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n\n17 000 , 16 100 , 15 200 , 14 300 , ______ , 12 500",
+  "answer": "13400",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "blank restored"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q13",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet B",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $1 - \\frac{1}{4} - \\frac{1}{8}$.",
+  "answer": "$\\frac{5}{8}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression read from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q14",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$21.96 + 0.18 =$ ______",
+  "answer": "22.14",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "21.967 -> 21.96 (image)"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q15",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $8.27 \\times 9$.",
+  "answer": "74.43",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'8' -> '9' (image)"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q16",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, ABCD is a rectangle. Find the value of $\\angle y$.",
+  "answer": "65",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with diagonal from A, angle 25° and y marked",
+  "ocr_fixes": [
+   "'Z y' -> angle y"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q17",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $\\frac{29}{4}$ as a mixed number.",
+  "answer": "$7\\frac{1}{4}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q18",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following fractions from the smallest to the greatest.\n\n$\\frac{7}{11}$ , $\\frac{1}{2}$ , $\\frac{10}{11}$",
+  "answer": "$\\frac{1}{2}$, $\\frac{7}{11}$, $\\frac{10}{11}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q19",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "0.37",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 0.3 to 0.4 with arrow A",
+  "ocr_fixes": [
+   "'0.3/0.4' labels read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q20",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the area of the figure below?",
+  "answer": "600",
+  "unit": "cm²",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "U-shaped rectilinear figure with 12 cm and 10 cm sides",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q21",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shown is made up of square A and 2 identical rectangles, X and Y. The area of the square is 49 cm². Find the perimeter of the figure.",
+  "answer": "50",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square A with rectangles X and Y, total width 11 cm",
+  "ocr_fixes": [
+   "'cm?' -> cm²"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q22",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the sum of all the common factors of 30 and 54.",
+  "answer": "12",
+  "unit": "",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q23",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tan used 21 ℓ 75 mℓ of petrol in the first week. He used 3 ℓ 25 mℓ more petrol in the second week. He used the same amount of petrol in the second and third week. How much petrol did he use in the 3 weeks? Express your answer in litres and millilitres.",
+  "answer": "69 ℓ 275 mℓ",
+  "unit": "ℓ mℓ",
+  "answer_parts": [
+   {
+    "part": "",
+    "value": "69",
+    "unit": "ℓ"
+   },
+   {
+    "part": "",
+    "value": "275",
+    "unit": "mℓ"
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'21 2 75 mf' -> '21 ℓ 75 mℓ'; '3f 25 mz' -> '3 ℓ 25 mℓ'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q24",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "After making a $\\frac{1}{4}$ turn in an anti-clockwise direction, Sarah makes a 270° clockwise turn and is now facing north. Which direction was she facing at first?",
+  "answer": "South",
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q25",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the figures below.\n\nIn each box, put a tick if the figure is symmetric and a cross (X) if it is not symmetric.",
+  "answer": "(i) tick; (ii) cross; (iii) cross; (iv) cross",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "i",
+    "value": "tick",
+    "unit": ""
+   },
+   {
+    "part": "ii",
+    "value": "cross",
+    "unit": ""
+   },
+   {
+    "part": "iii",
+    "value": "cross",
+    "unit": ""
+   },
+   {
+    "part": "iv",
+    "value": "cross",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four figures (i)-(iv) with answer boxes",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13,
+   30
+  ],
+  "answer_check": "ok (reviewed): (i) four circles symmetric; (ii) heart with a letter C is not symmetric; (iii) banner has a curl only at the bottom and a chevron pointing right, not symmetric; (iv) arch with a crescent is not symmetric; key agrees",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q26",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph shows the temperature from 7 a.m. to 7 p.m. on a Sunday. Study the graph and answer Questions 26 and 27.\n\nComplete the table to show the information in the line graph. (Time: 7 a.m., 9 a.m., 11 a.m., 1 p.m., 3 p.m., 5 p.m., 7 p.m.; Temperature (°C): 23, ___, ___, ___, 33, ___, 29)",
+  "answer": "25, 28, 29, 30",
+  "unit": "°C",
+  "answer_parts": [
+   {
+    "part": "9 a.m.",
+    "value": "25",
+    "unit": "°C"
+   },
+   {
+    "part": "11 a.m.",
+    "value": "28",
+    "unit": "°C"
+   },
+   {
+    "part": "1 p.m.",
+    "value": "29",
+    "unit": "°C"
+   },
+   {
+    "part": "5 p.m.",
+    "value": "30",
+    "unit": "°C"
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of temperature on a Sunday and table to complete",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   30
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q27",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What was the difference in temperature between the lowest and highest temperature on that day?",
+  "answer": "10",
+  "unit": "°C",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "same line graph as Q26",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2023_P4_TaoNan_EOY_Q26"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q28",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Harry planted 10 seedlings in a row. The seedlings were planted at the same distance apart. The distance between the second and the fifth seedling was 125.4 m. What was the distance between the first and the tenth seedling?",
+  "answer": "376.2",
+  "unit": "m",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   ".125.4 -> 125.4"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q29",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "3 files and 3 pens cost ＄32.10. I paid ＄40 for 4 such files and 3 such pens. Find the cost of 3 pens.",
+  "answer": "8.40",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'| paid' -> 'I paid'; $ -> ＄"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q30",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "I am a 4-digit even number. The sum of the digits is 14. I am 2250 when rounded to the nearest 10. What number am I?",
+  "answer": "2246",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'tama' -> 'I am a'; '| arn' -> 'I am'"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q31",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A tailor had 500 buttons. He sewed 7 buttons on each shirt and had 248 buttons left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many buttons did he use?"
+   },
+   {
+    "part": "b",
+    "text": "How many shirts did he sew the buttons on?"
+   }
+  ],
+  "answer": "(a) 252; (b) 36",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "252",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "36",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "numbered Q1 in Paper 2, renumbered 31"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q32",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Tom had 4730 marbles and Muthu had 1240 marbles at first. Tom gave some marbles to Muthu so that Muthu would have twice as many marbles as Tom in the end. How many marbles did Tom give Muthu?",
+  "answer": "2740",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'marbles money' -> 'marbles'",
+   "Paper 2 Q2, renumbered 32"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q33",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The bar graph shows the amount of rainfall recorded at the end of each month from September 2022 to February 2023.\n\nEach of the statements below is either true, false or not possible to tell based on the information given in the graph. For each statement, put a tick to indicate your answer.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "December was the wettest month."
+   },
+   {
+    "part": "b",
+    "text": "The amount of rainfall recorded in September and January was the same."
+   },
+   {
+    "part": "c",
+    "text": "The difference in the amount of rainfall recorded was the smallest between November and December."
+   },
+   {
+    "part": "d",
+    "text": "The amount of rainfall recorded for March 2023 will be higher than February 2023."
+   }
+  ],
+  "answer": "(a) False; (b) True; (c) False; (d) Not possible to tell",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "d",
+    "value": "Not possible to tell",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of monthly rainfall and true/false table",
+  "ocr_fixes": [
+   "Paper 2 Q3, renumbered 33"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q34",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The mass of a wooden vase is 3.3 kg. The mass of a glass vase is 4.05 kg. What is the total mass of 3 identical wooden vases and 3 identical glass vases? Give your answer to the nearest kilogram.",
+  "answer": "22",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Whai' -> 'What'",
+   "Paper 2 Q4, renumbered 34"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q35",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The table below shows the departure times from Singapore to Penang and Kuala Lumpur as well as their arrival times.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How long is the flight from Singapore to Penang? Give your answer in h and min."
+   },
+   {
+    "part": "b",
+    "text": "Mr Bala took SP 246 to Kuala Lumpur. His flight was delayed for 45 minutes. At what time did Mr Bala finally arrive in Kuala Lumpur? Leave your answer in 24-hour clock."
+   }
+  ],
+  "answer": "(a) 1 h 25 min; (b) 2205",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1 h 25 min",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "2205",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": true,
+  "figure_note": "table of flight departure and arrival times",
+  "ocr_fixes": [
+   "Paper 2 Q5, renumbered 35"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q36",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A newly opened chicken stall had a promotion. For every chicken bought, the second chicken was sold at half price. Mrs Dee bought 4 chickens.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much did she pay?"
+   },
+   {
+    "part": "b",
+    "text": "At the end of the day, the stall collected ＄440. There were two ＄100 notes, three ＄50 notes and some ＄10 notes. How many ＄10 notes were there?"
+   }
+  ],
+  "answer": "(a) ＄14.10; (b) 9",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "14.10",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "9",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "chicken with sign: $4.70 each, buy a second chicken at half price",
+  "ocr_fixes": [
+   "Paper 2 Q6, renumbered 36; $ -> ＄"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q37",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is made up of square X and 2 rectangles, Y and Z. Find the area of Z.",
+  "answer": "20",
+  "unit": "cm²",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square X (36 cm²) with rectangles Y (40 cm²) and Z, width 16 cm",
+  "ocr_fixes": [
+   "Paper 2 Q7, renumbered 37"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q38",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There are some people attending a carnival. $\\frac{3}{5}$ of them are children, $\\frac{1}{6}$ of them are men and the rest are women. There are 42 more women than men at the carnival. How many people are at the carnival?",
+  "answer": "630",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image",
+   "Paper 2 Q8, renumbered 38"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q39",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A group of 3 adults and 5 children bought tickets to watch a concert. Each adult ticket cost ＄7 more than each child ticket. The group paid a total of ＄125. What was the cost of each adult ticket?",
+  "answer": "20",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q9, renumbered 39"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_TaoNan_EOY_Q40",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Tao Nan",
+  "exam": "EOY",
+  "source": "(Tao Nan) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-TaoNan.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A curry puff cost ＄3 and a hotdog cost ＄4. Miss Gaya spent a total of ＄238 on 70 curry puffs and hotdogs. How many hotdogs did she buy?",
+  "answer": "28",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q10, renumbered 40"
+  ],
+  "checked_against_image": [
+   27,
+   32
+  ],
+  "answer_check": "solved:28 differs from key (key ends '70 Hot Dogs' but its own steps give 28; 28 hotdogs + 42 curry puffs = ＄238)",
+  "confidence": "high"
+ }
+]

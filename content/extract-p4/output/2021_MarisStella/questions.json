@@ -1,0 +1,442 @@
+[
+  {
+    "id": "2021_P4_MarisStella_EOY_Q01",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following numbers does the digit 3 stand for 3 tenths?",
+    "options": {
+      "1": "17.35",
+      "2": "31.74",
+      "3": "43.67",
+      "4": "75.43"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q02",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Find the value of $\\frac{5}{12} - \\frac{1}{3}$.",
+    "options": {
+      "1": "$\\frac{1}{6}$",
+      "2": "$\\frac{1}{2}$",
+      "3": "$\\frac{1}{3}$",
+      "4": "$\\frac{1}{12}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q03",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are stars?",
+    "options": {
+      "1": "$\\frac{7}{12}$",
+      "2": "$\\frac{7}{5}$",
+      "3": "$\\frac{5}{12}$",
+      "4": "$\\frac{5}{7}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box with 12 shapes: stars and triangles",
+    "ocr_fixes": [
+      "question end and options garbled"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q04",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Lee used 4.4 kg of flour to bake 8 identical loaves of bread. How much flour did she use for each loaf of bread?",
+    "options": {
+      "1": "0.5 kg",
+      "2": "0.54 kg",
+      "3": "0.55 kg",
+      "4": "0.505 kg"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q05",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Find the perimeter of the figure below. All lines meet at right angles.",
+    "options": {
+      "1": "48 cm",
+      "2": "55 cm",
+      "3": "62 cm",
+      "4": "64 cm"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectilinear figure with sides 3, 2, 7, 4, 4, 11 cm",
+    "ocr_fixes": [
+      "'Ail' -> 'All'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q06",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $2\\frac{5}{8}$ as an improper fraction in its simplest form.",
+    "answer": "$\\frac{21}{8}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number garbled"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q07",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers from the smallest to the greatest.\n0.705, 0.075, $\\frac{3}{4}$",
+    "answer": "0.075, 0.705, $\\frac{3}{4}$",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q08",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jenny has 5.25 ℓ of white paint. She has 0.48 ℓ more white paint than black paint. How much paint does Jenny have altogether?",
+    "answer": "10.02",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'£' -> 'ℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q09",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 6,
+    "section": "B",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Chris spent $\\frac{7}{12}$ of his money. He spent ＄56. How much did he have at first?",
+    "answer": "96",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q10",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 6,
+    "section": "B",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sue bought a bag and 5 shirts. The bag cost 3 times as much as a shirt. She paid ＄240 in total. How much did the bag cost?",
+    "answer": "90",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q11",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 7,
+    "section": "C",
+    "question_no": 11,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Patrick had ＄72 and his sister had ＄8 at first. After they received an equal amount of allowance, Patrick had twice as much money as his sister. How much allowance did each of them receive?",
+    "answer": "56",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing in OCR"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q12",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 8,
+    "section": "C",
+    "question_no": 12,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The figure below is formed by folding a corner of a piece of rectangular paper. Find the area of the rectangular paper before it was folded.",
+    "answer": "90",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle with a corner folded; sides 8 cm, 1 cm, 6 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_MarisStella_EOY_Q13",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Maris Stella",
+    "exam": "EOY",
+    "source": "(Maris Stella) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-MarisStella.pdf",
+    "source_pdf_page": 9,
+    "section": "C",
+    "question_no": 13,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure below shows Square X and Square Y inside Square ABCD. The area of Square Y is 49 cm$^2$ and the area of Square ABCD is 81 cm$^2$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the length of AE."
+      },
+      {
+        "part": "b",
+        "text": "Find the area of the shaded region."
+      }
+    ],
+    "answer": "(a) 2 cm (b) 28 cm$^2$",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "28",
+        "unit": "cm$^2$"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "Square ABCD with squares X (corner A) and Y, L-shaped shaded region",
+    "ocr_fixes": [
+      "Q number placed after text in OCR"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

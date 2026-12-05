@@ -1,0 +1,1531 @@
+[
+ {
+  "id": "2023_P4_NanHua_EOY_Q01",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The value of the digit 5 in 75 412 is ______.",
+  "options": {
+   "1": "50",
+   "2": "500",
+   "3": "5000",
+   "4": "50 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 4"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q02",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "32 769 rounded to the nearest hundred is ______.",
+  "options": {
+   "1": "32 700",
+   "2": "32 770",
+   "3": "32 800",
+   "4": "33 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'32.800' -> '32 800', '33.000' -> '33 000'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q03",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$7\\frac{4}{5} = \\frac{\\square}{5}$\nWhat is the missing number in the box?",
+  "options": {
+   "1": "28",
+   "2": "31",
+   "3": "35",
+   "4": "39"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 4; expression read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q04",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express 0.08 as a fraction in its simplest form.",
+  "options": {
+   "1": "$\\frac{2}{25}$",
+   "2": "$\\frac{4}{5}$",
+   "3": "$\\frac{1}{10}$",
+   "4": "$\\frac{1}{8}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options garbled, read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q05",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Write $6\\frac{7}{20}$ as a decimal.",
+  "options": {
+   "1": "6.72",
+   "2": "6.7",
+   "3": "6.35",
+   "4": "6.072"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q06",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure shown, ABCD is a square. Find $\\angle x$.",
+  "options": {
+   "1": "75°",
+   "2": "70°",
+   "3": "55°",
+   "4": "35°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD with lines from A: 20°, x, 15°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q07",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The mass of the box of biscuit is ______.",
+  "options": {
+   "1": "30 g",
+   "2": "300 g",
+   "3": "1 kg 30 g",
+   "4": "1 kg 300 g"
+  },
+  "answer_key": 4,
+  "topic_primary": "Decimals",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "box of biscuit on a weighing scale (dial to 4 kg)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed): dial hand reads 1 kg 300 g (ticks every 100 g, hand 3 ticks past 1 kg); key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q08",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, which two lines are perpendicular?",
+  "options": {
+   "1": "AB and BC",
+   "2": "AB and AD",
+   "3": "AB and DC",
+   "4": "AD and BC"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral ABCD on a square grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q09",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following figure has a line of symmetry?",
+  "options": {
+   "1": "Figure (1)",
+   "2": "Figure (2)",
+   "3": "Figure (3)",
+   "4": "Figure (4)"
+  },
+  "answer_key": "2",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four shaded square-grid figures (1)-(4)",
+  "ocr_fixes": [
+   "options are figure labels"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q10",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following figures are symmetrical?",
+  "options": {
+   "1": "A and B",
+   "2": "A and C",
+   "3": "B and C",
+   "4": "B and D"
+  },
+  "answer_key": "2",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four pictures A-D (no-entry sign, music note, sun, dollar sign)",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q11",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following fractions from the greatest to the smallest.\n$1\\frac{1}{9}$, $\\frac{11}{7}$, $\\frac{8}{7}$",
+  "options": {
+   "1": "$1\\frac{1}{9}$, $\\frac{8}{7}$, $\\frac{11}{7}$",
+   "2": "$\\frac{11}{7}$, $1\\frac{1}{9}$, $\\frac{8}{7}$",
+   "3": "$\\frac{8}{7}$, $1\\frac{1}{9}$, $\\frac{11}{7}$",
+   "4": "$\\frac{11}{7}$, $\\frac{8}{7}$, $1\\frac{1}{9}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 44; fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q12",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the diagram below, Alice is standing at point A facing the stadium. She makes a 225° anticlockwise turn. Where is she facing now?",
+  "options": {
+   "1": "Cinema",
+   "2": "Food Court",
+   "3": "School",
+   "4": "Shopping centre"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "compass-style diagram of places around A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q13",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "On Monday, 100 children visited the zoo. The number of children at a zoo decreased by 30 from Monday to Tuesday and increased by 50 from Tuesday to Wednesday.\nWhich graph shows the number of children from Monday to Wednesday?",
+  "options": {
+   "1": "Graph (1)",
+   "2": "Graph (2)",
+   "3": "Graph (3)",
+   "4": "Graph (4)"
+  },
+  "answer_key": "1",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "four line graphs (1)-(4)",
+  "ocr_fixes": [
+   "Q number read as 43; options are graph labels"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q14",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Abby reached the bus stop at 12.20 p.m. She waited 15 minutes for the bus and the bus journey was 40 minutes. What time did she reach her destination?",
+  "options": {
+   "1": "01 15",
+   "2": "13 05",
+   "3": "13 15",
+   "4": "13 25"
+  },
+  "answer_key": "3",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 14"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q15",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The difference between two numbers is 50. The smaller number is 300. What is the sum of the two numbers?",
+  "options": {
+   "1": "250",
+   "2": "350",
+   "3": "550",
+   "4": "650"
+  },
+  "answer_key": "4",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 45"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q16",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A flask contained 2 ℓ of hot water. Ms Tan used $\\frac{3}{4}$ ℓ of the hot water to make chocolate drinks and $\\frac{7}{8}$ ℓ of the hot water to make coffee. How much water was left in the flask?",
+  "options": {
+   "1": "$\\frac{3}{8}$ ℓ",
+   "2": "$1\\frac{1}{4}$ ℓ",
+   "3": "$1\\frac{5}{8}$ ℓ",
+   "4": "$3\\frac{5}{8}$ ℓ"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 46; fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q17",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Find the perimeter of the figure shown below. All the lines meet at right angles.",
+  "options": {
+   "1": "68 cm",
+   "2": "120 cm",
+   "3": "136 cm",
+   "4": "864 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "F-shaped figure with 24 cm, 36 cm and two 8 cm labels",
+  "ocr_fixes": [
+   "'436 cm' -> '136 cm', '864 cm' -> '864 cm'"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok: solved 136 (horizontal 64 + vertical 72)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q18",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below shows a photo frame that measures 30 cm by 22 cm. A picture is mounted on the frame leaving a border of 1 cm around it. Find the area of the picture.",
+  "options": {
+   "1": "100 cm$^2$",
+   "2": "560 cm$^2$",
+   "3": "609 cm$^2$",
+   "4": "660 cm$^2$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "photo frame 30 cm by 22 cm with 1 cm borders",
+  "ocr_fixes": [
+   "Q number read as 48"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q19",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "There are three electric stars on a Christmas tree. The three electric stars will light up every 3 minutes, 4 minutes, and 6 minutes respectively. The three electric stars are switched on and light up together for the 1st time at 10 00. What time will the electric stars light up together for the 3rd time?",
+  "options": {
+   "1": "10 12",
+   "2": "10 13",
+   "3": "10 24",
+   "4": "10 26"
+  },
+  "answer_key": "3",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples",
+   "Time"
+  ],
+  "has_figure": true,
+  "figure_note": "picture of a Christmas tree with three stars",
+  "ocr_fixes": [
+   "Q number read as 49"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q20",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table below shows the number of books read by 4A and 4B students in a week.\n| Number of storybooks | Number of students in 4A | Number of students in 4B |\n| 1 | 8 | 10 |\n| 2 | 20 | 18 |\n| 3 | 7 | 9 |\nWhich of the following statement(s) is true?\nX The total number of students in 4A is 35.\nY The total number of books read by students in 4B is 37.\nZ The total number of books read by students in 4A is 69.",
+  "options": {
+   "1": "X only",
+   "2": "X and Y",
+   "3": "X and Z",
+   "4": "Y and Z"
+  },
+  "answer_key": "3",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table of books read by 4A and 4B",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q21",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Some factors of 12 are 1, 2, 3 and 12. What are the other two factors of 12?",
+  "answer": "6 and 4",
+  "unit": "",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q22",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$4304 \\div 8 =$ ______",
+  "answer": "538",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q23",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n32 400, 32 000, 31 600, 31 200, ______, 30 400",
+  "answer": "30 800",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q24",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What fraction of the buttons shown are grey in colour?",
+  "answer": "$\\frac{1}{3}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "12 buttons, 4 shaded grey",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q25",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which two of the fractions below are in the simplest form?\n$\\frac{2}{5}$, $\\frac{3}{6}$, $\\frac{4}{10}$, $\\frac{5}{12}$",
+  "answer": "$\\frac{2}{5}$ and $\\frac{5}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q26",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of $\\frac{5}{9} + \\frac{2}{3}$? Express your answer as a mixed number.",
+  "answer": "$1\\frac{2}{9}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q27",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$6.4 - 0.73 =$ ______",
+  "answer": "5.67",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q28",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of 4.72 $\\times$ 6.",
+  "answer": "28.32",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q29",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "0.57",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 0.5 to 0.6 with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q30",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Use a protractor and draw $\\angle ABC = 100°$ using the given line. Mark and label the point C.",
+  "answer": "(drawing) centre the protractor on B with BA as the base line, mark 100 degrees (obtuse, just past the 90 degree mark on the side away from A) and draw ray BC through it; mark point C and the angle ABC = 100 degrees",
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed): drawing question (protractor)",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q31",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the times taken by four girls to complete a 100 m race.\n| Name | Amy | Bess | Cleo | Dawn |\n| Time in seconds | 16.1 | 17.0 | 15.8 | 15.9 |\nWrite down the names of the girls from the 1st to the 4th position.",
+  "answer": "Cleo, Dawn, Amy, Bess",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table of race times",
+  "ocr_fixes": [
+   "'45.9' -> '15.9' (checked in image)"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q32",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In a factory, sweets are equally packed into boxes. Bill bought two boxes of sweets. He received 1044 sweets altogether. How many sweets would Bill receive in total, if he buys five more boxes of sweets?",
+  "answer": "3654",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Ina' -> 'In a'"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q33",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the grid below, draw and label the square ABCD.\nLines AB and BC have been drawn for you.",
+  "answer": "(drawing) square ABCD: B is 2 squares right and 4 squares down from A, C is 4 squares right and 2 squares up from B. Draw D = 4 squares right and 2 squares up from A (also 4 squares up and 2 squares left from C), join A to D and C to D, and label D",
+  "unit": "",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with lines AB and BC",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed): AB and BC are equal and perpendicular; D = A + BC",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q34",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Use the information below to answer Questions 34 and 35.\nChocolates were sold at a candy shop last Monday. The line graph below shows the number of chocolates sold each hour, from 10 00 to 15 00.\nWhat was the total number of chocolates sold between 11 00 to 13 00?",
+  "answer": "152",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of chocolates sold each hour, 10 00 to 15 00",
+  "ocr_fixes": [
+   "'70 00' -> '10 00'"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q35",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Use the information in the graph above (Questions 34 and 35).\nIn which one-hour interval was the increase in the number of chocolates sold the greatest?",
+  "answer": "11 00 to 12 00",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "same line graph as Question 34 (printed once above Q34)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2023_P4_NanHua_EOY_Q34"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q36",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 36,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the total value of the coins in the piggy bank. The graph below shows the number of coins in the piggy bank.\nLabel the bar graph by writing T for twenty-cent coins, F for fifty-cent coins and O for one-dollar coins in the boxes below.\n| Types of coins | Total Value |\n| 20 cents | ＄2 |\n| 50 cents | ＄2 |\n| ＄1 | ＄4 |",
+  "answer": "O, F, T",
+  "unit": "",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of coin values and bar graph with three bars (4, 4, 10 coins)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16,
+   24
+  ],
+  "answer_check": "ok (reviewed): 20c: $2 = 10 coins (tall bar T); 50c: $2 = 4 coins; $1: $4 = 4 coins; the first two bars are equal height, so O (bar 1), F (bar 2), T (bar 3) as in the key (the order of the two equal short bars cannot be told from heights; O and F could be swapped)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q37",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 37,
+  "marks": 2,
+  "question_type": "short",
+  "question": "James took a flight from Singapore to Taiwan. The plane left Singapore 20 min before midnight and he arrived in Taiwan at 04 50.\nWhat is the duration of the flight?",
+  "answer": "5 h 10 min",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "",
+    "value": "5",
+    "unit": "h"
+   },
+   {
+    "part": "",
+    "value": "10",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q38",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 38,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A number is between 30 and 40. When it is divided by 3, the answer is a whole number. When it is divided by 4, the remainder is 3.\nWhat is the number?",
+  "answer": "39",
+  "unit": "",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q39",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 39,
+  "marks": 2,
+  "question_type": "short",
+  "question": "At the school bookshop, the following stationeries are sold at the prices below.\nStapler ＄5, Scissors ＄8, Ruler ＄3\nCircle the correct options.\nBess spent a total of ＄31 at the school book shop.\nShe bought 3 identical staplers/ scissors/ rulers and 2 identical staplers/ scissors/ rulers",
+  "answer": "staplers; scissors",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "1",
+    "value": "staplers",
+    "unit": ""
+   },
+   {
+    "part": "2",
+    "value": "scissors",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "pictures of stapler ＄5, scissors ＄8, ruler ＄3",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   17,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q40",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 40,
+  "marks": 2,
+  "question_type": "short",
+  "question": "28 flags were placed around a square field at equal distance apart. The number of flags on each side of the field is the same. There is a flag at every corner of the field. Two of the flags are shown in the figure below.\nHow many flags are there on each side of the field?",
+  "answer": "8",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square field with two flags and '? flags' on one side",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q41",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 41,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Bill is 4 times as heavy as Charlotte. He is 98.4 kg. What is the total mass of Bill and Charlotte?",
+  "answer": "123",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Billis 4' -> 'Bill is 4'",
+   "'Hel is' -> 'He is'"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q42",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 42,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Ben had a piece of string. He cut it into three pieces, String A, String B and String C. String B is 0.15 m longer than String A and 2.7 m longer than String C. String A is 4.36 m long. What is the length of String C?",
+  "answer": "1.81",
+  "unit": "m",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Benhad apiece' -> 'Ben had a piece'"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q43",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 43,
+  "marks": 3,
+  "question_type": "long",
+  "question": "John had some money. He spent $\\frac{1}{4}$ of his money on food and $\\frac{5}{8}$ of his money on books. He spent ＄12 more on books than food. How much money did he have at first?",
+  "answer": "32",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 48; fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q44",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 44,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Ravi and Sam had 1780 stickers altogether. After Sam gave Ravi 40 stickers, they had the same number of stickers. How much stickers did Sam had at first?",
+  "answer": "930",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok: 1780/2 = 890, 890 + 40 = 930 (key working has typo '8900 + 40')",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q45",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A television costs 10 times as much as a chair. 1 television and 1 table cost ＄1820. 1 table and 1 chair cost ＄560. What is the cost of 1 television and 2 tables?",
+  "answer": "2240",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P4_NanHua_EOY_Q46",
+  "grade": "P4",
+  "year": "2023",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2023)",
+  "source_pdf": "2023-P4-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mary was doing origami. She used a rectangular piece of paper as shown in Figure 1.\nFirst, she folded one side as shown in Figure 2.\nNext, she folded the paper upwards as shown in Figure 3. The area of the shaded part is 24 cm$^2$.\nWhat is the perimeter of the rectangular piece of paper as shown in Figure 1?",
+  "answer": "38",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "Figures 1-3 of folded paper (4 cm, 4 cm, 1 cm labelled)",
+  "ocr_fixes": [
+   "Q number read as 45"
+  ],
+  "checked_against_image": [
+   21,
+   25
+  ],
+  "answer_check": "ok (reviewed): folded strip width 4 cm so length 12 cm; shaded 24 = 8 x 3 so height of flap 3; height = 3 x 2 + 1 = 7; perimeter 2 x (12 + 7) = 38 cm; key agrees",
+  "confidence": "high"
+ }
+]

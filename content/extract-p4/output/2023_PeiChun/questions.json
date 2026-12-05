@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "2023_P4_PeiChun_EOY_Q01",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The value of the digit 7 in 67 089 is ______.",
+    "options": {
+      "1": "70",
+      "2": "700",
+      "3": "7000",
+      "4": "70 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'70.000' -> '70 000'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q02",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "43 852 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "43 800",
+      "2": "43 850",
+      "3": "43 900",
+      "4": "44 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'43.900' -> '43 900'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q03",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following numbers does the digit 4 stand for 4 hundredths?",
+    "options": {
+      "1": "194.36",
+      "2": "387.64",
+      "3": "426.09",
+      "4": "867.46"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q04",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Express $\\frac{53}{1000}$ as a decimal.",
+    "options": {
+      "1": "0.53",
+      "2": "0.503",
+      "3": "0.053",
+      "4": "0.0053"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 53/1000 garbled in OCR",
+      "option (1) read as (4)",
+      "'0,508' -> '0.503'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q05",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which one of the following has $\\frac{1}{6}$ of the figure shaded?",
+    "options": {
+      "1": "(figure 1)",
+      "2": "(figure 2)",
+      "3": "(figure 3)",
+      "4": "(figure 4)"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "four shaded rectangle figures; picture options",
+    "ocr_fixes": [
+      "'50 the figure' -> '$\\frac{1}{6}$ of the figure'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (figure 1 has unequal parts)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q06",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not in its simplest form?",
+    "options": {
+      "1": "$\\frac{2}{6}$",
+      "2": "$\\frac{4}{7}$",
+      "3": "$\\frac{5}{8}$",
+      "4": "$\\frac{8}{9}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q07",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the length of the rectangle given its perimeter?",
+    "options": {
+      "1": "5 m",
+      "2": "15 m",
+      "3": "18 m",
+      "4": "24 m"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle, perimeter = 60 m, width 12 m, length ?",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q08",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following figures has perpendicular lines?",
+    "options": {
+      "1": "(figure 1: letter A)",
+      "2": "(figure 2: letter N)",
+      "3": "(figure 3: letter M)",
+      "4": "(figure 4: letter E)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four letter shapes A, N, M, E",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q09",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following figures is symmetrical?",
+    "options": {
+      "1": "(figure 1)",
+      "2": "(figure 2)",
+      "3": "(figure 3)",
+      "4": "(figure 4)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "four shapes: circle with slash, wavy banner, clover, rectangle with triangles",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q10",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jane completed her job at 01 20. She worked for 4 h 30 min. At what time did she start her job?",
+    "options": {
+      "1": "5.50 a.m.",
+      "2": "8.50 a.m.",
+      "3": "8.10 p.m.",
+      "4": "8.50 p.m."
+    },
+    "answer_key": "4",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'5.50/p.m.' -> '8.50 p.m.'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "reviewed: key says 2 (8.50 a.m.), correct is 4 because as printed she finished at 01 20 (1.20 a.m.) and 01 20 - 4 h 30 min = 20 50 = 8.50 p.m.; key 2 only fits if the printed time were 13 20",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q11",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Ling sold 8 sofas and some carpets for ＄5928. The sofa cost ＄645 each. How much did the carpets cost?",
+    "options": {
+      "1": "＄741",
+      "2": "＄768",
+      "3": "＄5160",
+      "4": "＄5283"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 471",
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q12",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mandy and William had a total of 1712 stickers at first. After Mandy gave away 92 stickers, William had 5 times as many stickers as Mandy. How many stickers did Mandy have in the end?",
+    "options": {
+      "1": "270",
+      "2": "324",
+      "3": "362",
+      "4": "1350"
+    },
+    "answer_key": "1",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 42"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q13",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "ABCD is a square. $\\angle$ADF = 56° and $\\angle$EDC = 75°.\n\nFind $\\angle$EDF.",
+    "options": {
+      "1": "15°",
+      "2": "19°",
+      "3": "34°",
+      "4": "41°"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABCD with E on AB, F on BC, lines DE and DF, angles 56 and 75 marked",
+    "ocr_fixes": [
+      "'ZADF' -> '∠ADF'",
+      "option (4) '44' -> '41°'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q14",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jerry bought 3 apples and 1 orange. The cost of 3 apples was ＄5.25. An apple cost ＄0.60 less than an orange. What was the cost of an orange?",
+    "options": {
+      "1": "＄1.15",
+      "2": "＄1.75",
+      "3": "＄2.35",
+      "4": "＄4.65"
+    },
+    "answer_key": "3",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option values re-read from image (OCR had $4.15, $4.75)"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q15",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The original height of a plant was recorded at the start of week 1. The bar graph shows the increase in the height of the plant at the end of each week. The height of the plant was 22 cm by the end of week 4.\n\nWhat was the height of the plant by the end of week 2?",
+    "options": {
+      "1": "10 cm",
+      "2": "14 cm",
+      "3": "18 cm",
+      "4": "28 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of increase in height (cm) in weeks 1 to 4: 2, 4, 3, 5",
+    "ocr_fixes": [
+      "Q number read as 15 correctly; options (1) '4) 10cm' -> '10 cm', '140m' -> '14 cm'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q16",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What number is 100 more than 9997?",
+    "answer": "10097",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q17",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two factors of 21 are 1 and 21. What are the other two factors of 21?",
+    "answer": "3 and 7",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q18",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $3\\frac{5}{8}$ as an improper fraction.",
+    "answer": "$\\frac{29}{8}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number garbled, read from image"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q19",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{7}{9} - \\frac{2}{3}$.",
+    "answer": "$\\frac{1}{9}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 49"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q20",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 78.55 to the nearest whole number.",
+    "answer": "79",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q21",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following fractions from the smallest to the greatest.\n$\\frac{5}{6}$, $\\frac{5}{12}$, $\\frac{11}{12}$",
+    "answer": "$\\frac{5}{12}$, $\\frac{5}{6}$, $\\frac{11}{12}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions rebuilt from image"
+    ],
+    "checked_against_image": [
+      11,
+      25
+    ],
+    "answer_check": "reviewed: key shows 3/5, 3/5, 3/5 (a misprint); page reads 5/6, 5/12, 11/12, so 5/12, 5/6, 11/12",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q22",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "26.92 + 0.58 =",
+    "answer": "27.50",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q23",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 8.26 $\\times$ 9.",
+    "answer": "74.34",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q24",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, ABCD is a rectangle. Find the value of $\\angle y$.",
+    "answer": "18",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD, 72 degrees and y at corner B, line from B to side DC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q25",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Measure and write down the size of $\\angle m$.\n(b) Draw $\\angle$ABC = 83°. Line AB is given.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Measure and write down the size of $\\angle m$."
+      },
+      {
+        "part": "b",
+        "text": "Draw $\\angle$ABC = 83°. Line AB is given."
+      }
+    ],
+    "answer": "121; angle of 83° drawn at B (diagram)",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "121",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "angle of 83° drawn at B (diagram)",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "obtuse angle m to measure; line AB for drawing angle ABC",
+    "ocr_fixes": [
+      "'£m' -> '∠m'"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok (b is a drawing; key shows the drawn angle)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q26",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) State the time 36 min before midnight using the 24-hour clock.\n(b) What is the duration from 10 35 to 13 08?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "State the time 36 min before midnight using the 24-hour clock."
+      },
+      {
+        "part": "b",
+        "text": "What is the duration from 10 35 to 13 08?"
+      }
+    ],
+    "answer": "23 24; 2 h 33 min",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "23 24",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "2 h 33 min",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q27",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The perimeter of a square is 36 m. What is the area of the square?",
+    "answer": "81",
+    "unit": "m$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Do not write in this space' removed"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q28",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Six landmarks on a map of a district are shown in the square grid below.\n(a) Which landmark is north-east of R and north of S?\n(b) Parvati is at one of the landmarks. She is facing U and needs to turn 45° clockwise to face P. Which landmark is Parvati at?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Which landmark is north-east of R and north of S?"
+      },
+      {
+        "part": "b",
+        "text": "Parvati is at one of the landmarks. She is facing U and needs to turn 45° clockwise to face P. Which landmark is Parvati at?"
+      }
+    ],
+    "answer": "P; T",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "P",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "T",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid map with landmarks P, Q, R, S, T, U and a north arrow",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q29",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Shade three more squares in the figure below so that CD is the line of symmetry.",
+    "answer": "three squares shaded to make the figure symmetrical about CD (see diagram)",
+    "unit": "",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "6 by 6 grid with 4 shaded squares and diagonal line of symmetry CD",
+    "ocr_fixes": [
+      "'Shade’' -> 'Shade'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q30",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Rashid and Wen Long cycled a total distance of 8.34 km. Rashid cycled 3 times as far as Wen Long did. How far did Wen Long cycle? Give your answer correct to 2 decimal places.",
+    "answer": "2.09",
+    "unit": "km",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q31",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Siva had some money. She bought 7 books for ＄8.65 and had ＄7.45 left. How much money did Siva have at first?",
+    "answer": "16.10",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$' -> '＄'",
+      "'31,' -> '31.'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (key $8.65 + $7.45; the printed '7 books for $8.65' is taken as total cost)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q32",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Chan had 5 ℓ of orange juice. Her daughter drank $\\frac{3}{5}$ ℓ of it. How much orange juice had Mrs Chan left?",
+    "answer": "$4\\frac{2}{5}$",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'5 ¢of' -> '5 ℓ of'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q33",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some pupils joined a survey to indicate their favourite ice-cream flavour. The bar graph below shows the results of the survey.\n\nWhat was the total number of pupils who joined the survey?",
+    "answer": "265",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of favourite ice-cream flavour: Vanilla 95, Chocolate 70, Strawberry 65, Mango 35",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q34",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "At first, Mei Hua had ＄48 less than Celeste. Mei Hua then gave ＄36 to Celeste. How much more money did Celeste have than Mei Hua in the end?",
+    "answer": "120",
+    "unit": "＄",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q35",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of 10 identical squares. The area of each square is 49 cm$^2$. What is the perimeter of the figure?",
+    "answer": "140",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "figure made of 10 identical squares",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q36",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The table below shows the ticket prices to an amusement park during the weekdays and weekends.\n\nType of Tickets | Weekdays | Weekend\nAdult | ＄14.50 per ticket | ＄31 for 2 tickets\nChild below 12 years old | ＄6.90 per ticket | ＄8.90 per ticket\n(a) Mr Omar took his child, Suresh, to the park on Monday. Suresh was 6 years old. How much did Mr Omar pay for their tickets?\n(b) On Saturday, Mr and Mrs Johnson took their 3 children to the park. Their eldest child was 11 years old. How much did Mr Johnson pay for their tickets?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Mr Omar took his child, Suresh, to the park on Monday. Suresh was 6 years old. How much did Mr Omar pay for their tickets?"
+      },
+      {
+        "part": "b",
+        "text": "On Saturday, Mr and Mrs Johnson took their 3 children to the park. Their eldest child was 11 years old. How much did Mr Johnson pay for their tickets?"
+      }
+    ],
+    "answer": "21.40; 57.70",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "21.40",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "57.70",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "price table for adult and child tickets, weekdays and weekends",
+    "ocr_fixes": [
+      "marks: (a) [1], (b) [2]"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q37",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Shop Mobile had 80 mobile phones on Monday and started selling the mobile phones from Tuesday to Friday. The graph below shows the number of mobile phones left unsold at the end of each day.\n(a) How many mobile phones were sold on Tuesday?\n(b) By which day did Shop Mobile sell $\\frac{7}{10}$ of the mobile phones?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many mobile phones were sold on Tuesday?"
+      },
+      {
+        "part": "b",
+        "text": "By which day did Shop Mobile sell $\\frac{7}{10}$ of the mobile phones?"
+      }
+    ],
+    "answer": "8; Friday",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "Friday",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of mobile phones left unsold, Monday to Saturday",
+    "ocr_fixes": [
+      "marks: (a) [1], (b) [2]"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q38",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 19,
+    "section": "Booklet B",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a school activity, one teacher was needed to guide at most 8 pupils in a group. A total of 125 girls and 386 boys participated in the activity. The last group had fewer than 8 pupils.\n(a) What was the least number of teachers needed to guide all the pupils?\n(b) How many pupils were there in the last group?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the least number of teachers needed to guide all the pupils?"
+      },
+      {
+        "part": "b",
+        "text": "How many pupils were there in the last group?"
+      }
+    ],
+    "answer": "64; 7",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "64",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "7",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "marks: (a) [3], (b) [1]"
+    ],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q39",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 20,
+    "section": "Booklet B",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The shaded figure (not drawn to scale) below is made up of rectangles.\n(a) Find the area of the shaded figure.\n(b) Find the perimeter of the shaded figure.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the area of the shaded figure."
+      },
+      {
+        "part": "b",
+        "text": "Find the perimeter of the shaded figure."
+      }
+    ],
+    "answer": "122; 54",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "122",
+        "unit": "m$^2$"
+      },
+      {
+        "part": "b",
+        "value": "54",
+        "unit": "m"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "shaded composite figure with sides 10 m, 17 m, 12 m, 11 m, 3 m, 4 m",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q40",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 21,
+    "section": "Booklet B",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "There are 36 pupils in a class. There are 12 boys in the class.\n(a) What fraction of the class are girls? Express your answer in the simplest form.\n(b) $\\frac{4}{9}$ of the pupils in the class wear spectacles. How many pupils do not wear spectacles?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the class are girls? Express your answer in the simplest form."
+      },
+      {
+        "part": "b",
+        "text": "$\\frac{4}{9}$ of the pupils in the class wear spectacles. How many pupils do not wear spectacles?"
+      }
+    ],
+    "answer": "$\\frac{2}{3}$; 20",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{2}{3}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "20",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q41",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 22,
+    "section": "Booklet B",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "An exercise book cost 4 times as much as a pencil. Paul paid ＄7.56 for 3 pencils and 1 exercise book.\n(a) What was the cost of 1 pencil?\n(b) What was the cost of 1 exercise book?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the cost of 1 pencil?"
+      },
+      {
+        "part": "b",
+        "text": "What was the cost of 1 exercise book?"
+      }
+    ],
+    "answer": "1.08; 4.32",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1.08",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "4.32",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'4-times.as' -> '4 times as'"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q42",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 23,
+    "section": "Booklet B",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mrs Koh had 90 candies and 72 jellies. She packed all of them into as many bags as possible. Each bag contained an equal number of candies. The total number of candies and sweets in each bag was also the same.\n(a) How many bags of candies and jellies did Mrs Koh pack?\n(b) What was the total number of candies and jellies in each bag?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many bags of candies and jellies did Mrs Koh pack?"
+      },
+      {
+        "part": "b",
+        "text": "What was the total number of candies and jellies in each bag?"
+      }
+    ],
+    "answer": "18; 9",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "18",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "9",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'72.' kept as printed"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiChun_EOY_Q43",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 24,
+    "section": "Booklet B",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mike bought 5 pens and 2 erasers. Kelly bought 2 pens and 5 erasers. Mike paid ＄2.40 more than Kelly. An eraser cost ＄0.95.\n(a) How much more does a pen cost than an eraser?\n(b) What was the cost of a pen?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much more does a pen cost than an eraser?"
+      },
+      {
+        "part": "b",
+        "text": "What was the cost of a pen?"
+      }
+    ],
+    "answer": "0.80; 1.75",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "0.80",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1.75",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

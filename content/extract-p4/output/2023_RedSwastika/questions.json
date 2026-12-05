@@ -1,0 +1,1548 @@
+[
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q01",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The value of the digit 4 in 54 397 is ______.",
+    "options": {
+      "1": "40",
+      "2": "400",
+      "3": "4000",
+      "4": "40 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q02",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "22 758 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "22 700",
+      "2": "22 760",
+      "3": "22 800",
+      "4": "23 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q03",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "How many one-sevenths are there in 2 wholes?",
+    "options": {
+      "1": "$\\frac{2}{7}$",
+      "2": "$3\\frac{1}{2}$",
+      "3": "7",
+      "4": "14"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q04",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange the following fractions from the greatest to the smallest.\n$\\frac{1}{3}$, $\\frac{5}{6}$, $\\frac{7}{12}$",
+    "options": {
+      "1": "$\\frac{5}{6}$, $\\frac{1}{3}$, $\\frac{7}{12}$",
+      "2": "$\\frac{7}{12}$, $\\frac{5}{6}$, $\\frac{1}{3}$",
+      "3": "$\\frac{5}{6}$, $\\frac{7}{12}$, $\\frac{1}{3}$",
+      "4": "$\\frac{1}{3}$, $\\frac{5}{6}$, $\\frac{7}{12}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions rebuilt from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q05",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number 32.14, the digit ______ is in the tenths place.",
+    "options": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options (1) '14' -> '1'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q06",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, which angle is smaller than a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with angles a, b, c, d marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q07",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the square grid below, which of the following lines is parallel to NQ?",
+    "options": {
+      "1": "LM",
+      "2": "LP",
+      "3": "MN",
+      "4": "QP"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points L, M, N, P, Q joined by lines",
+    "ocr_fixes": [
+      "option (4) 'OP' -> 'QP'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q08",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following could be the height of the study table?",
+    "options": {
+      "1": "7 m",
+      "2": "70 m",
+      "3": "7 cm",
+      "4": "70 cm"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "picture of a study table with height marked ?",
+    "ocr_fixes": [
+      "'7om' -> '70 m', '7om' -> '7 cm'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q09",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A fruit seller had 3200 oranges. 310 oranges were rotten. He threw the rotten oranges away and packed the rest equally into 5 boxes. How many oranges were there in each box?",
+    "options": {
+      "1": "330",
+      "2": "578",
+      "3": "640",
+      "4": "702"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q10",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The mass of one parcel is 8.32 kg. Find the mass of 8 such parcels.",
+    "options": {
+      "1": "1.04 kg",
+      "2": "16.32 kg",
+      "3": "64.46 kg",
+      "4": "66.56 kg"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'{2}' -> '(2)'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q11",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number line, what is the value represented by A?",
+    "options": {
+      "1": "4.30",
+      "2": "4.60",
+      "3": "4.75",
+      "4": "5.25"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 4 to 6 divided into 8 equal parts with arrow A",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q12",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jane started doing her homework at the time shown below. She took 45 min to do her homework. What time did she complete her homework?",
+    "options": {
+      "1": "1.35 p.m.",
+      "2": "3.05 p.m.",
+      "3": "3.25 p.m.",
+      "4": "4.55 p.m."
+    },
+    "answer_key": "2",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": true,
+    "figure_note": "analogue clock face",
+    "ocr_fixes": [
+      "Q number read as 42"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q13",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Kenneth wanted to buy two shirts that cost ＄25.65 each, but he was short of ＄14.20. How much money did Kenneth have?",
+    "options": {
+      "1": "＄11.45",
+      "2": "＄37.10",
+      "3": "＄39.85",
+      "4": "＄65.50"
+    },
+    "answer_key": "2",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'337.10' -> '＄37.10'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q14",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "After donating $\\frac{1}{3}$ of her money to charity, Janelle had ＄24 left. How much money did she have at first?",
+    "options": {
+      "1": "＄8",
+      "2": "＄16",
+      "3": "＄27",
+      "4": "＄36"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'~~ After donating ;' -> 'After donating $\\frac{1}{3}$'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q15",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of 2 identical rectangles. What is the perimeter of the figure?",
+    "options": {
+      "1": "30 cm",
+      "2": "34 cm",
+      "3": "37 cm",
+      "4": "40 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two identical rectangles 3 cm by 7 cm joined in an L shape",
+    "ocr_fixes": [
+      "'3fem' -> '37 cm'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q16",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of a rectangle measuring 20 cm by 10 cm with a shaded rectangle placed inside. Find the area of the shaded rectangle.",
+    "options": {
+      "1": "56 cm$^2$",
+      "2": "68 cm$^2$",
+      "3": "98 cm$^2$",
+      "4": "119 cm$^2$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "20 cm by 10 cm rectangle with inner shaded rectangle 3 cm from each side",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q17",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Use the following diagram to answer Question 17.\n\nYanda is standing at the point marked A in the diagram above. He is facing the market. Where will he be facing when he turns 135° clockwise?",
+    "options": {
+      "1": "Food Centre",
+      "2": "Playground",
+      "3": "Shopping Centre",
+      "4": "MRT Station"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "compass-style diagram with places around point A and a north arrow",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q18",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the number of students who borrowed books from the school library.\n\nNumber of books borrowed: 1, 2, 3, 4, 5\nNumber of students: 50, 125, 275, 155, 30\n\nHow many students borrowed more than 3 books?",
+    "options": {
+      "1": "185",
+      "2": "275",
+      "3": "450",
+      "4": "460"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "table read from image"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q19",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 9,
+    "section": "Booklet A",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The line graph below shows the number of fruits sold in a fruit store from Monday to Friday. Use the information in the graph to answer Question 19.\n\nHow many more fruits were sold on Friday than Tuesday?",
+    "options": {
+      "1": "30",
+      "2": "90",
+      "3": "120",
+      "4": "210"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of fruits sold Monday to Friday: 60, 90, 100, 70, 120",
+    "ocr_fixes": [
+      "'Question 719' -> 'Question 19'",
+      "'306' -> '30'"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q20",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 9,
+    "section": "Booklet A",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Ben is 8 years old. Charles is three times as old as Ben and 4 years older than Daniel. How old is Ben when Daniel is 50 years old?",
+    "options": {
+      "1": "28",
+      "2": "30",
+      "3": "38",
+      "4": "46"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q21",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers from the greatest to the smallest.\n379, 937, 973, 397",
+    "answer": "973, 937, 397, 379",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q22",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the product of 4290 and 3.",
+    "answer": "12870",
+    "unit": "",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q23",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $\\frac{23}{6}$ as a mixed number.",
+    "answer": "$3\\frac{5}{6}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      13,
+      27
+    ],
+    "answer_check": "reviewed: 23/6 = 3 remainder 5 = 3 5/6; the key prints 3 3/6, which is a misprint",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q24",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $1 - \\frac{1}{6} - \\frac{1}{3}$.",
+    "answer": "$\\frac{1}{2}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (key 3/6 = 1/2, not simplified)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q25",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round off 12.56 to the nearest whole number.",
+    "answer": "13",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q26",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 6.35 $\\times$ 8.",
+    "answer": "50.80",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q27",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, ABCD is a rectangle. Find $\\angle x$.",
+    "answer": "63",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with a diagonal from A making 27 degrees with AB, x at A",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q28",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the decimal represented by A.",
+    "answer": "0.33",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 0.3 to 0.4 with arrow A",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q29",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some factors of 32 are 1, 2, 4 and 32. What are the other two factors of 32?",
+    "answer": "8 and 16",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q30",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A number when divided by 7 gives a quotient of 145 and a remainder of 6. What is the number?",
+    "answer": "1021",
+    "unit": "",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q31",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The total marks that John and Ken scored in a Science test was 175. John scored 23 more marks than Ken. How many marks did Ken score in the Science test?",
+    "answer": "76",
+    "unit": "",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q32",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Derek baked some cookies. The number of cookies he baked was fewer than 30. He could pack them equally into bags of 3 cookies or bags of 4 cookies with no leftovers. What was the greatest possible number of cookies he baked?",
+    "answer": "24",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q33",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tank A contained 5 times as much water as Tank B at first. After 20.16 ℓ of water from Tank A was poured into Tank B, both tanks contained an equal amount of water. How much water was there in Tank A at first?",
+    "answer": "50.4",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q34",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Rosalind had a piece of copper wire. She bent the copper wire into the shape shown in the figure below which is made up of 3 squares. The length XY is 9 cm. Find the length of the copper wire used.",
+    "answer": "36",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "shape of 3 squares joined, X and Y at ends of the top line, XY = 9 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok (reviewed): the three squares have different sizes but their sides along XY add up to 9 cm, so the wire is 4 x 9 = 36 cm",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q35",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Fariz folded a rectangular piece of paper to form the figure shown below. Find the area of the rectangular piece of paper.",
+    "answer": "108",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "folded rectangular paper with sides 8 cm, 6 cm and 4 cm marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q36",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Complete the symmetric figure using Line AB as the line of symmetry.",
+    "answer": "figure completed symmetrically about AB (see diagram)",
+    "unit": "",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with half a figure and line of symmetry AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q37",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 19,
+    "section": "Booklet B",
+    "question_no": 37,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph below shows the number of students in each group. The number of students is not shown on the scale. Study the graph carefully and use it to answer Questions 37 to 38.\n\nWhich group has twice the number of students as Group B?",
+    "answer": "E",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of students in Groups A to E, scale not numbered",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q38",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 19,
+    "section": "Booklet B",
+    "question_no": 38,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Group C has 5 more students than Group D. How many students are there in Group B?",
+    "answer": "20",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of students in Groups A to E, scale not numbered",
+    "figure_ref": "2023_P4_RedSwastika_EOY_Q37",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q39",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 20,
+    "section": "Booklet B",
+    "question_no": 39,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two rods of the same length are placed as shown. There is an overlap of 6 cm. What is the length of each rod?",
+    "answer": "20",
+    "unit": "cm",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping rods, overlap 6 cm, total length 34 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q40",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 20,
+    "section": "Booklet B",
+    "question_no": 40,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Rachel had some cookies. She gave $\\frac{5}{8}$ of them to her grandmother and 7 cookies to her aunt. She then had 20 cookies left. How many cookies did she have at first?",
+    "answer": "72",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q41",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 21,
+    "section": "Booklet B",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "(a) AB and BC are 2 sides of a square. Draw and label the square ABCD in the grid.\n(b) The area of rectangle CEFG is twice the area of the square ABCD. In the grid, draw and label rectangle CEFG.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "AB and BC are 2 sides of a square. Draw and label the square ABCD in the grid."
+      },
+      {
+        "part": "b",
+        "text": "The area of rectangle CEFG is twice the area of the square ABCD. In the grid, draw and label rectangle CEFG."
+      }
+    ],
+    "answer": "square ABCD drawn (see diagram); rectangle CEFG drawn (see diagram)",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "square ABCD drawn (see diagram)",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "rectangle CEFG drawn (see diagram)",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares",
+      "Area and Perimeter"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with sides AB and BC drawn",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok (drawing task; key shows drawn figures)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q42",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 22,
+    "section": "Booklet B",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Rectangle ABCD is made up of 3 identical small rectangles and 2 identical squares. The area of ABCD is 648 cm$^2$.\n(a) Find the area of each square.\n(b) Find the perimeter of each small rectangle.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the area of each square."
+      },
+      {
+        "part": "b",
+        "text": "Find the perimeter of each small rectangle."
+      }
+    ],
+    "answer": "81; 54",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "81",
+        "unit": "cm$^2$"
+      },
+      {
+        "part": "b",
+        "value": "54",
+        "unit": "cm"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD divided into 3 small rectangles and 2 squares",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q43",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 23,
+    "section": "Booklet B",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mdm Devi bought a dress, a shirt and a bag. She spent the same amount of money on the bag and the dress. The shirt cost ＄49.80 less than the bag. The dress cost 3 times as much as the shirt.\n(a) What was the cost of the shirt?\n(b) What was the total cost of the dress and the bag?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the cost of the shirt?"
+      },
+      {
+        "part": "b",
+        "text": "What was the total cost of the dress and the bag?"
+      }
+    ],
+    "answer": "24.90; 149.40",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "24.90",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "149.40",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number text '43' merged by OCR"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q44",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 24,
+    "section": "Booklet B",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Aisha and Bella had 219 stickers. After Aisha used $\\frac{1}{3}$ of her stickers and Bella used 39 stickers, they had the same number of stickers left. How many stickers did Bella have at first?",
+    "answer": "111",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing in OCR, fraction read from image"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_RedSwastika_EOY_Q45",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 25,
+    "section": "Booklet B",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The first 18 numbers of a number pattern are given below.\n4, 6, 5, 6, 2, 1, 4, 6, 5, 6, 2, 1, 4, 6, 5, 6, 2, 1, ...\n(a) What is the 51st number?\n(b) What is the sum of the first 61 numbers?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the 51st number?"
+      },
+      {
+        "part": "b",
+        "text": "What is the sum of the first 61 numbers?"
+      }
+    ],
+    "answer": "5; 244",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "5",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "244",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing in OCR; '518' -> '51st'"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

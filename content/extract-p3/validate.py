@@ -35,6 +35,7 @@ for folder in sorted(os.listdir(work)):
     nums = []
     for q in qs:
         n = q.get("question_no"); nums.append(n)
+        if q.get("excluded"): continue  # kept for numbering, not imported (excluded_reason says why)
         want = f"{year}_{GRADE}_{school}_EOY_Q{int(n):02d}" if isinstance(n, int) else None
         if q.get("id") != want: p.append(f"id {q.get('id')} != {want}")
         if q.get("grade") != GRADE or str(q.get("year")) != year: p.append(f"{q.get('id')}: grade/year")

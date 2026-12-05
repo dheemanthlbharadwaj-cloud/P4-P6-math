@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "2022_P4_HenryPark_EOY_Q01",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number 67 540, which digit is in the tens place?",
+    "options": {
+      "1": "7",
+      "2": "6",
+      "3": "5",
+      "4": "4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q02",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "28 371 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "28 400",
+      "2": "28 370",
+      "3": "28 300",
+      "4": "28 000"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q03",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are [cross shape]?",
+    "options": {
+      "1": "$\\frac{3}{9}$",
+      "2": "$\\frac{3}{12}$",
+      "3": "$\\frac{9}{12}$",
+      "4": "$\\frac{9}{3}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 12 shapes (hearts and 3 crosses)",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q04",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Write $4\\frac{8}{25}$ as a decimal.",
+    "options": {
+      "1": "4.032",
+      "2": "4.08",
+      "3": "4.32",
+      "4": "4.88"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing; fraction garbled"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q05",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The digit 5 in 7.654 stands for 5 ______.",
+    "options": {
+      "1": "ones",
+      "2": "tens",
+      "3": "tenths",
+      "4": "hundredths"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q06",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, which angle is smaller than a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "pentagon with marked angles a, b, c, d",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q07",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Find the perimeter of the rectangle shown below.",
+    "options": {
+      "1": "184 cm",
+      "2": "62 cm",
+      "3": "60 cm",
+      "4": "31 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle 23 cm by 8 cm",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q08",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The bar graph below shows the number of books borrowed by a group of students from Monday to Friday.\nOn which day did the students borrow twice as many books as Monday?",
+    "options": {
+      "1": "Tuesday",
+      "2": "Wednesday",
+      "3": "Thursday",
+      "4": "Friday"
+    },
+    "answer_key": "4",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of books borrowed Monday to Friday",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q09",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Joyce bought $\\frac{2}{5}$ m of red ribbon. She also bought a roll of yellow ribbon which was $\\frac{3}{4}$ m longer than the red ribbon. How many metres of yellow ribbon did she buy?",
+    "options": {
+      "1": "$\\frac{5}{9}$ m",
+      "2": "$\\frac{7}{20}$ m",
+      "3": "$1\\frac{3}{20}$ m",
+      "4": "$1\\frac{11}{20}$ m"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 2; fractions garbled"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q10",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Four different shapes J, K, L and M are shown below. Which of the following figure(s) are symmetrical?",
+    "options": {
+      "1": "J and K only",
+      "2": "J, K and L only",
+      "3": "J, K and M only",
+      "4": "J, K, L and M"
+    },
+    "answer_key": "2",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "four shapes J, K, L, M on a grid",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q11",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the remainder when 8022 is divided by 8?",
+    "answer": "6",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q12",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$3180 \\times 7=$ ______",
+    "answer": "22260",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q13",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Three factors of 16 are 1, 4 and 16. What are the other two factors of 16?",
+    "answer": "2 and 8",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'is' kept as printed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q14",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{10}{12}$ in its simplest form.",
+    "answer": "$\\frac{5}{6}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q15",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $2\\frac{3}{4}$ as an improper fraction.",
+    "answer": "$\\frac{11}{4}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q16",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{3}{5}+\\frac{3}{7}$? Express your answer as a mixed number.",
+    "answer": "$1\\frac{1}{35}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q17",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers in order from the greatest to the smallest.\n0.102, 0.021, 0.201",
+    "answer": "0.201, 0.102, 0.021",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q18",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$0.6=\\frac{6}{\\square}$\nWhat is the missing number in the box?",
+    "answer": "10",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q19",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "PQRS is a rectangle. Find $\\angle q$.",
+    "answer": "67",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle PQRS with diagonal QS, angle 23 deg at Q and angle q",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q20",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The square shown below has an area of 36 cm$^2$. Find the perimeter of the square.",
+    "answer": "24",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square (no side lengths given)",
+    "ocr_fixes": [
+      "'cm?' -> 'cm$^2$'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q21",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph below shows Aru's mass each year from 2014 to 2018.\nWhat was the difference in Aru's mass between 2015 and 2016?",
+    "answer": "8",
+    "unit": "kg",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of Aru's mass 2014-2018",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q22",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Kelly has 2168 beads. Grace has 840 beads. How many beads must Kelly give to Grace so that they have an equal number of beads?",
+    "answer": "664",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q23",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\square$ hundredths $\\div$ 2 = 0.14\nWhat is the missing number in the box?",
+    "answer": "28",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+' -> '÷'"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q24",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Muthu used 12.6 ℓ of red paint. Kim used 3.8 ℓ of red paint more than Muthu. How much red paint did Muthu and Kim use altogether?",
+    "answer": "29",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q25",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Shade 2 more squares to form a symmetric figure with AB as the line of symmetry. [1]\n(b) Complete the symmetric figure below with CD as the line of symmetry. [1]",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Shade 2 more squares to form a symmetric figure with AB as the line of symmetry."
+      },
+      {
+        "part": "b",
+        "text": "Complete the symmetric figure below with CD as the line of symmetry."
+      }
+    ],
+    "answer": "(a) shade 2 squares; (b) reflected figure (see answer key figure, page 27)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "shade 2 squares (see key figure)",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "complete figure (see key figure)",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "(a) 5 by 5 grid with line AB; (b) dot grid with half figure and line CD",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q26",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Marcus is standing at point A. He follows the directions given below to go to position X on the grid.\n(i) Walk 5 metres towards South.\n(ii) Turn 90° clockwise.\n(iii) Walk straight for 7 metres.\nMark a cross (X) on the grid to show the point where Marcus will be at after following the directions given above. [1]\n(b) Valerie walked directly from point B to point A in a straight line. In which direction did Valerie walk? [1]",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Marcus is standing at point A. He follows the directions given below to go to position X on the grid. (i) Walk 5 metres towards South. (ii) Turn 90° clockwise. (iii) Walk straight for 7 metres. Mark a cross (X) on the grid to show the point where Marcus will be at after following the directions given above."
+      },
+      {
+        "part": "b",
+        "text": "Valerie walked directly from point B to point A in a straight line. In which direction did Valerie walk?"
+      }
+    ],
+    "answer": "(a) X is 5 m south then 7 m west of A: 5 squares straight down from A, then 7 squares left (turning 90 deg clockwise while facing south = facing west); (b) South-West",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "cross placed 5 squares down and 7 squares left of A",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "South-West",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "1 m grid with points A and B and a north arrow",
+    "ocr_fixes": [
+      "'Standing' lower-cased"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q27",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Draw a line perpendicular to KL passing through point Y on the grid below and label it.",
+    "answer": "(line drawn on grid; see answer key page 27)",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with line KL and point Y",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q28",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tim and his brother took part in a 10-km run. They started running at 08 45. Tim took 2 h 20 min to complete the run while his brother was faster than him by 30 minutes. What time did Tim's brother complete the run? Give your answer using the 24-hour clock.",
+    "answer": "10 35",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q29",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Use the information below to answer Questions 29 and 30.\nThe bar graph below shows the number of blueberry muffins sold by a stall over 5 weeks. The bar showing the number of blueberry muffins sold in Week 1 has not been drawn.\nWhat was the total number of blueberry muffins sold in Weeks 2 to 4?",
+    "answer": "225",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of blueberry muffins sold, Week 1 bar missing",
+    "ocr_fixes": [
+      "'bya stall from over' -> 'by a stall over'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q30",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(Refer to the graph in question 29.) The total number of blueberry muffins sold in Week 2 and Week 5 is 4 times the number of muffins sold in Week 1. Find the number of blueberry muffins sold in Week 1.",
+    "answer": "30",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "same graph as Q29",
+    "ocr_fixes": [
+      "'Week 14' -> 'Week 1'; 'bluebe try' joined"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high",
+    "figure_ref": "2022_P4_HenryPark_EOY_Q29"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q31",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "2 similar plates cost as much as 3 similar bowls. George paid ＄60 for 4 such plates and 4 such bowls. How much must George pay if he buys only 5 bowls instead?",
+    "answer": "30",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q32",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\frac{4}{6}$ of a number is 280. What is $\\frac{1}{3}$ of the same number?",
+    "answer": "140",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q33",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Triangle A has a perimeter of 24.8 cm. Jensen used 2 such triangles and a square to form Figure K. Find the perimeter of Figure K.",
+    "answer": "49.6",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "Triangle A and Figure K (two triangles joined to a square)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q34",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Matt placed different number of blocks A and B on the weighing scales as shown below. Find the mass of block B. Express your answer as a decimal.",
+    "answer": "0.1",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "two weighing scales: block A alone (900 g) and 2 A + 2 B (2 kg)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q35",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, ABCD and BEFG are squares and BKLC is a rectangle. AK and DL are straight lines. Find $\\angle a$.",
+    "answer": "135",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two squares and a rectangle sharing vertex B, 45 deg marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok (key 135; not re-derived in full)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q36",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 18,
+    "section": "C",
+    "question_no": 36,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Ahmad sold an equal number of apples and peaches. Each apple cost ＄2 while each peach cost ＄5. He collected a total of ＄756 from the sale of the fruits.\n(a) How many peaches were sold?\n(b) How much money was collected from the sales of apples?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many peaches were sold?"
+      },
+      {
+        "part": "b",
+        "text": "How much money was collected from the sales of apples?"
+      }
+    ],
+    "answer": "(a) 108; (b) ＄216",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "108",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "216",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q37",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 19,
+    "section": "C",
+    "question_no": 37,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The total age of Ben and his mother is 36 years old now. In 8 years' time, Ben's mother will be three times the age of Ben. What is Ben's age now?",
+    "answer": "5",
+    "unit": "years",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q38",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 20,
+    "section": "C",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table below shows the entrance fees for the Colourful Flower Exhibition.\n(a) On Saturday, Mr Chandra and his four-year-old child visited the Colourful Flower Exhibition. How much did Mr Chandra pay for the entrance fees altogether?\n(b) On Wednesday, Ms Sim brought a group of Primary 4 students to visit the Colourful Flower Exhibition. They paid a total of ＄241.90 to enter the Colourful Flower Exhibition. How many students did Ms Sim bring to the Colourful Flower Exhibition?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "On Saturday, Mr Chandra and his four-year-old child visited the Colourful Flower Exhibition. How much did Mr Chandra pay for the entrance fees altogether?"
+      },
+      {
+        "part": "b",
+        "text": "On Wednesday, Ms Sim brought a group of Primary 4 students to visit the Colourful Flower Exhibition. They paid a total of ＄241.90 to enter the Colourful Flower Exhibition. How many students did Ms Sim bring to the Colourful Flower Exhibition?"
+      }
+    ],
+    "answer": "(a) ＄23.90; (b) 38",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "23.90",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "38",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "price table: Adult and Child (3 to 12 years old) fees, Weekday and Weekend",
+    "ocr_fixes": [
+      "table headings Weekday/Weekend read from the crop; Saturday = Weekend"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q39",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 21,
+    "section": "C",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure below shows Marcus's backyard with 2 identical 8-m square ponds.\n(a) What is the total area of the two square ponds?\n(b) What is the remaining area of the empty space around the two ponds in the backyard?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the total area of the two square ponds?"
+      },
+      {
+        "part": "b",
+        "text": "What is the remaining area of the empty space around the two ponds in the backyard?"
+      }
+    ],
+    "answer": "(a) 128 m$^2$; (b) 172 m$^2$",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "128",
+        "unit": "m$^2$"
+      },
+      {
+        "part": "b",
+        "value": "172",
+        "unit": "m$^2$"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular backyard 20 m by 15 m with two 8 m square ponds",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q40",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 22,
+    "section": "C",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Cheryl started cooking dinner at 17 35. She spent 1 h 10 min to cook the dinner. After that, she cleaned up her kitchen before having her dinner at 19 10.\n(a) How long did she take to clean up the kitchen?\n(b) After dinner, Cheryl watched a movie that lasted for 135 minutes. She finished watching the movie at 22 30. What time did she start watching the movie? Give your answer using the 12-hour clock.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How long did she take to clean up the kitchen?"
+      },
+      {
+        "part": "b",
+        "text": "After dinner, Cheryl watched a movie that lasted for 135 minutes. She finished watching the movie at 22 30. What time did she start watching the movie? Give your answer using the 12-hour clock."
+      }
+    ],
+    "answer": "(a) 25 min; (b) 8.15 p.m.",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "25",
+        "unit": "min"
+      },
+      {
+        "part": "b",
+        "value": "8.15 p.m.",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22,
+      28
+    ],
+    "answer_check": "reviewed: key says (b) 10 30 p.m., correct is 8.15 p.m. because the movie ended at 22 30 and lasted 135 min (2 h 15 min), so it started at 20 15; the key working (ends 22 30 = 10 30 p.m.) gives the finish time, not the start. (a) 25 min agrees",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q41",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 23,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mrs Lim had an equal number of coins in each of the 25 glass jars. The next day, she broke 3 of the jars filled with coins. She threw away the broken jars and placed all the coins from the broken jars into the remaining jars equally. As a result, the number of coins in each of the remaining jars increased by 15. What was the total number of coins Mrs Lim had?",
+    "answer": "2750",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'3 of the jars' kept as printed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q42",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 24,
+    "section": "C",
+    "question_no": 42,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mary kept some marbles in a box. $\\frac{1}{6}$ of the marbles were blue and the rest of the marbles were red. After Mary put another 140 blue marbles into the box, $\\frac{1}{2}$ of the marbles in the box were blue. What was the total number of marbles in the box at first?",
+    "answer": "210",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_HenryPark_EOY_Q43",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 25,
+    "section": "C",
+    "question_no": 43,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Barry has a garden with an area of 216 m$^2$. It is made up of a rectangle and a square. The area of the rectangle is 5 times the area of the square. Barry wants to build a fence around part of his garden as indicated by the dotted line in the figure shown. Given that the breadth of the rectangle is 9 m, how many metres of fence does he need?",
+    "answer": "64",
+    "unit": "m",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle (9 m breadth) with a square attached below; dotted fence line",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "2021_P4_HenryPark_EOY_Q01",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following numbers does the digit 8 stand for 800?",
+    "options": {
+      "1": "5708",
+      "2": "5870",
+      "3": "7085",
+      "4": "8570"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q02",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following are the numbers arranged from the smallest to the greatest?",
+    "options": {
+      "1": "1523, 1532, 1352",
+      "2": "1352, 1523, 1532",
+      "3": "1352, 1582, 1523",
+      "4": "1532, 1523, 4352"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (3) read as '1582'; image shows 1352, 1532, 1523",
+      "option (4) read as '4352'; image shows 1532, 1523, 1352"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q03",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following fractions is in its simplest form?",
+    "options": {
+      "1": "$\\frac{4}{7}$",
+      "2": "$\\frac{2}{6}$",
+      "3": "$\\frac{3}{9}$",
+      "4": "$\\frac{4}{10}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options garbled"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q04",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following decimals is the smallest?",
+    "options": {
+      "1": "3.06",
+      "2": "3.14",
+      "3": "3.027",
+      "4": "3.203"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'3.208' -> '3.203'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q05",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "10.56 $\\times$ 9 =",
+    "options": {
+      "1": "19.56",
+      "2": "90.04",
+      "3": "90.56",
+      "4": "95.04"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'40.56' -> '10.56'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q06",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure, which angle is greater than a right angle?",
+    "options": {
+      "1": "$\\angle e$",
+      "2": "$\\angle f$",
+      "3": "$\\angle g$",
+      "4": "$\\angle h$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with angles e, f, g, h",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q07",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of rectangle P and square Q. Find the area of square Q.",
+    "options": {
+      "1": "16 cm$^2$",
+      "2": "20 cm$^2$",
+      "3": "25 cm$^2$",
+      "4": "27 cm$^2$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle P 16 cm wide above square Q with 4 cm and 7 cm marked",
+    "ocr_fixes": [
+      "option (1) read as '(4)'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q08",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the number of children in each family in a neighbourhood.\nHow many families have more than 3 children?",
+    "options": {
+      "1": "11",
+      "2": "25",
+      "3": "36",
+      "4": "45"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table: children per family 0-5 and number of families 9,16,20,25,8,3",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q09",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There are 35 children on a bus. $\\frac{3}{5}$ of the children are boys. How many girls are there on the bus?",
+    "options": {
+      "1": "7",
+      "2": "14",
+      "3": "21",
+      "4": "32"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read as 5"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q10",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "James drew three straight lines such that there are both parallel and perpendicular lines in a square grid. Which of the following are the lines that he drew?",
+    "options": {
+      "1": "Grid (1)",
+      "2": "Grid (2)",
+      "3": "Grid (3)",
+      "4": "Grid (4)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four square grids with three lines each as options",
+    "ocr_fixes": [
+      "options are diagrams"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q11",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write sixty-seven thousand, eight hundred and ninety-five in figures.",
+    "answer": "67895",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 41"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q12",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some factors of 20 are 1, 2, 4 and 20. What are the other two factors of 20?",
+    "answer": "10 and 5",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 42"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q13",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "short",
+    "question": "4488 $\\div$ 6 =",
+    "answer": "748",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 13; '+' -> '÷'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q14",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{9}{10} + \\frac{4}{5}$?\nExpress your answer as a mixed number.",
+    "answer": "$1\\frac{7}{10}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q15",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following fractions from the greatest to the smallest.\n$\\frac{2}{3}$, $\\frac{3}{4}$, $\\frac{5}{12}$",
+    "answer": "$\\frac{3}{4}$, $\\frac{2}{3}$, $\\frac{5}{12}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 45; fractions garbled"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q16",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What fraction of the stars shown are shaded grey?",
+    "answer": "$\\frac{3}{5}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "15 six-pointed stars, some shaded grey",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q17",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the decimal represented by A.",
+    "answer": "0.66",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 0.6 to 0.7 with arrow A",
+    "ocr_fixes": [
+      "Q number read as 47"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q18",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 27.65 to the nearest whole number.",
+    "answer": "28",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 48"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q19",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, name the smallest angle.",
+    "answer": "∠f",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "four angles e, f, g, h around a point",
+    "ocr_fixes": [
+      "Q number read as 49"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q20",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The side of a square measures 7 cm. What is the perimeter of the square?",
+    "answer": "28",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q21",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The graph below shows Jimmy's height when he was 8 to 13 years old.\nWhat was the increase in his height between 10 to 11 years old?",
+    "answer": "18",
+    "unit": "cm",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of height (100-170 cm) vs age 8-13",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q22",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the prices of movie tickets in a cinema.\nMr and Mrs Selva and their 2 children wanted to watch a 3D movie. How much more would the movie tickets cost in total if they watched the 3D movie on a Saturday than on a Monday?",
+    "answer": "12",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of ticket prices for 2D/3D, Mon-Thu and Fri-Sun",
+    "ocr_fixes": [
+      "table garbled"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q23",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A wooden box with 5 identical books has a mass of 3.55 kg. The mass of the wooden box is 1.25 kg when empty. What is the mass of each book?",
+    "answer": "0.46",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q24",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Kathy mixed 1.2 ℓ of orange juice with 0.95 ℓ of apple juice to make a bottle of fruit punch. How many litres of fruit punch were there in three such bottles?",
+    "answer": "6.45",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'£' -> 'ℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q25",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle ABC$.",
+    "answer": "145",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral ABCD with angle ABC to measure",
+    "ocr_fixes": [
+      "'o1' -> 'of'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q26",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, PQRS is a square. SRY is a straight line. $\\angle PRX = 25°$. Find $\\angle XRY$.",
+    "answer": "110",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square PQRS with diagonal PR, ray RX and line SRY",
+    "ocr_fixes": [
+      "'Inthe' -> 'In the'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q27",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 2 squares and 2 rectangles. Find the perimeter of the figure.",
+    "answer": "36",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "staircase-shaped figure 10 cm wide, 8 cm tall",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q28",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Tan took 1 h 45 min to cook dinner. She finished cooking dinner at 6 p.m. What time did she start cooking dinner? Give your answer in the 24-hour clock.",
+    "answer": "1615",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "image shows '1 h 45 min' (OCR '4 h 45 min')"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q29",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of hamburgers sold in a canteen in a week. Each hamburger was sold at ＄2.\nFind the total amount of money collected from the sale of hamburgers from Wednesday to Friday.",
+    "answer": "154",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of hamburgers sold Mon-Fri: 13, 20, 27, 32, 18",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q30",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The graph below shows the amount of money Siti saved from June to September. She saved a total of ＄700 in the four months. In the graph below, draw the bar to show the amount of money Siti saved in September.",
+    "answer": "(bar drawn to ＄150)",
+    "unit": "＄",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of savings June-Sept (June 100, July 200, Aug 250)",
+    "ocr_fixes": [
+      "the scanned page already shows a Sept bar at 150"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q31",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "10 identical ties and 6 identical shirts cost ＄60. 5 such ties cost as much as 3 such shirts. What is the cost of one such shirt?",
+    "answer": "5",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as '314.'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q32",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "David and Alice have a total of ＄240. Alice has twice as much money as David. How much money must Alice give to David so that they will have the same amount of money?",
+    "answer": "40",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q33",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "John bought 8 identical markers. He gave the cashier ＄20 and received a change of ＄7.60. What is the cost of one marker?",
+    "answer": "1.55",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q34",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Chen weighed himself on a weighing scale as shown below. When he rounded his mass to 1 decimal place, his mass was 59.8 kg. What is the greatest possible mass shown on the weighing scale?",
+    "answer": "59.84",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "digital weighing scale display with two decimal places",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q35",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 20,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, AB is a line of symmetry. Shade 2 unit squares in the square grid to form a symmetrical figure.",
+    "answer": "(two unit squares shaded to make the figure symmetrical about AB)",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with shaded figure and line of symmetry AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q36",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 21,
+    "section": "C",
+    "question_no": 36,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Sarah bought some pears and packed them into boxes of 15. After packing the pears into 125 such boxes, she had 7 pears left.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many pears did Sarah buy?"
+      },
+      {
+        "part": "b",
+        "text": "How many more pears must Sarah buy so that she can have 180 such boxes of pears?"
+      }
+    ],
+    "answer": "(a) 1882 (b) 818",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1882",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "818",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q37",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 22,
+    "section": "C",
+    "question_no": 37,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a supermarket, packets of coffee beans are sold only in boxes of 3 as shown below. The cost of each box is ＄12.50. The mass of each packet of coffee beans is 0.8 kg.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the total mass of 9 such packets of coffee beans?"
+      },
+      {
+        "part": "b",
+        "text": "How much would 12 such packets of coffee beans cost?"
+      }
+    ],
+    "answer": "(a) 7.2 kg (b) ＄50",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "7.2",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "50",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 3 packets for ＄12.50",
+    "ocr_fixes": [
+      "'0 8 kg' -> '0.8 kg'"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q38",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 23,
+    "section": "C",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "On a weekend, Ben spent a total of 3 h 10 min revising for his English, Science and Mathematics tests. He took 50 min to revise for his English test and 1 h 25 min to revise for his Science test.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How long did Ben take to revise for his Mathematics test? Express your answer in minutes."
+      },
+      {
+        "part": "b",
+        "text": "Ben began revising for his Science test in the evening at the time shown on the clock below. What time did he finish revising for his Science test? Express your answer in the 24-hour clock."
+      }
+    ],
+    "answer": "(a) 55 (b) 2315",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "55",
+        "unit": "min"
+      },
+      {
+        "part": "b",
+        "value": "2315",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": true,
+    "figure_note": "clock face showing 9.50 p.m.",
+    "ocr_fixes": [
+      "'41 h 25 min' -> '1 h 25 min'"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q39",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 24,
+    "section": "C",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "John collected 300 bookmarks. He gave $\\frac{7}{10}$ of them to Bill, $\\frac{1}{5}$ of them to Alice and kept the rest for himself.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the bookmarks did John keep for himself?"
+      },
+      {
+        "part": "b",
+        "text": "How many more bookmarks did John give to Bill than Alice?"
+      }
+    ],
+    "answer": "(a) $\\frac{1}{10}$ (b) 150",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{1}{10}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "150",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'30@' -> '300' (crossed digits on page; key uses 300)",
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q40",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 25,
+    "section": "C",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The diagrams below show a rectangular cardboard X and a square Y. Ali cut as many square Y as he could from rectangular cardboard X. The remaining part of rectangular cardboard X is shown in Figure 1 below.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the length of AB as shown in Figure 1?"
+      },
+      {
+        "part": "b",
+        "text": "What is the greatest number of square Y that Ali could cut from rectangular cardboard X?"
+      }
+    ],
+    "answer": "(a) 2 cm (b) 21",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "21",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle X 23 cm by 10 cm, square Y side 3 cm, Figure 1 remaining part",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q41",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 26,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Gina and Hazel had the same amount of money. After Gina spent ＄59 and Hazel spent ＄5, Hazel had 4 times as much money left as Gina. Find the total amount of money Gina and Hazel had altogether at first.",
+    "answer": "154",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 44"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q42",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 27,
+    "section": "C",
+    "question_no": 42,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Jane painted a grey square on rectangle ABCD as shown below. The length of BC is twice of EC. The length of AD is $\\frac{1}{2}$ of AB. Find the area of the unpainted part of rectangle ABCD.",
+    "answer": "63",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with grey square at corner C, BC = 6 cm",
+    "ocr_fixes": [
+      "fraction read as 3"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_HenryPark_EOY_Q43",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 28,
+    "section": "C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Katy uses sticks and buttons to form figures that follow a pattern. The first four figures are shown below.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "The table shows the number of sticks and buttons Katy used for each figure. Complete the table for Figure 5."
+      },
+      {
+        "part": "b",
+        "text": "A figure in the pattern has a total of 129 buttons. What is the figure number of that pattern?"
+      },
+      {
+        "part": "c",
+        "text": "How many sticks are there in Figure 17?"
+      }
+    ],
+    "answer": "(a) 11 (b) 127 (c) 35",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "11",
+        "unit": "sticks"
+      },
+      {
+        "part": "b",
+        "value": "127",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "35",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1-4 of triangles of sticks and buttons plus table",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

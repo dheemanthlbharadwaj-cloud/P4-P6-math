@@ -1,0 +1,1452 @@
+[
+ {
+  "id": "2024_P4_StHilda_EOY_Q01",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 2,
+  "section": "Booklet A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In which of the following does the digit 6 stand for 600?",
+  "options": {
+   "1": "3706",
+   "2": "3760",
+   "3": "7063",
+   "4": "7603"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q02",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 2,
+  "section": "Booklet A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following are common factors of 18 and 24?",
+  "options": {
+   "1": "1 and 9",
+   "2": "2 and 4",
+   "3": "3 and 6",
+   "4": "6 and 9"
+  },
+  "answer_key": "3",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options '5and6','8and9' -> '3 and 6','6 and 9'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q03",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 2,
+  "section": "Booklet A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "How many one-quarters are there in 2 wholes?",
+  "options": {
+   "1": "$\\frac{1}{2}$",
+   "2": "2",
+   "3": "8",
+   "4": "4"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q04",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 2,
+  "section": "Booklet A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$7\\frac{4}{9} = \\frac{\\square}{9}$\nWhat is the missing number in the box?",
+  "options": {
+   "1": "28",
+   "2": "59",
+   "3": "63",
+   "4": "67"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q05",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 3,
+  "section": "Booklet A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the length of the comb in cm?",
+  "options": {
+   "1": "5.4 cm",
+   "2": "5.6 cm",
+   "3": "6.4 cm",
+   "4": "6.6 cm"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "comb above a ruler marked 0 to 12 cm",
+  "ocr_fixes": [
+   "'Whatis' -> 'What is'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): comb ends at about 5.4 cm on the ruler; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q06",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 3,
+  "section": "Booklet A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the number when 223.74 is rounded to 1 decimal place?",
+  "options": {
+   "1": "223.0",
+   "2": "223.7",
+   "3": "223.8",
+   "4": "224.0"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q07",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 3,
+  "section": "Booklet A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, one of the angles is a right angle. Identify the right angle.",
+  "options": {
+   "1": "$\\angle ABC$",
+   "2": "$\\angle BCD$",
+   "3": "$\\angle CDA$",
+   "4": "$\\angle DAB$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral ABCD",
+  "ocr_fixes": [
+   "'Inthe' -> 'In the'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): at A the sides AB (vertical) and AD (horizontal) meet at a right angle; key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q08",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 4,
+  "section": "Booklet A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mary bought a table and 3 chairs. The table cost ＄180 more than each chair. She gave the cashier ＄1000 and received ＄40 change. What was the cost of each chair?",
+  "options": {
+   "1": "＄195",
+   "2": "＄240",
+   "3": "＄260",
+   "4": "＄285"
+  },
+  "answer_key": "1",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q09",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 4,
+  "section": "Booklet A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "This number is a factor of 20 and a multiple of 5. It is between 6 and 19. What is this number?",
+  "options": {
+   "1": "1",
+   "2": "5",
+   "3": "10",
+   "4": "15"
+  },
+  "answer_key": "3",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q10",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 4,
+  "section": "Booklet A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Tan packed 40 plums into some bags. Each bag contained 7 plums. She sold each bag of plums at ＄6 and each remaining plum at ＄1 each. How much would she collect if she sold all the plums?",
+  "options": {
+   "1": "＄30",
+   "2": "＄35",
+   "3": "＄36",
+   "4": "＄40"
+  },
+  "answer_key": "2",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄",
+   "'(41)' -> '(1)'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q11",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 4,
+  "section": "Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ann and David scored a total of 8060 points in a game show. Ann scored 4 times as many points as David. How many points did David score?",
+  "options": {
+   "1": "1340",
+   "2": "1600",
+   "3": "1612",
+   "4": "2015"
+  },
+  "answer_key": "3",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'41.' read as 11"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q12",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 5,
+  "section": "Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ethan ate $\\frac{5}{12}$ of a pizza. His sister ate $\\frac{1}{3}$ of the same pizza. How much more of the pizza did Ethan eat than his sister?",
+  "options": {
+   "1": "$\\frac{1}{12}$",
+   "2": "$\\frac{4}{9}$",
+   "3": "$\\frac{6}{15}$",
+   "4": "$\\frac{9}{12}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q13",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 5,
+  "section": "Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mr Tan is 1.6 m tall. He is taller than Mdm Siti by 0.02 m. How tall is Mdm Siti?",
+  "options": {
+   "1": "1.4 m",
+   "2": "1.58 m",
+   "3": "1.62 m",
+   "4": "1.8 m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q14",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 5,
+  "section": "Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The total mass of 5 identical boxes is 11.25 kg. What is the mass of 9 such boxes?",
+  "options": {
+   "1": "2.25 kg",
+   "2": "20.25 kg",
+   "3": "101.25 kg",
+   "4": "506.25 kg"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q15",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 6,
+  "section": "Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Square S and Rectangle R have the same perimeter. Find the length of each side of Square S.",
+  "options": {
+   "1": "7 cm",
+   "2": "14 cm",
+   "3": "28 cm",
+   "4": "56 cm"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square S and rectangle R with sides 21 cm and 7 cm",
+  "ocr_fixes": [
+   "'45.' read as 15",
+   "option (1) '77cm' -> '7 cm'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (R perimeter 56, S side 14)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q16",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 6,
+  "section": "Booklet A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below shows a rectangular garden measuring 16 m by 7 m. There are 2 square flower beds in the garden. The length of the big square flower bed is 6 m and the length of the small square flower bed is 3 m. What is the area of the garden not covered by the flower bed?",
+  "options": {
+   "1": "112 m$^2$",
+   "2": "76 m$^2$",
+   "3": "67 m$^2$",
+   "4": "45 m$^2$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "garden 16 m by 7 m with two square flower beds",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (112 - 36 - 9 = 67)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q17",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 7,
+  "section": "Booklet A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The mass of a durian is 1.7 kg when rounded to 1 decimal place. Which of the following is the maximum possible mass of the durian?",
+  "options": {
+   "1": "1.69 kg",
+   "2": "1.74 kg",
+   "3": "1.79 kg",
+   "4": "1.84 kg"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'47.' read as 17",
+   "option (1) '(4)' -> '(1)'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q18",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 7,
+  "section": "Booklet A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The pie chart below shows the favourite fruits chosen by a group of 100 students. How many students chose banana as their favourite fruit?",
+  "options": {
+   "1": "25",
+   "2": "27",
+   "3": "28",
+   "4": "48"
+  },
+  "answer_key": "2",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart of favourite fruits (Apple, Orange, Banana, Grapes) with some values",
+  "ocr_fixes": [
+   "'18.' ok"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): orange is a right angle = 25; 100 - 25 - 10 - 38 = 27 banana; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q19",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 8,
+  "section": "Booklet A",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The bar graph below shows the number of muffins Sally sold last week at Tasty Café.\nWhat was the total number of banana and vanilla muffins sold at Tasty Café?",
+  "options": {
+   "1": "10",
+   "2": "70",
+   "3": "80",
+   "4": "100"
+  },
+  "answer_key": "2",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of muffins sold: Strawberry, Banana, Chocolate, Coffee, Vanilla",
+  "ocr_fixes": [
+   "'49.' read as 19"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): banana 30 + vanilla 40 = 70; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q20",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 8,
+  "section": "Booklet A",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The number of chocolate muffins sold is three times the number of ______ muffins sold.",
+  "options": {
+   "1": "coffee",
+   "2": "banana",
+   "3": "chocolate",
+   "4": "strawberry"
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of muffins sold (shared with Q19)",
+  "ocr_fixes": [
+   "blank restored in text"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): chocolate 60 = 3 x strawberry 20; key 4",
+  "confidence": "high",
+  "figure_ref": "2024_P4_StHilda_EOY_Q19"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q21",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 10,
+  "section": "Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write ninety thousand and sixteen in numerals.",
+  "answer": "90 016",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q22",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 10,
+  "section": "Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n5624, 5774, 5924, ______, 6224",
+  "answer": "6074",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q23",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 10,
+  "section": "Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of $\\frac{11}{12} - \\frac{5}{6}$?",
+  "answer": "$\\frac{1}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression restored from key working 11/12 - 5/6"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 11/12 - 10/12 = 1/12",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q24",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 10,
+  "section": "Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of $\\frac{2}{3} + \\frac{7}{9}$? Express your answer as a mixed number.",
+  "answer": "$1\\frac{4}{9}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'24, Whatis' -> '24. What is'",
+   "expression restored from key working 2/3 + 7/9"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 6/9 + 7/9 = 13/9 = 1 4/9",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q25",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 11,
+  "section": "Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$1 - \\frac{1}{2} - \\frac{3}{8} =$",
+  "answer": "$\\frac{1}{8}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q26",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 11,
+  "section": "Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "2.19",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 2.1 to 2.2 with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q27",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 11,
+  "section": "Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange these numbers from the greatest to the smallest.\n0.065, 0.605, 0.506",
+  "answer": "0.605, 0.506, 0.065",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q28",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 12,
+  "section": "Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Measure and write down the size of $\\angle x$.",
+  "answer": "35",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angle x to be measured with a protractor",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): measured about 35 degrees (key 35 plus or minus 1)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q29",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 12,
+  "section": "Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "WXYZ is a rectangle. Find $\\angle a$.",
+  "answer": "38",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle WXYZ with a 52 degree angle and angle a",
+  "ocr_fixes": [
+   "'2a' -> '$\\angle a$'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q30",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 12,
+  "section": "Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of 45 $\\div$ 7, correct to 2 decimal places.",
+  "answer": "6.43",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'45 + 7' -> '45 \\div 7'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (6.428 rounds to 6.43)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q31",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 13,
+  "section": "Booklet B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the amounts of donations collected by a charity group from Friday to Monday. The charity group collected ＄7850 in total.\nFriday ＄1257, Saturday ＄2560, Sunday ?, Monday ＄934.\nWhat was the amount collected on Sunday?",
+  "answer": "3099",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table of donations by day",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q32",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 13,
+  "section": "Booklet B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tay packed pens and pencils into boxes for sale. There are 698 boxes in total. Each box contains 11 pens and 6 pencils. How many pens and pencils are there altogether?",
+  "answer": "11 866",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q33",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 14,
+  "section": "Booklet B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "2 similar spoons and 2 similar mugs cost ＄27. Each mug costs two times as much as each spoon. How much will 3 such spoons cost?",
+  "answer": "13.50",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q34",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 14,
+  "section": "Booklet B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shown is made up of a square and a rectangle. Find the area of the figure.",
+  "answer": "154",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square and rectangle with 8 cm, 10 cm and 13 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): square side 8, rectangle 18 x (13-8)=5; 64 + 90 = 154",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q35",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 15,
+  "section": "Booklet B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The perimeter of a rectangular table is 380 cm. Its breadth is 65 cm. Find its length.",
+  "answer": "125",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle with breadth 65 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q36",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 15,
+  "section": "Booklet B",
+  "question_no": 36,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, rectangle WXYZ is made up of 6 unit squares. What fraction of the rectangle WXYZ is shaded?",
+  "answer": "$\\frac{5}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle of 6 unit squares with shading",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): shaded halves: 2 in the top row and 3 in the bottom row = 5 of 12 halves = 5/12",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q37",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 16,
+  "section": "Booklet B",
+  "question_no": 37,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 7 identical squares. Find the perimeter of the figure.",
+  "answer": "108",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "figure of 7 identical squares, 36 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 4 squares = 36 cm so side 9; perimeter = 4 x 9 + 3 x 9 + 9 (top and bottom) x 2 plus 4 sides of 9 = 72 + 36 = 108",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q38",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 16,
+  "section": "Booklet B",
+  "question_no": 38,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Line AB and Line BC are drawn in the grid below. Complete and label the rectangle ABCD by drawing 2 more lines.",
+  "answer": "(drawing) from C draw a line parallel to BA (2 squares right and 1 down) to D; from A draw a line parallel to BC (3 squares left and 5 down) to D, so D is 2 right and 1 down from C; label D (ABCD completed; AB and BC are about square to each other as drawn)",
+  "unit": "",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with lines AB and BC",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): key shows D at the point 2 squares right and 1 down from C, closing the figure; B to A is 2 right 1 down and B to C is 3 left 5 down (drawn near a right angle)",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q39",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 17,
+  "section": "Booklet B",
+  "question_no": 39,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the bar graph shown below carefully. It shows the number of storybooks sold by a bookshop from April to August.\nWhich month was the sale of the number of storybooks three times the sale of the number of storybooks in April?",
+  "answer": "July",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of storybooks sold April to August",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): April 30, three times is 90 = July; key July",
+  "confidence": "high",
+  "figure_ref": "2024_P4_StHilda_EOY_Q40"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q40",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 17,
+  "section": "Booklet B",
+  "question_no": 40,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The bar graph shows the number of storybooks sold by a bookshop from April to August.\nWhat was the difference between the greatest and the least number of storybooks sold in a month?",
+  "answer": "150",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of storybooks sold (shared with Q39)",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): greatest (June) 180 minus least (April) 30 = 150",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q41",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 18,
+  "section": "Booklet B",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mr Lim had 2 ropes. The first rope was $\\frac{3}{5}$ m long. It was $\\frac{1}{4}$ m longer than the second rope.\n(a) What was the length of the second rope?\n(b) What was the total length of the two ropes?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the length of the second rope?"
+   },
+   {
+    "part": "b",
+    "text": "What was the total length of the two ropes?"
+   }
+  ],
+  "answer": "$\\frac{7}{20}$ m; $\\frac{19}{20}$ m",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{7}{20}$",
+    "unit": "m"
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{19}{20}$",
+    "unit": "m"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from key working"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed): 3/5 - 1/4 = 7/20; 3/5 + 7/20 = 19/20",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q42",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 19,
+  "section": "Booklet B",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Bob and John had a total of ＄2500 at first. After Bob spent ＄180 on a watch and John earned ＄160 from selling some magazines during the holidays, both boys had the same amount of money at the end. How much money did Bob have at first?",
+  "answer": "1420",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'42,' number",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q43",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 20,
+  "section": "Booklet B",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There were 1167 buns in a bakery. During a promotion, every customer who bought 2 buns got an additional bun for free. After 140 customers bought 2 buns each and received their additional free buns, the remaining buns were packed equally into 9 bags. How many buns were there in each bag?",
+  "answer": "83",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q44",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 21,
+  "section": "Booklet B",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mary had ＄5.20 less than Susan. After Susan's father gave Susan ＄10, Susan had 5 times as much money as Mary.\n(a) How much money did Mary have?\n(b) What was the total amount of money both girls had at first?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much money did Mary have?"
+   },
+   {
+    "part": "b",
+    "text": "What was the total amount of money both girls had at first?"
+   }
+  ],
+  "answer": "3.80; 12.80",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "3.80",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "12.80",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (4 units = 10 + 5.20, 1 unit = 3.80; total 3.80 + 9.00 = 12.80)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_StHilda_EOY_Q45",
+  "grade": "P4",
+  "year": "2024",
+  "school": "St. Hilda's",
+  "exam": "EOY",
+  "source": "(St. Hilda's) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-StHilda.pdf",
+  "source_pdf_page": 22,
+  "section": "Booklet B",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is made up of 5 identical rectangles. Find the total area of the figure.",
+  "answer": "420",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "figure of 5 identical rectangles with 20 cm and 26 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): height L + B = 20, width L + 2B = 26, so B = 6, L = 14, area 5 x 84 = 420 (drawing not to scale)",
+  "confidence": "high"
+ }
+]

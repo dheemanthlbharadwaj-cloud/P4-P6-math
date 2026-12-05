@@ -1,0 +1,206 @@
+{
+ "2021_P4_TaoNan_EOY_Q06": {
+  "bbox": [
+   510,
+   1340,
+   900,
+   2330
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q07": {
+  "bbox": [
+   1222,
+   2578,
+   1740,
+   2956
+  ],
+  "size": [
+   518,
+   378
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   2459,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_TaoNan_EOY_Q08": {
+  "bbox": [
+   1190,
+   660,
+   2030,
+   950
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q15": {
+  "bbox": [
+   560,
+   1470,
+   1760,
+   1880
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": [
+   [
+    1670,
+    1810,
+    1760,
+    1880
+   ]
+  ]
+ },
+ "2021_P4_TaoNan_EOY_Q19": {
+  "bbox": [
+   660,
+   2130,
+   1400,
+   2740
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q20": {
+  "bbox": [
+   680,
+   630,
+   1770,
+   1170
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q23": {
+  "bbox": [
+   470,
+   1404,
+   2125,
+   1820
+  ],
+  "size": [
+   1655,
+   416
+  ],
+  "whited_words": [
+   "Complete",
+   "the"
+  ],
+  "ink_regions": 8,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   1363,
+   2155
+  ],
+  "band_from": "index"
+ },
+ "2021_P4_TaoNan_EOY_Q26": {
+  "bbox": [
+   540,
+   1700,
+   1200,
+   2360
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q27": {
+  "bbox": [
+   590,
+   740,
+   1630,
+   1420
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q28": {
+  "bbox": [
+   220,
+   770,
+   2060,
+   1830
+  ],
+  "page": 12,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_TaoNan_EOY_Q30": {
+  "bbox": [
+   685,
+   584,
+   1774,
+   1466
+  ],
+  "size": [
+   1089,
+   882
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   400,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P4_TaoNan_EOY_Q37": {
+  "bbox": [
+   1383,
+   368,
+   2153,
+   938
+  ],
+  "size": [
+   770,
+   570
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   172,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_TaoNan_EOY_Q40": {
+  "bbox": [
+   430,
+   319,
+   1919,
+   2077
+  ],
+  "page": 22,
+  "manual": true,
+  "whited": [
+   [
+    430,
+    712,
+    1330,
+    808
+   ]
+  ]
+ }
+}

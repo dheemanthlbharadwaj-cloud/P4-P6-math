@@ -29,7 +29,7 @@ const dropped = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(OUT, "d
 const local = {};
 for (const d of fs.readdirSync(OUT)) {
   if (!/^\d{4}_/.test(d) || dropped.has(d)) continue;
-  for (const q of JSON.parse(fs.readFileSync(path.join(OUT, d, "questions.json"), "utf8"))) local[q.id] = q;
+  for (const q of JSON.parse(fs.readFileSync(path.join(OUT, d, "questions.json"), "utf8"))) if (!q.excluded) local[q.id] = q;
 }
 const { api } = await googleClient(loadServiceAccount());
 async function listAll(coll, mask) {

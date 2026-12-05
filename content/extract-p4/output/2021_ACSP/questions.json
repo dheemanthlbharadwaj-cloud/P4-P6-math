@@ -1,0 +1,1403 @@
+[
+ {
+  "id": "2021_P4_ACSP_EOY_Q01",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "44 thousands and 7 tens is the same as",
+  "options": {
+   "1": "44 770",
+   "2": "44 700",
+   "3": "44 070",
+   "4": "44 007"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q02",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "25 784 rounded off to the nearest hundred is",
+  "options": {
+   "1": "25 700",
+   "2": "25 780",
+   "3": "25 800",
+   "4": "26 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q03",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which number below is 1.4 less than 5.79?",
+  "options": {
+   "1": "7.19",
+   "2": "6.83",
+   "3": "5.65",
+   "4": "4.39"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q04",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following decimals from the smallest to the greatest.\n2.027, 2.207, 2.702, 2.072",
+  "options": {
+   "1": "2.027, 2.072, 2.207, 2.702",
+   "2": "2.072, 2.207, 2.027, 2.702",
+   "3": "2.072, 2.027, 2.207, 2.702",
+   "4": "2.027, 2.207, 2.072, 2.702"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'2207' -> '2.207' (option 3 as printed)"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q05",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express $\\frac{54}{100}$ as a decimal.",
+  "options": {
+   "1": "0.054",
+   "2": "0.504",
+   "3": "0.540",
+   "4": "5.400"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q06",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the missing number in the box?\n$9.16 = 9\\frac{\\square}{50}$",
+  "options": {
+   "1": "32",
+   "2": "16",
+   "3": "12",
+   "4": "8"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q07",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shown below is made up of 12 identical squares. What fraction of the figure is shaded?",
+  "options": {
+   "1": "$\\frac{1}{4}$",
+   "2": "$\\frac{1}{3}$",
+   "3": "$\\frac{1}{2}$",
+   "4": "$\\frac{3}{4}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "3 x 4 grid of identical squares, 9 shaded",
+  "ocr_fixes": [
+   "options garbled"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q08",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "ABCD is a rectangle.\nWhich of the following statement about the rectangle ABCD is correct?",
+  "options": {
+   "1": "AB is perpendicular to CD",
+   "2": "AD is parallel to BC",
+   "3": "The length of AB is 4 times the length of BC",
+   "4": "There is only a pair of parallel sides"
+  },
+  "answer_key": "2",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q09",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "1.906 is the same as ______.",
+  "options": {
+   "1": "$\\frac{10}{10} + \\frac{9}{10} + \\frac{6}{1000}$",
+   "2": "$\\frac{10}{10} + \\frac{9}{100} + \\frac{6}{1000}$",
+   "3": "$\\frac{1}{10} + \\frac{9}{10} + \\frac{6}{10}$",
+   "4": "$\\frac{1}{10} + \\frac{9}{100} + \\frac{6}{1000}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 1; options garbled"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q10",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the missing number in the box?\n$7\\frac{5}{9} = \\frac{\\square}{9}$",
+  "options": {
+   "1": "35",
+   "2": "44",
+   "3": "63",
+   "4": "68"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 40",
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q11",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Square ABCD is made up of 8 identical triangles. The area of one shaded triangle is 50 m$^2$. What is the length of AB?",
+  "options": {
+   "1": "25 m",
+   "2": "20 m",
+   "3": "10 m",
+   "4": "5 m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD split into 8 identical triangles, 2 shaded",
+  "ocr_fixes": [
+   "Q number read as 141",
+   "'m*' -> 'm^2'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q12",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the difference between the 8$^{th}$ multiple of 7 and the 4$^{th}$ multiple of 8?",
+  "options": {
+   "1": "88",
+   "2": "56",
+   "3": "32",
+   "4": "24"
+  },
+  "answer_key": "4",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q13",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which one of the following letter has perpendicular lines?",
+  "options": {
+   "1": "W",
+   "2": "N",
+   "3": "F",
+   "4": "Z"
+  },
+  "answer_key": "3",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "four large letters W, N, F, Z as options",
+  "ocr_fixes": [
+   "options (letters) garbled"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q14",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Matt is standing at the point marked C in the figure below. He is facing the Reading Room. In which direction would he be facing when he turns 135° anti-clockwise?",
+  "options": {
+   "1": "Management Office",
+   "2": "Barbeque Pit",
+   "3": "Playground",
+   "4": "Car Park"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "compass diagram of 8 places around point C",
+  "ocr_fixes": [
+   "'Mattis' -> 'Matt is'"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q15",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the area of the shaded figure?",
+  "options": {
+   "1": "126 cm$^2$",
+   "2": "98 cm$^2$",
+   "3": "84 cm$^2$",
+   "4": "42 cm$^2$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "C-shaped rectilinear figure with dimensions",
+  "ocr_fixes": [
+   "'cm?' -> 'cm^2'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q16",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write seventy thousand and thirteen in figures.",
+  "answer": "70013",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q17",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, one of the angles is a right angle. Name the angle.",
+  "answer": "∠b",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral with angles a, b, c, d, e marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q18",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of 6 $\\div$ 7. Round off your answer as a decimal to 2 decimal places.",
+  "answer": "0.86",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'6 + 7' -> '6 ÷ 7'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q19",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the remainder when 1276 is divided by 6?",
+  "answer": "4",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 49"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q20",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Some factors of 81 are 1, 9 and 81. What are the other two factors of 81?",
+  "answer": "3 and 27",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q21",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $\\frac{32}{6}$ as a mixed number in its simplest form.",
+  "answer": "$5\\frac{1}{3}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q22",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the favourite sport of Primary 4J pupils. Use the information provided in the table to answer questions 22 and 23.\nThere were 43 pupils in the class. How many pupils chose football as their favourite sport?",
+  "answer": "6",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Basketball 18, Badminton 8, Football ?, Swimming 4, Tennis 7",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q23",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which sport was 2 times as popular as swimming?",
+  "answer": "Badminton",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of favourite sports (shown above Q22)",
+  "ocr_fixes": [
+   "'23,' -> '23.'"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P4_ACSP_EOY_Q22"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q24",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a rectangle. Find $\\angle y$.",
+  "answer": "62",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with 28° angle at D",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q25",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Measure and write down the size of $\\angle x$.",
+  "answer": "132",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angle x drawn for measuring",
+  "ocr_fixes": [
+   "image checked; key 132 (measured value, tolerance expected)"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed): key 132; measured about 131-132 from the figure",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q26",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n______, 11 387, 10 137, 8887, 7637",
+  "answer": "12 637",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q27",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the first common multiple of 6 and 8?",
+  "answer": "24",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q28",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Elton took a bus to attend a friend's birthday party. The party lasted for 1 h 45 min and ended at 16 30. If the bus ride to the friend's place was 22 minutes long, what time did Elton board the bus? Leave your answer in 24-hour clock format.",
+  "answer": "1423",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "key 1423 = 14 23"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q29",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What are the missing numerators?\n$\\frac{\\square (a)}{4} - \\frac{\\square (b)}{3} = \\frac{1}{12}$",
+  "answer": "(a) 3 and (b) 2",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "3",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "2",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q30",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure is made up of 5 identical rectangles. What is the area of rectangle P?",
+  "answer": "324",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "figure of 5 identical rectangles, top width 36 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed): 4 rectangles stacked share the 36 cm length, so the long side is 36 and the left rectangle height 4h=36, h=9; area 36x9=324",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q31",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, the dotted line AB is the line of symmetry. Shade two more unit squares on the figure below to complete the symmetric figure.",
+  "answer": "(two more unit squares shaded to make the figure symmetric about AB)",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "squares figure with dotted line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q32",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tan bought 18 computers for his office. The cost of each computer was ＄976. How much did Mr Tan spend altogether?",
+  "answer": "17568",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q33",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the graph below carefully and answer questions 33, 34 and 35. The bar graph below shows the number of drinks sold at a funfair.\nThere were ______ fewer drinks of Type C sold than Type A.",
+  "answer": "40",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph: Drinks Sold at a Funfair, types A-E",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q34",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the difference between the most popular and least popular drink sold?",
+  "answer": "55",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph (above Q33)",
+  "ocr_fixes": [
+   "'soid' -> 'sold'"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P4_ACSP_EOY_Q33"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q35",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Each drink costs ＄2. How much money was collected from selling Type B drinks at the funfair?",
+  "answer": "210",
+  "unit": "＄",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Money"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph (above Q33)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P4_ACSP_EOY_Q33"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q36",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Bob had 3 times as many stamps as Anna. They had 820 stamps altogether. Bob gave 234 stamps to Anna. How stamps did Anna have in the end?",
+  "answer": "439",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "wording kept as printed ('How stamps' is missing 'many')"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q37",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Winnie had ＄564. She spent $\\frac{1}{6}$ of her money on books and another ＄158 on groceries. How much money had she left?",
+  "answer": "312",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read as 4"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q38",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Dana usually takes a bus from her home to school. If she leaves home at 06 10, she will reach school at 07 25. Last week, a new MRT line has opened and she can take the train directly from home to school instead. This will shorten her journey by 35 minutes.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How long does Dana take to go school by the new MRT line?"
+   },
+   {
+    "part": "b",
+    "text": "Dana spent the next 6 h 25 min in school before dismissal. If Dana started school at 07 45, at what time was she dismissed from school? Give your answer in the 12 h clock format."
+   }
+  ],
+  "answer": "(a) 40 min (b) 2.10 pm",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "40",
+    "unit": "min"
+   },
+   {
+    "part": "b",
+    "value": "2.10 pm",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'25 minin' -> '25 min'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q39",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Andy had 1484 pencils and erasers. After he gave away $\\frac{4}{5}$ of the pencils and 248 erasers to Chloe, he had an equal number of pencils and erasers left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many pencils did Andy have in the end?"
+   },
+   {
+    "part": "b",
+    "text": "Chloe packed the erasers that she received from Andy into packs of 8 and sold each pack at ＄3. How much did she receive from selling the erasers?"
+   }
+  ],
+  "answer": "(a) 206 (b) ＄93",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "206",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "93",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read as 2",
+   "'leit' -> 'left'"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q40",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 24,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The total mass of 3 identical cans of sardine and 2 packets of flour was 8.1 kg. The total mass of 5 such cans of sardine and 4 such packet of flour is 14.7 kg. What is the mass of 10 cans of sardine and 10 packets of flour?",
+  "answer": "33",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q41",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 25,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Kelvin and Hannah had the same number of cards. When Kelvin gave away 2075 of his cards and Hannah gave away 367 of her cards, Hannah had five times as many cards as Kelvin. How many cards did each of them have at first?",
+  "answer": "2502",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q42",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 26,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Vincent had some money. He wanted to buy 5 movie tickets but he was short of ＄35. Instead, he bought 2 movie tickets and had ＄2.50 left. How much money did he have at first?",
+  "answer": "27.50",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSP_EOY_Q43",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 27,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below, not drawn to scale, is made up of 2 squares and 2 rectangles. What is the area of Rectangle A?",
+  "answer": "133",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle split into A, 49 cm2 square, 100 cm2 square, 160 cm2 rectangle",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

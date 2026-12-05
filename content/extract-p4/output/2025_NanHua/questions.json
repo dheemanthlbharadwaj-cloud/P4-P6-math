@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "2025_P4_NanHua_EOY_Q01",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Complete the number pattern.\n8, 14, 20, ______, ______, 38",
+    "options": {
+      "1": "21, 22",
+      "2": "21, 37",
+      "3": "26, 27",
+      "4": "26, 32"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'1-' -> '1'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q02",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "34 762 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "34 700",
+      "2": "34 760",
+      "3": "34 800",
+      "4": "35 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q03",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In 56.87, the digit ______ is in the tenths place.",
+    "options": {
+      "1": "5",
+      "2": "6",
+      "3": "7",
+      "4": "8"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q04",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes are ☀ ?",
+    "options": {
+      "1": "$\\frac{5}{12}$",
+      "2": "$\\frac{5}{7}$",
+      "3": "$\\frac{7}{12}$",
+      "4": "$\\frac{7}{5}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 12 shapes: 5 suns and 7 smiley faces",
+    "ocr_fixes": [
+      "Q number lost in OCR",
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q05",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange these fractions from the smallest to the greatest.\n$\\frac{5}{9}$, $\\frac{1}{2}$, $\\frac{8}{9}$",
+    "options": {
+      "1": "$\\frac{1}{2}$, $\\frac{5}{9}$, $\\frac{8}{9}$",
+      "2": "$\\frac{5}{9}$, $\\frac{1}{2}$, $\\frac{8}{9}$",
+      "3": "$\\frac{8}{9}$, $\\frac{5}{9}$, $\\frac{1}{2}$",
+      "4": "$\\frac{5}{9}$, $\\frac{8}{9}$, $\\frac{1}{2}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q06",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which angle is smaller than a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with angles a, b, c, d marked",
+    "ocr_fixes": [
+      "Q number lost in OCR"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q07",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "How many pair(s) of parallel lines are there in the figure below?",
+    "options": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "shape drawn on a square grid",
+    "ocr_fixes": [
+      "Q number lost in OCR"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q08",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Andrew bought 10 ℓ of paint. He used 0.55 ℓ of the paint on a door and 3.82 ℓ of the paint on the walls of a bedroom. How much paint had he left?",
+    "options": {
+      "1": "4.37 ℓ",
+      "2": "5.63 ℓ",
+      "3": "6.18 ℓ",
+      "4": "6.37 ℓ"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'£' -> 'ℓ'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q09",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following geometric figures shows a cuboid?",
+    "options": {
+      "1": "(cylinder)",
+      "2": "(pyramid)",
+      "3": "(hexagonal prism)",
+      "4": "(cuboid)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four solids drawn in perspective",
+    "ocr_fixes": [
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q10",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Macy had 5 m of string at first. She used $\\frac{11}{12}$ m of string to make a kite. How much string did she have left?",
+    "options": {
+      "1": "$\\frac{1}{12}$ m",
+      "2": "$\\frac{11}{12}$ m",
+      "3": "$4\\frac{1}{12}$ m",
+      "4": "$4\\frac{11}{12}$ m"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q11",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not a net of a pyramid?",
+    "options": {
+      "1": "(net 1)",
+      "2": "(net 2)",
+      "3": "(net 3)",
+      "4": "(net 4)"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four nets of pyramids",
+    "ocr_fixes": [
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q12",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The following graph shows the amount of money spent by Janet from Monday to Friday. Study it carefully and answer Questions 12 and 13.\nHow much more money did Janet spend on Friday than on Wednesday?",
+    "options": {
+      "1": "＄3.80",
+      "2": "＄3.90",
+      "3": "＄4.80",
+      "4": "＄4.90"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of money spent Mon 2.60, Tue 3.00, Wed 1.20, Thu 8.00, Fri 5.00",
+    "ocr_fixes": [
+      "Q number 12 printed above text"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q13",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Janet's weekly allowance was ＄40. How much had she left at the end of the week?",
+    "options": {
+      "1": "＄21.80",
+      "2": "＄21.20",
+      "3": "＄20.20",
+      "4": "＄19.80"
+    },
+    "answer_key": "3",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of money spent (same as Q12)",
+    "figure_ref": "2025_P4_NanHua_EOY_Q12",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q14",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Tan has some pencils. The number of pencils can be shared equally among 4 or 7 children without remainder. It has 8 as one of its factors. How many pencils does Mr Tan have?",
+    "options": {
+      "1": "14",
+      "2": "28",
+      "3": "40",
+      "4": "56"
+    },
+    "answer_key": "4",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q15",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A field was built on a rectangular plot of land. The plot of land measured 50 m by 34 m. A 2 m wide pavement was built all around the field. What was the area of the pavement?",
+    "options": {
+      "1": "164 m²",
+      "2": "320 m²",
+      "3": "336 m²",
+      "4": "1380 m²"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle 50 m by 34 m with a 2 m wide border around the field",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q16",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The total mass of a bottle of milk and two identical cartons of apple juice is as shown in the diagram. The mass of the carton of milk is three times as heavy as one carton of apple juice. Find the mass of the carton of milk.",
+    "options": {
+      "1": "1075 g",
+      "2": "1720 g",
+      "3": "2580 g",
+      "4": "3225 g"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "weighing scale with a milk carton and two apple juice cartons, pointer between 3 and 4 kg",
+    "ocr_fixes": [
+      "'carten' -> 'carton'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q17",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Alan and Brian had an equal number of marbles at first. After Alan bought 36 more marbles and Brian gave away 24 marbles, Alan had 4 times as many marbles as Brian. How many marbles did each of them have at first?",
+    "options": {
+      "1": "20",
+      "2": "39",
+      "3": "44",
+      "4": "80"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q18",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Tan has a piece of ribbon 4 m long. She cuts 5 equal pieces from the ribbon and has 75 cm left. What is the length of each of the 5 pieces of ribbon?",
+    "options": {
+      "1": "5 cm",
+      "2": "65 cm",
+      "3": "725 cm",
+      "4": "785 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number printed above text"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q19",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following are nets of a cube?",
+    "options": {
+      "1": "A and B only",
+      "2": "A and C only",
+      "3": "B and C only",
+      "4": "A, B and C"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "three nets A, B, C",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q20",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Below is a graph that records the growth of a plant from January to May. Study the graph and answer the question.\nIn which period was the increase in the plant's height the smallest?",
+    "options": {
+      "1": "January to February",
+      "2": "February to March",
+      "3": "March to April",
+      "4": "April to May"
+    },
+    "answer_key": "4",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of plant height Jan to May: about 5, 15, 50, 62, 64 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q21",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write fifteen thousand and twenty-five in numerals.",
+    "answer": "15025",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q22",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "4729 + 1585 = ______",
+    "answer": "6314",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q23",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two factors of 10 are 1 and 10. What are the other two factors of 10?",
+    "answer": "2 and 5",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "2 and 5",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q24",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\frac{5}{6} = \\frac{\\square}{12}$\nWhat is the missing number in the box?",
+    "answer": "10",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q25",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$1 - \\frac{1}{8} - \\frac{1}{4} =$ ______",
+    "answer": "$\\frac{5}{8}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression read from image"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q26",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{85}{100}$ as a decimal.",
+    "answer": "0.85",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q27",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "4.36 + 2 = ______",
+    "answer": "6.36",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q28",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 2.63 × 8.",
+    "answer": "21.04",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q29",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABCD is a rectangle. Find $\\angle x$.",
+    "answer": "35",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with 55 degrees at B and angle x",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q30",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, line AB is a line of symmetry. Shade the least number of unit square(s) to make the figure symmetric.",
+    "answer": "Shade 3 squares (rows and columns counted from the top-left, from 1): row 6 column 6, row 6 column 3 and row 4 column 2",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "7 by 7 grid with diagonal AB and shaded squares",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q31",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "92 tenths − 48 hundredths. Express your answer as a decimal.",
+    "answer": "8.72",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number printed '34' by OCR"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q32",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the number of books borrowed by the students in Class 4M. A total of 71 books were borrowed.\nNumber of books borrowed | 0 | 1 | 2 | 3 | 4\nNumber of students | 5 | 12 | ? | 7 | 6\nEach statement below is either true, false or not possible to tell from the information given. For each statement, put a tick (✓) in the correct column.\n1. 20 students borrowed at least 2 books each.\n2. More than half of the class borrowed only 1 book.\n3. The 5 students who did not borrow any books decided to borrow at least 1 book each. The total number of books borrowed became 76.",
+    "answer": "1. True; 2. False; 3. Not possible to tell",
+    "answer_parts": [
+      {
+        "part": "1",
+        "value": "True",
+        "unit": ""
+      },
+      {
+        "part": "2",
+        "value": "False",
+        "unit": ""
+      },
+      {
+        "part": "3",
+        "value": "Not possible to tell",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of books borrowed and a True/False/Not possible to tell table",
+    "ocr_fixes": [
+      "number of students for 2 books is 7 (from 71 total)"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q33",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Nadim completed his homework at 11 25. He took 1 h 45 min to complete his homework. What time did Nadim start doing his homework?\nExpress your answer in 24-hour clock.",
+    "answer": "0940",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q34",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Lee bought a papaya and a durian. The mass of the papaya was $\\frac{9}{10}$ kg. It was $\\frac{1}{2}$ kg lighter than the mass of the durian. What was the mass of the durian?\nExpress your answer as a mixed number in its simplest form.",
+    "answer": "$1\\frac{2}{5}$",
+    "unit": "kg",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q35",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The capacity of a tank is 12 ℓ. There is 875 mℓ of water in the tank. How much water must be added to fill the tank completely? Give your answer in litres and millilitres.",
+    "answer": "11 ℓ 125 mℓ",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "11 ℓ 125 mℓ",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'mf' -> 'mℓ'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q36",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the number line,\n(a) what is the mixed number represented by A?\n(b) what is the improper fraction represented by B?",
+    "answer": "(a) 1 1/6 (b) 11/6",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$1\\frac{1}{6}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{11}{6}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 1/2 to 2 in sixths with arrows A and B",
+    "ocr_fixes": [
+      "number line labels read from image"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q37",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 37,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Draw $\\angle$ABC = 85° with the given line AB. Mark and label the angle.",
+    "answer": "At B draw the ray BC with angle ABC = 85 deg (A on the left of B): BC points up, leaning slightly back towards A (95 deg from the line going right); mark and label 85 deg",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "segment AB given",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q38",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 38,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The graph represents the number of people at a carnival.\nThe information is also represented by a pie chart.\nLabel the pie chart by writing M for men, W for women, B for boys and G for girls in the blanks below.",
+    "answer": "(a) G (b) M (c) W (d) B",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "G",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "M",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "W",
+        "unit": ""
+      },
+      {
+        "part": "d",
+        "value": "B",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph (Girls 70, Boys 30, Women 60, Men 40) and a pie chart with blanks (a) to (d)",
+    "ocr_fixes": [
+      "'Péople' -> 'People'"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q39",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 39,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of 2 squares. The sides of the squares are whole numbers. What is the area of the figure?",
+    "answer": "106",
+    "unit": "cm²",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two squares side by side, total width 14 cm, difference 4 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok (key OCR '166' read from image as 106 = 81 + 25)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q40",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 40,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of straight lines that meet at right angles. Find its perimeter.",
+    "answer": "76",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectilinear figure with 18 cm and 5 cm marked and tick marks for equal sides",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q41",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 18,
+    "section": "C",
+    "question_no": 41,
+    "marks": 3,
+    "question_type": "long",
+    "question": "David has four times as many stamps as Ethan. Fiona has 60 fewer stamps than David. David, Ethan, and Fiona have a total of 1380 stamps. How many stamps does David have?",
+    "answer": "640",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q42",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 18,
+    "section": "C",
+    "question_no": 42,
+    "marks": 3,
+    "question_type": "long",
+    "question": "There were a total of 1785 fiction books and non-fiction books in a library. $\\frac{2}{7}$ of the books were non-fiction books and the rest were fiction books. How many more fiction books than non-fiction books were there?",
+    "answer": "765",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q43",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 19,
+    "section": "C",
+    "question_no": 43,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Jane bought six identical bowls and five identical plates for ＄46.90.\nMary bought three such bowls and three such plates for ＄25.20.\nHow much did one plate cost?",
+    "answer": "3.56",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q44",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 20,
+    "section": "C",
+    "question_no": 44,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Three children can sit at each side of a square table as shown in Figure 1.\nEach time a table is added, it is joined by the side to form a long table as shown in Figures 2 and 3.\nMdm Lim wants to form a long table that can seat 60 children. How many square tables does she need?",
+    "answer": "9",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1 to 3: one, two and three square tables joined with children seated around",
+    "ocr_fixes": [
+      "'Q44' number printed left"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q45",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 21,
+    "section": "C",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The pie chart shows the choices made by a group of children about their favourite snacks. Half of the group likes cookies and brownies. The number of children who like muffins is equal to the number of children who like brownies.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the students like cookies?"
+      },
+      {
+        "part": "b",
+        "text": "Given that 126 children like curry puffs, how many children like muffins?"
+      }
+    ],
+    "answer": "(a) 5/12 (b) 42",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{5}{12}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "42",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: Cookies, Brownies, Muffins, Cupcakes 1/6, Curry puffs (a right angle)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_NanHua_EOY_Q46",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Nan Hua",
+    "exam": "EOY",
+    "source": "(Nan Hua) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-NanHua.pdf",
+    "source_pdf_page": 22,
+    "section": "C",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Figure 1 shows a rectangular piece of paper, ABCD. WXCY is a square with an area of 9 cm², cut out from the paper as shown in Figure 2. The area of the remaining paper is 261 cm². Given that BX = XC, find the length of AB.",
+    "answer": "45",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "Figure 1 rectangle ABCD and Figure 2 with square WXCY removed",
+    "ocr_fixes": [
+      "'8 cm²' -> '9 cm²' (OCR read 8; key 45 confirms 9)"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

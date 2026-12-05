@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "2021_P4_SCGS_EOY_Q01",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The value of the digit 9 in 59 216 is ______.",
+    "options": {
+      "1": "90",
+      "2": "900",
+      "3": "9000",
+      "4": "90 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'vaiue' -> 'value'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q02",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "90 000 + 1000 + 700 + 4 = ______",
+    "options": {
+      "1": "90 174",
+      "2": "91 704",
+      "3": "91 740",
+      "4": "91 744"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q03",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a multiple of both 5 and 6?",
+    "options": {
+      "1": "11",
+      "2": "24",
+      "3": "25",
+      "4": "30"
+    },
+    "answer_key": "4",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (1) read as 'a'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q04",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not an equivalent fraction of $\\frac{1}{4}$?",
+    "options": {
+      "1": "$\\frac{2}{8}$",
+      "2": "$\\frac{3}{12}$",
+      "3": "$\\frac{5}{16}$",
+      "4": "$\\frac{6}{24}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing; fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q05",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are [dark circle]?",
+    "options": {
+      "1": "$\\frac{4}{9}$",
+      "2": "$\\frac{4}{5}$",
+      "3": "$\\frac{5}{9}$",
+      "4": "$\\frac{5}{4}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 9 shapes: 4 dark circles and 5 crosses",
+    "ocr_fixes": [
+      "shape symbol described in brackets"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q06",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following decimals is represented by the letter A on the number line?",
+    "options": {
+      "1": "7.012",
+      "2": "7.017",
+      "3": "7.023",
+      "4": "7.027"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 7.01 to 7.02 with arrow A",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q07",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Express $4\\frac{7}{20}$ as a decimal.",
+    "options": {
+      "1": "4.7",
+      "2": "4.72",
+      "3": "4.35",
+      "4": "4.035"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing; '4a' -> '4 7/20'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q08",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mary bought a mug for ＄2.75 and a teapot for ＄19.90. She gave the cashier ＄50. How much change did she get?",
+    "options": {
+      "1": "＄22.65",
+      "2": "＄22.70",
+      "3": "＄27.30",
+      "4": "＄27.35"
+    },
+    "answer_key": "4",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing",
+      "'$19. 90' -> '＄19.90'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q09",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jane bought 25 kg of flour. She used 0.96 kg of it to make some cookies. She packed the remaining flour equally into 4 bags. What was the mass of flour in each bag?",
+    "options": {
+      "1": "6.01 kg",
+      "2": "6.1 kg",
+      "3": "6.16 kg",
+      "4": "6.61 kg"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing",
+      "'-B.OTKg' -> '6.01 kg'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q10",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A file costs twice as much as a pen. Ava paid ＄3.90 for 1 file and 4 pens. How much did Ava pay for each pen?",
+    "options": {
+      "1": "＄0.65",
+      "2": "＄0.78",
+      "3": "＄1.30",
+      "4": "＄2.60"
+    },
+    "answer_key": "1",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (1) '= $0.65' -> '＄0.65'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q11",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A $\\frac{3}{4}$ turn = ______°",
+    "options": {
+      "1": "120°",
+      "2": "180°",
+      "3": "270°",
+      "4": "360°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'A 3 t = o' -> 'A 3/4 turn = __°'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q12",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is not drawn to scale. ABCD is a rectangle. Find $\\angle$k.",
+    "options": {
+      "1": "27°",
+      "2": "52°",
+      "3": "70°",
+      "4": "72°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with two lines from C making 18°, k and 20°",
+    "ocr_fixes": [
+      "'k' -> '∠k'",
+      "option (1) read as 'GQ 27'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q13",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Lisa's ballet lesson started at 1.45 p.m.\nHer ballet lesson ended at 3.15 p.m.\nHow long was her ballet lesson?",
+    "options": {
+      "1": "1 h 30 min",
+      "2": "2 h",
+      "3": "3 h",
+      "4": "2 h 30 min"
+    },
+    "answer_key": "1",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q14",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Figure below is made up of a rectangle EFHG and a square HIJK. FK = KH. Find the length of EG.",
+    "options": {
+      "1": "6 cm",
+      "2": "9 cm",
+      "3": "12 cm",
+      "4": "16 cm"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle EFHG joined to square HIJK of area 36 cm²; EG marked ?",
+    "ocr_fixes": [
+      "section header says B; it is a Section A question (MCQ)",
+      "'36cm?' -> '36 cm²'",
+      "'160m' -> '16 cm'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q15",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Choose the improper fraction to represent the shaded parts below.",
+    "options": {
+      "1": "$\\frac{13}{8}$",
+      "2": "$\\frac{16}{8}$",
+      "3": "$\\frac{19}{8}$",
+      "4": "$\\frac{21}{8}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "three squares divided into eighths: two fully shaded, third 5/8 shaded",
+    "ocr_fixes": [
+      "OCR page tagged section B; Section A MCQ"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q16",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write five thousand and twelve in figures.",
+    "answer": "5012",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q17",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers from the smallest to the greatest.\n9705 , 9057 , 9570",
+    "answer": "9057, 9570, 9705",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q18",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some factors of 24 are 1, 2, 3, 4, 6 and 24. What are the other two factors of 24?",
+    "answer": "8 and 12",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "8",
+        "unit": ""
+      },
+      {
+        "part": "",
+        "value": "12",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q19",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 9,
+    "section": "B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Which two of the fractions below are smaller than $\\frac{1}{2}$?\n$\\frac{2}{4}$ , $\\frac{3}{5}$ , $\\frac{4}{9}$ , $\\frac{5}{12}$",
+    "answer": "$\\frac{4}{9}$ and $\\frac{5}{12}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q20",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{5}{9} + \\frac{2}{3}$? Express your answer as a mixed number.",
+    "answer": "$1\\frac{2}{9}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled in OCR, read from image"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q21",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 12.65 to the nearest whole number.",
+    "answer": "13",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q22",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "5.3 − 0.89 =",
+    "answer": "4.41",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q23",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, name the two angles that are smaller than 90°.",
+    "answer": "$\\angle$e and $\\angle$c",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral-like figure with angles a, b, c, d, e marked",
+    "ocr_fixes": [
+      "'smallér' -> 'smaller'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q24",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle x$.",
+    "answer": "113",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two lines meeting at a point with angle x marked",
+    "ocr_fixes": [
+      "'2x' -> '∠x'"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q25",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The price of 3 egg tarts is ＄2.10. What is the cost of 8 such egg tarts?",
+    "answer": "5.60",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "picture of 3 egg tarts",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q26",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Uncle Jack bought 63 boxes of pens. There were 9 pens in each box. He repacked the pens into smaller packets of 5 each. How many pens were left unpacked?",
+    "answer": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q27",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jenna read $\\frac{3}{8}$ of her book on Saturday. She had 105 pages left to read. How many pages are there in the book?",
+    "answer": "168",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'2 of her book' -> '3/8 of her book' (read from image)"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q28",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some water was poured out from a tank into 7 bottles. Each bottle contained 0.5 ℓ of water. 2.4 ℓ of water was left in the tank. How much water was there in the tank at first?",
+    "answer": "5.9",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'€'/'@' -> 'ℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q29",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is a square of side 16 cm. A small square of side 2 cm is cut out from each corner of the square. What is the perimeter of the shaded figure?",
+    "answer": "64",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square of side 16 cm with 2 cm squares cut from each corner",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q30",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Complete the diagram below to form a symmetric figure. The dotted line is the line of symmetry. Draw the other half.",
+    "answer": "(drawing) Mirror image of the left half in the dotted line (grid 6 wide, line 3 squares from left, rows numbered 0-6 from top, columns 0-6 from left): draw segments (3,0)-(5,2), (5,2)-(3,3), (3,3)-(4,4), (4,4)-(4,5), (4,5)-(3,5).",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "half figure on a grid with dotted vertical line of symmetry",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "reviewed: drawing; mirror of given points (3,0),(1,2),(3,3),(2,4),(2,5),(3,5) about the line x=3",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q31",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Li travelled by train from Singapore to Penang. He left at 22 40. The journey took 12 h 55 min. What time did Mr Li arrive in Penang?",
+    "answer": "11.35 a.m. (1135 h)",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'12 h55 min,' -> '12 h 55 min.'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok: key shows 'time line to show 11.35 a.m.'",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q32",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The following line graph shows the temperature at different times of a day at Sunny City.\nHow much hotter was it at noon than at 6 a.m.?",
+    "answer": "10",
+    "unit": "°C",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of temperature at 6 a.m. (10), 8 a.m. (14), 10 a.m. (15), noon (20), 2 p.m. (22)",
+    "ocr_fixes": [
+      "question number 32 is printed twice (graph heading and the question); 'S a.m.' -> '6 a.m.'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q33",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "During which 2 hour interval did the temperature increase by 5°C?",
+    "answer": "10 a.m. to noon",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "same Sunny City temperature line graph as Q32 (on the page of Q32)",
+    "ocr_fixes": [
+      "refers to the graph shown above Q32"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high",
+    "figure_ref": "2021_P4_SCGS_EOY_Q32"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q34",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the amount of money spent by 4 children (Alice 350, Betty 300, Candy 890, Diane 710). Please put a tick (√) in the following boxes: The 4 children spent more than ＄200 altogether. (True / False / Not possible to tell)",
+    "answer": "True",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of amounts spent by Alice, Betty, Candy, Diane and a True/False/Not possible to tell tick-box table",
+    "ocr_fixes": [
+      "table values restored: 350, 300, 890, 710"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q35",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the difference between the greatest amount and the smallest amount spent?",
+    "answer": "590",
+    "unit": "＄",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "same table as Q34 (Alice 350, Betty 300, Candy 890, Diane 710)",
+    "ocr_fixes": [
+      "refers to the table above Q34"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high",
+    "figure_ref": "2021_P4_SCGS_EOY_Q34"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q36",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 16,
+    "section": "C",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Danielle had 510 marbles. She had thrice as many marbles as Hannah. Danielle then gave Hannah some marbles so that both of them will have the same number of marbles. How many marbles will each of them have in the end?",
+    "answer": "340",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'thrice' kept as printed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q37",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 16,
+    "section": "C",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Tom is 7 years old now. Jack is 4 years older than him. How old will Tom be when he is $\\frac{5}{7}$ of Jack's age?",
+    "answer": "10",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q38",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 17,
+    "section": "C",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In a box there are 20¢ and 50¢ coins. There are 20 coins with a total value of ＄6.40. Find the number of 20¢ coins.",
+    "answer": "12",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q39",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 17,
+    "section": "C",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Tank A has four times as much water as Tank B. When Jenny adds 1.9 ℓ of water to Tank A and 3.4 ℓ of water to Tank B, both tanks will have the same volume of water. Find the total volume of water in both tanks in the end.",
+    "answer": "7.8 ℓ",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "7.8",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'four.times' -> 'four times'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q40",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 18,
+    "section": "C",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Natalie wanted to buy 20 doughnuts. If she buys 1 doughnut, it will cost ＄2 and if she buys a box of 6 doughnuts, it will cost ＄9. What is the least amount of money Natalie has to spend to buy 20 doughnuts?",
+    "answer": "31",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "31",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "1 doughnut ＄2 and a box of 6 doughnuts ＄9",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q41",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 18,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mr Tan's car was left with $\\frac{1}{4}$ fuel. He added 28 ℓ of fuel to his car, it became $\\frac{5}{12}$ full. How much more fuel was needed to fill up Mr Tan's car?",
+    "answer": "98 ℓ",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "98",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q42",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 19,
+    "section": "C",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "When $\\frac{3}{4}$ of a bottle is filled with lemonade, it weighs 380 g. When the bottle is half-filled with lemonade, it weighs 300 g. Find the mass of the empty bottle.",
+    "answer": "140 g",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "140",
+        "unit": "g"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number '42.' read as 'Az.'; fraction read from image"
+    ],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_SCGS_EOY_Q43",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Singapore Chinese Girls'",
+    "exam": "EOY",
+    "source": "(Singapore Chinese Girls') (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-SCGS.pdf",
+    "source_pdf_page": 20,
+    "section": "C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure below is not drawn to scale. A rectangular piece of paper is folded as shown below. Find\n(a) length of the paper\n(b) area of the rectangular piece of paper",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "length of the paper"
+      },
+      {
+        "part": "b",
+        "text": "area of the rectangular piece of paper"
+      }
+    ],
+    "answer": "(a) 47 cm (b) 1410 cm²",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "47",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "1410",
+        "unit": "cm²"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "folded paper with 30 cm, 9 cm and 8 cm marked",
+    "ocr_fixes": [
+      "'30 ¢m' -> '30 cm'"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "reviewed: paper has no answer key; figure (not to scale) shows 8 cm, 9 cm and a 30 cm folded flap but the fold geometry is not unambiguously readable, previous 47 cm / 1410 cm2 (9+8+30; 47x30) kept as best reading",
+    "confidence": "medium"
+  }
+]

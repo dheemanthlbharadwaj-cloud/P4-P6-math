@@ -1,0 +1,461 @@
+{
+ "2025_P4_CatholicHigh_EOY_Q02": {
+  "bbox": [
+   695,
+   1444,
+   1748,
+   1764
+  ],
+  "size": [
+   1053,
+   320
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 2,
+  "band": [
+   1300,
+   2187
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q04": {
+  "bbox": [
+   860,
+   550,
+   1730,
+   800
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_CatholicHigh_EOY_Q06": {
+  "bbox": [
+   607,
+   517,
+   1746,
+   1202
+  ],
+  "size": [
+   1139,
+   685
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   418,
+   1686
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q09": {
+  "bbox": [
+   658,
+   508,
+   1368,
+   885
+  ],
+  "size": [
+   710,
+   377
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   385,
+   1699
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_CatholicHigh_EOY_Q13": {
+  "bbox": [
+   863,
+   1870,
+   1464,
+   2042
+  ],
+  "size": [
+   601,
+   172
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   1718,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q16": {
+  "bbox": [
+   590,
+   585,
+   1200,
+   2745
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_CatholicHigh_EOY_Q17": {
+  "bbox": [
+   595,
+   555,
+   1045,
+   1620
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_CatholicHigh_EOY_Q18": {
+  "bbox": [
+   580,
+   1957,
+   1823,
+   2297
+  ],
+  "size": [
+   1243,
+   340
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   1773,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q19": {
+  "bbox": [
+   585,
+   500,
+   1980,
+   2170
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": [
+   [
+    585,
+    728,
+    1710,
+    800
+   ]
+  ]
+ },
+ "2025_P4_CatholicHigh_EOY_Q20": {
+  "bbox": [
+   600,
+   600,
+   1160,
+   2265
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_CatholicHigh_EOY_Q29": {
+  "bbox": [
+   607,
+   1972,
+   1198,
+   2651
+  ],
+  "size": [
+   591,
+   679
+  ],
+  "whited_words": [
+   "A",
+   "D"
+  ],
+  "ink_regions": 1,
+  "column_x": 2061,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   1888,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q34": {
+  "bbox": [
+   723,
+   1786,
+   1451,
+   2562
+  ],
+  "size": [
+   728,
+   776
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2050,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   1651,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q35": {
+  "bbox": [
+   750,
+   626,
+   1499,
+   1421
+  ],
+  "size": [
+   749,
+   795
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2036,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   428,
+   1647
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q36": {
+  "bbox": [
+   747,
+   1874,
+   1615,
+   2653
+  ],
+  "size": [
+   868,
+   779
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2036,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   1647,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q37": {
+  "bbox": [
+   880,
+   644,
+   1501,
+   1312
+  ],
+  "size": [
+   621,
+   668
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2062,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   444,
+   2188
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q38": {
+  "bbox": [
+   612,
+   2291,
+   2078,
+   3150
+  ],
+  "size": [
+   1466,
+   859
+  ],
+  "whited_words": [
+   "Ans:",
+   "\u00b0"
+  ],
+  "ink_regions": 3,
+  "column_x": 2062,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   2188,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q39": {
+  "bbox": [
+   516,
+   652,
+   1868,
+   1332
+  ],
+  "size": [
+   1352,
+   680
+  ],
+  "whited_words": [
+   "400"
+  ],
+  "ink_regions": 1,
+  "column_x": 2051,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   408,
+   2005
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_CatholicHigh_EOY_Q40": {
+  "bbox": [
+   961,
+   2795,
+   2015,
+   3013
+  ],
+  "size": [
+   1054,
+   218
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2051,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   2005,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q43": {
+  "bbox": [
+   647,
+   729,
+   1914,
+   2238
+  ],
+  "size": [
+   1267,
+   1509
+  ],
+  "whited_words": [
+   "(a)",
+   "Meagan",
+   "bought",
+   "15",
+   "heart-shaped",
+   "balloons.",
+   "How",
+   "much",
+   "did",
+   "she",
+   "pay",
+   "Ans:",
+   "(a)",
+   "(b)",
+   "David",
+   "wants",
+   "to",
+   "buy",
+   "10",
+   "heart-shaped",
+   "balloons",
+   "and",
+   "22",
+   "round-shaped",
+   "balloons.",
+   "What",
+   "is",
+   "the",
+   "least",
+   "amount",
+   "of",
+   "money",
+   "he",
+   "need",
+   "to",
+   "pay"
+  ],
+  "ink_regions": 4,
+  "column_x": 2080,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   426,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q44": {
+  "bbox": [
+   720,
+   602,
+   1718,
+   1244
+  ],
+  "size": [
+   998,
+   642
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2089,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   409,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_CatholicHigh_EOY_Q45": {
+  "bbox": [
+   574,
+   598,
+   2056,
+   1705
+  ],
+  "size": [
+   1482,
+   1107
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2075,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   440,
+   3508
+  ],
+  "band_from": "index"
+ }
+}

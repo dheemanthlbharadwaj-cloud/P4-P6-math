@@ -1,0 +1,1400 @@
+[
+ {
+  "id": "2021_P4_ACSJ_EOY_Q01",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "4 thousands, 33 hundreds and 3 ones is the same as",
+  "options": {
+   "1": "4036",
+   "2": "4333",
+   "3": "7303",
+   "4": "7330"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q02",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "39 948 rounded to the nearest hundred is",
+  "options": {
+   "1": "39 000",
+   "2": "39 900",
+   "3": "39 950",
+   "4": "40 000"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'39.000'->'39 000'",
+   "'39.950'->'39 950'",
+   "'40.000'->'40 000'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q03",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a multiple of both 4 and 6?",
+  "options": {
+   "1": "10",
+   "2": "12",
+   "3": "16",
+   "4": "18"
+  },
+  "answer_key": "2",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q04",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which one of the following has $\\frac{1}{3}$ of the figure shaded?",
+  "options": {
+   "1": "Figure (1)",
+   "2": "Figure (2)",
+   "3": "Figure (3)",
+   "4": "Figure (4)"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "four shaded rectangles/squares as options",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q05",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$\\frac{1}{3} + \\frac{1}{12} =$ ______",
+  "options": {
+   "1": "$\\frac{1}{36}$",
+   "2": "$\\frac{2}{15}$",
+   "3": "$\\frac{5}{12}$",
+   "4": "$\\frac{2}{3}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q06",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "There are ______ tenths in $2\\frac{2}{5}$.",
+  "options": {
+   "1": "4",
+   "2": "12",
+   "3": "22",
+   "4": "24"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed number garbled"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q07",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "David had 42 sweets. He gave $\\frac{3}{7}$ of his sweets to his cousins. How many sweets did David have left?",
+  "options": {
+   "1": "6",
+   "2": "14",
+   "3": "18",
+   "4": "24"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing",
+   "option (1) read as '(4)'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q08",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The digit 5 in 27.51 stands for 5 ______.",
+  "options": {
+   "1": "ones",
+   "2": "tens",
+   "3": "tenths",
+   "4": "hundredths"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q09",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express 2.04 as a fraction in its simplest form.",
+  "options": {
+   "1": "$\\frac{3}{125}$",
+   "2": "$\\frac{6}{25}$",
+   "3": "$2\\frac{1}{25}$",
+   "4": "$2\\frac{2}{5}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing",
+   "options garbled"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q10",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Samuel has 3 m of ribbon. He cuts it into 6 equal pieces. How long is each piece?",
+  "options": {
+   "1": "0.02 m",
+   "2": "0.05 m",
+   "3": "0.2 m",
+   "4": "0.5 m"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'02m'->'0.2 m'",
+   "'0.6m'->'0.5 m'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q11",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, what is the length of the eraser in centimeters?",
+  "options": {
+   "1": "1.1 cm",
+   "2": "1.6 cm",
+   "3": "1.9 cm",
+   "4": "3.5 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "eraser above a ruler 0 to 6 cm",
+  "ocr_fixes": [
+   "'1.4m'->'1.1 cm'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q12",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure shown, ABCD is a rectangle. Find $\\angle x$.",
+  "options": {
+   "1": "43°",
+   "2": "47°",
+   "3": "64°",
+   "4": "69°"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with angles 26° and 21° at D",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q13",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Linda ran around her school field in 3 min 4 s. Linda took 52 s more than Max to complete the run. How long did Max take to complete his run?",
+  "options": {
+   "1": "1 min 20 s",
+   "2": "2 min 8 s",
+   "3": "2 min 12 s",
+   "4": "2 min 52 s"
+  },
+  "answer_key": "3",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options garbled"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q14",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The length of rectangle PQRS is 3 times its breadth. The perimeter of rectangle PQRS is 96 cm. What is the breadth of rectangle PQRS?",
+  "options": {
+   "1": "12 cm",
+   "2": "24 cm",
+   "3": "36 cm",
+   "4": "72 cm"
+  },
+  "answer_key": "1",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares",
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle PQRS",
+  "ocr_fixes": [
+   "'PORS'->'PQRS'"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q15",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following figures does not have at least one line of symmetry?",
+  "options": {
+   "1": "Figure (1)",
+   "2": "Figure (2)",
+   "3": "Figure (3)",
+   "4": "Figure (4)"
+  },
+  "answer_key": "1",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four shapes: parallelogram, pentagon, right triangle, trapezium",
+  "ocr_fixes": [
+   "Q number read as 45"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q16",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write eighteen thousand and twenty-nine in figures.",
+  "answer": "18029",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q17",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following numbers from the smallest to the greatest.\n3074, 3407, 3047",
+  "answer": "3047, 3074, 3407",
+  "answer_parts": [
+   {
+    "part": "smallest",
+    "value": "3047",
+    "unit": ""
+   },
+   {
+    "part": "middle",
+    "value": "3074",
+    "unit": ""
+   },
+   {
+    "part": "greatest",
+    "value": "3407",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q18",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Some factors of 20 are 1, 2, 4 and 20. What are the other two factors of 20?",
+  "answer": "5 and 10",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q19",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $\\frac{15}{7}$ as a mixed number.",
+  "answer": "$2\\frac{1}{7}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q20",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $1 - \\frac{1}{4} - \\frac{3}{8}$.",
+  "answer": "$\\frac{3}{8}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression garbled"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q21",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$0.06 = \\frac{6}{\\square}$\nWhat is the missing number in the box?",
+  "answer": "100",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression garbled"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q22",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "4.1 - 0.33 =",
+  "answer": "3.77",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q23",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of 3.84 $\\times$ 6.",
+  "answer": "23.04",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q24",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, name the two angles that are greater than 90°.",
+  "answer": "∠a and ∠e",
+  "answer_parts": [
+   {
+    "part": "1",
+    "value": "a",
+    "unit": ""
+   },
+   {
+    "part": "2",
+    "value": "e",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "five rays from a point with angles a to e marked",
+  "ocr_fixes": [
+   "key read 'Zaand ze' as angle a and angle e"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q25",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "George is currently facing his home. He made a 135° anti-clockwise turn. Where is George facing now?",
+  "answer": "River",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "compass-style diagram of 8 places around a point",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q26",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The product of 2 numbers is 1664. The smaller number is 8. What is the larger number?",
+  "answer": "208",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q27",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Tom wants $\\frac{3}{5}$ of the figure below to be shaded. How many more squares must Tom shade?",
+  "answer": "8",
+  "unit": "squares",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "grid of 30 squares, 10 shaded",
+  "ocr_fixes": [
+   "'wanis'->'wants'"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q28",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Linda took 1 h 45 min to complete her homework. She completed her homework at 12 30. What time did Linda start doing her homework? Leave your answer in 24-hour clock format.",
+  "answer": "1045",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "key 1045 = 10 45"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q29",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jenny had 4.3 kg of flour and she used all the flour to bake 8 cakes. Each cake used the same amount of flour. How much flour did she use to bake each cake? Give your answer in decimals corrected to 2 decimal places.",
+  "answer": "0.54",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'ail'->'all'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q30",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of a rectangle and a square. The area of the square is 64 cm$^2$. Find the length of the rectangle.",
+  "answer": "5",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square 64 cm2 joined to rectangle, 3 cm offset at top",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q31",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the figure below to make a shape that is symmetrical about line AB.",
+  "answer": "(figure completed by reflection in AB)",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "grid figure with diagonal line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q32",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is a square that is made up of 3 identical rectangles. The square has an area of 36 cm$^2$. Find the perimeter of the shaded rectangle.",
+  "answer": "16",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square split into 3 identical horizontal rectangles, top shaded",
+  "ocr_fixes": [
+   "'36 cm' -> '36 cm^2'"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q33",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the graph below carefully and answer questions 33, 34 and 35. The graph below shows the amount of cakes sold by a shop from Monday to Friday.\nWhat is the total number of the cakes sold on Monday and Thursday?",
+  "answer": "32",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of cakes sold Mon-Fri",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q34",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In which one-day period did the number of cakes sold increase the most?",
+  "answer": "Thursday to Friday",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of cakes sold Mon-Fri (page 18)",
+  "ocr_fixes": [
+   "key spells 'Thrusday'"
+  ],
+  "checked_against_image": [
+   18,
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P4_ACSJ_EOY_Q33"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q35",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which day has 3 times as many cakes sold as on Wednesday?",
+  "answer": "Tuesday",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of cakes sold Mon-Fri (page 18)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18,
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P4_ACSJ_EOY_Q33"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q36",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A fruit seller sold an equal number of apples and pineapples. Each apple costs ＄2 while each pineapple costs ＄5. The fruit seller collected a total of ＄756. How many pineapples were sold?",
+  "answer": "108",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q37",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "During a class party, $\\frac{1}{2}$ of the pupils in the class were given a red balloon, $\\frac{1}{5}$ of the pupils in class were given a blue balloon. The rest of the pupils were given a yellow balloon. What fraction of the class received a yellow balloon?",
+  "answer": "$\\frac{3}{10}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read as 5 and 4 in OCR",
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q38",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Gregory has 6 boxes and 3 bags of soccer balls. He has a total of 261 soccer balls. Each bag contains 18 more soccer balls than each box. How many soccer balls are there in each bag?",
+  "answer": "41",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q39",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The table below shows the number of stickers each child had in their jotter book.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "The 5 children had a total of 60 stickers in their jotter books. How many stickers did Vanessa have in her jotter book?"
+   },
+   {
+    "part": "b",
+    "text": "Express the number of stickers Bob and Kevin had as a fraction of the total number of stickers."
+   }
+  ],
+  "answer": "(a) 16 (b) $\\frac{23}{60}$",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "16",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{23}{60}$",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations",
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of stickers: Bob 11, Kevin 12, Michelle 7, Vanessa ?, Ian 14",
+  "ocr_fixes": [
+   "table values garbled in OCR (read 4, 12, 7, 14)"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q40",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Paul had some money. He bought 8 similar t-shirts and had ＄44 left. If he bought 5 similar t-shirts instead, he would have ＄92 left. How much did 7 similar t-shirts cost?",
+  "answer": "112",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q41",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 24,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The total mass of 7 identical bags of rice and 4 identical cartons of milk is 15 kg. The total mass of 2 such bags of rice and 2 such cartons of milk is 4.8 kg. What is the mass of a bag of rice?",
+  "answer": "1.8",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q42",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 25,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Brandon's gym class usually lasts 1 h 20 min. However, last Saturday, Brandon's class lasted 12 min longer than usual. He was also 15 min late for his class. As such, Brandon's class ended at 4.32 p.m instead of the usual time. What time does Brandon's gym class usually start? (Leave your answer in 24-hour clock format.)",
+  "answer": "1445",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "key 1445 = 14 45"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_ACSJ_EOY_Q43",
+  "grade": "P4",
+  "year": "2021",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 26,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below, not drawn to scale, is made up of 3 identical small squares within a larger square of length 12 cm. The perimeter of the unshaded portion of the figure is 40 cm. What is the area of the shaded portion of the figure?",
+  "answer": "69",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "large square with 3 identical small squares inside",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

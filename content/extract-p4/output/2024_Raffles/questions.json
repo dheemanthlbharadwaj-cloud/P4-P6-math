@@ -1,0 +1,1615 @@
+[
+ {
+  "id": "2024_P4_Raffles_EOY_Q01",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The value of the digit 7 in 37 892 is ______.",
+  "options": {
+   "1": "70",
+   "2": "700",
+   "3": "7000",
+   "4": "70 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q02",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In which of the following are the numbers arranged from the smallest to the greatest?",
+  "options": {
+   "1": "6830, 6803, 6083",
+   "2": "6083, 6830, 6803",
+   "3": "6830, 6083, 6803",
+   "4": "6083, 6803, 6830"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'frgm the snallesig' -> 'from the smallest to'",
+   "(smallest)/(greatest) header dropped"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q03",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which fraction is in its simplest form?",
+  "options": {
+   "1": "$\\frac{5}{7}$",
+   "2": "$\\frac{6}{9}$",
+   "3": "$\\frac{3}{6}$",
+   "4": "$\\frac{4}{10}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q04",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What fraction of the shapes are [heart]?",
+  "options": {
+   "1": "$\\frac{5}{6}$",
+   "2": "$\\frac{5}{11}$",
+   "3": "$\\frac{6}{5}$",
+   "4": "$\\frac{6}{11}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "11 shapes (pentagons and hearts); the heart symbol is in the question",
+  "ocr_fixes": [
+   "fractions read from image",
+   "'4,' -> '4.'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q05",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the number 93.25, the digit ______ is in the tenths place.",
+  "options": {
+   "1": "5",
+   "2": "2",
+   "3": "3",
+   "4": "9"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q06",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following decimals is the greatest?",
+  "options": {
+   "1": "0.369",
+   "2": "0.192",
+   "3": "0.346",
+   "4": "0.129"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q07",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a factor of both 12 and 90?",
+  "options": {
+   "1": "8",
+   "2": "6",
+   "3": "5",
+   "4": "4"
+  },
+  "answer_key": "2",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q08",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express $1\\frac{3}{20}$ as a decimal.",
+  "options": {
+   "1": "1.32",
+   "2": "1.30",
+   "3": "1.15",
+   "4": "1.015"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 'a.'",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q09",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the length of the pencil?",
+  "options": {
+   "1": "3.3 cm",
+   "2": "5.6 cm",
+   "3": "7.3 cm",
+   "4": "10.6 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "pencil beside a ruler 0-12 cm",
+  "ocr_fixes": [
+   "'m' -> 'cm' in options"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q10",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Lee had some stickers. After she gave 6 stickers to each of her 28 pupils, she had 12 stickers left. How many stickers did Mrs Lee have at first?",
+  "options": {
+   "1": "168",
+   "2": "180",
+   "3": "336",
+   "4": "342"
+  },
+  "answer_key": "2",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q11",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure is made up of 3 identical rectangles. Find the area of the figure.",
+  "options": {
+   "1": "12 cm²",
+   "2": "40 cm²",
+   "3": "72 cm²",
+   "4": "96 cm²"
+  },
+  "answer_key": "4",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle of 3 identical rectangles, width 12 cm",
+  "ocr_fixes": [
+   "'cm?' -> 'cm²'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q12",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Find the perimeter of the figure.",
+  "options": {
+   "1": "24 cm",
+   "2": "42 cm",
+   "3": "48 cm",
+   "4": "54 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 14 cm by 7 cm with a notch 3 cm wide cut from the top",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q13",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "ABCD is a square. Find ∠z.",
+  "options": {
+   "1": "13°",
+   "2": "41°",
+   "3": "62°",
+   "4": "77°"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD with 49°, 28° and z at D",
+  "ocr_fixes": [
+   "'Find Zz' -> 'Find ∠z'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q14",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shows a cube.\nWhich of the following is not the net of the cube?",
+  "options": {
+   "1": "[net 1]",
+   "2": "[net 2]",
+   "3": "[net 3]",
+   "4": "[net 4]"
+  },
+  "answer_key": "1",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "cube and four nets (options are pictures)",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (key 1; not re-derived)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q15",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What could be the mass of a Primary 4 Mathematics textbook?",
+  "options": {
+   "1": "33 g",
+   "2": "330 g",
+   "3": "33 kg",
+   "4": "330 kg"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q16",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the height of five girls.\nWhat is the difference in height between Agnes and the tallest girl?",
+  "options": {
+   "1": "32 cm",
+   "2": "28 cm",
+   "3": "18 cm",
+   "4": "14 cm"
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of heights: Agnes 138, Betty 120, Chloe 124, Devi 152, Fatimah 134",
+  "ocr_fixes": [
+   "Q number read as 46",
+   "table text moved to figure"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q17",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The line graph shows the number of visitors who visited an art gallery over a period of 7 months.\nThe number of visitors decreased the most in the 1-month period between ______ and ______.",
+  "options": {
+   "1": "January and February",
+   "2": "February and March",
+   "3": "April and May",
+   "4": "June and July"
+  },
+  "answer_key": "2",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of visitors to an art gallery Jan-Jul",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q18",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following shape does not have a line of symmetry?",
+  "options": {
+   "1": "[shape 1]",
+   "2": "[shape 2]",
+   "3": "[shape 3]",
+   "4": "[shape 4]"
+  },
+  "answer_key": "4",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle, pentagon, three-quarter circle, parallelogram (options are pictures)",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q19",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mei Ling started running a marathon at 6.35 a.m. and finished it at 11.10 a.m.\nHow long did she take to complete the marathon?",
+  "options": {
+   "1": "4 h 25 min",
+   "2": "4 h 35 min",
+   "3": "5 h 25 min",
+   "4": "5 h 35 min"
+  },
+  "answer_key": "2",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'fong' -> 'long'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q20",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Funfair tickets: Adult ticket ＄36, Child ticket ＄18. Special promotion: 2 adult tickets and 1 child ticket ＄80.\n5 adults and 4 children went to the funfair. What would be the least possible amount of money they need to pay for the tickets?",
+  "options": {
+   "1": "＄134",
+   "2": "＄214",
+   "3": "＄232",
+   "4": "＄252"
+  },
+  "answer_key": "3",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "funfair ticket price board with promotion",
+  "ocr_fixes": [
+   "'§ adults' -> '5 adults'",
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q21",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write thirteen thousand and ninety-four in numerals.",
+  "answer": "13 094",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q22",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n14 000, 13 200, 12 400, ______, 10 800, 10 000",
+  "answer": "11 600",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q23",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the sum of 647 and 978.",
+  "answer": "1625",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q24",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $4\\frac{2}{3}$ as an improper fraction.",
+  "answer": "$\\frac{14}{3}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   11,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q25",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$\\frac{2}{9} + \\frac{1}{3} =$ ______",
+  "answer": "$\\frac{5}{9}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   11,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q26",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$0.8 = \\frac{8}{?}$\nWhat is the missing number in the box?",
+  "answer": "10",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction rebuilt from image"
+  ],
+  "checked_against_image": [
+   12,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q27",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Round 42.64 to the nearest whole number.",
+  "answer": "43",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'a7.' -> '27.'"
+  ],
+  "checked_against_image": [
+   12,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q28",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Name the two angles that are greater than 90°.",
+  "answer": "a and d",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "five lines through one point with angles a, b, c, d, e",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q29",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Measure and write down the size of ∠y.",
+  "answer": "125",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "obtuse angle y between two lines",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12,
+   23
+  ],
+  "answer_check": "ok (key 125°)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q30",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which two of the fractions below are smaller than $\\frac{1}{2}$?\n$\\frac{4}{11}$, $\\frac{3}{4}$, $\\frac{5}{10}$, $\\frac{2}{7}$",
+  "answer": "$\\frac{4}{11}$ and $\\frac{2}{7}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   13,
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q31",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mrs Tan took 20 min to travel from her home to the office. She spent 6 h 30 min in the office. She left her office at 18 15. What time did she leave her home in the morning? Give your answer in 24-hour clock.",
+  "answer": "11 25",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Virs' -> 'Mrs'"
+  ],
+  "checked_against_image": [
+   13,
+   23
+  ],
+  "answer_check": "ok (key 11 25; note 18 15 - 6 h 30 min - 20 min = 11 25)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q32",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "PQRS is a square with perimeter 28 cm. Find its area.",
+  "answer": "49",
+  "unit": "cm²",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square PQRS",
+  "ocr_fixes": [
+   "'cm?' -> 'cm²'"
+  ],
+  "checked_against_image": [
+   13,
+   23
+  ],
+  "answer_check": "ok (side 7, area 49; key text partly hidden by watermark)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q33",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, shade 3 squares such that line QR is the line of symmetry.",
+  "answer": "shade the square in row 4, column 6; the square in row 6, column 5; and the square in row 7, column 4 (rows counted from the top, columns from the left of the 8 by 8 grid)",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with shaded squares and diagonal line QR",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   24
+  ],
+  "answer_check": "ok (reviewed): reflecting each shaded square in diagonal QR (row r, col c to row 7-c... 0-indexed (7-c, 7-r)) needs exactly these 3 more",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q34",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Geometric figure shown on an isometric grid.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Draw the geometric figure shown on the isometric grid on the right."
+   },
+   {
+    "part": "b",
+    "text": "Name the geometric figure."
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "(drawing) the same triangular prism copied on the right isometric grid: a top triangle (two back dots 4 dot-spacings apart horizontally and a front vertex one half-step below), a matching bottom triangle 4 rows lower, joined by 3 vertical edges (left, middle front, right)",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "triangular prism",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "triangular prism drawn on an isometric grid beside an empty isometric grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   24
+  ],
+  "answer_check": "ok (reviewed): the solid is a triangular prism (2 triangular faces, 3 rectangular faces); drawing described from the figure",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q35",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The total cost of a handbag and purse is ＄242. The handbag costs ＄20 more than the purse. Find the cost of the handbag.",
+  "answer": "131",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   15,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q36",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 36,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The chairs in the hall are arranged in rows. Each row has the same number of chairs. When Ali sits at one of the chairs, there are 6 chairs to his right and 5 chairs to his left. There are 8 chairs in front of him and 4 chairs behind him. How many chairs are there in the hall?",
+  "answer": "156",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q37",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 37,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the number of swimmers and non-swimmers in 3 schools.\nSome of the information are missing from the table.\nWhat is the total number of non-swimmers in School B and C?",
+  "answer": "1113",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table: School A 1350/245/1595, School B 890/?/1460, School C 1730/?/2273",
+  "ocr_fixes": [
+   "OCR '880' -> '890'",
+   "table text moved to figure"
+  ],
+  "checked_against_image": [
+   15,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q38",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 38,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A piece of rectangular paper is folded as shown. Find ∠x.",
+  "answer": "15",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "folded rectangle with 60° and x marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q39",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 39,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mrs Wong baked between 70 to 90 cookies. She could pack all the cookies into boxes of 5 cookies or boxes of 8 cookies without any remainder.\nHow many cookies did Mrs Wong bake?",
+  "answer": "80",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16,
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q40",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 40,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure is made up of four identical squares. Find the perimeter of the figure.",
+  "answer": "90",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "four identical squares arranged in a cross-like shape, side 9 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q41",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "$\\frac{5}{12}$ of the passengers on the MRT were female.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the passengers were male?"
+   },
+   {
+    "part": "b",
+    "text": "There were 40 female passengers, how many passengers were there on the MRT?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{7}{12}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "96",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   18,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q42",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The total mass of an empty school bag and 5 similar books was 5.4 kg. The total mass of the same school bag and 2 similar books was 3 kg.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the mass of 1 book?"
+   },
+   {
+    "part": "b",
+    "text": "What was the mass of the empty school bag?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "0.8",
+    "unit": "kg"
+   },
+   {
+    "part": "b",
+    "value": "1.4",
+    "unit": "kg"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q43",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Ravi had ＄92 more than Peter. After Ravi gave ＄100 to Peter, Peter had 5 times as much as Ravi.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much money did Ravi have at first?"
+   },
+   {
+    "part": "b",
+    "text": "How much money did Peter have in the end?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "127",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "135",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   20,
+   25
+  ],
+  "answer_check": "ok (Peter 35, Ravi 127 at first; end Ravi 27, Peter 135)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q44",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The bar graph shows the number of books donated by the Primary 4 pupils. The number of books is not shown on the scale.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Which class donated twice as many books as 4B?"
+   },
+   {
+    "part": "b",
+    "text": "Class 4C donated 20 more books than Class 4D. How many books were donated by Class 4E?"
+   },
+   {
+    "part": "c",
+    "text": "The pie chart represents the number of books donated by the boys and girls in Class 4E. How many books were donated by the girls?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "4C",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "120",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "90",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of books donated by 4A-4E (no scale numbers) and a pie chart of boys and girls in 4E",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Raffles_EOY_Q45",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A photograph measuring 7 cm by 5 cm is placed on a cardboard leaving a 2-cm border around it.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the area of the photograph?"
+   },
+   {
+    "part": "b",
+    "text": "What is the area of the cardboard not covered by the photograph?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "35",
+    "unit": "cm²"
+   },
+   {
+    "part": "b",
+    "value": "64",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "photograph 7 cm by 5 cm on a cardboard with 2 cm borders",
+  "ocr_fixes": [
+   "'crm' -> 'cm'"
+  ],
+  "checked_against_image": [
+   22,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

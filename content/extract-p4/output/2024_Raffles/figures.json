@@ -1,0 +1,377 @@
+{
+ "2024_P4_Raffles_EOY_Q04": {
+  "bbox": [
+   500,
+   585,
+   1525,
+   965
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q09": {
+  "bbox": [
+   395,
+   1955,
+   2060,
+   2300
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q11": {
+  "bbox": [
+   637,
+   1325,
+   1239,
+   1884
+  ],
+  "size": [
+   602,
+   559
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1155,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q12": {
+  "bbox": [
+   520,
+   457,
+   1472,
+   1046
+  ],
+  "size": [
+   952,
+   589
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   382,
+   1677
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Raffles_EOY_Q13": {
+  "bbox": [
+   531,
+   1770,
+   1180,
+   2439
+  ],
+  "size": [
+   649,
+   669
+  ],
+  "whited_words": [
+   "A",
+   "D"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   1677,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Raffles_EOY_Q14": {
+  "bbox": [
+   455,
+   530,
+   1220,
+   3125
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": [
+   [
+    465,
+    890,
+    1470,
+    960
+   ]
+  ]
+ },
+ "2024_P4_Raffles_EOY_Q16": {
+  "bbox": [
+   472,
+   1359,
+   1779,
+   2012
+  ],
+  "size": [
+   1307,
+   653
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1192,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Raffles_EOY_Q17": {
+  "bbox": [
+   409,
+   667,
+   1986,
+   1852
+  ],
+  "size": [
+   1577,
+   1185
+  ],
+  "whited_words": [
+   "0]"
+  ],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   387,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q18": {
+  "bbox": [
+   455,
+   515,
+   2045,
+   975
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q20": {
+  "bbox": [
+   890,
+   1790,
+   1820,
+   2352
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q28": {
+  "bbox": [
+   487,
+   1622,
+   1087,
+   2002
+  ],
+  "size": [
+   600,
+   380
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1522,
+   2159
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q29": {
+  "bbox": [
+   748,
+   2478,
+   1863,
+   2859
+  ],
+  "size": [
+   1115,
+   381
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   2159,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q32": {
+  "bbox": [
+   470,
+   2180,
+   940,
+   2615
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q33": {
+  "bbox": [
+   850,
+   634,
+   1744,
+   1549
+  ],
+  "size": [
+   894,
+   915
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   379,
+   1747
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Raffles_EOY_Q34": {
+  "bbox": [
+   515,
+   1900,
+   2010,
+   2535
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Raffles_EOY_Q37": {
+  "bbox": [
+   500,
+   2012,
+   1991,
+   2472
+  ],
+  "size": [
+   1491,
+   460
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1846,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q38": {
+  "bbox": [
+   624,
+   501,
+   1754,
+   1255
+  ],
+  "size": [
+   1130,
+   754
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   386,
+   1858
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q40": {
+  "bbox": [
+   746,
+   675,
+   1358,
+   1194
+  ],
+  "size": [
+   612,
+   519
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   402,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q44": {
+  "bbox": [
+   445,
+   583,
+   2056,
+   1370
+  ],
+  "size": [
+   1611,
+   787
+  ],
+  "whited_words": [],
+  "ink_regions": 7,
+  "column_x": null,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   383,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Raffles_EOY_Q45": {
+  "bbox": [
+   659,
+   530,
+   1604,
+   1316
+  ],
+  "size": [
+   945,
+   786
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   379,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

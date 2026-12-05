@@ -75,6 +75,7 @@ for (const paper of papers) {
   const pdf = pdfName(paper);
   if (!map.pdfs[pdf]) pdfJobs.push(pdf);
   for (const q of qs) {
+    if (q.excluded) continue; // flawed or missing in the printed paper (excluded_reason)
     const figId = q.has_figure ? (q.figure_ref || q.id) : null;
     const figFile = figId ? path.join(OUT, paper, "figures", `${figId}.png`) : null;
     if (figId && !fs.existsSync(figFile)) throw new Error(`${q.id}: figure file missing (${figId}.png)`);

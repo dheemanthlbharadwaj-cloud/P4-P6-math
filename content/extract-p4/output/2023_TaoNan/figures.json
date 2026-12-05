@@ -1,0 +1,178 @@
+{
+ "2023_P4_TaoNan_EOY_Q06": {
+  "bbox": [
+   692,
+   1718,
+   1950,
+   2263
+  ],
+  "size": [
+   1258,
+   545
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   1528,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_TaoNan_EOY_Q08": {
+  "bbox": [
+   700,
+   1265,
+   1990,
+   1610
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q16": {
+  "bbox": [
+   735,
+   2040,
+   1725,
+   2650
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q19": {
+  "bbox": [
+   580,
+   2235,
+   1470,
+   2600
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q20": {
+  "bbox": [
+   480,
+   555,
+   1760,
+   1240
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q21": {
+  "bbox": [
+   520,
+   650,
+   1800,
+   1290
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q25": {
+  "bbox": [
+   773,
+   800,
+   1756,
+   2747
+  ],
+  "size": [
+   983,
+   1947
+  ],
+  "whited_words": [],
+  "ink_regions": 11,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   409,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_TaoNan_EOY_Q26": {
+  "bbox": [
+   350,
+   560,
+   2110,
+   2165
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q33": {
+  "bbox": [
+   215,
+   530,
+   2015,
+   1460
+  ],
+  "page": 20,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q35": {
+  "bbox": [
+   427,
+   577,
+   1964,
+   1050
+  ],
+  "size": [
+   1537,
+   473
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2098,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   388,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_TaoNan_EOY_Q36": {
+  "bbox": [
+   450,
+   560,
+   1860,
+   830
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_TaoNan_EOY_Q37": {
+  "bbox": [
+   417,
+   650,
+   1679,
+   1256
+  ],
+  "size": [
+   1262,
+   606
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": 2081,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   378,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

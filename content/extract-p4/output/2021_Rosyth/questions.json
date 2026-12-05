@@ -1,0 +1,851 @@
+[
+  {
+    "id": "2021_P4_Rosyth_EOY_Q01",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 1,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following decimals is the smallest?",
+    "options": {
+      "1": "4.06",
+      "2": "4.13",
+      "3": "4.027",
+      "4": "4.201"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q02",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 1,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the number when 231.53 is rounded to 1 decimal place?",
+    "options": {
+      "1": "231.0",
+      "2": "231.5",
+      "3": "231.6",
+      "4": "232.0"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Whatis' -> 'What is'",
+      "option (2) '234.5' -> '231.5' (checked on image)"
+    ],
+    "checked_against_image": [
+      1
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q03",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of 4 squares.\nHow many right angles are there in the figure?",
+    "options": {
+      "1": "8",
+      "2": "12",
+      "3": "16",
+      "4": "20"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping pairs of squares forming star-like shapes",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q04",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "WXYZ is a rectangle and PQRY is a square. Find $\\angle$a + $\\angle$b.",
+    "options": {
+      "1": "67°",
+      "2": "68°",
+      "3": "112°",
+      "4": "157°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle WXYZ and square PQRY with angles a, b, 67° and 45° at Y",
+    "ocr_fixes": [
+      "'2a +zb' -> '∠a + ∠b'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q05",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows John's mass since he was a baby from the Year 2017 to 2021.\nFrom which year to which year did John show the greatest increase in mass?",
+    "options": {
+      "1": "From 2017 to 2018",
+      "2": "From 2018 to 2019",
+      "3": "From 2019 to 2020",
+      "4": "From 2020 to 2021"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table of John's mass 2017-2021: 3.6, 8.6, 12, 16, 18 kg",
+    "ocr_fixes": [
+      "table values restored: 3.6, 8.6, 12, 16, 18",
+      "Q number read as '5‘'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q06",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The area of a square is 36 cm². Find its perimeter.",
+    "options": {
+      "1": "6 cm",
+      "2": "9 cm",
+      "3": "24 cm",
+      "4": "36 cm"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square labelled Area = 36 cm²",
+    "ocr_fixes": [
+      "'cm’' -> 'cm²'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q07",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "7 identical keychains cost ＄30.10. What is the cost of 2 such keychains?",
+    "options": {
+      "1": "＄4.30",
+      "2": "＄8.60",
+      "3": "＄21.50",
+      "4": "＄23.10"
+    },
+    "answer_key": "2",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'keychain' -> 'keychains'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q08",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "B",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure shown, ABCD is a rectangle. Find $\\angle$FAE.",
+    "answer": "39",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with lines AE and AF from A, angles 14° and 37° marked",
+    "ocr_fixes": [
+      "'in' -> 'In'",
+      "'2 FAE' -> '∠FAE'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q09",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "B",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Dina recorded the number of students that goes to the library from Monday to Friday.\nShe started making a graph of her data. What numbers should Dina use to label the horizontal lines on her graph? Put the numbers in the boxes on Dina's graph.",
+    "answer": "(a) 40 (b) 120",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "40",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "120",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table (Mon 100, Tue 40, Wed 80, Thu 100, Fri 120) and unlabelled bar graph with boxes (a) and (b)",
+    "ocr_fixes": [
+      "table restored: 100, 40, 80, 100, 120"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q10",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write 7 tenths as a decimal.",
+    "answer": "0.7",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q11",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 21.55 to the nearest whole number.",
+    "answer": "22",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q12",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers from the smallest to the greatest.\n$\\frac{2}{5}$ , 0.054 , 0.504",
+    "answer": "0.054, $\\frac{2}{5}$, 0.504",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q13",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "B",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the decimal represented by R.",
+    "answer": "0.67",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 0.6 to 0.7 with arrow R",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q14",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "B",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The graph below shows the number of toys sold in a shop from June to September.\n(a) In which month was the least number of toys sold?\n(b) In which month was the number of toys sold two times as many as the number of toys sold in July?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "In which month was the least number of toys sold?"
+      },
+      {
+        "part": "b",
+        "text": "In which month was the number of toys sold two times as many as the number of toys sold in July?"
+      }
+    ],
+    "answer": "(a) August (b) June",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "August",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "June",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "horizontal bar graph of toys sold: June 40, July 20, Aug 10, Sep 60",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q15",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "B",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular football field measures 21 m by 5 m. Akila ran around it once. How many metres did she run in total?",
+    "answer": "52",
+    "unit": "m",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Arectangular' -> 'A rectangular'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q16",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the area of the figure below.",
+    "answer": "48",
+    "unit": "cm²",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter"
+    ],
+    "has_figure": true,
+    "figure_note": "L-shaped figure with 9 cm, 10 cm, 6 cm and 2 cm sides",
+    "ocr_fixes": [
+      "Q number read as 46",
+      "key: 9x10-6x7=48"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q17",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below shows a rectangle with an area of 24 cm². State a possible pair of length and its breadth for the rectangle below.",
+    "answer": "Length 8 cm, Breadth 3 cm (any pair with product 24)",
+    "answer_parts": [
+      {
+        "part": "length",
+        "value": "8",
+        "unit": "cm"
+      },
+      {
+        "part": "breadth",
+        "value": "3",
+        "unit": "cm"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Factors and Multiples",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle with ? cm sides",
+    "ocr_fixes": [
+      "Q number read as 47",
+      "'24 cm?' -> '24 cm²'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q18",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Samuel and Jim have ＄81.20 altogether. Samuel has 3 times as much money as Jim. How much money does Jim have?",
+    "answer": "20.30",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q19",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of sacks of rice that Dora and Elsa each has. The mass of each sack of rice is 9 kg. Fill in the missing numbers in the table below.",
+    "answer": "(a) 252 kg (b) 9",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "252",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "9",
+        "unit": "sacks"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table: Dora 28 sacks, total a) kg; Elsa b) sacks, 81 kg",
+    "ocr_fixes": [
+      "Q number read as 49"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q20",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 8,
+    "section": "B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Philip had some money. He bought a toy at ＄2.85 and had ＄35.20 left. How much did he have at first?",
+    "answer": "38.05",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q21",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 9,
+    "section": "C",
+    "question_no": 21,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Jansen had 45 litres of water. He poured 8.55 litres into a jug, and then poured the remaining amount of water equally into 5 cups.\n(a) What was the total amount of water that he had poured into the 5 cups?\n(b) How much water was there in each cup? Round your answer in (b) to the nearest litre.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the total amount of water that he had poured into the 5 cups?"
+      },
+      {
+        "part": "b",
+        "text": "How much water was there in each cup? Round your answer in (b) to the nearest litre."
+      }
+    ],
+    "answer": "(a) 36.45 ℓ (b) 7 ℓ",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "36.45",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "7",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR marked page 9 as answers (it is the Section C start)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q22",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "C",
+    "question_no": 22,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Jieming has a rectangular piece of paper. He folded one side of the paper to form the shape below.\n(a) What is the area of the shaded part of the paper?\n(b) What is the perimeter of the rectangular piece of paper that Jieming has?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the area of the shaded part of the paper?"
+      },
+      {
+        "part": "b",
+        "text": "What is the perimeter of the rectangular piece of paper that Jieming has?"
+      }
+    ],
+    "answer": "(a) 80 cm² (b) 68 cm",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "80",
+        "unit": "cm²"
+      },
+      {
+        "part": "b",
+        "value": "68",
+        "unit": "cm"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "folded paper: square 8 cm by 8 cm with shaded rectangle 10 cm wide",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P4_Rosyth_EOY_Q23",
+    "grade": "P4",
+    "year": "2021",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2021)",
+    "source_pdf": "2021-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 11,
+    "section": "C",
+    "question_no": 23,
+    "marks": 4,
+    "question_type": "long",
+    "question": "During a National Day event, 9 flags were placed in a row from one end to the other end of a corridor at an equal spacing of 1.04 m apart as shown in the diagram below.\nOn the day of the event, 4 flags were removed. As a result, the remaining flags had to be placed in the row from one end to the other end of the corridor at a new equal spacing.\n(a) What was the total length of the corridor?\n(b) What was the new spacing between every 2 flags?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the total length of the corridor?"
+      },
+      {
+        "part": "b",
+        "text": "What was the new spacing between every 2 flags?"
+      }
+    ],
+    "answer": "(a) 8.32 m (b) 2.08 m",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8.32",
+        "unit": "m"
+      },
+      {
+        "part": "b",
+        "value": "2.08",
+        "unit": "m"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "row of flags with 1.04 m spacing between start and end of corridor",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

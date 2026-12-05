@@ -1,0 +1,485 @@
+{
+ "2024_P4_Nanyang_EOY_Q07": {
+  "bbox": [
+   600,
+   670,
+   1250,
+   2000
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Nanyang_EOY_Q08": {
+  "bbox": [
+   570,
+   560,
+   1350,
+   2100
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": [
+   [
+    570,
+    815,
+    1520,
+    905
+   ]
+  ]
+ },
+ "2024_P4_Nanyang_EOY_Q09": {
+  "bbox": [
+   988,
+   510,
+   1566,
+   996
+  ],
+  "size": [
+   578,
+   486
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   337,
+   1688
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q10": {
+  "bbox": [
+   955,
+   1860,
+   1730,
+   2171
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": [
+   [
+    1040,
+    1945,
+    1290,
+    1970
+   ]
+  ]
+ },
+ "2024_P4_Nanyang_EOY_Q11": {
+  "bbox": [
+   865,
+   746,
+   1859,
+   1055
+  ],
+  "size": [
+   994,
+   309
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   423,
+   1776
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q13": {
+  "bbox": [
+   590,
+   505,
+   2090,
+   2990
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": [
+   [
+    590,
+    700,
+    2090,
+    825
+   ]
+  ]
+ },
+ "2024_P4_Nanyang_EOY_Q14": {
+  "bbox": [
+   787,
+   629,
+   1856,
+   1775
+  ],
+  "size": [
+   1069,
+   1146
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   429,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q15": {
+  "bbox": [
+   574,
+   424,
+   1977,
+   647
+  ],
+  "size": [
+   1403,
+   223
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   325,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q17": {
+  "bbox": [
+   630,
+   1751,
+   1731,
+   2025
+  ],
+  "size": [
+   1101,
+   274
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1663,
+   2524
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q20": {
+  "bbox": [
+   541,
+   1337,
+   1924,
+   1671
+  ],
+  "size": [
+   1383,
+   334
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   1138,
+   1906
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q24": {
+  "bbox": [
+   881,
+   1197,
+   1363,
+   1549
+  ],
+  "size": [
+   482,
+   352
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   1081,
+   1814
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q25": {
+  "bbox": [
+   900,
+   1989,
+   1541,
+   2627
+  ],
+  "size": [
+   641,
+   638
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   1814,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q26": {
+  "bbox": [
+   581,
+   710,
+   2050,
+   975
+  ],
+  "size": [
+   1469,
+   265
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   512,
+   2105
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q27": {
+  "bbox": [
+   639,
+   2296,
+   1671,
+   2483
+  ],
+  "size": [
+   1032,
+   187
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   2105,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q30": {
+  "bbox": [
+   676,
+   464,
+   1949,
+   988
+  ],
+  "size": [
+   1273,
+   524
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   322,
+   1697
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q31": {
+  "bbox": [
+   1090,
+   2110,
+   1670,
+   2420
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Nanyang_EOY_Q32": {
+  "bbox": [
+   867,
+   651,
+   1822,
+   1631
+  ],
+  "size": [
+   955,
+   980
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   394,
+   1772
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q33": {
+  "bbox": [
+   897,
+   1995,
+   1760,
+   2821
+  ],
+  "size": [
+   863,
+   826
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   1772,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q34": {
+  "bbox": [
+   613,
+   719,
+   1802,
+   1528
+  ],
+  "size": [
+   1189,
+   809
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   478,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q35": {
+  "bbox": [
+   731,
+   561,
+   1721,
+   908
+  ],
+  "size": [
+   990,
+   347
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   407,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q36": {
+  "bbox": [
+   822,
+   786,
+   1587,
+   1048
+  ],
+  "size": [
+   765,
+   262
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   623,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q39": {
+  "bbox": [
+   912,
+   521,
+   1881,
+   1107
+  ],
+  "size": [
+   969,
+   586
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   374,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q40": {
+  "bbox": [
+   730,
+   502,
+   1775,
+   1223
+  ],
+  "size": [
+   1045,
+   721
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   296,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Nanyang_EOY_Q06": {
+  "bbox": [
+   580,
+   2080,
+   880,
+   2760
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ }
+}
