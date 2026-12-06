@@ -1,6 +1,6 @@
 // Source (editor bank) docs → normalized records + Question conversion.
 import fs from "node:fs";
-import type { Difficulty, Grade } from "@p6/shared";
+import { GRADE_TOPIC_ORDER, type Difficulty, type Grade } from "@p6/shared";
 import { docToQuestion, type Converted } from "./question";
 import { mappingPath, snapshotPath } from "./paths";
 import { newStats, type TokenizeStats } from "./tokenizer";
@@ -20,6 +20,11 @@ export const CANONICAL_TOPICS = [
   "Solid Figures and Nets",
   "Volume of Solids and Liquids",
 ];
+
+/** The grade's known topics: P6 the canonical list, P3-P5 their fixed topic list (shared GRADE_TOPIC_ORDER). */
+export function topicsFor(grade: Grade): string[] {
+  return GRADE_TOPIC_ORDER[grade] ?? CANONICAL_TOPICS;
+}
 
 export const SUBTOPIC_FIELD_CANDIDATES = [
   "subtopic",
@@ -140,24 +145,27 @@ export function schoolOf(d: RawDoc): string {
   return seg.length >= 3 ? seg[1] : "";
 }
 
-export function normalizeDocs(docs: RawDoc[], opts: { subtopicField?: string | null; mapping?: Map<string, MappingRow> | null } = {}): NormDoc[] {
+export function normalizeDocs(docs: RawDoc[], opts: { subtopicField?: string | null; mapping?: Map<string, MappingRow> | null; grade?: Grade } = {}): NormDoc[] {
+  // P3-P5: no subtopic and no chapters in the editor docs. The map node is the topic itself, in the grade's fixed topic order.
+  const order = opts.grade ? GRADE_TOPIC_ORDER[opts.grade] : undefined;
   return docs.map((d) => {
     const map = opts.mapping?.get(d.id);
     const diff = String(d.difficulty ?? "").toUpperCase();
     const year = Number(d.year) || Number(String(d.id).slice(0, 4)) || 0;
+    const topic = map?.topic || first(d.topic_primary) || first(d.topic) || first(d.topics);
     return {
       id: d.id,
       raw: d,
-      topic: map?.topic || first(d.topic_primary) || first(d.topic) || first(d.topics),
-      subtopic: map?.subtopic || (opts.subtopicField ? first(d[opts.subtopicField]) : ""),
+      topic,
+      subtopic: order ? topic : map?.subtopic || (opts.subtopicField ? first(d[opts.subtopicField]) : ""),
       difficulty: diff === "LV1" || diff === "LV2" || diff === "LV3" ? (diff as Difficulty) : null,
       hasError: d.has_error === true || d.has_error === "true",
       verified: d.verified === true || d.verified === "true",
       school: schoolOf(d),
       year,
       fromMapping: !!map,
-      chapter: typeof d.chapter === "string" && d.chapter ? d.chapter : null,
-      chapterNo: Number.isFinite(Number(d.chapter_no)) && d.chapter_no !== null && d.chapter_no !== "" ? Number(d.chapter_no) : null,
+      chapter: order ? (order.includes(topic) ? topic : null) : typeof d.chapter === "string" && d.chapter ? d.chapter : null,
+      chapterNo: order ? (order.includes(topic) ? order.indexOf(topic) + 1 : null) : Number.isFinite(Number(d.chapter_no)) && d.chapter_no !== null && d.chapter_no !== "" ? Number(d.chapter_no) : null,
       excluded: d.excluded === true || d.excluded === "true",
       selectedRank: (d.selected === true || d.selected === "true") && Number(d.selected_rank) > 0 ? Number(d.selected_rank) : null,
     };

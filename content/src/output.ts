@@ -75,7 +75,7 @@ export async function writeOutputs(a: WriteArgs): Promise<{ version: string; dir
 
 /** Regenerates assets/content/index.ts from the grades that currently have a bundle. */
 export function writeRegistry(contentRoot: string) {
-  const grades = (["P4", "P5", "P6"] as Grade[]).filter((g) => fs.existsSync(path.join(contentRoot, g, "questions.json")) && fs.existsSync(path.join(contentRoot, g, "curriculum.json")));
+  const grades = (["P3", "P4", "P5", "P6"] as Grade[]).filter((g) => fs.existsSync(path.join(contentRoot, g, "questions.json")) && fs.existsSync(path.join(contentRoot, g, "curriculum.json")));
   const lines = grades.map(
     (g) =>
       `  ${g}: {\n    bundle: require("./${g}/questions.json") as QuestionBundle,\n    curriculum: require("./${g}/curriculum.json") as Curriculum,\n    figures: require("./${g}/figures").figures as GradeContent["figures"],\n    figureStore: (require("./${g}/figures") as { figureStore?: FigureStore }).figureStore,\n  },`,

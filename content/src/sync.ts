@@ -2,7 +2,7 @@
 // + figure images. Never writes to Firestore.
 import fs from "node:fs";
 import path from "node:path";
-import type { Grade } from "@p6/shared";
+import { editorCollection, type Grade } from "@p6/shared";
 import { fetch as ufetch, ProxyAgent, type Dispatcher } from "undici";
 import { rawDir, rawFiguresDir, sanitizeId, snapshotPath } from "./paths";
 import type { RawDoc } from "./source";
@@ -85,10 +85,10 @@ export async function accessToken(sa: ServiceAccount): Promise<string> {
   return t.token;
 }
 
-export async function fetchViaRest(sa: ServiceAccount, log = console.log): Promise<RawDoc[]> {
+export async function fetchViaRest(sa: ServiceAccount, log = console.log, collection = "questions"): Promise<RawDoc[]> {
   const dispatcher = makeDispatcher();
   const token = await withRetry(() => accessToken(sa), 3, 500, "oauth token");
-  const base = `https://firestore.googleapis.com/v1/projects/${EDITOR_PROJECT}/databases/${EDITOR_DATABASE}/documents/questions`;
+  const base = `https://firestore.googleapis.com/v1/projects/${EDITOR_PROJECT}/databases/${EDITOR_DATABASE}/documents/${collection}`;
   const out: RawDoc[] = [];
   let pageToken = "";
   for (;;) {
@@ -111,12 +111,12 @@ export async function fetchViaRest(sa: ServiceAccount, log = console.log): Promi
 }
 
 // ---------- firebase-admin (gRPC) ----------
-export async function fetchViaAdmin(sa: ServiceAccount): Promise<RawDoc[]> {
+export async function fetchViaAdmin(sa: ServiceAccount, collection = "questions"): Promise<RawDoc[]> {
   const { initializeApp, cert, getApps } = await import("firebase-admin/app");
   const { getFirestore } = await import("firebase-admin/firestore");
   const app = getApps().find((a) => a.name === "editor") ?? initializeApp({ credential: cert(sa as never), projectId: EDITOR_PROJECT }, "editor");
   const db = getFirestore(app, EDITOR_DATABASE);
-  const snap = await db.collection("questions").get();
+  const snap = await db.collection(collection).get();
   const conv = (v: unknown): unknown => {
     if (v && typeof v === "object") {
       if (typeof (v as { toDate?: unknown }).toDate === "function") return (v as { toDate(): Date }).toDate().toISOString();
@@ -213,7 +213,7 @@ export async function runSync(
     docs = docsFromExport(JSON.parse(fs.readFileSync(o.fromFile, "utf8")));
     log(`Read ${docs.length} question docs from export file ${o.fromFile}`);
   } else {
-    docs = await fetchLive(log, o.mode ?? "auto");
+    docs = await fetchLive(log, o.mode ?? "auto", editorCollection(grade));
   }
   writeSnapshot(grade, docs, o.fromFile ? `file:${path.basename(o.fromFile)}` : EDITOR_PROJECT, log);
   if (!o.skipFigures) {
@@ -223,19 +223,19 @@ export async function runSync(
   }
 }
 
-async function fetchLive(log: typeof console.log, mode: "auto" | "rest" | "admin"): Promise<RawDoc[]> {
+async function fetchLive(log: typeof console.log, mode: "auto" | "rest" | "admin", collection: string): Promise<RawDoc[]> {
   const sa = loadCredentials(); // throws CredentialsError before any network
-  log(`Syncing ${EDITOR_PROJECT} (database "${EDITOR_DATABASE}") collection "questions" [${mode}]${process.env.HTTPS_PROXY ? " via HTTPS_PROXY" : ""}`);
+  log(`Syncing ${EDITOR_PROJECT} (database "${EDITOR_DATABASE}") collection "${collection}" [${mode}]${process.env.HTTPS_PROXY ? " via HTTPS_PROXY" : ""}`);
   let docs: RawDoc[];
-  if (mode === "admin") docs = await fetchViaAdmin(sa);
-  else if (mode === "rest") docs = await fetchViaRest(sa, log);
+  if (mode === "admin") docs = await fetchViaAdmin(sa, collection);
+  else if (mode === "rest") docs = await fetchViaRest(sa, log, collection);
   else {
-    try { docs = await fetchViaRest(sa, log); } catch (e) {
+    try { docs = await fetchViaRest(sa, log, collection); } catch (e) {
       log(`REST path failed (${(e as Error).message}); falling back to firebase-admin (gRPC)…`);
-      docs = await fetchViaAdmin(sa);
+      docs = await fetchViaAdmin(sa, collection);
     }
   }
-  if (docs.length === 0) log(`WARNING: 0 documents. Check the database id: it must be "${EDITOR_DATABASE}" (not "(default)") and the collection "questions".`);
+  if (docs.length === 0) log(`WARNING: 0 documents. Check the database id: it must be "${EDITOR_DATABASE}" (not "(default)") and the collection "${collection}".`);
   return docs;
 }
 

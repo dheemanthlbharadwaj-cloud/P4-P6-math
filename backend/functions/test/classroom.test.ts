@@ -347,7 +347,7 @@ describe("validators", () => {
     expect(validateSaveClass({ name: " 6 Courage ", grade: "P6" })).toMatchObject({ ok: true, name: "6 Courage" });
     expect(validateSaveClass({ name: "", grade: "P6" }).ok).toBe(false);
     expect(validateSaveClass({ name: "x".repeat(41), grade: "P6" }).ok).toBe(false);
-    expect(validateSaveClass({ name: "A", grade: "P3" }).ok).toBe(false);
+    expect(validateSaveClass({ name: "A", grade: "P2" }).ok).toBe(false);
     expect(validateSaveClass({ name: "A", grade: "P6", id: "../x" }).ok).toBe(false);
   });
   it("post", () => {

@@ -1,4 +1,4 @@
-import type { Grade } from "@p6/shared";
+import { ACTIVE_GRADES, type Grade } from "@p6/shared";
 import { runAudit } from "./audit";
 import { buildSourceInfo, runBuild, writeSourceInfo } from "./build";
 import fs from "node:fs";
@@ -25,7 +25,7 @@ function parseArgs(argv: string[]) {
 async function main() {
   const { cmd, flags } = parseArgs(process.argv.slice(2));
   const grade = String(flags.grade ?? "P6") as Grade;
-  if (!["P4", "P5", "P6"].includes(grade)) throw new Error(`Unknown grade ${grade}`);
+  if (!ACTIVE_GRADES.includes(grade)) throw new Error(`Unknown grade ${grade}`);
   const sf = typeof flags["subtopic-field"] === "string" ? (flags["subtopic-field"] as string) : undefined;
   switch (cmd) {
     case "sync":

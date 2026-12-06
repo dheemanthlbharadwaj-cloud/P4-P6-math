@@ -3,7 +3,7 @@ import path from "node:path";
 import type { Grade } from "@p6/shared";
 import { prepare, wantsFigure } from "./build";
 import { reportPath } from "./paths";
-import { CANONICAL_TOPICS, detectSubtopicField, loadMapping, loadSnapshot, type RawDoc } from "./source";
+import { topicsFor, detectSubtopicField, loadMapping, loadSnapshot, type RawDoc } from "./source";
 
 export const EXPECTED_SUBTOPICS: Partial<Record<Grade, number>> = { P6: 62 };
 
@@ -16,7 +16,7 @@ export function runAuditOn(docs: RawDoc[], grade: Grade, o: { subtopicField?: st
   const expected = EXPECTED_SUBTOPICS[grade];
   const count = prep.defs.length;
   const nonCanon = new Map<string, number>();
-  for (const n of prep.norm) if (!CANONICAL_TOPICS.includes(n.topic)) nonCanon.set(n.topic || "(empty)", (nonCanon.get(n.topic || "(empty)") ?? 0) + 1);
+  for (const n of prep.norm) if (!topicsFor(grade).includes(n.topic)) nonCanon.set(n.topic || "(empty)", (nonCanon.get(n.topic || "(empty)") ?? 0) + 1);
 
   L.push(`# ${grade} content audit`, "");
   L.push(`- Source: ${o.source ?? "snapshot"} (${docs.length} docs)`, `- Mapping override: ${o.mapping ? `yes (${o.mapping.size} rows)` : "no"}`, "");

@@ -41,7 +41,7 @@ fs.mkdirSync(contentOut, { recursive: true });
 const grades = {};
 /** Same function as logic/patches.ts figHash: short hash of a figure_url (the url itself is not needed server side). */
 const figHash = (url) => crypto.createHash("sha1").update(url).digest("hex").slice(0, 10);
-for (const grade of fs.readdirSync(appContent).filter((g) => /^P[4-6]$/.test(g))) {
+for (const grade of fs.readdirSync(appContent).filter((g) => /^P[3-6]$/.test(g))) {
   const qfile = path.join(appContent, grade, "questions.json"), cfile = path.join(appContent, grade, "curriculum.json");
   if (!fs.existsSync(qfile) || !fs.existsSync(cfile)) continue;
   const { version, builtAt, questions } = JSON.parse(fs.readFileSync(qfile, "utf8"));

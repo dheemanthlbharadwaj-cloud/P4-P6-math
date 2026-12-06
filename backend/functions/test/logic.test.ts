@@ -134,7 +134,7 @@ describe("validateLevelResult", () => {
     ["non-string response", { answers: [{ questionId: "q1", responses: [1] }] }],
   ])("rejects %s", (_n, over) => expect(validateLevelResult(good(over)).ok).toBe(false));
   it.each([
-    ["attemptId", { attemptId: "x" }], ["grade", { grade: "P3" }], ["level", { level: 4 }], ["subtopic", { subtopicId: "../etc" }],
+    ["attemptId", { attemptId: "x" }], ["grade", { grade: "P2" }], ["level", { level: 4 }], ["subtopic", { subtopicId: "../etc" }],
     ["answers", { answers: "no" }], ["completed", { completed: "yes" }],
   ])("rejects bad %s", (_n, over) => expect(validateLevelResult(good(over)).ok).toBe(false));
   it("rejects null", () => expect(validateLevelResult(null).ok).toBe(false));

@@ -34,7 +34,8 @@ describe("validatePatchRequest", () => {
   });
   it("rejects bad input", () => {
     expect(ok(null)).toBe(false);
-    expect(ok({ grade: "P5", bundleVersion: "v1", since: "" })).toBe(false); // not active
+    for (const g of ["P3", "P4", "P5"]) expect(ok({ grade: g, bundleVersion: "v1", since: "" })).toBe(true);
+    expect(ok({ grade: "P2", bundleVersion: "v1", since: "" })).toBe(false); // not an active grade
     expect(ok({ grade: "P6", bundleVersion: 1, since: "" })).toBe(false);
     expect(ok({ grade: "P6", bundleVersion: "v1" })).toBe(false);
     expect(ok({ grade: "P6", bundleVersion: "v1", since: "yesterday" })).toBe(false);

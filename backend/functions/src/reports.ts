@@ -1,5 +1,5 @@
 import { HttpsError, onCall } from "firebase-functions/v2/https";
-import { MAX_REPORTS_PER_DAY, type ReportQuestionResponse } from "./shared/index.js";
+import { editorCollection, MAX_REPORTS_PER_DAY, type ReportQuestionResponse } from "./shared/index.js";
 import { col, db, editorDb, FieldValue, requireUid, throwFail } from "./admin.js";
 import { sgtDate } from "./logic/dates.js";
 import { validateReport } from "./logic/rules.js";
@@ -17,7 +17,7 @@ export const reportQuestion = onCall(async (req): Promise<ReportQuestionResponse
   const r = v.report;
   // The editor owns the question bank: if it renamed or removed the question, the report is still kept (the master
   // sees reports without an access_key; volunteers see the ones in their scope).
-  const question = await editorDb.collection(col.questions).doc(r.questionId).get();
+  const question = await editorDb.collection(editorCollection(r.grade)).doc(r.questionId).get();
   const q = (question.data() ?? {}) as { access_key?: string; chapter?: string; difficulty?: string };
   const reportRef = editorDb.collection(col.questionReports).doc(`${r.questionId}__${uid}`);
   const quotaRef = db.collection(col.users).doc(uid).collection("reportQuota").doc(sgtDate(Date.now()));

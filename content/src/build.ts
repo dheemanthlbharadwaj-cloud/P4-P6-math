@@ -5,7 +5,7 @@ import { assetsContentRoot, rawFiguresDir, sanitizeId } from "./paths";
 import { writeOutputs, type FigureSource } from "./output";
 import { buildCurriculum, subtopicId, type SelCandidate, type SelectionNote, type SubtopicDef } from "./select";
 import {
-  CANONICAL_TOPICS, convertQuestion, detectSubtopicField, loadMapping, loadSnapshot, newStats, normalizeDocs,
+  convertQuestion, detectSubtopicField, loadMapping, loadSnapshot, newStats, normalizeDocs, topicsFor,
   type NormDoc, type RawDoc,
 } from "./source";
 import type { TokenizeStats } from "./tokenizer";
@@ -40,10 +40,10 @@ export function wantsFigure(d: RawDoc): boolean {
 export function prepare(docs: RawDoc[], grade: Grade, o: { subtopicField?: string; mapping?: ReturnType<typeof loadMapping>; figDir?: string } = {}): Prepared {
   const mapping = o.mapping ?? null;
   const det = detectSubtopicField(docs, o.subtopicField);
-  const norm = normalizeDocs(docs, { subtopicField: det.field, mapping });
+  const norm = normalizeDocs(docs, { subtopicField: det.field, mapping, grade });
   const stats = newStats();
   const skipped: Prepared["skipped"] = [];
-  const known = new Set(CANONICAL_TOPICS);
+  const known = new Set(topicsFor(grade));
   const chapterMode = norm.some((n) => n.chapter);
   const mapOf = (n: NormDoc) => (chapterMode ? n.chapter ?? "" : n.topic);
   const usable = norm.filter((n) => {
@@ -66,7 +66,7 @@ export function prepare(docs: RawDoc[], grade: Grade, o: { subtopicField?: strin
     usedIds.add(id);
     pairs.set(key, { id, topic: mapOf(n), name: n.subtopic, ...(chapterMode ? { topicOrder: n.chapterNo ?? 999 } : {}) });
   }
-  const order = (d: SubtopicDef) => (chapterMode ? d.topicOrder ?? 999 : CANONICAL_TOPICS.indexOf(d.topic));
+  const order = (d: SubtopicDef) => (chapterMode ? d.topicOrder ?? 999 : topicsFor(grade).indexOf(d.topic));
   const defs = [...pairs.values()].sort((a, b) => order(a) - order(b) || (a.name < b.name ? -1 : 1));
 
   const candidates: SelCandidate[] = [];

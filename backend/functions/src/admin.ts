@@ -88,7 +88,7 @@ export const col = {
   admins: "admins", // owner dashboard (packages/shared/src/admin.ts): admins/{uid}, written only by backend/scripts/add-admin.mjs
   adminLog: "adminLog", // one doc per admin write (server only)
   classes: "classes", // classes/{id} + posts, tasks, tasks/{id}/marks (server only)
-  questions: "questions", // the question bank (EDITOR project; read only here: use editorDb)
+  questions: "questions", // the P6 question bank (EDITOR project; read only here: use editorDb). Other grades: editorCollection(grade)
   questionReports: "question_reports", // EDITOR project (use editorDb)
 } as const;
 export const dailyBoard = (date: string) => `daily-${date}`;
