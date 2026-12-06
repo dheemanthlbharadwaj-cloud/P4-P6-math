@@ -21,3 +21,24 @@ Pages opened: 2, 4, 6, 8, 9, 13, 21, 25, 26 (partial crops).
 - Q43: Figure 5 row of the table not fully shown (acceptable, as before).
 - has_figure changes: none. figure_refs: Q34 uses Q33 (already set).
 - Q40: final box trimmed to the figure (y 700-1800): text above and "Find angle XYP" and the answer line below are out.
+
+## Answer review
+- Q10: option 4; table values corrected (B 6, E 12 were misread as 8 and 42).
+- Q11: option 2 (1/5); option 4 text fixed to 3/20.
+- Q12: option 1.
+- Q13: option 2.
+- Q15: option 2 (5.20); option 3 text fixed to $5.50.
+- Q16: option 4, key agrees (box size not independently counted).
+- Q17: option 2 ($88), key agrees.
+- Q18: option 3 (140).
+- Q19: a) 8/11, b) 0.625, key agrees.
+- Q23: a) angle e; b) angles a and d, key agrees.
+- Q26: Drawing; orientation not fixed, any cuboid with edge lengths 4, 3, 2 units. Medium (key figure only roughly legible).
+- Q29: 68.
+- Q30: (a) drawing, text from key; (b) 4.
+- Q33: 15%.
+- Q34: 84.
+- Q38: a) 9 cm, b) 630 cm2.
+- Q4: option 4 (26).
+- Q7: option 2 (16 55), key agrees.
+- Q9: option 1 (AR), key agrees.

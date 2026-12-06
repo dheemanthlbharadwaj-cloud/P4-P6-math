@@ -18,3 +18,10 @@
 - Q38: "Find angle" parts and footer excluded; parallelogram diagram kept with all labels.
 - Q42: line graph, table and pie kept; (a)/(b)/(c) question text, [2] marks and the "Ans:" captions whited out; "flowers?" fragment and footer excluded.
 - Q44: figures 1-2 and the rectangle kept; (a)/(b) question text and the (a) answer line whited out; footer excluded.
+
+## Answer review
+This paper has no printed answer key, so all 17 flagged questions were solved from the page images.
+No answer changed: Q07 40%, Q09 option 1, Q10 option 2, Q11 option 3, Q12 option 2, Q29 92, Q34 250, Q35 8, Q37 18, Q38 (a) 85 (b) 57.5, Q39 (a) 5216 (b) 17, Q40 320, Q42 (c) 100 and 2/5, Q44 (a) 17 (b) 435, Q45 (a) 700 (b) 875.
+Question text completed for Q38, Q39, Q42, Q44, Q45. Drawing answers made precise for Q27 and Q28 (Q27 solid read from the isometric picture, medium confidence).
+Q11: the net in option 3 was checked by face sizes only (medium).
+

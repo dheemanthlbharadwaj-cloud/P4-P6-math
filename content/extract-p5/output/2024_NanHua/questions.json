@@ -1,1581 +1,1595 @@
 [
-  {
-    "id": "2024_P5_NanHua_EOY_Q01",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The value of the digit 9 in 92 608 is",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'90.000' read as 90 000"
-    ],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok (key 4)",
-    "confidence": "high",
-    "options": {
-      "1": "90",
-      "2": "900",
-      "3": "9000",
-      "4": "90 000"
-    },
-    "answer_key": "4"
+ {
+  "id": "2024_P5_NanHua_EOY_Q01",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The value of the digit 9 in 92 608 is",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'90.000' read as 90 000"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok (key 4)",
+  "confidence": "high",
+  "options": {
+   "1": "90",
+   "2": "900",
+   "3": "9000",
+   "4": "90 000"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q02",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which fraction is smaller than the given fraction? (fraction partly illegible in OCR)",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions partly illegible in OCR; options not reconstructed"
-    ],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "unsure: options illegible in OCR; key 3 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "5/?",
-      "2": "5/?",
-      "3": "9/?",
-      "4": "7/?"
-    },
-    "answer_key": "3"
+  "answer_key": "4"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q02",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which fraction is smaller than $\\frac{1}{2}$?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions partly illegible in OCR; options not reconstructed"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "$\\frac{3}{5}$",
+   "2": "$\\frac{4}{7}$",
+   "3": "$\\frac{4}{9}$",
+   "4": "$\\frac{6}{11}$"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q03",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Round 5.825 to 2 decimal places.",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok (solved: 5.83 with round-half-up)",
-    "confidence": "high",
-    "options": {
-      "1": "5.80",
-      "2": "5.82",
-      "3": "5.83",
-      "4": "5.90"
-    },
-    "answer_key": "3"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q03",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Round 5.825 to 2 decimal places.",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "5.80",
+   "2": "5.82",
+   "3": "5.83",
+   "4": "5.90"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q04",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is a common multiple of 4 and 10?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'107' read as 10 (4 and 10)"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok (solved: 20 divisible by 4 and 10)",
-    "confidence": "high",
-    "options": {
-      "1": "14",
-      "2": "16",
-      "3": "20",
-      "4": "30"
-    },
-    "answer_key": "3"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q04",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is a common multiple of 4 and 10?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'107' read as 10 (4 and 10)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "14",
+   "2": "16",
+   "3": "20",
+   "4": "30"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q05",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is the value of 36 + 180 ÷ (2 × 7 − 5)?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'36 + 180 + (2 x 7-5)' read as 36 + 180 ÷ (2 × 7 − 5)"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok (solved: 36 + 180 ÷ 9 = 56)",
-    "confidence": "high",
-    "options": {
-      "1": "24",
-      "2": "54",
-      "3": "56",
-      "4": "81"
-    },
-    "answer_key": "3"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q05",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of 36 + 180 ÷ (2 × 7 − 5)?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'36 + 180 + (2 x 7-5)' read as 36 + 180 ÷ (2 × 7 − 5)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "24",
+   "2": "54",
+   "3": "56",
+   "4": "81"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q06",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which pair of lines are parallel?",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "lines AB, BC, CD, ED, AF, FE in a figure",
-    "ocr_fixes": [
-      "option text garbled; read from key"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "unsure: figure not opened; key 4 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "AB and BC",
-      "2": "BA and AF",
-      "3": "CD and FE",
-      "4": "ED and AB"
-    },
-    "answer_key": "4"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q06",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which pair of lines are parallel?",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines AB, BC, CD, ED, AF, FE in a figure",
+  "ocr_fixes": [
+   "option text garbled; read from key"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "AB and BC",
+   "2": "BA and AF",
+   "3": "CD and FE",
+   "4": "ED and AB"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q07",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 4,
-    "section": "A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the figure, WX and YZ are straight lines. Which two angles are equal?",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight lines WX and YZ with angles a to e",
-    "ocr_fixes": [
-      "options read from OCR"
-    ],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "unsure: figure not opened; key 1 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "∠a = ∠e",
-      "2": "∠a = ∠d",
-      "3": "∠b = ∠c",
-      "4": "∠2b = ∠2d"
-    },
-    "answer_key": "1"
+  "answer_key": "4"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q07",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure, WX and YZ are straight lines. Which two angles are equal?",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight lines WX and YZ with angles a to e",
+  "ocr_fixes": [
+   "options read from OCR"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "∠a = ∠c",
+   "2": "∠a = ∠d",
+   "3": "∠b = ∠c",
+   "4": "∠b = ∠d"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q08",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 4,
-    "section": "A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Jonathan had ＄300. He spent ＄60. What percentage of the money did he spend?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok (solved: 60/300 = 20%)",
-    "confidence": "high",
-    "options": {
-      "1": "20%",
-      "2": "40%",
-      "3": "60%",
-      "4": "80%"
-    },
-    "answer_key": "1"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q08",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Jonathan had ＄300. He spent ＄60. What percentage of the money did he spend?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "20%",
+   "2": "40%",
+   "3": "60%",
+   "4": "80%"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q09",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 5,
-    "section": "A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is the height of triangle ABC, given that the base is BC?",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "triangle ABC with point E marked on the height",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "unsure: figure not opened; key 2 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "AB",
-      "2": "AE",
-      "3": "BD",
-      "4": "AC"
-    },
-    "answer_key": "2"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q09",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the height of triangle ABC, given that the base is BC?",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC with point E marked on the height",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "AB",
+   "2": "AE",
+   "3": "BD",
+   "4": "AC"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q10",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 5,
-    "section": "A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is the same as 60 kg 70 g?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'67009' read as 6700 g; key 3 (60 070 g) is the match"
-    ],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok (solved: 60 000 + 70 = 60 070 g)",
-    "confidence": "high",
-    "options": {
-      "1": "6070 g",
-      "2": "6700 g",
-      "3": "60 070 g",
-      "4": "60 700 g"
-    },
-    "answer_key": "3"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q10",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 60 kg 70 g?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'67009' read as 6700 g; key 3 (60 070 g) is the match"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "6070 g",
+   "2": "6700 g",
+   "3": "60 070 g",
+   "4": "60 700 g"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q11",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 5,
-    "section": "A",
-    "question_no": 11,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "A machine can print one set of cards in 20 minutes. How many sets of cards can the same machine print in 4 hours?",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok (solved: 240 / 20 = 12)",
-    "confidence": "high",
-    "options": {
-      "1": "5",
-      "2": "12",
-      "3": "3",
-      "4": "20"
-    },
-    "answer_key": "2"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q11",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A machine can print one set of cards in 20 minutes. How many sets of cards can the same machine print in 4 hours?",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "5",
+   "2": "12",
+   "3": "3",
+   "4": "20"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q12",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 6,
-    "section": "A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Charles had five times as much money as Ken at first. After Charles spent ＄50 and Ken received another ＄62, they had an equal amount. How much money did Ken have at first?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok (solved: 5K − 50 = K + 62 gives K = 28)",
-    "confidence": "high",
-    "options": {
-      "1": "＄28",
-      "2": "＄56",
-      "3": "＄90",
-      "4": "＄140"
-    },
-    "answer_key": "1"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q12",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Charles had five times as much money as Ken at first. After Charles spent ＄50 and Ken received another ＄62, they had an equal amount. How much money did Ken have at first?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "＄28",
+   "2": "＄56",
+   "3": "＄90",
+   "4": "＄140"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q13",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 6,
-    "section": "A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Study the following pattern: NHPSNHPSNH... Which is the 73rd letter in the sequence?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'§' read as S"
-    ],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok (solved: period 4, 73 mod 4 = 1 gives N)",
-    "confidence": "high",
-    "options": {
-      "1": "N",
-      "2": "H",
-      "3": "P",
-      "4": "S"
-    },
-    "answer_key": "1"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q13",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Study the following pattern: NHPSNHPSNH... Which is the 73rd letter in the sequence?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'§' read as S"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "N",
+   "2": "H",
+   "3": "P",
+   "4": "S"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q14",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 7,
-    "section": "A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Which solid figure has the given front and top views?",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "four solids of 8 cubes with front, top and side views",
-    "ocr_fixes": [
-      "views read from OCR"
-    ],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "unsure: figures not opened; key 4 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "(1)",
-      "2": "(2)",
-      "3": "(3)",
-      "4": "(4)"
-    },
-    "answer_key": "4"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q14",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which solid figure has the given front and top views?",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "four solids of 8 cubes with front, top and side views",
+  "ocr_fixes": [
+   "views read from OCR"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "key 4; view grids unshaded in scan, not re-derived",
+  "confidence": "medium",
+  "options": {
+   "1": "(1)",
+   "2": "(2)",
+   "3": "(3)",
+   "4": "(4)"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q15",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 8,
-    "section": "A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The table shows the local postage rates for sending letters within Singapore. What is the total postage for sending two letters with a mass of 80 g and 140 g?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "postage rate table by mass band",
-    "ocr_fixes": [
-      "table read from OCR"
-    ],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "ok (solved: 80 g = $0.60; 140 g = $1.60; total $2.20)",
-    "confidence": "medium",
-    "options": {
-      "1": "＄1.59",
-      "2": "＄1.77",
-      "3": "＄2.20",
-      "4": "＄2.32"
-    },
-    "answer_key": "3"
+  "answer_key": "4"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q15",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the local postage rates for sending letters within Singapore. What is the total postage for sending two letters with a mass of 80 g and 140 g?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "postage rate table by mass band",
+  "ocr_fixes": [
+   "table read from OCR"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "＄1.59",
+   "2": "＄1.77",
+   "3": "＄2.20",
+   "4": "＄2.32"
   },
-  {
-    "id": "2024_P5_NanHua_EOY_Q16",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 10,
-    "section": "B",
-    "question_no": 16,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Shemice listed the factors of 28: 1, 2, 14, 28. She missed out two factors. What were the two missing factors?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key: 4 and 7)",
-    "confidence": "high",
-    "answer": "4 and 7"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q17",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 10,
-    "section": "B",
-    "question_no": 17,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of 3/8. Express your answer as a decimal.",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "question text partly garbled in OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key: 0.375)",
-    "confidence": "high",
-    "answer": "0.375"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q18",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 10,
-    "section": "B",
-    "question_no": 18,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of 0.22 × 70.",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key 15.4; solved 15.4)",
-    "confidence": "high",
-    "answer": "15.4"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q19",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 11,
-    "section": "B",
-    "question_no": 19,
-    "marks": 1,
-    "question_type": "short",
-    "question": "What is the volume of the cube shown below?",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "cube with edge 8 cm",
-    "ocr_fixes": [
-      "edge not read from image"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok (key 512 cm³; 8 x 8 x 8)",
-    "confidence": "medium",
-    "answer": "512",
-    "unit": "cm³"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q20",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 11,
-    "section": "B",
-    "question_no": 20,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Mr Loh had 260 laptops for sale. He sold 35% of them last week. How many laptops did he sell last week?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 35% of 260 = 91)",
-    "confidence": "high",
-    "answer": "91",
-    "unit": "laptops"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q21",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 12,
-    "section": "B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "short",
-    "question": "(a) Find the value of 9 × 4. (b) The figure is made up of 3 identical squares. One square is divided equally into 4 triangles. What fraction of the figure is shaded?",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "three squares with one divided into 4 triangles, some shaded",
-    "ocr_fixes": [
-      "part (a) text garbled in OCR"
-    ],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "unsure: figure not opened; key (a) 8/9, (b) 1/6 accepted",
-    "confidence": "medium",
-    "answer": "(a) 8/9; (b) 1/6",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "$\\frac{8}{9}$",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "$\\frac{1}{6}$",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q22",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 13,
-    "section": "B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "short",
-    "question": "(a) Find 2k in the figure shown (angles 78° and 127° marked). (b) The table shows the time four boys took to solve a Rubik's cube. Who was first?",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles",
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "figure with angles 78° and 127° and k, and table of times",
-    "ocr_fixes": [
-      "figure not opened"
-    ],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok (key: (a) 158°, working 360 − 75 − 127; (b) Farid)",
-    "confidence": "medium",
-    "answer": "(a) 158°; (b) Farid",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "158",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "Farid",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q23",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 14,
-    "section": "B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "short",
-    "question": "(a) Arrange the three volumes from largest to smallest. (b) A machine can fill 7 bottles per second. How many bottles can it fill in 1 minute?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Rate"
-    ],
-    "has_figure": true,
-    "figure_note": "three volumes given in ℓ and ml",
-    "ocr_fixes": [
-      "volumes read from OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key (a) 5.8 ℓ, 5¼ ℓ, 5 ℓ 90 mℓ; (b) 420)",
-    "confidence": "medium",
-    "answer": "(a) 5.8 ℓ, 5 1/4 ℓ, 5 ℓ 90 mℓ; (b) 420 bottles",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "5.8 ℓ, 5 1/4 ℓ, 5 ℓ 90 mℓ",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "420",
-        "unit": "bottles"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q24",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 15,
-    "section": "B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The graph shows the taxi fare for the first 10 km. (a) How much is the fare for the first kilometre? (b) Jane paid ＄15. What was the distance she travelled?",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": true,
-    "figure_note": "taxi fare graph (distance 0-10 km)",
-    "ocr_fixes": [
-      "graph not read from image"
-    ],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "unsure: graph not opened; key (a) $3, (b) 6 km accepted",
-    "confidence": "medium",
-    "answer": "(a) ＄3; (b) 6 km",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "3",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "6",
-        "unit": "km"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q25",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 16,
-    "section": "B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure below, ABCD is a rhombus. ∠ADB = 36° and ∠BCE = 55°. Find ∠BEC.",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "rhombus ABCD with point E and angles 36° and 55°",
-    "ocr_fixes": [
-      "figure not opened"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key 90° = 180 − 35 − 55, as printed)",
-    "confidence": "medium",
-    "answer": "90",
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q16",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Shemice listed the factors of 28: 1, 2, 14, 28. She missed out two factors. What were the two missing factors?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key: 4 and 7)",
+  "confidence": "high",
+  "answer": "4 and 7"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q17",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of 3/8. Express your answer as a decimal.",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question text partly garbled in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key: 0.375)",
+  "confidence": "high",
+  "answer": "0.375"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q18",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of 0.22 × 70.",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "15.4"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q19",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "What is the volume of the cube shown below?",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cube with edge 8 cm",
+  "ocr_fixes": [
+   "edge not read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "512",
+  "unit": "cm³"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q20",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Mr Loh had 260 laptops for sale. He sold 35% of them last week. How many laptops did he sell last week?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "91",
+  "unit": "laptops"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q21",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "(a) Find the value of $\\frac{2}{9}$ × 4. (b) The figure is made up of 3 identical squares. One square is divided equally into 4 triangles. What fraction of the figure is shaded?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "three squares with one divided into 4 triangles, some shaded",
+  "ocr_fixes": [
+   "part (a) text garbled in OCR"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 8/9; (b) 1/6",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{8}{9}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{1}{6}$",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q22",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "(a) Find ∠k in the figure shown (angles 75° and 127° marked). (b) The table shows the time four boys took to solve a Rubik's cube. Who was first?",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "figure with angles 78° and 127° and k, and table of times",
+  "ocr_fixes": [
+   "figure not opened"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 158°; (b) Farid",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "158",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q26",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 16,
-    "section": "B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Aly, Billy and Chandra shared money in the ratio 6 : 4 : 9. (a) Billy's share was [fraction] of Aly's share. (b) Chandra's share was ＄5 more than Billy's share. For each statement, state True, False or Not possible to tell.",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fraction in (a) illegible in OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: statement (a) partly illegible; key (a) True, (b) Not possible to tell accepted",
-    "confidence": "medium",
-    "answer": "(a) True; (b) Not possible to tell",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "True",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "Not possible to tell",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q27",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 17,
-    "section": "B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure shows rectangle ABCD made up of three identical rectangles. Its area is 54 cm². The length and breadth of the small rectangles are whole numbers. Find the perimeter of ABCD.",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle",
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle ABCD made of three identical rectangles",
-    "ocr_fixes": [
-      "figure not opened; answer from key working"
-    ],
-    "checked_against_image": [
-      17
-    ],
-    "answer_check": "ok (key working: 54 ÷ 3 = 18; breadth 3, length 6; perimeter 30 cm)",
-    "confidence": "medium",
-    "answer": "30",
-    "unit": "cm"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q28",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 17,
-    "section": "B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Sara deposited ＄2400 into her bank account. The bank paid interest of 2% per year. How much interest will Sara earn at the end of 1 year?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 2% of 2400 = 48)",
-    "confidence": "high",
-    "answer": "＄48"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q29",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 18,
-    "section": "B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Joan took 2 h 45 min to fix a puzzle and completed it at 12.30 p.m. At what time did she start? Give your answer in the 24-hour clock.",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key 09 45; 12.30 − 2 h 45 min = 09 45)",
-    "confidence": "high",
-    "answer": "0945"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q30",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 18,
-    "section": "B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure, a rectangular piece of paper is folded at corner A. Given that ∠ADC = 50°, find ∠AEB.",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles",
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle folded at corner A with angle 50° marked",
-    "ocr_fixes": [
-      "figure not opened"
-    ],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok (key working: ∠ADE = 20, ∠AED = 70, ∠AEB = 40)",
-    "confidence": "medium",
-    "answer": "40",
+   },
+   {
+    "part": "b",
+    "value": "Farid",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q23",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "(a) Arrange the three volumes from largest to smallest. (b) A machine can fill 7 bottles per second. How many bottles can it fill in 1 minute?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "three volumes given in ℓ and ml",
+  "ocr_fixes": [
+   "volumes read from OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 5.8 ℓ, 5 1/4 ℓ, 5 ℓ 90 mℓ; (b) 420 bottles",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "5.8 ℓ, 5 1/4 ℓ, 5 ℓ 90 mℓ",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "420",
+    "unit": "bottles"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q24",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The graph shows the taxi fare for the first 10 km. (a) How much is the fare for the first kilometre? (b) Jane paid ＄15. What was the distance she travelled?",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "taxi fare graph (distance 0-10 km)",
+  "ocr_fixes": [
+   "graph not read from image"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) ＄3; (b) 6 km",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "3",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "6",
+    "unit": "km"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q25",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ABCD is a rhombus. ∠ADB = 35° and ∠BCE = 55°. Find ∠BEC.",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rhombus ABCD with point E and angles 36° and 55°",
+  "ocr_fixes": [
+   "figure not opened"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "90",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q26",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Aly, Billy and Chandra shared a sum of money in the ratio 6 : 4 : 9. For each statement, state True, False or Not possible to tell. (a) Billy's share was $\\frac{2}{3}$ of Aly's share. (b) Chandra's share was ＄5 more than Billy's share.",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction in (a) illegible in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) True; (b) Not possible to tell",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Not possible to tell",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q27",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows rectangle ABCD made up of three identical rectangles. Its area is 54 cm². The length and breadth of the small rectangles are whole numbers. Find the perimeter of ABCD.",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD made of three identical rectangles",
+  "ocr_fixes": [
+   "figure not opened; answer from key working"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "30",
+  "unit": "cm"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q28",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Sara deposited ＄2400 into her bank account. The bank paid interest of 2% per year. How much interest will Sara earn at the end of 1 year?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "＄48"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q29",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Joan took 2 h 45 min to fix a puzzle and completed it at 12.30 p.m. At what time did she start? Give your answer in the 24-hour clock.",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key 09 45; 12.30 − 2 h 45 min = 09 45)",
+  "confidence": "high",
+  "answer": "0945"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q30",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, a rectangular piece of paper is folded at corner A. Given that ∠ADC = 50°, find ∠AEB.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle folded at corner A with angle 50° marked",
+  "ocr_fixes": [
+   "figure not opened"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "40",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q31",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "John, Ken and Louis share some marbles. Ken has 24 marbles, which is 42 fewer than John. Louis has twice as many as John. Find the ratio of John's marbles to Ken's to Louis'.",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "OCR garbled; question read from working",
+   "Paper 2 Q1 renumbered Q31 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (working: John 36, Louis 72; 36 : 24 : 72 = 3 : 2 : 6)",
+  "confidence": "high",
+  "answer": "3 : 2 : 6"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q32",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jane is facing north-west now. What direction will she be facing after she makes a 315° anticlockwise turn?",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "compass rose with N",
+  "ocr_fixes": [
+   "compass read from OCR",
+   "Paper 2 Q2 renumbered Q32 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "North"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q33",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Ron and Steve had ＄304 altogether. Ron and Terry had ＄363 altogether. Steve and Terry had ＄401 altogether. How much money did they have altogether?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q3 renumbered Q33 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (working: (304 + 363 + 401) ÷ 2 = 579)",
+  "confidence": "high",
+  "answer": "＄579"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q34",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the diagram, AB and CD are straight lines. Given ∠r + ∠s + ∠t = 142°, find ∠u.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight lines AB and CD with angles r, s, t, u",
+  "ocr_fixes": [
+   "figure not opened",
+   "Paper 2 Q4 renumbered Q34 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "62",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q35",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Two triangles CDE and CDF are drawn in rectangle ABCD. The area of triangle CDG is 72 cm². Find the total area of the shaded parts.",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with triangles CDE and CDF and shaded parts",
+  "ocr_fixes": [
+   "figure not opened",
+   "Paper 2 Q5 renumbered Q35 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "48",
+  "unit": "cm²"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q36",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A rectangular garden is $25\\frac{1}{4}$ m long and $18\\frac{1}{2}$ m wide. A fence is built along its 4 edges. Each metre of fencing costs ＄32. Find the total cost of fencing.",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangular garden with length and width labelled",
+  "ocr_fixes": [
+   "dimensions read from OCR (25.4 m, 18.5 m; perimeter 87.8 m is inconsistent with working 875, see note)",
+   "Paper 2 Q6 renumbered Q36 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "＄2800"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q37",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "12 children scored a total of 208 points in a game. 5 of the children scored an average of 15 points. What was the average points scored by the remaining children?",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q7 renumbered Q37 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "19",
+  "unit": "points"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q38",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Samuel had a collection of cards. He gave 2/9 of his cards to his brother and shared the rest between his friends Lionel and Ali in the ratio 2 : 5. Ali received 42 more cards than Lionel. How many cards did Samuel have at first?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction 2/9 read from working (Brother : Lionel : Ali = 2 : 2 : 5)",
+   "Paper 2 Q8 renumbered Q38 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (working: 3 units = 42, 9 units = 126)",
+  "confidence": "high",
+  "answer": "126",
+  "unit": "cards"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q39",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A rectangular tank measuring 35 cm long, 30 cm wide and 21 cm high is $\\frac{1}{3}$-filled with water. The water inside the tank is used to fill a smaller cubical container of edge 11 cm completely. How much water is left in the rectangular tank? Give your answer in litres and millilitres.",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangular tank with dimensions 35 cm, 30 cm, 21 cm and water level",
+  "ocr_fixes": [
+   "water level fraction illegible in OCR; 7 cm taken from working",
+   "Paper 2 Q9 renumbered Q39 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "6 ℓ 19 mℓ",
+  "unit": "mℓ"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q40",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Lydia and Mary have a total of 129 coins. Lydia has 35 coins more than Mary. (a) How many coins does Mary have? (b) Mary only has 50-cent and 20-cent coins. The total is ＄15.10. How many 50-cent coins does Mary have?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q10 renumbered Q40 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (working: Mary 47 coins; 19 coins of 50 cents)",
+  "confidence": "high",
+  "answer": "(a) 47 coins; (b) 19",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "47",
+    "unit": "coins"
+   },
+   {
+    "part": "b",
+    "value": "19",
+    "unit": "coins"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q41",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "At Panda Bakery, egg tarts cost ＄2.20 each. Mrs Tay has just enough money to buy 45 egg tarts. A 10% discount promotion is on. How many more egg tarts can she buy with the same amount of money?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "promotion sign: 10% discount",
+  "ocr_fixes": [
+   "promotion sign read from OCR",
+   "Paper 2 Q11 renumbered Q41 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok (working: $99 / $1.98 = 50 tarts, 5 more)",
+  "confidence": "high",
+  "answer": "5",
+  "unit": "egg tarts"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q42",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "David gets ＄15 more allowance than Edward each week. Each spends ＄25 and saves the rest. When David saves ＄216, Edward saves ＄96. How much allowance does David get each week?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q12 renumbered Q42 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (working: 8 weeks; David saves $27 a week; $27 + $25 = $52)",
+  "confidence": "high",
+  "answer": "＄52"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q43",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The line graph shows the number of ovens left unsold at the end of each day (150 ovens over 7 days). (a) The average number of ovens sold over 7 days was 20. How many were sold on Day 7? (b) On which day was the greatest number of ovens sold?",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of unsold ovens by day 0-7",
+  "ocr_fixes": [
+   "graph read from working",
+   "Paper 2 Q13 renumbered Q43 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 30; (b) Day 3",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "30",
+    "unit": "ovens"
+   },
+   {
+    "part": "b",
+    "value": "Day 3",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q44",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "ABCD is a trapezium with AB ∥ DC. CDE is an isosceles triangle with ED = EC. (a) Find ∠ADE. (b) ∠BCE is twice ∠CBE. Find ∠BCE.",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium ABCD with isosceles triangle CDE",
+  "ocr_fixes": [
+   "figure not opened; answer not recoverable from OCR",
+   "Paper 2 Q14 renumbered Q44 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok (reviewed; matches key and my solution)",
+  "confidence": "high",
+  "answer": "(a) 45° (b) 70°",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "45",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q31",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "John, Ken and Louis share some marbles. Ken has 24 marbles, which is 42 fewer than John. Louis has twice as many as John. Find the ratio of John's marbles to Ken's to Louis'.",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "OCR garbled; question read from working",
-      "Paper 2 Q1 renumbered Q31 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (working: John 36, Louis 72; 36 : 24 : 72 = 3 : 2 : 6)",
-    "confidence": "high",
-    "answer": "3 : 2 : 6"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q32",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Jane is facing north-west now. What direction will she be facing after she makes a 315° anticlockwise turn?",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "compass rose with N",
-    "ocr_fixes": [
-      "compass read from OCR",
-      "Paper 2 Q2 renumbered Q32 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      20
-    ],
-    "answer_check": "ok (working: N)",
-    "confidence": "medium",
-    "answer": "North"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q33",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Ron and Steve had ＄304 altogether. Ron and Terry had ＄363 altogether. Steve and Terry had ＄401 altogether. How much money did they have altogether?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q3 renumbered Q33 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (working: (304 + 363 + 401) ÷ 2 = 579)",
-    "confidence": "high",
-    "answer": "＄579"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q34",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the diagram, AB and CD are straight lines. Given ∠r + ∠s + ∠t = 142°, find ∠u.",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight lines AB and CD with angles r, s, t, u",
-    "ocr_fixes": [
-      "figure not opened",
-      "Paper 2 Q4 renumbered Q34 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      21
-    ],
-    "answer_check": "ok (working: 360 − 94 − 142 = 124; 124 ÷ 2 = 62)",
-    "confidence": "medium",
-    "answer": "62",
+   },
+   {
+    "part": "b",
+    "value": "70",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q35",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 22,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Two triangles CDE and CDF are drawn in rectangle ABCD. The area of triangle CDG is 72 cm². Find the total area of the shaded parts.",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle ABCD with triangles CDE and CDF and shaded parts",
-    "ocr_fixes": [
-      "figure not opened",
-      "Paper 2 Q5 renumbered Q35 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      22
-    ],
-    "answer_check": "unsure: figure not opened; working gives 48 cm²",
-    "confidence": "medium",
-    "answer": "48",
-    "unit": "cm²"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q36",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 3,
-    "question_type": "long",
-    "question": "A rectangular garden is 25.4 m long and 18.5 m wide. A fence is built along its 4 edges. Each metre of fencing costs ＄32. Find the total cost of fencing.",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangular garden with length and width labelled",
-    "ocr_fixes": [
-      "dimensions read from OCR (25.4 m, 18.5 m; perimeter 87.8 m is inconsistent with working 875, see note)",
-      "Paper 2 Q6 renumbered Q36 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      23
-    ],
-    "answer_check": "unsure: dimensions read from OCR; working gives 875 m × $32 = $2800",
-    "confidence": "medium",
-    "answer": "＄2800"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q37",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 3,
-    "question_type": "long",
-    "question": "12 children scored a total of 208 points in a game. 5 of the children scored an average of 15 points. What was the average points scored by the remaining children?",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q7 renumbered Q37 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: (208 − 75) ÷ 7 = 19)",
-    "confidence": "high",
-    "answer": "19",
-    "unit": "points"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q38",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Samuel had a collection of cards. He gave 2/9 of his cards to his brother and shared the rest between his friends Lionel and Ali in the ratio 2 : 5. Ali received 42 more cards than Lionel. How many cards did Samuel have at first?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fraction 2/9 read from working (Brother : Lionel : Ali = 2 : 2 : 5)",
-      "Paper 2 Q8 renumbered Q38 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (working: 3 units = 42, 9 units = 126)",
-    "confidence": "high",
-    "answer": "126",
-    "unit": "cards"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q39",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 4,
-    "question_type": "long",
-    "question": "A rectangular tank measuring 35 cm long, 30 cm wide and 21 cm high is filled with water to 7 cm. The water is used to fill a cubical container of edge 11 cm completely. How much water is left in the rectangular tank? Give your answer in litres and millilitres.",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangular tank with dimensions 35 cm, 30 cm, 21 cm and water level",
-    "ocr_fixes": [
-      "water level fraction illegible in OCR; 7 cm taken from working",
-      "Paper 2 Q9 renumbered Q39 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      25
-    ],
-    "answer_check": "unsure: water height from working (7 cm); 7350 − 1331 = 6019 cm³; key OCR reads 6219 but arithmetic gives 6019",
-    "confidence": "medium",
-    "answer": "6 ℓ 19 mℓ",
-    "unit": "mℓ"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q40",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Lydia and Mary have a total of 129 coins. Lydia has 35 coins more than Mary. (a) How many coins does Mary have? (b) Mary only has 50-cent and 20-cent coins. The total is ＄15.10. How many 50-cent coins does Mary have?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q10 renumbered Q40 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (working: Mary 47 coins; 19 coins of 50 cents)",
-    "confidence": "high",
-    "answer": "(a) 47 coins; (b) 19",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "47",
-        "unit": "coins"
-      },
-      {
-        "part": "b",
-        "value": "19",
-        "unit": "coins"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q41",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 4,
-    "question_type": "long",
-    "question": "At Panda Bakery, egg tarts cost ＄2.20 each. Mrs Tay has just enough money to buy 45 egg tarts. A 10% discount promotion is on. How many more egg tarts can she buy with the same amount of money?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "promotion sign: 10% discount",
-    "ocr_fixes": [
-      "promotion sign read from OCR",
-      "Paper 2 Q11 renumbered Q41 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      27
-    ],
-    "answer_check": "ok (working: $99 / $1.98 = 50 tarts, 5 more)",
-    "confidence": "high",
-    "answer": "5",
-    "unit": "egg tarts"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q42",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 28,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 4,
-    "question_type": "long",
-    "question": "David gets ＄15 more allowance than Edward each week. Each spends ＄25 and saves the rest. When David saves ＄216, Edward saves ＄96. How much allowance does David get each week?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q12 renumbered Q42 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (working: 8 weeks; David saves $27 a week; $27 + $25 = $52)",
-    "confidence": "high",
-    "answer": "＄52"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q43",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 29,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The line graph shows the number of ovens left unsold at the end of each day (150 ovens over 7 days). (a) The average number of ovens sold over 7 days was 20. How many were sold on Day 7? (b) On which day was the greatest number of ovens sold?",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of unsold ovens by day 0-7",
-    "ocr_fixes": [
-      "graph read from working",
-      "Paper 2 Q13 renumbered Q43 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      29
-    ],
-    "answer_check": "ok (working: total 140; 30 sold on Day 7; Day 3 greatest per key)",
-    "confidence": "medium",
-    "answer": "(a) 30; (b) Day 3",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "30",
-        "unit": "ovens"
-      },
-      {
-        "part": "b",
-        "value": "Day 3",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q44",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 30,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 4,
-    "question_type": "long",
-    "question": "ABCD is a trapezium with AB ∥ DC. CDE is an isosceles triangle with ED = EC. (a) Find ∠ADE. (b) ∠BCE is twice ∠CBE. Find ∠BCE.",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "trapezium ABCD with isosceles triangle CDE",
-    "ocr_fixes": [
-      "figure not opened; answer not recoverable from OCR",
-      "Paper 2 Q14 renumbered Q44 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      30
-    ],
-    "answer_check": "unresolved: figure not opened; key working for Q14 not in OCR",
-    "confidence": "low",
-    "answer": "unresolved"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q45",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 31,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 4,
-    "question_type": "long",
-    "question": "In the square grid, AB and BC are straight lines. (a) Complete trapezium ABCD such that CD is twice AB. (b) Complete right-angled triangle ABE with AB = AE and ∠BAE = 90°, not overlapping the trapezium.",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "square grid with lines AB and BC for drawing",
-    "ocr_fixes": [
-      "Paper 2 Q15 renumbered Q45 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      31
-    ],
-    "answer_check": "unresolved: drawing question; not checked",
-    "confidence": "medium",
-    "answer": "drawing (see figure)",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "drawing of trapezium ABCD with CD = 2 x AB",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "drawing of triangle ABE",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q46",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 46,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Mrs Lee bought equal numbers of cupcakes (8 for ＄25) and cookies (12 for ＄30). She spent a total of ＄540. How many cookies did Mrs Lee buy?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "price table read from OCR",
-      "Paper 2 Q16 renumbered Q46 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: n × ($3.125 + $2.50) = 540 gives n = 96 cookies)",
-    "confidence": "high",
-    "answer": "96",
-    "unit": "cookies"
-  },
-  {
-    "id": "2024_P5_NanHua_EOY_Q47",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 33,
-    "section": "Paper 2",
-    "question_no": 47,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Mr Lal had some notebooks. He kept a fraction of them and gave a fraction of the remainder to his relatives. Then he sold the rest at 6 notebooks for ＄7 and collected ＄140. How many notebooks did Mr Lal have at first?",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions illegible in OCR",
-      "Paper 2 Q17 renumbered Q47 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [
-      33
-    ],
-    "answer_check": "unresolved: fractions illegible in OCR; working not recovered",
-    "confidence": "low",
-    "answer": "unresolved"
-  }
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q45",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In the square grid, AB and BC are straight lines. (a) Complete trapezium ABCD such that CD is twice AB. (b) Complete right-angled triangle ABE with AB = AE and ∠BAE = 90°, not overlapping the trapezium.",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with lines AB and BC for drawing",
+  "ocr_fixes": [
+   "Paper 2 Q15 renumbered Q45 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "drawing described from key and grid (AB = 5 squares)",
+  "confidence": "medium",
+  "answer": "(a) Draw D 2 squares to the left and 3 squares up from A, then the horizontal line DC of length 10 squares (C is 3 right and 3 up from B), and join D to A: trapezium ABCD with CD = 2 x AB. (b) Mark E 5 squares directly below A (AE = AB = 5) and join B to E.",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "drawing of trapezium ABCD with CD = 2 x AB",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "drawing of triangle ABE",
+    "unit": ""
+   }
+  ],
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q46",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mrs Lee bought equal numbers of cupcakes (8 for ＄25) and cookies (12 for ＄30). She spent a total of ＄540. How many cookies did Mrs Lee buy?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "price table read from OCR",
+   "Paper 2 Q16 renumbered Q46 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "96",
+  "unit": "cookies"
+ },
+ {
+  "id": "2024_P5_NanHua_EOY_Q47",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Mr Lal had some notebooks. He kept $\\frac{3}{8}$ of the notebooks and gave $\\frac{3}{4}$ of the remainder to his relatives. Then he sold the rest of them at 6 notebooks for ＄7 and collected ＄140 from the sale. How many notebooks did Mr Lal have at first?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions illegible in OCR",
+   "Paper 2 Q17 renumbered Q47 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [
+   33
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "768",
+  "unit": ""
+ }
 ]

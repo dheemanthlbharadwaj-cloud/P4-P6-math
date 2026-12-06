@@ -1,1681 +1,1682 @@
 [
-  {
-    "id": "2023_P5_MarisStella_EOY_Q01",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "$70\\,000 + 9000 + 200 + 5 =$ ______",
-    "options": {
-      "1": "70 925",
-      "2": "79 025",
-      "3": "79 205",
-      "4": "79 250"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+ {
+  "id": "2023_P5_MarisStella_EOY_Q01",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "$70\\,000 + 9000 + 200 + 5 =$ ______",
+  "options": {
+   "1": "70 925",
+   "2": "79 025",
+   "3": "79 205",
+   "4": "79 250"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q02",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The digit 4 in 458 321 is in the ______ place.",
-    "options": {
-      "1": "hundreds",
-      "2": "thousands",
-      "3": "ten thousands",
-      "4": "hundred thousands"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q02",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The digit 4 in 458 321 is in the ______ place.",
+  "options": {
+   "1": "hundreds",
+   "2": "thousands",
+   "3": "ten thousands",
+   "4": "hundred thousands"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q03",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Arrange these fractions from greatest to smallest.\n$\\frac{7}{6}$, $\\frac{4}{3}$, $1\\frac{1}{2}$",
-    "options": {
-      "1": "$\\frac{7}{6}$, $\\frac{4}{3}$, $1\\frac{1}{2}$",
-      "2": "$\\frac{4}{3}$, $\\frac{7}{6}$, $1\\frac{1}{2}$",
-      "3": "$1\\frac{1}{2}$, $\\frac{4}{3}$, $\\frac{7}{6}$",
-      "4": "$1\\frac{1}{2}$, $\\frac{7}{6}$, $\\frac{4}{3}$"
-    },
-    "answer_key": "3",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q03",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Arrange these fractions from greatest to smallest.\n$\\frac{7}{6}$, $\\frac{4}{3}$, $1\\frac{1}{2}$",
+  "options": {
+   "1": "$\\frac{7}{6}$, $\\frac{4}{3}$, $1\\frac{1}{2}$",
+   "2": "$\\frac{4}{3}$, $\\frac{7}{6}$, $1\\frac{1}{2}$",
+   "3": "$1\\frac{1}{2}$, $\\frac{4}{3}$, $\\frac{7}{6}$",
+   "4": "$1\\frac{1}{2}$, $\\frac{7}{6}$, $\\frac{4}{3}$"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q04",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is likely to be the mass of a pear?",
-    "options": {
-      "1": "12 g",
-      "2": "120 g",
-      "3": "1200 g",
-      "4": "12 000 g"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "picture of a pear",
-    "ocr_fixes": [
-      "units re-read from image"
-    ],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q04",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is likely to be the mass of a pear?",
+  "options": {
+   "1": "12 g",
+   "2": "120 g",
+   "3": "1200 g",
+   "4": "12 000 g"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q05",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which decimal is greater than 0.08 but smaller than 0.17?",
-    "options": {
-      "1": "0.01",
-      "2": "0.10",
-      "3": "0.18",
-      "4": "0.90"
-    },
-    "answer_key": "2",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "picture of a pear",
+  "ocr_fixes": [
+   "units re-read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q05",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which decimal is greater than 0.08 but smaller than 0.17?",
+  "options": {
+   "1": "0.01",
+   "2": "0.10",
+   "3": "0.18",
+   "4": "0.90"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q06",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the scale below, what is the value of A?",
-    "options": {
-      "1": "2.70 kg",
-      "2": "2.75 kg",
-      "3": "2.90 kg",
-      "4": "3.00 kg"
-    },
-    "answer_key": "1",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "weighing scale 2.0 kg to 2.5 kg with arrow A",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok (key; scale not counted independently)",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q06",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the scale below, what is the value of A?",
+  "options": {
+   "1": "2.70 kg",
+   "2": "2.75 kg",
+   "3": "2.90 kg",
+   "4": "3.00 kg"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q07",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A solid cuboid has a height of 8 cm and a square base of sides 5 cm. Find its volume.",
-    "options": {
-      "1": "40 cm$^3$",
-      "2": "200 cm$^3$",
-      "3": "240 cm$^3$",
-      "4": "320 cm$^3$"
-    },
-    "answer_key": "2",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "cuboid 8 cm by 5 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "weighing scale 2.0 kg to 2.5 kg with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed); scale 2.0-2.5 has 10 divisions (0.05 each), A is 14 divisions after 2.0 = 2.70; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q07",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A solid cuboid has a height of 8 cm and a square base of sides 5 cm. Find its volume.",
+  "options": {
+   "1": "40 cm$^3$",
+   "2": "200 cm$^3$",
+   "3": "240 cm$^3$",
+   "4": "320 cm$^3$"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q08",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A machine takes 2 min to print 6 posters. At the same rate, how long will it take to print 48 posters?",
-    "options": {
-      "1": "8 min",
-      "2": "12 min",
-      "3": "16 min",
-      "4": "24 min"
-    },
-    "answer_key": "3",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 8 cm by 5 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q08",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A machine takes 2 min to print 6 posters. At the same rate, how long will it take to print 48 posters?",
+  "options": {
+   "1": "8 min",
+   "2": "12 min",
+   "3": "16 min",
+   "4": "24 min"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q09",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the figure below, AB and CD are straight lines.\nWhich of the following is true?",
-    "options": {
-      "1": "$\\angle r = \\angle u$",
-      "2": "$\\angle q + \\angle r = 180°$",
-      "3": "$\\angle q + \\angle r + \\angle s = 180°$",
-      "4": "$\\angle q + \\angle r + \\angle s + \\angle t = 360°$"
-    },
-    "answer_key": "3",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "lines AB, CD and a third line through a point with angles q, r, s, t, u",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q09",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, AB and CD are straight lines.\nWhich of the following is true?",
+  "options": {
+   "1": "$\\angle r = \\angle u$",
+   "2": "$\\angle q + \\angle r = 180°$",
+   "3": "$\\angle q + \\angle r + \\angle s = 180°$",
+   "4": "$\\angle q + \\angle r + \\angle s + \\angle t = 360°$"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q10",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Round off 87 954 to the nearest thousand.",
-    "options": {
-      "1": "80 000",
-      "2": "87 000",
-      "3": "88 000",
-      "4": "90 000"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines AB, CD and a third line through a point with angles q, r, s, t, u",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q10",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Round off 87 954 to the nearest thousand.",
+  "options": {
+   "1": "80 000",
+   "2": "87 000",
+   "3": "88 000",
+   "4": "90 000"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q11",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 11,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The heights of four boys are given in the table below.\nWho is the tallest?",
-    "options": {
-      "1": "Ali",
-      "2": "Bala",
-      "3": "Chenle",
-      "4": "Danial"
-    },
-    "answer_key": "1",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "table: Ali 1.6 m, Bala 1 m 32 cm, Chenle 145 cm, Danial 1 1/2 m",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q11",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The heights of four boys are given in the table below.\nWho is the tallest?",
+  "options": {
+   "1": "Ali",
+   "2": "Bala",
+   "3": "Chenle",
+   "4": "Danial"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q12",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "There are 24 yellow balloons and 56 purple balloons. What is the ratio of the number of purple to yellow balloons?",
-    "options": {
-      "1": "3 : 7",
-      "2": "7 : 3",
-      "3": "3 : 10",
-      "4": "7 : 10"
-    },
-    "answer_key": "2",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Ali 1.6 m, Bala 1 m 32 cm, Chenle 145 cm, Danial 1 1/2 m",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q12",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "There are 24 yellow balloons and 56 purple balloons. What is the ratio of the number of purple to yellow balloons?",
+  "options": {
+   "1": "3 : 7",
+   "2": "7 : 3",
+   "3": "3 : 10",
+   "4": "7 : 10"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q13",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Which one of the following is the greatest in value?",
-    "options": {
-      "1": "$32 \\div 100$",
-      "2": "$32 \\div 1000$",
-      "3": "$320 \\div 100$",
-      "4": "$320 \\div 1000$"
-    },
-    "answer_key": "3",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q13",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which one of the following is the greatest in value?",
+  "options": {
+   "1": "$32 \\div 100$",
+   "2": "$32 \\div 1000$",
+   "3": "$320 \\div 100$",
+   "4": "$320 \\div 1000$"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q14",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "$\\frac{2}{3}$ of a number is 12. What is $\\frac{1}{2}$ of the number?",
-    "options": {
-      "1": "8",
-      "2": "9",
-      "3": "18",
-      "4": "4"
-    },
-    "answer_key": "2",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Q number read as 44"
-    ],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q14",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$\\frac{2}{3}$ of a number is 12. What is $\\frac{1}{2}$ of the number?",
+  "options": {
+   "1": "8",
+   "2": "9",
+   "3": "18",
+   "4": "4"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q15",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "What is the least number of cubes to be added to the solid figure below to form a cuboid?",
-    "options": {
-      "1": "5",
-      "2": "7",
-      "3": "12",
-      "4": "22"
-    },
-    "answer_key": "2",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "solid of 4 cubes (one stacked on top)",
-    "ocr_fixes": [
-      "Q number read as 45"
-    ],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 44"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q15",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the least number of cubes to be added to the solid figure below to form a cuboid?",
+  "options": {
+   "1": "5",
+   "2": "7",
+   "3": "12",
+   "4": "22"
   },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q16",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 16,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of $50 - (6 + 8) \\div 2 \\times 3$.",
-    "answer": "29",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'=' -> '÷'"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q17",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 17,
-    "marks": 1,
-    "question_type": "short",
-    "question": "The capacity of a container is 28 ℓ. It takes 7 min to fill up the tank. What is the rate of water flowing into the tank per minute?",
-    "answer": "4",
-    "unit": "ℓ/min",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Q number read as 17"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q18",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 18,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the largest multiple of 8 that is smaller than 60.",
-    "answer": "56",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Q number read as 48"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q19",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 19,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of $45 \\div 200$. Express your answer as a fraction in its simplest form.",
-    "answer": "$\\frac{9}{40}$",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q20",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 20,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Express $4\\frac{5}{9}$ as a decimal correct to 2 decimal places.",
-    "answer": "4.56",
-    "unit": "",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q21",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Eric saved ＄20 000 in a bank for one year. The bank paid 2% interest rate at the end of each year. How much did he earn as interest at the end of the year?",
-    "answer": "400",
-    "unit": "＄",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q22",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Kala had 40 more chocolates than Jackson at first. Jackson gave 10 of his chocolates to Kala. In the end, Kala has five times as many chocolates as Jackson.\nHow many chocolates did Jackson have in the end?",
-    "answer": "15",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q23",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "short",
-    "question": "ABC is a right-angled triangle. Find the area of triangle ABC.",
-    "answer": "24",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "right-angled triangle ABC with sides 8 cm, 6 cm, 10 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      14
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q24",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "short",
-    "question": "2 pencils and 4 notebooks cost ＄26. 4 pencils and 2 notebooks cost ＄22. Find the cost of 1 notebook.",
-    "answer": "5",
-    "unit": "＄",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      14
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q25",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Jan drew 3 ovals of different sizes to form a figure below. The areas of the 3 ovals were in the ratio 12 : 10 : 3. She then shaded some parts of the figure as shown.\nWhat fraction of the figure was unshaded?",
-    "answer": "$\\frac{7}{12}$",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": true,
-    "figure_note": "three nested ovals with some parts shaded",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "ok (key; shading not independently verified)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q26",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The table below shows the charges for renting a bicycle at Pasir Ris Park.\nAdam rented a bicycle from 2.00 to 4.50 pm. How much did he pay for the rental?",
-    "answer": "16",
-    "unit": "＄",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "table: first hour ＄6; every additional 30 min or less ＄2.50",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q27",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 16,
-    "section": "Paper 1 Booklet B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure shows five roads drawn on a map in a square grid.\nName the two pairs of roads that are parallel to each other.",
-    "answer": "Road C and Road D; Road B and Road E",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "1",
-        "value": "Road C and Road D",
-        "unit": ""
-      },
-      {
-        "part": "2",
-        "value": "Road B and Road E",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "map grid with Roads A to E",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      16
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q28",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 17,
-    "section": "Paper 1 Booklet B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The graph below shows the total number of books borrowed from the library from January to April.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "In which 1-month interval was there an increase in the number of books borrowed?"
-      },
-      {
-        "part": "b",
-        "text": "There were ______ more books borrowed in March than April."
-      }
-    ],
-    "answer": "(a) January and February; (b) 4",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "January and February",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "4",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of books borrowed Jan to Apr",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      17
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q29",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 18,
-    "section": "Paper 1 Booklet B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "AB is one side of rhombus ABCD.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Use a pencil to complete the drawing of rhombus ABCD. Label points C and D clearly."
-      },
-      {
-        "part": "b",
-        "text": "Measure $\\angle BAD$."
-      }
-    ],
-    "answer": "(a) (drawing); (b) 70",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "(drawing)",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "70",
-        "unit": "°"
-      }
-    ],
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "dot grid with points A and B (two sides of the rhombus drawn)",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok (part a is a drawing; part b read from key)",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q30",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 19,
-    "section": "Paper 1 Booklet B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure below, a rectangular piece of paper is folded along a straight line EF. Find $\\angle AFB$.",
-    "answer": "26",
-    "unit": "°",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles",
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle folded along EF with angle 58°",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q31",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "What fraction of the rectangles below are shaded?",
-    "answer": "$\\frac{5}{12}$",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "12 rectangles, 5 shaded",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      23
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q32",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure below, VZY is a straight line. Find the value of $\\angle a$.",
-    "answer": "58",
-    "unit": "°",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight line VZY with ZW and ZX, right angle and 32°",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      23
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q33",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The rectangular tank below is $\\frac{3}{5}$ filled with water. How much more water is needed to fill the rectangular tank to the brim?",
-    "answer": "1344",
-    "unit": "mℓ",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "tank 35 cm by 8 cm by 12 cm, 3/5 filled",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      24
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q34",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "WXYZ is a trapezium and WZ = WX.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Each statement is true, false or not possible to tell. $\\angle XWZ + \\angle WZY = 180°$"
-      },
-      {
-        "part": "b",
-        "text": "$\\angle WXZ = 30°$"
-      }
-    ],
-    "answer": "(a) True; (b) False",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "True",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "False",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "trapezium WXYZ with 120° at Y",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      24
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q35",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure below shows a rectangle that has been cut into 4 triangles, W, X, Y and Z. Find the area of triangle Y.",
-    "answer": "20",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle cut into 4 triangles, W 38, X 16, Z 42 cm2",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      25
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q36",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 3,
-    "question_type": "long",
-    "question": "A baker had some flour. After he used $4\\frac{3}{5}$ kg of flour to bake a cake, he bought another $2\\frac{1}{2}$ kg of flour. He had 9 kg of flour now. How much flour did he have at first?",
-    "answer": "$11\\frac{1}{10}$",
-    "unit": "kg",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions read from image"
-    ],
-    "checked_against_image": [
-      26
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q37",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 3,
-    "question_type": "long",
-    "question": "In a carpark, there are cars and bicycles. There are 24 more cars than bicycles. There are 276 wheels altogether in that carpark. How many bicycles are there altogether?",
-    "answer": "30",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      26
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q38",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Container A contained 1.05 kg of rice. Container B contained 3.09 kg of rice. After an equal amount of rice was removed from each container, Container B now has 4 times as much rice as Container A. How much rice was removed from each container? Give your answer in kilograms.",
-    "answer": "0.37",
-    "unit": "kg",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'71.05' -> '1.05'"
-    ],
-    "checked_against_image": [
-      27
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q39",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The average mass of 6 boys in a room was 52 kg. When 2 boys left the room, the average mass of the boys left was 48 kg. What was the average mass of the 2 boys who left the room?",
-    "answer": "60",
-    "unit": "kg",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      27
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q40",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 28,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Sheena was given ＄8 as pocket money each day. On Mondays to Fridays, she spent ＄5.60 every day and saved the rest. She did not spend any money on the weekends and saved her pocket money. Sheena started saving on Monday. How many days would it take for Sheena to save ＄35.20?",
-    "answer": "10",
-    "unit": "days",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      28
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q41",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 29,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 3,
-    "question_type": "long",
-    "question": "80 students were asked to choose one sport: basketball, badminton or table tennis. The graph below shows the number of students who chose each sport. The number of students is not shown on the scale.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "A total of ______ students chose Badminton and Table Tennis."
-      },
-      {
-        "part": "b",
-        "text": "______ % of the students chose Basketball"
-      }
-    ],
-    "answer": "(a) 50; (b) 37.5",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "50",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "37.5",
-        "unit": "%"
-      }
-    ],
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "bar graph of Basketball, Badminton, Table Tennis without scale numbers",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      29
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q42",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 30,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The ratio of the number of apples to mangoes sold by Shop A is 4 : 3. The ratio of the number of apples to mangoes sold by Shop B is 3 : 2. Shop A and B sold an equal number of mangoes. 70 more apples were sold in Shop B than in Shop A.\nHow many apples and mangoes were sold in total in Shop B?",
-    "answer": "1050",
-    "unit": "",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      30
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q43",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 31,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The figure below is not drawn to scale. It is made up of rhombus CDEF and triangles CGF and ABG. AB = BG. Find",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "$\\angle ABG$"
-      },
-      {
-        "part": "b",
-        "text": "$\\angle BCH$"
-      }
-    ],
-    "answer": "(a) 50; (b) 29",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "50",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "29",
-        "unit": "°"
-      }
-    ],
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Triangles",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "rhombus CDEF with triangles CGF and ABG, angles 79°, 112°, 65°",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      31
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q44",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The brochure below shows the details on a sale in Shop A: 35% discount.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Anita bought 2 of the same leather bags during a sale in Shop A. The usual price of the leather bag was ＄450. Find the amount of discount she received for both bags."
-      },
-      {
-        "part": "b",
-        "text": "Meili bought a backpack at the sale. The usual price of the backpack was 40% of the usual price of the leather bag. What was the discounted price of the backpack?"
-      }
-    ],
-    "answer": "(a) 315; (b) 117",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "315",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "117",
-        "unit": "＄"
-      }
-    ],
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "sale brochure: 35 % discount",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      32
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q45",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 33,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Siti's mother gave her some money. Siti had just enough money to buy 68 files at the usual price. During a sale, Siti was given a discount of ＄3.40 for each file. As a result, she was able to buy 19 more files and had ＄3.20 left.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What was the price of one file during the sale?"
-      },
-      {
-        "part": "b",
-        "text": "How much did Siti's mother give her?"
-      }
-    ],
-    "answer": "(a) 12; (b) 1047.20",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "12",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "1047.20",
-        "unit": "＄"
-      }
-    ],
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      33
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q46",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 34,
-    "section": "Paper 2",
-    "question_no": 46,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Ali and Betty had a total of ＄5700. After Ali spent $\\frac{1}{3}$ of his money and Betty spent $\\frac{2}{5}$ of her money, they had an equal amount left. Betty then used $\\frac{3}{4}$ of the amount she had left to buy a laptop and gave the remaining amount to her sister and brother. Betty's brother received 3 times the amount that Betty's sister received.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How much did Betty have at first?"
-      },
-      {
-        "part": "b",
-        "text": "How much did Betty's sister receive?"
-      }
-    ],
-    "answer": "(a) 3000; (b) 112.50",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "3000",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "112.50",
-        "unit": "＄"
-      }
-    ],
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      34
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2023_P5_MarisStella_EOY_Q47",
-    "grade": "P5",
-    "year": "2023",
-    "school": "Maris Stella",
-    "exam": "EOY",
-    "source": "(Maris Stella) (EOY) (2023)",
-    "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
-    "source_pdf_page": 35,
-    "section": "Paper 2",
-    "question_no": 47,
-    "marks": 5,
-    "question_type": "long",
-    "question": "The area of triangle PRQ is 16 cm$^2$. QRST is a square. WQUV is a rectangle and ZRS and ZTU are right-angled triangles. WQ = QR, ZS = 5 cm and WV = 17 cm.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What is the length of RQ?"
-      },
-      {
-        "part": "b",
-        "text": "Find the total area of the figure below."
-      }
-    ],
-    "answer": "(a) 8; (b) 278.5",
-    "unit": "",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "8",
-        "unit": "cm"
-      },
-      {
-        "part": "b",
-        "value": "278.5",
-        "unit": "cm$^2$"
-      }
-    ],
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "figure with triangle PRQ, square QRST, rectangle WQUV and triangles ZRS, ZTU",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      35
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  }
+  "answer_key": "2",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of 4 cubes (one stacked on top)",
+  "ocr_fixes": [
+   "Q number read as 45"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q16",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $50 - (6 + 8) \\div 2 \\times 3$.",
+  "answer": "29",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'=' -> '÷'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q17",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "The capacity of a container is 28 ℓ. It takes 7 min to fill up the tank. What is the rate of water flowing into the tank per minute?",
+  "answer": "4",
+  "unit": "ℓ/min",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 17"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q18",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the largest multiple of 8 that is smaller than 60.",
+  "answer": "56",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 48"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q19",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $45 \\div 200$. Express your answer as a fraction in its simplest form.",
+  "answer": "$\\frac{9}{40}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q20",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Express $4\\frac{5}{9}$ as a decimal correct to 2 decimal places.",
+  "answer": "4.56",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q21",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Eric saved ＄20 000 in a bank for one year. The bank paid 2% interest rate at the end of each year. How much did he earn as interest at the end of the year?",
+  "answer": "400",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q22",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Kala had 40 more chocolates than Jackson at first. Jackson gave 10 of his chocolates to Kala. In the end, Kala has five times as many chocolates as Jackson.\nHow many chocolates did Jackson have in the end?",
+  "answer": "15",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q23",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABC is a right-angled triangle. Find the area of triangle ABC.",
+  "answer": "24",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angled triangle ABC with sides 8 cm, 6 cm, 10 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q24",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "2 pencils and 4 notebooks cost ＄26. 4 pencils and 2 notebooks cost ＄22. Find the cost of 1 notebook.",
+  "answer": "5",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q25",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jan drew 3 ovals of different sizes to form a figure below. The areas of the 3 ovals were in the ratio 12 : 10 : 3. She then shaded some parts of the figure as shown.\nWhat fraction of the figure was unshaded?",
+  "answer": "$\\frac{7}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "three nested ovals with some parts shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed); key 7/12: unshaded = middle oval 10u minus inner 3u = 7u of 12u",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q26",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the charges for renting a bicycle at Pasir Ris Park.\nAdam rented a bicycle from 2.00 to 4.50 pm. How much did he pay for the rental?",
+  "answer": "16",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table: first hour ＄6; every additional 30 min or less ＄2.50",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q27",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows five roads drawn on a map in a square grid.\nName the two pairs of roads that are parallel to each other.",
+  "answer": "Road C and Road D; Road B and Road E",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "1",
+    "value": "Road C and Road D",
+    "unit": ""
+   },
+   {
+    "part": "2",
+    "value": "Road B and Road E",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "map grid with Roads A to E",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q28",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The graph below shows the total number of books borrowed from the library from January to April.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "In which 1-month interval was there an increase in the number of books borrowed?"
+   },
+   {
+    "part": "b",
+    "text": "There were ______ more books borrowed in March than April."
+   }
+  ],
+  "answer": "(a) January and February; (b) 4",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "January and February",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "4",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of books borrowed Jan to Apr",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q29",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "AB is one side of rhombus ABCD.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Use a pencil to complete the drawing of rhombus ABCD. Label points C and D clearly."
+   },
+   {
+    "part": "b",
+    "text": "Measure $\\angle BAD$."
+   }
+  ],
+  "answer": "(a) The drawing already shows AD going 2 dots right and 3 dots down from A. Draw C = 2 dots right and 3 dots down from B (the dot 6 rows directly below A), join B-C and D-C, and label C and D. (b) 70",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "D is 2 right, 3 down from A (already drawn end of line); C is 2 right, 3 down from B, i.e. 6 rows directly below A; join BC and DC",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "70",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "dot grid with points A and B (two sides of the rhombus drawn)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed); (b) angle BAD from the grid vectors = 70 deg, matches key",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q30",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, a rectangular piece of paper is folded along a straight line EF. Find $\\angle AFB$.",
+  "answer": "26",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle folded along EF with angle 58°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q31",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What fraction of the rectangles below are shaded?",
+  "answer": "$\\frac{5}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "12 rectangles, 5 shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q32",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, VZY is a straight line. Find the value of $\\angle a$.",
+  "answer": "58",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight line VZY with ZW and ZX, right angle and 32°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q33",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The rectangular tank below is $\\frac{3}{5}$ filled with water. How much more water is needed to fill the rectangular tank to the brim?",
+  "answer": "1344",
+  "unit": "mℓ",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "tank 35 cm by 8 cm by 12 cm, 3/5 filled",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q34",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "WXYZ is a trapezium and WZ = WX.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Each statement is true, false or not possible to tell. $\\angle XWZ + \\angle WZY = 180°$"
+   },
+   {
+    "part": "b",
+    "text": "$\\angle WXZ = 30°$"
+   }
+  ],
+  "answer": "(a) True; (b) False",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "False",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium WXYZ with 120° at Y",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q35",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below shows a rectangle that has been cut into 4 triangles, W, X, Y and Z. Find the area of triangle Y.",
+  "answer": "20",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle cut into 4 triangles, W 38, X 16, Z 42 cm2",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q36",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A baker had some flour. After he used $4\\frac{3}{5}$ kg of flour to bake a cake, he bought another $2\\frac{1}{2}$ kg of flour. He had 9 kg of flour now. How much flour did he have at first?",
+  "answer": "$11\\frac{1}{10}$",
+  "unit": "kg",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q37",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In a carpark, there are cars and bicycles. There are 24 more cars than bicycles. There are 276 wheels altogether in that carpark. How many bicycles are there altogether?",
+  "answer": "30",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q38",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Container A contained 1.05 kg of rice. Container B contained 3.09 kg of rice. After an equal amount of rice was removed from each container, Container B now has 4 times as much rice as Container A. How much rice was removed from each container? Give your answer in kilograms.",
+  "answer": "0.37",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'71.05' -> '1.05'"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q39",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The average mass of 6 boys in a room was 52 kg. When 2 boys left the room, the average mass of the boys left was 48 kg. What was the average mass of the 2 boys who left the room?",
+  "answer": "60",
+  "unit": "kg",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q40",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Sheena was given ＄8 as pocket money each day. On Mondays to Fridays, she spent ＄5.60 every day and saved the rest. She did not spend any money on the weekends and saved her pocket money. Sheena started saving on Monday. How many days would it take for Sheena to save ＄35.20?",
+  "answer": "10",
+  "unit": "days",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q41",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 3,
+  "question_type": "long",
+  "question": "80 students were asked to choose one sport: basketball, badminton or table tennis. The graph below shows the number of students who chose each sport. The number of students is not shown on the scale.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "A total of ______ students chose Badminton and Table Tennis."
+   },
+   {
+    "part": "b",
+    "text": "______ % of the students chose Basketball"
+   }
+  ],
+  "answer": "(a) 50; (b) 37.5",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "50",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "37.5",
+    "unit": "%"
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of Basketball, Badminton, Table Tennis without scale numbers",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q42",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The ratio of the number of apples to mangoes sold by Shop A is 4 : 3. The ratio of the number of apples to mangoes sold by Shop B is 3 : 2. Shop A and B sold an equal number of mangoes. 70 more apples were sold in Shop B than in Shop A.\nHow many apples and mangoes were sold in total in Shop B?",
+  "answer": "1050",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q43",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is not drawn to scale. It is made up of rhombus CDEF and triangles CGF and ABG. AB = BG. Find",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "$\\angle ABG$"
+   },
+   {
+    "part": "b",
+    "text": "$\\angle BCH$"
+   }
+  ],
+  "answer": "(a) 50; (b) 29",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "50",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "29",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rhombus CDEF with triangles CGF and ABG, angles 79°, 112°, 65°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q44",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The brochure below shows the details on a sale in Shop A: 35% discount.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Anita bought 2 of the same leather bags during a sale in Shop A. The usual price of the leather bag was ＄450. Find the amount of discount she received for both bags."
+   },
+   {
+    "part": "b",
+    "text": "Meili bought a backpack at the sale. The usual price of the backpack was 40% of the usual price of the leather bag. What was the discounted price of the backpack?"
+   }
+  ],
+  "answer": "(a) 315; (b) 117",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "315",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "117",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "sale brochure: 35 % discount",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q45",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Siti's mother gave her some money. Siti had just enough money to buy 68 files at the usual price. During a sale, Siti was given a discount of ＄3.40 for each file. As a result, she was able to buy 19 more files and had ＄3.20 left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the price of one file during the sale?"
+   },
+   {
+    "part": "b",
+    "text": "How much did Siti's mother give her?"
+   }
+  ],
+  "answer": "(a) 12; (b) 1047.20",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "1047.20",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q46",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Ali and Betty had a total of ＄5700. After Ali spent $\\frac{1}{3}$ of his money and Betty spent $\\frac{2}{5}$ of her money, they had an equal amount left. Betty then used $\\frac{3}{4}$ of the amount she had left to buy a laptop and gave the remaining amount to her sister and brother. Betty's brother received 3 times the amount that Betty's sister received.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much did Betty have at first?"
+   },
+   {
+    "part": "b",
+    "text": "How much did Betty's sister receive?"
+   }
+  ],
+  "answer": "(a) 3000; (b) 112.50",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "3000",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "112.50",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_MarisStella_EOY_Q47",
+  "grade": "P5",
+  "year": "2023",
+  "school": "Maris Stella",
+  "exam": "EOY",
+  "source": "(Maris Stella) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-MarisStella.pdf",
+  "source_pdf_page": 35,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The area of triangle PRQ is 16 cm$^2$. QRST is a square. WQUV is a rectangle and ZRS and ZTU are right-angled triangles. WQ = QR, ZS = 5 cm and WV = 17 cm.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the length of RQ?"
+   },
+   {
+    "part": "b",
+    "text": "Find the total area of the figure below."
+   }
+  ],
+  "answer": "(a) 8; (b) 278.5",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "8",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "278.5",
+    "unit": "cm$^2$"
+   }
+  ],
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "figure with triangle PRQ, square QRST, rectangle WQUV and triangles ZRS, ZTU",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
 ]

@@ -1,1722 +1,1724 @@
 [
-  {
-    "id": "2025_P5_HenryPark_EOY_Q01",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "$30\\,000 + 7000 + 900 + 5 =$ ______",
-    "options": {
-      "1": "37 950",
-      "2": "37 905",
-      "3": "37 095",
-      "4": "30 795"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+ {
+  "id": "2025_P5_HenryPark_EOY_Q01",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "$30\\,000 + 7000 + 900 + 5 =$ ______",
+  "options": {
+   "1": "37 950",
+   "2": "37 905",
+   "3": "37 095",
+   "4": "30 795"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q02",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is equal to $7\\frac{5}{6}$?",
-    "options": {
-      "1": "$\\frac{35}{6}$",
-      "2": "$\\frac{41}{6}$",
-      "3": "$\\frac{47}{6}$",
-      "4": "$\\frac{75}{6}$"
-    },
-    "answer_key": "3",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "mixed number and options read from image"
-    ],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q02",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is equal to $7\\frac{5}{6}$?",
+  "options": {
+   "1": "$\\frac{35}{6}$",
+   "2": "$\\frac{41}{6}$",
+   "3": "$\\frac{47}{6}$",
+   "4": "$\\frac{75}{6}$"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q03",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Round 4.675 to 2 decimal places.",
-    "options": {
-      "1": "4.60",
-      "2": "4.67",
-      "3": "4.68",
-      "4": "4.70"
-    },
-    "answer_key": "3",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed number and options read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q03",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Round 4.675 to 2 decimal places.",
+  "options": {
+   "1": "4.60",
+   "2": "4.67",
+   "3": "4.68",
+   "4": "4.70"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q04",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is the value of $42 - (8 + 16) \\div 3 \\times 2$?",
-    "options": {
-      "1": "38",
-      "2": "12",
-      "3": "3",
-      "4": "26"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "operators read as division and multiplication (only reading giving key 26)"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "solved:26 ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q04",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of $42 - (8 + 16) \\div 3 \\times 2$?",
+  "options": {
+   "1": "38",
+   "2": "12",
+   "3": "3",
+   "4": "26"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q05",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Ali folds 10 stars in 6 minutes. At this rate, how many stars can he fold in 30 minutes?",
-    "options": {
-      "1": "18",
-      "2": "50",
-      "3": "60",
-      "4": "300"
-    },
-    "answer_key": "2",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "operators read as division and multiplication (only reading giving key 26)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed); 42-24/3x2=42-16=26; key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q05",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Ali folds 10 stars in 6 minutes. At this rate, how many stars can he fold in 30 minutes?",
+  "options": {
+   "1": "18",
+   "2": "50",
+   "3": "60",
+   "4": "300"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q06",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Timmy received ＄300 as a prize. He gave ＄60 to his parents. What percentage of the prize money did Timmy give to his parents?",
-    "options": {
-      "1": "20%",
-      "2": "40%",
-      "3": "60%",
-      "4": "80%"
-    },
-    "answer_key": "1",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q06",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Timmy received ＄300 as a prize. He gave ＄60 to his parents. What percentage of the prize money did Timmy give to his parents?",
+  "options": {
+   "1": "20%",
+   "2": "40%",
+   "3": "60%",
+   "4": "80%"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q07",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is 25 minutes before the time shown on the clock?",
-    "options": {
-      "1": "16 00",
-      "2": "16 55",
-      "3": "16 50",
-      "4": "17 35"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "analogue clock",
-    "ocr_fixes": [
-      "'1600' etc. -> 24-hour with space",
-      "option (2) '1655' -> 16 55"
-    ],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "1",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q07",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is 25 minutes before the time shown on the clock?",
+  "options": {
+   "1": "16 00",
+   "2": "16 55",
+   "3": "16 50",
+   "4": "17 35"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q08",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A solid cuboid of height 10 cm has a square base of side 4 cm. What is its volume?",
-    "options": {
-      "1": "40 cm$^3$",
-      "2": "64 cm$^3$",
-      "3": "160 cm$^3$",
-      "4": "400 cm$^3$"
-    },
-    "answer_key": "3",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "cuboid with height 10 cm and base 4 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "analogue clock",
+  "ocr_fixes": [
+   "'1600' etc. -> 24-hour with space",
+   "option (2) '1655' -> 16 55"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed); clock reads 5:20 pm (17:20): 17:20-25 min=16:55; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q08",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A solid cuboid of height 10 cm has a square base of side 4 cm. What is its volume?",
+  "options": {
+   "1": "40 cm$^3$",
+   "2": "64 cm$^3$",
+   "3": "160 cm$^3$",
+   "4": "400 cm$^3$"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q09",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the square grid, which of the following lines, when drawn, is parallel to QP?",
-    "options": {
-      "1": "AR",
-      "2": "BR",
-      "3": "CR",
-      "4": "DR"
-    },
-    "answer_key": "1",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "square grid with points A, B, C, D, P, Q, R",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      4
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "3",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid with height 10 cm and base 4 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q09",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the square grid, which of the following lines, when drawn, is parallel to QP?",
+  "options": {
+   "1": "AR",
+   "2": "BR",
+   "3": "CR",
+   "4": "DR"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q10",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The table shows the points scored by 5 participants in a game.\nParticipants A, B, C, D, E: number of points 12, 8, 18, 24, 42.\nWhich of the following bar graphs represents the information shown in the table above?",
-    "options": {
-      "1": "bar graph 1",
-      "2": "bar graph 2",
-      "3": "bar graph 3",
-      "4": "bar graph 4"
-    },
-    "answer_key": "4",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": true,
-    "figure_note": "table and four bar graphs",
-    "ocr_fixes": [
-      "table transcribed; options are graphs"
-    ],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "1",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with points A, B, C, D, P, Q, R",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed); QP goes 1 right, 3 up; AR is the same step; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q10",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The table shows the points scored by 5 participants in a game.\nParticipants A, B, C, D, E: number of points 12, 6, 18, 24, 12.\nWhich of the following bar graphs represents the information shown in the table above?",
+  "options": {
+   "1": "bar graph 1",
+   "2": "bar graph 2",
+   "3": "bar graph 3",
+   "4": "bar graph 4"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q11",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 11,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Pupils chose one sport to be played during PE lesson. The pie chart shows the different sports they chose. What fraction of the class chose Volleyball?",
-    "options": {
-      "1": "$\\frac{1}{4}$",
-      "2": "$\\frac{1}{5}$",
-      "3": "$\\frac{2}{5}$",
-      "4": "$\\frac{3}{10}$"
-    },
-    "answer_key": "2",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "pie chart: Badminton 15%, Netball, Volleyball, Tennis 30%, Rugby 10%",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "ok (key); options 3 and 4 not confirmed",
-    "confidence": "medium"
+  "answer_key": "4",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table and four bar graphs",
+  "ocr_fixes": [
+   "table transcribed; options are graphs"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed); table is A 12, B 6, C 18, D 24, E 12 (was misread as B 8, E 42); only graph 4 has heights 2:1:3:4:2 gridlines; key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q11",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Pupils chose one sport to be played during PE lesson. The pie chart shows the different sports they chose. What fraction of the class chose Volleyball?",
+  "options": {
+   "1": "$\\frac{1}{4}$",
+   "2": "$\\frac{1}{5}$",
+   "3": "$\\frac{2}{5}$",
+   "4": "$\\frac{3}{20}$"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q12",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "What percentage of 2 kg is 5 g?",
-    "options": {
-      "1": "0.25%",
-      "2": "0.4%",
-      "3": "2.5%",
-      "4": "4%"
-    },
-    "answer_key": "1",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "solved:0.25 ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart: Badminton 15%, Netball, Volleyball, Tennis 30%, Rugby 10%",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed); Netball 25% (right angle), Tennis 30, Rugby 10, Badminton 15, so Volleyball 20% = 1/5; key 2; option 4 is 3/20 (was 3/10)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q12",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What percentage of 2 kg is 5 g?",
+  "options": {
+   "1": "0.25%",
+   "2": "0.4%",
+   "3": "2.5%",
+   "4": "4%"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q13",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "In the figure, POQ is a straight line. $\\angle POS = 100^\\circ$ and $\\angle ROQ = 124^\\circ$. Find $\\angle ROS$.",
-    "options": {
-      "1": "24°",
-      "2": "44°",
-      "3": "56°",
-      "4": "80°"
-    },
-    "answer_key": "2",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight line POQ with rays OS and OR",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "solved:44 ok",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed); 5/2000 = 0.25%",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q13",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure, POQ is a straight line. $\\angle POS = 100^\\circ$ and $\\angle ROQ = 124^\\circ$. Find $\\angle ROS$.",
+  "options": {
+   "1": "24°",
+   "2": "44°",
+   "3": "56°",
+   "4": "80°"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q14",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "A box contains some stickers. The stickers can be shared equally among 6 children or 8 children with no remainder. What is the smallest possible number of stickers in the box?",
-    "options": {
-      "1": "16",
-      "2": "18",
-      "3": "24",
-      "4": "48"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight line POQ with rays OS and OR",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed); ROS = 100-(180-124)=44",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q14",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A box contains some stickers. The stickers can be shared equally among 6 children or 8 children with no remainder. What is the smallest possible number of stickers in the box?",
+  "options": {
+   "1": "16",
+   "2": "18",
+   "3": "24",
+   "4": "48"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q15",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 8,
-    "section": "Paper 1 Booklet A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The postal charges for sending mails to a country are shown.\nMass up to 20 g: ＄0.75; 50 g: ＄1.20; 100 g: ＄1.95; 250 g: ＄4.\nRay sent a mail with a mass of 40 g and another mail with a mass of 180 g separately. How much did he pay for the postage?",
-    "options": {
-      "1": "＄4",
-      "2": "＄5.20",
-      "3": "＄6.50",
-      "4": "＄5.85"
-    },
-    "answer_key": "2",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "postal charges table",
-    "ocr_fixes": [
-      "table transcribed"
-    ],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "solved:5.20 ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q15",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The postal charges for sending mails to a country are shown.\nMass up to 20 g: ＄0.75; 50 g: ＄1.20; 100 g: ＄1.95; 250 g: ＄4.\nRay sent a mail with a mass of 40 g and another mail with a mass of 180 g separately. How much did he pay for the postage?",
+  "options": {
+   "1": "＄4",
+   "2": "＄5.20",
+   "3": "＄5.50",
+   "4": "＄5.85"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q16",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 8,
-    "section": "Paper 1 Booklet A",
-    "question_no": 16,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The figure shows a rectangular box partly filled with 1-cm cubes. What is the volume of the rectangular box?",
-    "options": {
-      "1": "105 cm$^3$",
-      "2": "140 cm$^3$",
-      "3": "112 cm$^3$",
-      "4": "192 cm$^3$"
-    },
-    "answer_key": "4",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangular box partly filled with cubes",
-    "ocr_fixes": [
-      "'140 m3' -> 140 cm$^3$"
-    ],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "postal charges table",
+  "ocr_fixes": [
+   "table transcribed"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok (reviewed); 40 g costs 1.20, 180 g costs 4, total 5.20; option 3 text fixed to 5.50; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q16",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shows a rectangular box partly filled with 1-cm cubes. What is the volume of the rectangular box?",
+  "options": {
+   "1": "105 cm$^3$",
+   "2": "140 cm$^3$",
+   "3": "112 cm$^3$",
+   "4": "192 cm$^3$"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q17",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 9,
-    "section": "Paper 1 Booklet A",
-    "question_no": 17,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The bar graph shows the number of cupcakes sold from Monday to Friday. Each cupcake is sold at ＄4. What is the difference between the amount collected on Tuesday and Thursday?",
-    "options": {
-      "1": "＄84",
-      "2": "＄88",
-      "3": "＄104",
-      "4": "＄296"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "bar graph of cupcakes sold Monday to Friday",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      9
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "4",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangular box partly filled with cubes",
+  "ocr_fixes": [
+   "'140 m3' -> 140 cm$^3$"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok (reviewed); key 4 (192 cm3)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q17",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The bar graph shows the number of cupcakes sold from Monday to Friday. Each cupcake is sold at ＄4. What is the difference between the amount collected on Tuesday and Thursday?",
+  "options": {
+   "1": "＄84",
+   "2": "＄88",
+   "3": "＄104",
+   "4": "＄296"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q18",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 9,
-    "section": "Paper 1 Booklet A",
-    "question_no": 18,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Jason had some money. He spent $\\frac{1}{5}$ of his money on cards and $\\frac{5}{8}$ of the remaining money on his lunch. He had ＄42 left. How much money did Jason have at first?",
-    "options": {
-      "1": "＄48",
-      "2": "＄112",
-      "3": "＄140",
-      "4": "＄240"
-    },
-    "answer_key": "3",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions inferred, check solves to key $140"
-    ],
-    "checked_against_image": [
-      9
-    ],
-    "answer_check": "solved:140 ok",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of cupcakes sold Monday to Friday",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok (reviewed); Tuesday 26, Thursday 48; 22 x 4 = 88; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q18",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Jason had some money. He spent $\\frac{1}{5}$ of his money on cards and $\\frac{5}{8}$ of the remaining money on his lunch. He had ＄42 left. How much money did Jason have at first?",
+  "options": {
+   "1": "＄48",
+   "2": "＄112",
+   "3": "＄140",
+   "4": "＄240"
   },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q19",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 19,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Answer both parts.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the value of $\\frac{2}{11} \\times 4$."
-      },
-      {
-        "part": "b",
-        "text": "Find the value of $5 \\div 8$. Express your answer as a decimal."
-      }
-    ],
-    "answer": "a) $\\frac{8}{11}$; b) 0.625",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "$\\frac{8}{11}$",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "0.625",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "(a) read from key working"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q20",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 20,
-    "marks": 2,
-    "question_type": "short",
-    "question": "9000 mℓ of water was poured into 4 containers equally. How many litres of water were there in one container?",
-    "answer": "2.25",
-    "unit": "ℓ",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q21",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Water leaks from a tap at a rate of 7 mℓ per second. At this rate, how much water will leak from the tap in 1 minute?",
-    "answer": "420",
-    "unit": "mℓ",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q22",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
-    "answer": "240",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "right-angled triangle with sides 16 cm, 30 cm, 34 cm",
-    "ocr_fixes": [
-      "'trangla' -> triangle"
-    ],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q23",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure shows several angles a, b, c, d and e formed by crossing lines.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Name the smallest angle."
-      },
-      {
-        "part": "b",
-        "text": "Name the two angles that are greater than 90°."
-      }
-    ],
-    "answer": "a) $\\angle e$; b) $\\angle a$ and $\\angle d$",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "$\\angle e$",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "$\\angle a$ and $\\angle d$",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "crossing lines with angles a, b, c, d, e",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q24",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The line graph shows the temperature of water in a kettle from 08 00 to 08 20.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What was the temperature of the water at 08 05?"
-      },
-      {
-        "part": "b",
-        "text": "For how long did the temperature of the water remain at 100°C?"
-      }
-    ],
-    "answer": "a) 65; b) 10",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "65",
-        "unit": "°C"
-      },
-      {
-        "part": "b",
-        "value": "10",
-        "unit": "min"
-      }
-    ],
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of temperature 08 00 to 08 20",
-    "ocr_fixes": [
-      "'ternperature', 'katte' fixed"
-    ],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q25",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Minah deposited ＄3200 in a bank account. The bank offers an interest rate of 2% per year. How much would Minah have in her bank account at the end of one year?",
-    "answer": "3264",
-    "unit": "＄",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'Mirah' -> Minah"
-    ],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q26",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Draw a cuboid measuring 4 units by 3 units by 2 units on the isometric grid below.",
-    "answer": "Drawing of the 4 x 3 x 2 cuboid on the isometric dot grid",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "isometric dot grid",
-    "ocr_fixes": [
-      "'Drew' -> Draw"
-    ],
-    "checked_against_image": [
-      14
-    ],
-    "answer_check": "ok (drawing in key)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q27",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A group of 50 students participated in a spelling quiz. The table shows their scores.\nScore 20: 16 students; 35: 18 students; 43: 4 students; 50: 12 students.\nWhat fraction of the students scored more than 35 marks? Give your answer in the simplest form.",
-    "answer": "$\\frac{8}{25}$",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "score table",
-    "ocr_fixes": [
-      "table transcribed"
-    ],
-    "checked_against_image": [
-      14
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q28",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "DEFG is a rhombus, DH is a straight line, $\\angle DEF = 72^\\circ$. Find $\\angle GFH$.",
-    "answer": "126",
-    "unit": "°",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "rhombus DEFG with line DFH",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q29",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A pattern is formed using the numbers 0, 2 and 5. The first 15 numbers of the pattern are shown below.\n2 0 2 5 0 2 0 2 5 0 2 0 2 5 0\nThe sum of the numbers in the pattern is 121. How many numbers are there in the pattern?",
-    "answer": "68",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "strip of the first 15 numbers of the pattern",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "solved:68 ok (repeating group 2,0,2,5,0 sums to 9)",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q30",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 16,
-    "section": "Paper 1 Booklet B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The diagram shows a solid formed with 8 cubes. The side view is shown.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Draw the front view of the solid."
-      },
-      {
-        "part": "b",
-        "text": "Find the greatest number of unit cube(s) that can be added to the solid without changing the front view and side view."
-      }
-    ],
-    "answer": "a) Drawing of the front view; b) 4",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "Drawing of the front view",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "4",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "solid of 8 cubes with side view and grid",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      16
-    ],
-    "answer_check": "ok (key; drawing not verified)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q31",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 18,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Two different shops sell the same brand and model of a handbag at a discount. Mrs Lim wants to buy the handbag at a lower price. Shop A: usual price ＄480, 25% discount. Shop B: usual price ＄440, 10% discount.\nWhich shop should she buy the handbag from, Shop A or Shop B? How much would she pay for the handbag from that shop?",
-    "answer": "Shop A; ＄360",
-    "answer_parts": [
-      {
-        "part": "",
-        "value": "Shop A, ＄360",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "two shop price tags",
-    "ocr_fixes": [
-      "'sefl' -> sell"
-    ],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q32",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 18,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A machine produces 128 notebooks in 4 minutes. At this rate, how long does the machine take to produce 16 notebooks? Give your answer in seconds.",
-    "answer": "30",
-    "unit": "s",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q33",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 19,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The pie chart shows the types of books at the school library. There are 60 comic books. There is an equal number of Mystery and Science Fiction books. What percentage of the books are Mystery books?",
-    "answer": "15",
-    "unit": "%",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "pie chart of types of books",
-    "ocr_fixes": [
-      "'Use the information below' shared with Q4"
-    ],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q34",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 19,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Using the pie chart above, how many books are Thriller books?",
-    "answer": "84",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "pie chart of types of books (same as Q3)",
-    "figure_ref": "2025_P5_HenryPark_EOY_Q33",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q35",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A stationery shop had 200 files. 40% of them were blue and the rest were yellow. The shop owner bought 100 more blue files. What percentage of the files were blue in the end?",
-    "answer": "60",
-    "unit": "%",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      20
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q36",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Mei Ling baked 1200 cookies and muffins for a charity sale. After she sold $\\frac{1}{2}$ of the cookies and $\\frac{1}{4}$ of the muffins, she had an equal number of cookies and muffins left.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many cookies did she sell?"
-      },
-      {
-        "part": "b",
-        "text": "Each cookie costs ＄2.10 and each muffin costs ＄3.50. How much did Mei Ling raise for the charity sale?"
-      }
-    ],
-    "answer": "a) 360; b) 1176",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "360",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "1176",
-        "unit": "＄"
-      }
-    ],
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "question numbers on page read as 8 -> 6"
-    ],
-    "checked_against_image": [
-      21
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q37",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 22,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The line graph shows the number of cakes sold each month from January to June. The number of cakes sold in 6 months from July to December is not shown.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "During which one-month interval was the increase in the number of cakes sold the greatest?"
-      },
-      {
-        "part": "b",
-        "text": "How many cakes were sold for the first half of the year from January to June?"
-      },
-      {
-        "part": "c",
-        "text": "$\\frac{4}{9}$ of the total number of cakes were sold in 6 months from July to December. Find the total number of cakes sold from January to December."
-      }
-    ],
-    "answer": "a) May to June; b) 4050; c) 7290",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "May to June",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "4050",
-        "unit": ""
-      },
-      {
-        "part": "c",
-        "value": "7290",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Average",
-    "topics": [
-      "Average",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of cakes sold January to June",
-    "ocr_fixes": [
-      "fraction 4/9 from key (4050 = 5/9)"
-    ],
-    "checked_against_image": [
-      22
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q38",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 5,
-    "question_type": "long",
-    "question": "A rectangular piece of paper is folded to form the figure. The total area of the two identical shaded triangles is 81 cm$^2$.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the length of XY."
-      },
-      {
-        "part": "b",
-        "text": "Find the area of the rectangular piece of paper before it was folded."
-      }
-    ],
-    "answer": "a) 9; b) 630",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "9",
-        "unit": "cm"
-      },
-      {
-        "part": "b",
-        "value": "630",
-        "unit": "cm$^2$"
-      }
-    ],
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "folded rectangular paper with sides 20 cm, 12 cm, 20 cm and X, Y",
-    "ocr_fixes": [
-      "'(a) [7]' marks read as [2]"
-    ],
-    "checked_against_image": [
-      23
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q39",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The table shows the prices of shirts at a shop.\nFirst 7 shirts or fewer: ＄12.90 each; Every additional shirt: ＄9.90.\nMr Chen paid ＄149.70 for some shirts. How many shirts did he buy?",
-    "answer": "13",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "price table",
-    "ocr_fixes": [
-      "table transcribed"
-    ],
-    "checked_against_image": [
-      24
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q40",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 4,
-    "question_type": "long",
-    "question": "WXYZ is a trapezium and PYR is an isosceles triangle where PY = YR. $\\angle WZY = 52^\\circ$, $\\angle WQY = 74^\\circ$ and $\\angle QYR = 35^\\circ$.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find $\\angle YRP$."
-      },
-      {
-        "part": "b",
-        "text": "Find $\\angle XYP$."
-      }
-    ],
-    "answer": "a) 39; b) 61",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "39",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "61",
-        "unit": "°"
-      }
-    ],
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Triangles",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "trapezium WXYZ with lines WR, ZY and triangle PYR",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      25
-    ],
-    "answer_check": "ok (key)",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q41",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Rachel and Joanne gave away the same number of stickers. Rachel gave away $\\frac{2}{3}$ of her stickers and Joanne gave away $\\frac{3}{5}$ of her stickers.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What fraction of the number of Joanne's stickers is the number of Rachel's stickers?"
-      },
-      {
-        "part": "b",
-        "text": "Rachel and Joanne had a total of 323 stickers. How many stickers did Rachel give away?"
-      }
-    ],
-    "answer": "a) $\\frac{9}{10}$; b) 102",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "$\\frac{9}{10}$",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "102",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'Josnns' -> Joanne"
-    ],
-    "checked_against_image": [
-      26
-    ],
-    "answer_check": "ok (key (b); (a) 9/10 derived)",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q42",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Ahmad played a target board game at a carnival. He earns 5 points for every target that he hit accurately. For every 8 targets that he hit accurately, Ahmad also earns a bonus of 50 points. At the end of the game, Ahmad earned a total of 840 points. How many targets did he hit in the game?",
-    "answer": "78",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      27
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q43",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 28,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Meiling used identical 2-cm squares to form figures that follow a pattern. The first four figures are shown. The table shows the number of squares used and the perimeter of the first four figures.\nFigure 1: 1 square, 8 cm; Figure 2: 3 squares, 16 cm; Figure 3: 6 squares, 24 cm; Figure 4: 10 squares, 32 cm.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Complete the table for Figure 5."
-      },
-      {
-        "part": "b",
-        "text": "Find the perimeter of Figure 20."
-      },
-      {
-        "part": "c",
-        "text": "In which figure would 465 squares be used?"
-      }
-    ],
-    "answer": "a) 15 squares, 40 cm; b) 160; c) 30",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "15 squares, 40 cm",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "160",
-        "unit": "cm"
-      },
-      {
-        "part": "c",
-        "value": "30",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "figures 1 to 4 of squares and table",
-    "ocr_fixes": [
-      "table transcribed"
-    ],
-    "checked_against_image": [
-      28
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q44",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 29,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Susan puts 2 coins into her coin box every day. Each coin was either a 20-cent coin or a 50-cent coin. Every 5 days, her father added a ＄1 coin to her coin box. After 210 days, the total value of the coins in the coin box was ＄225.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many coins were there altogether?"
-      },
-      {
-        "part": "b",
-        "text": "How many of her coins were 50-cent coins?"
-      }
-    ],
-    "answer": "a) 462; b) 330",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "462",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "330",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      29
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_HenryPark_EOY_Q45",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 30,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 4,
-    "question_type": "long",
-    "question": "On Monday, 50 more men than women visited a museum. On Tuesday, the number of women who visited the museum was 80% of the number of women who visited on Monday. The number of men who visited the museum on both days remained the same. There were 950 visitors on Tuesday.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What was the total number of visitors on Monday and Tuesday?"
-      },
-      {
-        "part": "b",
-        "text": "What fraction of the total number of visitors on both days were women? Give your answer in the simplest form."
-      }
-    ],
-    "answer": "a) 2000; b) $\\frac{9}{20}$",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "2000",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "$\\frac{9}{20}$",
-        "unit": ""
-      }
-    ],
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      30
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  }
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions inferred, check solves to key $140"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok (reviewed); 4/5 x 3/8 = 3/10 of money = 42, total 140; key 3",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q19",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Answer both parts.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the value of $\\frac{2}{11} \\times 4$."
+   },
+   {
+    "part": "b",
+    "text": "Find the value of $5 \\div 8$. Express your answer as a decimal."
+   }
+  ],
+  "answer": "a) $\\frac{8}{11}$; b) 0.625",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{8}{11}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "0.625",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "(a) read from key working"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok (reviewed); key (a) 2/11 x 4 = 8/11, (b) 5/8 = 0.625",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q20",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "9000 mℓ of water was poured into 4 containers equally. How many litres of water were there in one container?",
+  "answer": "2.25",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q21",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Water leaks from a tap at a rate of 7 mℓ per second. At this rate, how much water will leak from the tap in 1 minute?",
+  "answer": "420",
+  "unit": "mℓ",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q22",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+  "answer": "240",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angled triangle with sides 16 cm, 30 cm, 34 cm",
+  "ocr_fixes": [
+   "'trangla' -> triangle"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q23",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows several angles a, b, c, d and e formed by crossing lines.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Name the smallest angle."
+   },
+   {
+    "part": "b",
+    "text": "Name the two angles that are greater than 90°."
+   }
+  ],
+  "answer": "a) $\\angle e$; b) $\\angle a$ and $\\angle d$",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\angle e$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\angle a$ and $\\angle d$",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "crossing lines with angles a, b, c, d, e",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (reviewed); key (a) smallest angle e, (b) a and d are greater than 90",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q24",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph shows the temperature of water in a kettle from 08 00 to 08 20.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the temperature of the water at 08 05?"
+   },
+   {
+    "part": "b",
+    "text": "For how long did the temperature of the water remain at 100°C?"
+   }
+  ],
+  "answer": "a) 65; b) 10",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "65",
+    "unit": "°C"
+   },
+   {
+    "part": "b",
+    "value": "10",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of temperature 08 00 to 08 20",
+  "ocr_fixes": [
+   "'ternperature', 'katte' fixed"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q25",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Minah deposited ＄3200 in a bank account. The bank offers an interest rate of 2% per year. How much would Minah have in her bank account at the end of one year?",
+  "answer": "3264",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Mirah' -> Minah"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q26",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Draw a cuboid measuring 4 units by 3 units by 2 units on the isometric grid below.",
+  "answer": "Drawing: a cuboid on the isometric dot grid with edges of 4, 3 and 2 units along the three grid directions (all 12 edges drawn, parallel edges equal). Any orientation with these edge lengths is correct.",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "isometric dot grid",
+  "ocr_fixes": [
+   "'Drew' -> Draw"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed); key isometric drawing: front face 3 wide by 2 high? per key figure",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q27",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A group of 50 students participated in a spelling quiz. The table shows their scores.\nScore 20: 16 students; 35: 18 students; 43: 4 students; 50: 12 students.\nWhat fraction of the students scored more than 35 marks? Give your answer in the simplest form.",
+  "answer": "$\\frac{8}{25}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "score table",
+  "ocr_fixes": [
+   "table transcribed"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q28",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "DEFG is a rhombus, DH is a straight line, $\\angle DEF = 72^\\circ$. Find $\\angle GFH$.",
+  "answer": "126",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rhombus DEFG with line DFH",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q29",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A pattern is formed using the numbers 0, 2 and 5. The first 15 numbers of the pattern are shown below.\n2 0 2 5 0 2 0 2 5 0 2 0 2 5 0\nThe sum of the numbers in the pattern is 121. How many numbers are there in the pattern?",
+  "answer": "68",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "strip of the first 15 numbers of the pattern",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed); key: group (2,0,2,5,0) sums 9; 121 = 13x9 + 4 (2+0+2); 13x5+3=68",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q30",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The diagram shows a solid formed with 8 cubes. The side view is shown.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Draw the front view of the solid."
+   },
+   {
+    "part": "b",
+    "text": "Find the greatest number of unit cube(s) that can be added to the solid without changing the front view and side view."
+   }
+  ],
+  "answer": "(a) Front view: bottom row 3 squares; middle row 2 squares (the left two); top row 1 square above the second column; (b) 4",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Front view: bottom row 3 squares, middle row 2 squares (left two), top row 1 square above the 2nd column",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "4",
+    "unit": "unit cubes"
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of 8 cubes with side view and grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok (reviewed); key: (a) front view drawing, (b) 4",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q31",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Two different shops sell the same brand and model of a handbag at a discount. Mrs Lim wants to buy the handbag at a lower price. Shop A: usual price ＄480, 25% discount. Shop B: usual price ＄440, 10% discount.\nWhich shop should she buy the handbag from, Shop A or Shop B? How much would she pay for the handbag from that shop?",
+  "answer": "Shop A; ＄360",
+  "answer_parts": [
+   {
+    "part": "",
+    "value": "Shop A, ＄360",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "two shop price tags",
+  "ocr_fixes": [
+   "'sefl' -> sell"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q32",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A machine produces 128 notebooks in 4 minutes. At this rate, how long does the machine take to produce 16 notebooks? Give your answer in seconds.",
+  "answer": "30",
+  "unit": "s",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q33",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The pie chart shows the types of books at the school library. There are 60 comic books. There is an equal number of Mystery and Science Fiction books. What percentage of the books are Mystery books?",
+  "answer": "15",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart of types of books",
+  "ocr_fixes": [
+   "'Use the information below' shared with Q4"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok (reviewed); key 15: Mystery = 1/2 (1-7/20-1/10-1/4) = 3/20 = 15%",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q34",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Using the pie chart above, how many books are Thriller books?",
+  "answer": "84",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart of types of books (same as Q3)",
+  "figure_ref": "2025_P5_HenryPark_EOY_Q33",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok (reviewed); key 84: 60 comic = 1/4 so total 240; thriller 7/20 x 240 = 84",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q35",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A stationery shop had 200 files. 40% of them were blue and the rest were yellow. The shop owner bought 100 more blue files. What percentage of the files were blue in the end?",
+  "answer": "60",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q36",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mei Ling baked 1200 cookies and muffins for a charity sale. After she sold $\\frac{1}{2}$ of the cookies and $\\frac{1}{4}$ of the muffins, she had an equal number of cookies and muffins left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many cookies did she sell?"
+   },
+   {
+    "part": "b",
+    "text": "Each cookie costs ＄2.10 and each muffin costs ＄3.50. How much did Mei Ling raise for the charity sale?"
+   }
+  ],
+  "answer": "a) 360; b) 1176",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "360",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "1176",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question numbers on page read as 8 -> 6"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q37",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The line graph shows the number of cakes sold each month from January to June. The number of cakes sold in 6 months from July to December is not shown.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "During which one-month interval was the increase in the number of cakes sold the greatest?"
+   },
+   {
+    "part": "b",
+    "text": "How many cakes were sold for the first half of the year from January to June?"
+   },
+   {
+    "part": "c",
+    "text": "$\\frac{4}{9}$ of the total number of cakes were sold in 6 months from July to December. Find the total number of cakes sold from January to December."
+   }
+  ],
+  "answer": "a) May to June; b) 4050; c) 7290",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "May to June",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "4050",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "7290",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of cakes sold January to June",
+  "ocr_fixes": [
+   "fraction 4/9 from key (4050 = 5/9)"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q38",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 5,
+  "question_type": "long",
+  "question": "A rectangular piece of paper is folded to form the figure. The total area of the two identical shaded triangles is 81 cm$^2$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the length of XY."
+   },
+   {
+    "part": "b",
+    "text": "Find the area of the rectangular piece of paper before it was folded."
+   }
+  ],
+  "answer": "a) 9; b) 630",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "9",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "630",
+    "unit": "cm$^2$"
+   }
+  ],
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "folded rectangular paper with sides 20 cm, 12 cm, 20 cm and X, Y",
+  "ocr_fixes": [
+   "'(a) [7]' marks read as [2]"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (reviewed); key (a) 9 cm (sqrt 81), (b) length 70 x 9 = 630",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q39",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The table shows the prices of shirts at a shop.\nFirst 7 shirts or fewer: ＄12.90 each; Every additional shirt: ＄9.90.\nMr Chen paid ＄149.70 for some shirts. How many shirts did he buy?",
+  "answer": "13",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "price table",
+  "ocr_fixes": [
+   "table transcribed"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q40",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "WXYZ is a trapezium and PYR is an isosceles triangle where PY = YR. $\\angle WZY = 52^\\circ$, $\\angle WQY = 74^\\circ$ and $\\angle QYR = 35^\\circ$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle YRP$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle XYP$."
+   }
+  ],
+  "answer": "a) 39; b) 61",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "39",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "61",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium WXYZ with lines WR, ZY and triangle PYR",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q41",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Rachel and Joanne gave away the same number of stickers. Rachel gave away $\\frac{2}{3}$ of her stickers and Joanne gave away $\\frac{3}{5}$ of her stickers.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the number of Joanne's stickers is the number of Rachel's stickers?"
+   },
+   {
+    "part": "b",
+    "text": "Rachel and Joanne had a total of 323 stickers. How many stickers did Rachel give away?"
+   }
+  ],
+  "answer": "a) $\\frac{9}{10}$; b) 102",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{9}{10}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "102",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Josnns' -> Joanne"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok (key (b); (a) 9/10 derived)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q42",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Ahmad played a target board game at a carnival. He earns 5 points for every target that he hit accurately. For every 8 targets that he hit accurately, Ahmad also earns a bonus of 50 points. At the end of the game, Ahmad earned a total of 840 points. How many targets did he hit in the game?",
+  "answer": "78",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q43",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Meiling used identical 2-cm squares to form figures that follow a pattern. The first four figures are shown. The table shows the number of squares used and the perimeter of the first four figures.\nFigure 1: 1 square, 8 cm; Figure 2: 3 squares, 16 cm; Figure 3: 6 squares, 24 cm; Figure 4: 10 squares, 32 cm.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the table for Figure 5."
+   },
+   {
+    "part": "b",
+    "text": "Find the perimeter of Figure 20."
+   },
+   {
+    "part": "c",
+    "text": "In which figure would 465 squares be used?"
+   }
+  ],
+  "answer": "a) 15 squares, 40 cm; b) 160; c) 30",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "15 squares, 40 cm",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "160",
+    "unit": "cm"
+   },
+   {
+    "part": "c",
+    "value": "30",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "figures 1 to 4 of squares and table",
+  "ocr_fixes": [
+   "table transcribed"
+  ],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q44",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Susan puts 2 coins into her coin box every day. Each coin was either a 20-cent coin or a 50-cent coin. Every 5 days, her father added a ＄1 coin to her coin box. After 210 days, the total value of the coins in the coin box was ＄225.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many coins were there altogether?"
+   },
+   {
+    "part": "b",
+    "text": "How many of her coins were 50-cent coins?"
+   }
+  ],
+  "answer": "a) 462; b) 330",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "462",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "330",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_HenryPark_EOY_Q45",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "On Monday, 50 more men than women visited a museum. On Tuesday, the number of women who visited the museum was 80% of the number of women who visited on Monday. The number of men who visited the museum on both days remained the same. There were 950 visitors on Tuesday.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the total number of visitors on Monday and Tuesday?"
+   },
+   {
+    "part": "b",
+    "text": "What fraction of the total number of visitors on both days were women? Give your answer in the simplest form."
+   }
+  ],
+  "answer": "a) 2000; b) $\\frac{9}{20}$",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "2000",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{9}{20}$",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
 ]

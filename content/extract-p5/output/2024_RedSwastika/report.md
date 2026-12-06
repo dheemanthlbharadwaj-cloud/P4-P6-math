@@ -44,3 +44,52 @@
 - Q26, Q32, Q47: last question lines ("...unit cubes Gopal can add...", "number line below, what is the", "find the length of RS.") removed from the crops (Q32 line whited out between the two figures).
 - Q26: left edge moved out so the "Front view" label is whole. Q32: right edge moved out so the number line and the right square are whole; the stray text line at the bottom right was whited out.
 - Still imperfect: Q32 has a faint garbled question-text overlay on the shaded area (scan quality, left as is).
+
+## Answer review
+- Q1: option 2; 54 070
+- Q10: option 1; 24:54=4:9
+- Q11: option 2; 4x0.80+0.50=3.70
+- Q12: option 3; 4l+12=48, l=9
+- Q13: option 3; 1200x3/4=900
+- Q14: option 1; 96-37-40=19
+- Q15: option 4; 100n=2300, n=23, 4n=92
+- Q16: 2 and 6.
+- Q17: 56. Stem corrected to ÷ (was misread); the old recompute 54 came from the misread stem.
+- Q18: 2.6.
+- Q19: Drawing; text answer.
+- Q2: option 4; 9/12=3/4
+- Q20: 2 2/9 (stem was garbled).
+- Q21: (a) 1 L 33 mL, (b) 700 mL; stem values restored.
+- Q22: 119.
+- Q23: (a) North-west (turn is 1/4, not 7/8); (b) drawing, text answer.
+- Q24: (a) 90 L, (b) 5 p.m. Fraction corrected to 1/3 (30 L at 5 p.m.).
+- Q25: 136.
+- Q26: (a) drawing (text from key), (b) 1.
+- Q27: 72 cm2.
+- Q28: 84 cm per key; question gives no side length (key implies 14 cm). Medium.
+- Q29: 23.
+- Q3: option 1; 2/3=8/12, 5/6=10/12
+- Q30: 11/45.
+- Q31: 5; 30 000.
+- Q32: (a) 1/4 (was wrongly 1), (b) 1.25.
+- Q33: 474.
+- Q34: $1.60.
+- Q35: (a) 42, (b) is, is.
+- Q36: 51.
+- Q37: 56.
+- Q38: 0.012 kg.
+- Q39: 7 : 12.
+- Q4: option 3; 8.745 -> 8.75
+- Q40: 580; $568.40.
+- Q41: (a) $3, (b) $2.50, (c) $20.50 (were blank / $11).
+- Q42: (a) 36; (b) not possible to tell / true / true (from key ticks).
+- Q43: (a) 10, (b) less than.
+- Q44: (a) 6/13, (b)(i) 78, (ii) 2 per key (bars 4:6:3 verified; (ii) from key working).
+- Q45: 21; 20 : 7.
+- Q46: (a) 1740 each, (b) 145; stem fractions restored (6/7, 3/4).
+- Q47: (a) 14 cm, (b) 266 cm2 (shaded = right-hand triangle not overlapped; verified 403.2-137.2).
+- Q5: option 1; 60/200=30%
+- Q6: option 4; 24/4x3=18 min
+- Q7: option 3; 240
+- Q8: option 1; x and z vertically opposite
+- Q9: option 3; September bar = 25

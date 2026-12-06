@@ -19,3 +19,11 @@
 - Q30: line graph kept with the full x-axis (08 00 to 08 06 labels) and axis label; question text excluded.
 - Q41: taps, containers X and Y, and the true/false table kept; the (a) and (b) sentences and the Ans (a) line whited out; the footer excluded.
 - Q44: quadrilateral figure (Q, R, S, T, U, V) kept; question text, (a)/(b) text and the (c) box excluded.
+
+
+## Answer review
+- all flagged: checked against the key (pages 29-33) and figures; no answer changed except Q02 below. MCQ: Q3 70.77, Q6 AF, Q7 118, Q8 62, Q9 net 4, Q10 AB and ED, Q11 49, Q18 17 agree with key.
+- 2025_P5_TaoNan_EOY_Q02: CHANGED key 2 -> 4: A on the 5th of 8 equal parts is 4 5/8 (option 4). The key table says 2 (4 3/4), probably a key error.
+- 2025_P5_TaoNan_EOY_Q23: drawing description added from the key sketch.
+- 2025_P5_TaoNan_EOY_Q44: (c) order fixed to: trapezium; RU is not parallel to SV; RS is parallel to UV (key underlines both as "is", contradictory).
+- 2025_P5_TaoNan_EOY_Q41: (b) True/False reasoning checked: False, Not possible to tell, False; question text completed.

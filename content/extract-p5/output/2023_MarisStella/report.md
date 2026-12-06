@@ -26,3 +26,8 @@
 - Checked, no change: Q04, Q07, Q23, Q25, Q26, Q27, Q30, Q31, Q32, Q35, Q44, Q47.
 - figure_refs added: none. has_figure changes: none.
 - Still imperfect: scan quality only: Q06 shows only the word kg for the left scale label (the "2.0" is not visible in the scan); Q41 has no numeric scale on the y-axis in the scan; Q29 has a faint margin line at the right edge.
+
+## Answer review
+- Q25: 7/12, key agrees.
+- Q29: (a) drawing, text answer gives C position; (b) 70 degrees, matches key.
+- Q6: 2.70 kg (option 1), key agrees.

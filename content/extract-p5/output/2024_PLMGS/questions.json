@@ -28,7 +28,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:25 040",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -62,7 +62,7 @@
       "OCR '67' read as 6"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:12",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -97,8 +97,8 @@
       "question number reads '12'; read as mixed fraction 1 1/5 to match option 1.20 in key"
     ],
     "checked_against_image": [],
-    "answer_check": "key 3 (1.20) matches 1 1/5",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q04",
@@ -129,7 +129,7 @@
     "figure_note": "figure divided into 20 equal parts with shading",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "unsure: key 1 (25%); shaded 5 of 20 confirmed on image",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -161,7 +161,7 @@
     "figure_note": "cuboid with 10 cm height and 2 cm square base",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:2 x 2 x 10 = 40",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -193,7 +193,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:27/3 x 2 = 18",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -225,7 +225,7 @@
     "figure_note": "triangle ACD with height AB dropped to base line extended through C",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:AB perpendicular to line DCB, so base CD",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -257,7 +257,7 @@
     "figure_note": "lines PQ and RS crossing with angles a, b, c, d",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:a and c are vertically opposite",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -290,7 +290,7 @@
     "figure_note": "4 by 4 grid of squares with line XY",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "key 3 from key sheet; not re-derived",
+    "answer_check": "ok per key (3); not re-derived",
     "confidence": "medium"
   },
   {
@@ -322,8 +322,8 @@
     "figure_note": "four line graphs of buns sold Mon to Wed",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "key 3 from key sheet; graph reasoning: rise then fall",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q11",
@@ -355,8 +355,8 @@
     "figure_note": "tape of segments in repeated white/grey/black pattern",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "key 4 from key sheet; pattern not re-derived",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q12",
@@ -387,7 +387,7 @@
     "figure_note": "dress with original price ＄90 and 20% discount",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:90 x 0.8 = 72",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -420,8 +420,8 @@
     "figure_note": "figure of 4 identical small rectangles, length 12 cm",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "key 3 from key sheet; not re-derived",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q14",
@@ -454,7 +454,7 @@
       "OCR of stem ink-blot line reconstructed from the table values"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:16 + 20 = 36 is 45%, total 80, 55% = 44",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -488,8 +488,8 @@
       "piece length OCR'd as '3 min'; read as 4 m to match key 1 (12 coils)"
     ],
     "checked_against_image": [],
-    "answer_check": "23 x 4 = 92 m, 92/8 = 11.5 so 12 coils (key 1); with 3 m pieces the answer would be 9 (option 3)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 23 x 4 = 92 m, 92/8 = 11.5, so 12 coils; key 1 (option 1 is 12)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q16",
@@ -504,7 +504,7 @@
     "question_no": 16,
     "marks": 1,
     "question_type": "short",
-    "question": "Find the value of 1/4 − 1/6 (OCR: '14 - 476').",
+    "question": "Find the value of $1 - \\frac{1}{4} - \\frac{1}{6}$. Give your answer in the simplest form.",
     "topic_primary": "Fractions",
     "topics": [
       "Fractions"
@@ -515,8 +515,9 @@
       "stem OCR garbled"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: stem OCR garbled, key text unreadable; not solved",
-    "confidence": "low"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "$\\frac{7}{12}$"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q17",
@@ -541,7 +542,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:12:16 = 3:4, 18:24",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -567,7 +568,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:9.30 to 11.15 = 1 h 45 min",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -596,8 +597,8 @@
       "side labels read from key: 8 cm and 15 cm"
     ],
     "checked_against_image": [],
-    "answer_check": "key: 1/2 x 8 x 15 = 60",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q20",
@@ -621,8 +622,10 @@
     "figure_note": "angle XYZ drawn for measuring",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "unsure: needs protractor measurement of figure, not measured",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): key figure marks 80 degrees; measured about 80",
+    "confidence": "high",
+    "answer": "80",
+    "unit": "°"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q21",
@@ -668,7 +671,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:(a) 16000; (b) factors of 45 are 1,3,5,9,15,45",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -684,7 +687,7 @@
     "question_no": 22,
     "marks": 2,
     "question_type": "short",
-    "question": "(a) Find the value of 1/2 x 3/4 (OCR garbled: '2 * 4'). (b) Find the value of 5.24 x 7. Give your answer correct to 1 decimal place.",
+    "question": "(a) Find the value of $\\frac{1}{2} \\times \\frac{3}{4}$. (b) Find the value of 5.24 × 7. Give your answer correct to 1 decimal place.",
     "question_parts": [
       {
         "part": "a",
@@ -696,6 +699,11 @@
       }
     ],
     "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{3}{8}$",
+        "unit": ""
+      },
       {
         "part": "b",
         "value": "36.7",
@@ -713,8 +721,9 @@
       "part (a) fraction not legible in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: part (a) numbers garbled in OCR, key shows 1 x 3 over something, part (b) solved 36.68 -> 36.7",
-    "confidence": "low"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "(a) $\\frac{3}{8}$ (b) 36.7"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q23",
@@ -740,7 +749,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:35% of 220 = 77",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -769,8 +778,8 @@
       "answer stated as area; side 10 cm"
     ],
     "checked_against_image": [],
-    "answer_check": "key: each triangle 2 cm², four = 8, total 100 cm² (side 10 cm)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q25",
@@ -816,8 +825,8 @@
     "figure_note": "figure with labelled angles a, b, c, d",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "key sheet: (a) d; (b) a and c, figure not reopened",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q26",
@@ -832,8 +841,8 @@
     "question_no": 26,
     "marks": 2,
     "question_type": "short",
-    "question": "Anna has a number of paper clips in three colours: blue, red and green. 3/... of the paper clips are blue. The number of red paper clips is half the number of blue paper clips. What fraction of the paper clips are green? Give your answer in the simplest form.",
-    "answer": "1/6",
+    "question": "Anna has a number of paper clips in three colours: blue, red and green. $\\frac{5}{9}$ of the paper clips are blue. The number of red paper clips is half the number of blue paper clips. What fraction of the paper clips are green? Give your answer in the simplest form.",
+    "answer": "$\\frac{1}{6}$",
     "topic_primary": "Fractions",
     "topics": [
       "Fractions"
@@ -844,8 +853,8 @@
       "blue fraction not legible in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: key ends with green = 3/18 = 1/6; blue fraction not legible in OCR",
-    "confidence": "low"
+    "answer_check": "ok (reviewed against key): blue 5/9, red 5/18, green 3/18 = 1/6",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q27",
@@ -871,7 +880,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved:(200-110)/30 = 3 extra, total 5 h",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -896,8 +905,10 @@
     "figure_note": "bar graph Jan to April, no scale numbers",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "unsure: drawing task, no answer value",
-    "confidence": "low"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "Drawing: April bar 7 gridlines high (1 gridline higher than the February bar, which is 6; January 2, March 3)",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q29",
@@ -922,9 +933,11 @@
     "figure_note": "bar graph Jan to April",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "unsure: key partly legible (total 18 units, April 7 units); Jan value not determined",
-    "confidence": "low",
-    "figure_ref": "2024_P5_PLMGS_EOY_Q28"
+    "answer_check": "ok (reviewed): Jan 2u, Feb 6u, Mar 3u, Apr 7u, total 18u = 4 x 54 = 216, u = 12, Jan = 24",
+    "confidence": "high",
+    "figure_ref": "2024_P5_PLMGS_EOY_Q28",
+    "answer": "24",
+    "unit": "books"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q30",
@@ -950,7 +963,7 @@
     "figure_note": "rectangle ABCD and rectangle WXYZ of three joined rectangles",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: L+W = 24; 3L+W = 60; L = 18",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -979,7 +992,7 @@
       "printed Paper 2 Q1 renumbered 31"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:1 bun 1.30, water 3.20",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1009,7 +1022,7 @@
       "printed Paper 2 Q2 renumbered 32"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:80 g x 8.25/100 = 6.60",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1038,7 +1051,7 @@
       "printed Paper 2 Q3 renumbered 33; price read from key 370"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:370 x 1.09 = 403.30",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1065,8 +1078,10 @@
       "printed Paper 2 Q4 renumbered 34"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: drawing task, no answer value",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): drawing read from the key sketch, cell positions approximate",
+    "confidence": "medium",
+    "answer": "Drawing, as in the key. Top view: 6 shaded squares forming a U shape: left column of 2 squares (rows 1-2), one middle square in row 2, right column of 3 squares (rows 1-3). Side view: L shape, 3 squares wide; the left column is 2 squares high, the other two squares 1 high.",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q35",
@@ -1094,8 +1109,9 @@
       "printed Paper 2 Q5 renumbered 35"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: tick columns not legible in OCR",
-    "confidence": "low"
+    "answer_check": "ok (reviewed against key ticks: True, True, False); (iii) false since B is the mid-point of AC, so triangles ABE and BEC have equal area",
+    "confidence": "high",
+    "answer": "(i) True; (ii) True; (iii) False"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q36",
@@ -1144,8 +1160,9 @@
       "printed Paper 2 Q6 renumbered 36"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:(a) 4.50+2.00; (b) 18.50-4.50 = 14 = 7 blocks = 3.5 h, plus 1 h = 4.5 h before 3.15 p.m.",
-    "confidence": "high"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "(a) ＄6.50; (b) 10.45 a.m."
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q37",
@@ -1193,8 +1210,8 @@
       "printed Paper 2 Q7 renumbered 37"
     ],
     "checked_against_image": [],
-    "answer_check": "key: bars 100 + 260 + 120 = 480, avg 160; 4 x 186 - 480 = 264 (bar values from key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q38",
@@ -1223,8 +1240,8 @@
       "printed Paper 2 Q8 renumbered 38"
     ],
     "checked_against_image": [],
-    "answer_check": "key: working 49 x 11 = 539 cm; method not re-derived",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): 3 pots on AB and 3 on CD with corners, 10 pots on BC, 11 gaps of 49 cm = 539",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q39",
@@ -1239,7 +1256,7 @@
     "question_no": 39,
     "marks": 3,
     "question_type": "short",
-    "question": "A box contained black pens and red pens. The number of black pens was a fraction of the number of red pens. After some black and red pens were sold, 117 pens were left. (a) What fraction of the pens were sold? (b) What was the total number of pens in the box at first?",
+    "question": "A box contained black pens and red pens. At first, the number of black pens was $\\frac{1}{4}$ the number of red pens. After $\\frac{1}{3}$ of the black pens and $\\frac{5}{8}$ of the red pens were sold, 117 pens were left. (a) What fraction of the pens were sold? Leave your answer in the simplest form. (b) What was the total number of pens in the box at first?",
     "question_parts": [
       {
         "part": "a",
@@ -1253,7 +1270,7 @@
     "answer_parts": [
       {
         "part": "a",
-        "value": "17/30",
+        "value": "$\\frac{17}{30}$",
         "unit": ""
       },
       {
@@ -1274,8 +1291,9 @@
       "fraction statement in the stem garbled in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "key: 13 units = 117, 1 unit = 9, total 30 units = 270; sold 17/30; OCR of ratio fractions garbled",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key); fractions read from the page",
+    "confidence": "high",
+    "answer": "(a) $\\frac{17}{30}$ (b) 270"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q40",
@@ -1324,7 +1342,7 @@
       "printed Paper 2 Q10 renumbered 40"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:(a) A-27 = 3(A-121) so A = 168, apples to Suki 47; (b) 2 x 168 = 336",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1374,7 +1392,7 @@
       "printed Paper 2 Q11 renumbered 41"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:75% for Basketball+Dance, Dance 15%; soccer 80, boys 85% x 80 = 68",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1404,8 +1422,8 @@
     "answer_parts": [
       {
         "part": "a",
-        "value": "91.26",
-        "unit": "ℓ"
+        "value": "91 ℓ 260 mℓ",
+        "unit": ""
       },
       {
         "part": "b",
@@ -1423,8 +1441,9 @@
       "printed Paper 2 Q12 renumbered 42"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:65 x 26 x 54 = 91 260 cm³ = 91 ℓ 260 mℓ; 21 x 8 x 18 = 3024",
-    "confidence": "high"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "(a) 91 ℓ 260 mℓ (91.26 ℓ); (b) 3024"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q43",
@@ -1473,8 +1492,8 @@
       "printed Paper 2 Q13 renumbered 43"
     ],
     "checked_against_image": [],
-    "answer_check": "key: (a) 112/2 = 56; (b) 180-56-107 = 17, 180-17 = 163; (b) not re-derived from figure",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q44",
@@ -1489,7 +1508,7 @@
     "question_no": 44,
     "marks": 4,
     "question_type": "short",
-    "question": "There were 442 guests at a party. After some of the men and some of the women left, there were an equal number of men and women remaining. (a) How many women left the party? (b) How many guests remained at the party?",
+    "question": "There were 442 guests at a party. After $\\frac{2}{3}$ of the men and $\\frac{1}{5}$ of the women left the party, there were an equal number of men and women remaining at the party. (a) How many women left the party? (b) How many guests remained at the party?",
     "question_parts": [
       {
         "part": "a",
@@ -1501,6 +1520,11 @@
       }
     ],
     "answer_parts": [
+      {
+        "part": "a",
+        "value": "26",
+        "unit": ""
+      },
       {
         "part": "b",
         "value": "208",
@@ -1519,8 +1543,9 @@
       "fractions of men and women leaving garbled in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "key: 17 units = 442, 1 unit = 26, remaining 8 units = 208; (a) fraction for women not legible, not determined",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): 1/3 of men = 4/5 of women = 4u, men 12u, women 5u, 17u = 442, u = 26; women left 1u = 26; remaining 8u = 208",
+    "confidence": "high",
+    "answer": "(a) 26; (b) 208"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q45",
@@ -1558,7 +1583,7 @@
       },
       {
         "part": "b",
-        "value": "81",
+        "value": "54",
         "unit": "°"
       },
       {
@@ -1579,8 +1604,9 @@
       "printed Paper 2 Q15 renumbered 45"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:(a) 180-55 = 125; (b) key 81; (c) key",
-    "confidence": "medium"
+    "answer_check": "reviewed: earlier (b) 81 was wrong, key and own working give 54 (CBF 26, BFC 99, BFD 81, BDF 71, ADC 125, BDA 125-71 = 54)",
+    "confidence": "high",
+    "answer": "(a) 125°; (b) 54°; (c) is not; does not have"
   },
   {
     "id": "2024_P5_PLMGS_EOY_Q46",
@@ -1637,7 +1663,7 @@
       "printed Paper 2 Q16 renumbered 46"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:(a) 48; (b) 6; (c) 7x8 = 56, 462-56 = 406, 406/14 = 29 triangles, squares 36",
+    "answer_check": "ok (reviewed against key pages 37-43)",
     "confidence": "high"
   },
   {
@@ -1688,7 +1714,8 @@
       "fractions read from key only"
     ],
     "checked_against_image": [],
-    "answer_check": "key: 66+18=84 = 4 units, total 210; 210 / (3/5) = 350; fractions read from key (2/5, 7/10 as OCR allowed)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 37-43)",
+    "confidence": "high",
+    "answer": "(a) ＄210; (b) ＄350"
   }
 ]

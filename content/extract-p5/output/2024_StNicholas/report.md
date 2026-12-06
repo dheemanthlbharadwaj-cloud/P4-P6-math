@@ -31,3 +31,23 @@ Pages opened: 3, 4, 6, 7, 9, 12, 14, 15, 16, 19, 27, 31, 32, 34, 36, 39, 40, 41.
 - Q13: the table was cut at the right edge and the question line below it was included; the table is now whole.
 - Q22: the question line "(a) in grams?" below the scale removed.
 - Q33: the instruction line "To view..." between the two parts of the figure whited out.
+
+
+## Answer review
+- 2024_P5_StNicholas_EOY_Q04: 2. option 2 (5 3/5).
+- 2024_P5_StNicholas_EOY_Q08: 4. option 4 (48).
+- 2024_P5_StNicholas_EOY_Q09: 1. option 1 (14 15).
+- 2024_P5_StNicholas_EOY_Q10: 4. option 4 (41).
+- 2024_P5_StNicholas_EOY_Q11: 1. option 1 ($675).
+- 2024_P5_StNicholas_EOY_Q13: 3. option 3 (16 00).
+- 2024_P5_StNicholas_EOY_Q14: 2. question fixed (1/5 of the rest); option 2 ($1080).
+- 2024_P5_StNicholas_EOY_Q15: 2. option 2 (40).
+- 2024_P5_StNicholas_EOY_Q22: a) 850; b) 0.85. 850 g; 0.85 kg, dial reading follows key.
+- 2024_P5_StNicholas_EOY_Q23: a) Road P and Road T; b) Road T and Road R. P and T; T and R, perpendicular pair follows key.
+- 2024_P5_StNicholas_EOY_Q27: 21 and 28 (any two different 2-digit numbers that add up to 49). 21 and 28 (any pair adding to 49).
+- 2024_P5_StNicholas_EOY_Q29: a) False; b) False; c) Not possible to tell. False; False; Not possible to tell.
+- 2024_P5_StNicholas_EOY_Q33: (a) 9; (b) Top view (from the key): 7 squares: a row of 4 squares, with 1 square above the right end of the row and 2 squares below the left two squares of the row (changed: a) 9; b) Drawing of the top view -> (a) 9; (b) Top view (from the key): 7 squares: a row of 4 squares, with 1 square above the right end of the row and 2 squares below the left two squares of the row). 9; top view described from key.
+- 2024_P5_StNicholas_EOY_Q34: Shade the square in column 5, row 6 and the square in column 7, row 7 (counting from the top-left of the 8 by 8 grid); they are the mirror images, in line AB, of the shaded squares at column 3 row 4 and column 2 row 2 (changed: Shade the two squares that mirror the shaded squares in line AB (drawing) -> Shade the square in column 5, row 6 and the square in column 7, row 7 (counting from the top-left of the 8 by 8 grid); they are the mirror images, in line AB, of the shaded squares at column 3 row 4 and column 2 row 2). drawing described by grid position.
+- 2024_P5_StNicholas_EOY_Q41: (a) Petrol kiosk (library is north-east of Y; a 135 degree anticlockwise turn from north-east faces west); (b) S is 2 squares right and 2 squares up from P (PS parallel to QR, which goes 3 right and 3 up, and PS shorter); join PS and SR (changed: a) Petrol kiosk; b) Drawing of trapezium PQRS -> (a) Petrol kiosk (library is north-east of Y; a 135 degree anticlockwise turn from north-east faces west); (b) S is 2 squares right and 2 squares up from P (PS parallel to QR, which goes 3 right and 3 up, and PS shorter); join PS and SR). Petrol kiosk; trapezium described.
+- 2024_P5_StNicholas_EOY_Q42: a) 158.75; b) 18.90; c) 3.5. 158.75; 18.90; 3.5.
+- 2024_P5_StNicholas_EOY_Q46: a) 69 680; b) 1370. 69 680 mL; 1 370 mL.

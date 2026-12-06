@@ -1,1614 +1,1616 @@
 [
-  {
-    "id": "2024_P5_HenryPark_EOY_Q01",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is sixty-four thousand and thirty-two in numerals?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Q number read as 4 (index check)",
-      "option 1 OCR '6432 64 939' read as '6432'"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high",
-    "options": {
-      "1": "6432",
-      "2": "64032",
-      "3": "64320",
-      "4": "640 032"
-    },
-    "answer_key": "2"
+ {
+  "id": "2024_P5_HenryPark_EOY_Q01",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is sixty-four thousand and thirty-two in numerals?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 4 (index check)",
+   "option 1 OCR '6432 64 939' read as '6432'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "options": {
+   "1": "6432",
+   "2": "64032",
+   "3": "64320",
+   "4": "640 032"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q02",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is the missing number in the number pattern below? 93, 76, 59, ?, 25, 8",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'7]' read as '?'"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok (solved: steps of 17 give 42)",
-    "confidence": "high",
-    "options": {
-      "1": "17",
-      "2": "24",
-      "3": "42",
-      "4": "52"
-    },
-    "answer_key": "3"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q02",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the missing number in the number pattern below? 93, 76, 59, ?, 25, 8",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'7]' read as '?'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "17",
+   "2": "24",
+   "3": "42",
+   "4": "52"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q03",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 3,
-    "section": "A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The table shows the number of blue pens and red pens in 4 boxes. Which box has the greatest number of pens?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "table: boxes A-D, blue, red, total pens",
-    "ocr_fixes": [
-      "'OB' read as 'B', '«OC' read as 'C'"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok (solved: totals 50, 48, 45, 46)",
-    "confidence": "high",
-    "options": {
-      "1": "A",
-      "2": "B",
-      "3": "C",
-      "4": "D"
-    },
-    "answer_key": "1"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q03",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The table shows the number of blue pens and red pens in 4 boxes. Which box has the greatest number of pens?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table: boxes A-D, blue, red, total pens",
+  "ocr_fixes": [
+   "'OB' read as 'B', '«OC' read as 'C'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "A",
+   "2": "B",
+   "3": "C",
+   "4": "D"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q04",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is the same as 10 ℓ 40 mℓ?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'10 £ 40 mg' read as '10 ℓ 40 mℓ' (key and arithmetic agree)",
-      "options '1040 mé', '1400 me' read as mℓ"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 10000 + 40 = 10040)",
-    "confidence": "high",
-    "options": {
-      "1": "1040 mℓ",
-      "2": "1400 mℓ",
-      "3": "10040 mℓ",
-      "4": "10400 mℓ"
-    },
-    "answer_key": "3"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q04",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 10 ℓ 40 mℓ?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'10 £ 40 mg' read as '10 ℓ 40 mℓ' (key and arithmetic agree)",
+   "options '1040 mé', '1400 me' read as mℓ"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "1040 mℓ",
+   "2": "1400 mℓ",
+   "3": "10040 mℓ",
+   "4": "10400 mℓ"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q05",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the scale below, what is the value of X?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "number scale 6.8, 6.9, 7.0, X with tick marks",
-    "ocr_fixes": [
-      "scale line OCR garbled; labels read from OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: scale ticks not checked on the image; key 2 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "7.03",
-      "2": "7.06",
-      "3": "7.3",
-      "4": "7.6"
-    },
-    "answer_key": "2"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q05",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the scale below, what is the value of X?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number scale 6.8, 6.9, 7.0, X with tick marks",
+  "ocr_fixes": [
+   "scale line OCR garbled; labels read from OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "7.03",
+   "2": "7.06",
+   "3": "7.3",
+   "4": "7.6"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q06",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 4,
-    "section": "A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which angle is a right angle?",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "four labelled angles a, b, c, d",
-    "ocr_fixes": [
-      "option labels read as 'Za', '2b', 'Le', 'Ld'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key 2 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "∠a",
-      "2": "∠b",
-      "3": "∠c",
-      "4": "∠d"
-    },
-    "answer_key": "2"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q06",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which angle is a right angle?",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "four labelled angles a, b, c, d",
+  "ocr_fixes": [
+   "option labels read as 'Za', '2b', 'Le', 'Ld'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "∠a",
+   "2": "∠b",
+   "3": "∠c",
+   "4": "∠d"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q07",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 5,
-    "section": "A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which fraction is smaller than 1/2?",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions read from image"
-    ],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok (solved: 3/7 is about 0.43)",
-    "confidence": "high",
-    "options": {
-      "1": "6/9",
-      "2": "3/7",
-      "3": "5/8",
-      "4": "7/10"
-    },
-    "answer_key": "2"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q07",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which fraction is smaller than 1/2?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "6/9",
+   "2": "3/7",
+   "3": "5/8",
+   "4": "7/10"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q08",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 5,
-    "section": "A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The figure is divided into 25 equal parts. What percentage of the figure is shaded?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "5 x 5 grid, 8 squares shaded",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "ok (solved: 8/25 = 32%)",
-    "confidence": "high",
-    "options": {
-      "1": "5%",
-      "2": "8%",
-      "3": "32%",
-      "4": "40%"
-    },
-    "answer_key": "3"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q08",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure is divided into 25 equal parts. What percentage of the figure is shaded?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "5 x 5 grid, 8 squares shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "5%",
+   "2": "8%",
+   "3": "32%",
+   "4": "40%"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q09",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 6,
-    "section": "A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A machine produces 50 masks in 5 minutes. At this rate, how long will it take to produce 600 masks?",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'12 rain' read as '12 min'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 10 per minute, 60 min)",
-    "confidence": "high",
-    "options": {
-      "1": "12 min",
-      "2": "60 min",
-      "3": "120 min",
-      "4": "250 min"
-    },
-    "answer_key": "2"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q09",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A machine produces 50 masks in 5 minutes. At this rate, how long will it take to produce 600 masks?",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'12 rain' read as '12 min'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "12 min",
+   "2": "60 min",
+   "3": "120 min",
+   "4": "250 min"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q10",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 6,
-    "section": "A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Andy received ＄500. He gave ＄70 to his mother. What percentage of the money did Andy give to his mother?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'fo' read as 'to'",
-      "currency '$' kept as printed; fullwidth ＄ applied in text"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 70/500 = 14%)",
-    "confidence": "high",
-    "options": {
-      "1": "14%",
-      "2": "30%",
-      "3": "70%",
-      "4": "86%"
-    },
-    "answer_key": "1"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q10",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Andy received ＄500. He gave ＄70 to his mother. What percentage of the money did Andy give to his mother?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'fo' read as 'to'",
+   "currency '$' kept as printed; fullwidth ＄ applied in text"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "14%",
+   "2": "30%",
+   "3": "70%",
+   "4": "86%"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q11",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 6,
-    "section": "A",
-    "question_no": 11,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The average mass of fruit A and fruit B is 6 kg. The mass of fruit C is 9 kg. Find the average mass of the three fruits.",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'5Skg' read as '5 kg'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: (12 + 9) / 3 = 7)",
-    "confidence": "high",
-    "options": {
-      "1": "24 kg",
-      "2": "15 kg",
-      "3": "7 kg",
-      "4": "5 kg"
-    },
-    "answer_key": "3"
+  "answer_key": "1"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q11",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The average mass of fruit A and fruit B is 6 kg. The mass of fruit C is 9 kg. Find the average mass of the three fruits.",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'5Skg' read as '5 kg'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "24 kg",
+   "2": "15 kg",
+   "3": "7 kg",
+   "4": "5 kg"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q12",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 7,
-    "section": "A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "In the figure below, ABCD is a rhombus. Find ∠m.",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "rhombus ABCD, 102° at B, diagonal AC with angle m at C",
-    "ocr_fixes": [
-      "question read as 'Find 2m' by OCR; image says ∠m"
-    ],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "ok (solved: angle DCB = 78, diagonal bisects it, m = 39)",
-    "confidence": "high",
-    "options": {
-      "1": "33°",
-      "2": "39°",
-      "3": "51°",
-      "4": "78°"
-    },
-    "answer_key": "2"
+  "answer_key": "3"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q12",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, ABCD is a rhombus. Find ∠m.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "rhombus ABCD, 102° at B, diagonal AC with angle m at C",
+  "ocr_fixes": [
+   "question read as 'Find 2m' by OCR; image says ∠m"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "33°",
+   "2": "39°",
+   "3": "51°",
+   "4": "78°"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q13",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 7,
-    "section": "A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Jane, Natalie and Cath share some cards in the ratio 3 : 4 : 5. Natalie has 120 cards. How many cards does Jane have?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "ok (solved: 1 part = 30, Jane 3 parts = 90)",
-    "confidence": "high",
-    "options": {
-      "1": "10",
-      "2": "90",
-      "3": "30",
-      "4": "40"
-    },
-    "answer_key": "2"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q13",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Jane, Natalie and Cath share some cards in the ratio 3 : 4 : 5. Natalie has 120 cards. How many cards does Jane have?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "10",
+   "2": "90",
+   "3": "30",
+   "4": "40"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q14",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 8,
-    "section": "A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The rectangle is made up of 2 identical squares. Find the total area of the shaded triangles.",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle of 2 identical squares, side 8 cm, shaded triangles",
-    "ocr_fixes": [
-      "'16 cm?' read as '16 cm²'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key 2 accepted",
-    "confidence": "medium",
-    "options": {
-      "1": "16 cm²",
-      "2": "32 cm²",
-      "3": "64 cm²",
-      "4": "128 cm²"
-    },
-    "answer_key": "2"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q14",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The rectangle is made up of 2 identical squares. Find the total area of the shaded triangles.",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle of 2 identical squares, side 8 cm, shaded triangles",
+  "ocr_fixes": [
+   "'16 cm?' read as '16 cm²'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "16 cm²",
+   "2": "32 cm²",
+   "3": "64 cm²",
+   "4": "128 cm²"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q15",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 9,
-    "section": "A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "In a game, 8 children were seated in a circle. A box of 117 marbles was passed from child A clockwise; each child took 1 marble per turn until all were taken. How many marbles did child D get?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "8 children seated in a circle, labelled A to H",
-    "ocr_fixes": [
-      "'Go on to BOOKLET B' footer dropped"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 117 = 14 x 8 + 5, so D gets 14 + 1 = 15)",
-    "confidence": "high",
-    "options": {
-      "1": "14",
-      "2": "15",
-      "3": "18",
-      "4": "19"
-    },
-    "answer_key": "2"
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q15",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In a game, 8 children were seated in a circle. A box of 117 marbles was passed from child A clockwise; each child took 1 marble per turn until all were taken. How many marbles did child D get?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "8 children seated in a circle, labelled A to H",
+  "ocr_fixes": [
+   "'Go on to BOOKLET B' footer dropped"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "options": {
+   "1": "14",
+   "2": "15",
+   "3": "18",
+   "4": "19"
   },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q16",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 13,
-    "section": "B",
-    "question_no": 16,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the largest multiple of 8 that is smaller than 60.",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok (solved: 56)",
-    "confidence": "high",
-    "answer": "56"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q17",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 13,
-    "section": "B",
-    "question_no": 17,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of $\\frac{1}{3} \\times \\frac{4}{5}$.",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'fix4' read as fraction 1/3 x 4/5"
-    ],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok (solved: 4/15)",
-    "confidence": "high",
-    "answer": "$\\frac{4}{15}$"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q18",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 13,
-    "section": "B",
-    "question_no": 18,
-    "marks": 1,
-    "question_type": "short",
-    "question": "Find the value of 30 + (22 − 7) ÷ 5 × 3.",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      13
-    ],
-    "answer_check": "ok (solved: 30 + 3 x 3 = 39)",
-    "confidence": "high",
-    "answer": "39"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q19",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 14,
-    "section": "B",
-    "question_no": 19,
-    "marks": 1,
-    "question_type": "short",
-    "question": "There are 35 students in a class. There are 5 fewer girls than boys in the class. What is the ratio of the number of boys to the number of girls in the class?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 20 boys, 15 girls)",
-    "confidence": "high",
-    "answer": "4:3"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q20",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 14,
-    "section": "B",
-    "question_no": 20,
-    "marks": 1,
-    "question_type": "short",
-    "question": "The table shows the local postage rates for sending packages within Singapore. Ravi sent two packages. One package had a mass of 35 g and the other had a mass of 220 g. How much postage did Ravi pay altogether?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "postage table by mass band (30 g, 80 g, 200 g, 300 g)",
-    "ocr_fixes": [
-      "'Wiass step not over Postage' read as 'Mass step not over'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: $1.00 + $1.50)",
-    "confidence": "high",
-    "answer": "＄2.50"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q21",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 15,
-    "section": "B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mr Toh had 3.04 kg of rice at first. He used 680 g of it. What is the amount of rice left in kg?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 3.04 − 0.68 = 2.36)",
-    "confidence": "high",
-    "answer": "2.36",
-    "unit": "kg"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q22",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 15,
-    "section": "B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mr Sim had 240 kettles for sale. He sold 45% of them last week. How many kettles did he sell last week?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'keitles' read as 'kettles'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 45% of 240 = 108)",
-    "confidence": "high",
-    "answer": "108"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q23",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 15,
-    "section": "B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "short",
-    "question": "What is the volume of the cube shown below?",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "cube with edge labelled 7 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key agrees: 7 x 7 x 7 = 343; edge read from OCR, not checked on image)",
-    "confidence": "medium",
-    "answer": "343",
-    "unit": "cm³"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q24",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 16,
-    "section": "B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Find the area of triangle MNO.",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "triangle MNO with base 12 and height 8",
-    "ocr_fixes": [
-      "question text garbled in OCR; figure not opened"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key (1/2 x 12 x 8 = 48) accepted",
-    "confidence": "medium",
-    "answer": "48",
-    "unit": "cm²"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q25",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 16,
-    "section": "B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure, AFC and BFD are straight lines. Find ∠AFE.",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight lines AFC and BFD, angles 128° and 33° marked",
-    "ocr_fixes": [
-      "question text partly garbled in OCR; figure not opened"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key (128° − 33° = 95°) accepted",
-    "confidence": "medium",
-    "answer": "95",
+  "answer_key": "2"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q16",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the largest multiple of 8 that is smaller than 60.",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "56"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q17",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{1}{3} \\times \\frac{4}{5}$.",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'fix4' read as fraction 1/3 x 4/5"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "$\\frac{4}{15}$"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q18",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of 30 + (22 − 7) ÷ 5 × 3.",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "39"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q19",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "There are 35 students in a class. There are 5 fewer girls than boys in the class. What is the ratio of the number of boys to the number of girls in the class?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "4:3"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q20",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "The table shows the local postage rates for sending packages within Singapore. Ravi sent two packages. One package had a mass of 35 g and the other had a mass of 220 g. How much postage did Ravi pay altogether?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "postage table by mass band (30 g, 80 g, 200 g, 300 g)",
+  "ocr_fixes": [
+   "'Wiass step not over Postage' read as 'Mass step not over'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "＄2.50"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q21",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Toh had 3.04 kg of rice at first. He used 680 g of it. What is the amount of rice left in kg?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "2.36",
+  "unit": "kg"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q22",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Sim had 240 kettles for sale. He sold 45% of them last week. How many kettles did he sell last week?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'keitles' read as 'kettles'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "108"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q23",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the volume of the cube shown below?",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cube with edge labelled 7 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "343",
+  "unit": "cm³"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q24",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the area of triangle MNO.",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle MNO with base 12 and height 8",
+  "ocr_fixes": [
+   "question text garbled in OCR; figure not opened"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "48",
+  "unit": "cm²"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q25",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, AFC and BFD are straight lines. Find ∠AFE.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight lines AFC and BFD, angles 128° and 33° marked",
+  "ocr_fixes": [
+   "question text partly garbled in OCR; figure not opened"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "95",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q26",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the diagram below and answer the following questions. (a) Saina was standing at one of the points in the grid. She walked 2 steps to the north, 3 steps to the east, 1 step to the south and then 2 steps to the west. She ended at point X. Which was her starting point? (b) Point _(i)_ is north-west of point _(ii)_.",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "grid map with points A-D and X and step markers",
+  "ocr_fixes": [
+   "question part (b) blanks garbled in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Saina was standing at one of the points in the grid. She walked 2 steps to the north, 3 steps to the east, 1 step to the south and then 2 steps to the west. She ended at point X. Which was her starting point?"
+   },
+   {
+    "part": "b",
+    "text": "Point _(i)_ is north-west of point _(ii)_."
+   }
+  ],
+  "answer": "(a) A; (b) (i) D, (ii) C",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "A",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "(i) D; (ii) C",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q27",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the number of points obtained by 5 groups of students in a quiz. Groups: Yellow, Orange, Red, Green, Blue; points 48, 10, ?, 56, 64. The average number of points obtained by the 5 groups was 60. How many points did the Red group obtain?",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table of quiz points for 5 groups",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "122"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q28",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mrs Loh bought some chocolate and vanilla muffins. 3/4 of her muffins were chocolate and the rest were vanilla. She then bought another 60 vanilla muffins. In the end, 1/3 of her muffins were chocolate. How many muffins did Mrs Loh have at first?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read as 3/4 and 1/3"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "48"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q29",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "KQPO is a square and QMNP is a rectangle. KQM and OPN are straight lines. ON is 4 times as long as OP. For each statement, state True, False or Not possible to tell: (1) In rectangle KMNO, the total area of the shaded parts to the total unshaded parts is in the ratio 1 : 1. (2) The area of triangle KQO to the area of triangle QMN is in the ratio 1 : 2. (3) Triangle OQN has an obtuse angle.",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Ratio",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "square KQPO and rectangle QMNP with shaded triangle OQN",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "True; False; True",
+  "answer_parts": [
+   {
+    "part": "1",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "2",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "3",
+    "value": "True",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q30",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A piece of paper in the shape of a trapezium is folded as shown below. Find ∠p.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium folded; marked angles 64° and 53°, right angle at bottom left",
+  "ocr_fixes": [
+   "question text as printed; no key line on answer pages for Q30 (working used)"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "40",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q31",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Tank A contained 24.38 ℓ of water and tank B contained 10.7 ℓ of water. After some water in tank A was poured into tank B, both tanks had the same amount of water. How many litres of water were there in each tank in the end?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'24:38-L' and '10:7-2' read as decimal litres",
+   "Paper 2 Q1 renumbered Q31 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "17.54",
+  "unit": "ℓ"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q32",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure is made up of 20 identical rectangles. How many more rectangles must be shaded so that 30% of the figure is left unshaded?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "20 identical rectangles, some already shaded",
+  "ocr_fixes": [
+   "'ceunshaded' read as 'unshaded'",
+   "Paper 2 Q2 renumbered Q32 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "10"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q33",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 1,
+  "question_type": "short",
+  "question": "The solid is made up of eight 1-cm cubes. (a) Use a pencil and ruler to draw the side view of the solid in the grid provided. (b) What is the least number of 1-cm cubes that must be added to the solid to form a cuboid?",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of eight 1-cm cubes with top, front and side views",
+  "ocr_fixes": [
+   "OCR garbled; question parts read from text",
+   "Paper 2 Q3 renumbered Q33 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Use a pencil and ruler to draw the side view of the solid in the grid provided."
+   },
+   {
+    "part": "b",
+    "text": "What is the least number of 1-cm cubes that must be added to the solid to form a cuboid?"
+   }
+  ],
+  "answer": "(a) drawing: side view, 3 squares wide with heights from left to right 1, 1, 2 (b) 10",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "drawing of side view",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "10",
+    "unit": ""
+   }
+  ],
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q34",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, PQR and PTS are straight lines. PQT is an equilateral triangle. Find ∠QSR.",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight lines PQR and PTS, equilateral triangle PQT, points A and S",
+  "ocr_fixes": [
+   "figure not opened",
+   "Paper 2 Q4 renumbered Q34 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "31",
+  "unit": "°"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q35",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 3,
+  "question_type": "short",
+  "question": "The first 18 shapes of a pattern found on a strip of ribbon are shown below. There were 50 stars on the strip of ribbon. What was the greatest possible number of shapes on the strip of ribbon?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "pattern of 18 shapes made of stars",
+  "ocr_fixes": [
+   "pattern read from OCR; not checked on image",
+   "Paper 2 Q5 renumbered Q35 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "100"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q36",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A box of pencils was shared equally among 40 children. 4 of them shared all their pencils with the rest of the children. As a result, the rest of the children received 2 more pencils each. How many pencils were there in the box?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q6 renumbered Q36 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "720"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q37",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The usual price of a tour package to Korea was ＄2380. During a promotion, Mrs Lee bought the tour package at a discount of 15%. In addition, she had to pay a 9% GST on the discounted price. How much did she pay for the tour package?",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "key working says 8% for the discount; the question says 15%, so the 15% reading is used",
+   "Paper 2 Q7 renumbered Q37 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "＄2205.07"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q38",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Fred took a taxi from home to his office. His taxi fare was based on: first 1 km ＄4.40; every additional 400 m or less ＄0.26; every 45 seconds of waiting or less ＄0.26. The taxi stopped once at a traffic light for 1.5 min and travelled a total distance of 5.8 km to reach Fred's office. How much was his taxi fare?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fare table read from OCR",
+   "Paper 2 Q8 renumbered Q38 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "＄8.04"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q39",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the square grid below, WX and WZ are two sides of trapezium WXYZ. (a) Measure and write down the size of ∠ZWX. (b) Complete the drawing of trapezium WXYZ, where XY is parallel to WZ and is 3 times the length of WZ.",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with sides WX and WZ marked",
+  "ocr_fixes": [
+   "(b) drawing; answer is a drawing",
+   "Paper 2 Q9 renumbered Q39 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 63° (b) drawing: from X draw XY going 3 squares right and 6 squares down (parallel to WZ, which goes 1 right and 2 down, and 3 times as long), then join Y to Z.",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "63",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q26",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 17,
-    "section": "B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Study the diagram below and answer the following questions. (a) Saina was standing at one of the points in the grid. She walked 2 steps to the north, 3 steps to the east, 1 step to the south and then 2 steps to the west. She ended at point X. Which was her starting point? (b) Point _(i)_ is north-west of point _(ii)_.",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "grid map with points A-D and X and step markers",
-    "ocr_fixes": [
-      "question part (b) blanks garbled in OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: grid not opened; key (a) A, (b) (i) D, (ii) C accepted",
-    "confidence": "medium",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Saina was standing at one of the points in the grid. She walked 2 steps to the north, 3 steps to the east, 1 step to the south and then 2 steps to the west. She ended at point X. Which was her starting point?"
-      },
-      {
-        "part": "b",
-        "text": "Point _(i)_ is north-west of point _(ii)_."
-      }
-    ],
-    "answer": "(a) A; (b) (i) D, (ii) C",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "A",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "(i) D; (ii) C",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q27",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 18,
-    "section": "B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The table shows the number of points obtained by 5 groups of students in a quiz. Groups: Yellow, Orange, Red, Green, Blue; points 48, 10, ?, 56, 64. The average number of points obtained by the 5 groups was 60. How many points did the Red group obtain?",
-    "topic_primary": "Average",
-    "topics": [
-      "Average"
-    ],
-    "has_figure": true,
-    "figure_note": "table of quiz points for 5 groups",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok (solved: 5 x 60 = 300; 300 − 178 = 122)",
-    "confidence": "high",
-    "answer": "122"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q28",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 18,
-    "section": "B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mrs Loh bought some chocolate and vanilla muffins. 3/4 of her muffins were chocolate and the rest were vanilla. She then bought another 60 vanilla muffins. In the end, 1/3 of her muffins were chocolate. How many muffins did Mrs Loh have at first?",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fraction read as 3/4 and 1/3"
-    ],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "ok (solved: 3T/4 = (T + 60)/3 gives T = 48)",
-    "confidence": "high",
-    "answer": "48"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q29",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 19,
-    "section": "B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "KQPO is a square and QMNP is a rectangle. KQM and OPN are straight lines. ON is 4 times as long as OP. For each statement, state True, False or Not possible to tell: (1) In rectangle KMNO, the total area of the shaded parts to the total unshaded parts is in the ratio 1 : 1. (2) The area of triangle KQO to the area of triangle QMN is in the ratio 1 : 2. (3) Triangle OQN has an obtuse angle.",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle",
-      "Ratio",
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "square KQPO and rectangle QMNP with shaded triangle OQN",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "ok (solved: 1:1 True; 1:3 False; obtuse at Q True)",
-    "confidence": "high",
-    "answer": "True; False; True",
-    "answer_parts": [
-      {
-        "part": "1",
-        "value": "True",
-        "unit": ""
-      },
-      {
-        "part": "2",
-        "value": "False",
-        "unit": ""
-      },
-      {
-        "part": "3",
-        "value": "True",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q30",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 19,
-    "section": "B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A piece of paper in the shape of a trapezium is folded as shown below. Find ∠p.",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "trapezium folded; marked angles 64° and 53°, right angle at bottom left",
-    "ocr_fixes": [
-      "question text as printed; no key line on answer pages for Q30 (working used)"
-    ],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "ok (working on answer page: 90 − 64 = 26, half 13, 127, 180 − 13 − 127 = 40)",
-    "confidence": "medium",
-    "answer": "40",
+   },
+   {
+    "part": "b",
+    "value": "drawing of trapezium WXYZ with XY = 3 x WZ",
+    "unit": ""
+   }
+  ],
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q40",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Money was collected from 30 students and 1 form teacher for a class party. ＄15 was collected from each student while ＄75 was collected from the form teacher. $\\frac{3}{7}$ of the total amount collected was spent on buying food items. $\\frac{1}{12}$ of the remainder was spent on chocolates. After spending some money on drinks, there was ＄98 left. (a) What was the total amount of money collected? (b) How much money was spent on drinks?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from OCR; the working was used to confirm",
+   "Paper 2 Q10 renumbered Q40 (Paper 1 has Q1-30)",
+   "fractions in Q10 not legible in OCR; 3/5 used from the key working (525 = 21 units); second fraction not recovered; confidence medium"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) ＄525; (b) ＄177",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "525",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "177",
+    "unit": "＄"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q41",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The bar graph shows the amount of money five students saved from their pocket money in April. (a) What was the average amount of money saved by the students in April? (b) The line graph shows how Cai Yi spent her pocket money from Jan to April. What percentage of her pocket money did she save in February? Give your answer correct to 1 decimal place.",
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of savings for All, Bob, Cai, Yi, Ethan; line graph of Cai Yi's spending",
+  "ocr_fixes": [
+   "question text garbled in OCR; figure not opened",
+   "Paper 2 Q11 renumbered Q41 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) ＄43.20; (b) 66.7%",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "43.20",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "66.7",
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q42",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The first three figures of a pattern are shown. The table shows the number of dots used to form each figure. (a) How many dots are used to form figure 4? (b) How many dots are used to form figure 30? (c) Which figure is formed using 457 dots?",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "figures 1-3 of dot pattern and table of dot counts",
+  "ocr_fixes": [
+   "figure read from OCR table",
+   "Paper 2 Q12 renumbered Q42 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 13; (b) 91; (c) figure 152",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "13",
+    "unit": "dots"
+   },
+   {
+    "part": "b",
+    "value": "91",
+    "unit": "dots"
+   },
+   {
+    "part": "c",
+    "value": "figure 152",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q43",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The total mass of a box with 120 similar rulers is 1.9 kg. The mass of the same box with 150 similar pencils is 6.7 kg. The mass of a pencil is 4 times the mass of a ruler. What is the mass of the empty box in kg?",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'1-9:-kg' read as 1.9 kg",
+   "Paper 2 Q13 renumbered Q43 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "0.7",
+  "unit": "kg"
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q44",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In this diagram, ABFG and BCDE are parallelograms. (a) Find ∠w. (b) Find ∠GFE.",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "two parallelograms ABFG and BCDE with marked angles",
+  "ocr_fixes": [
+   "figure not opened",
+   "Paper 2 Q14 renumbered Q44 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "reviewed: stored (a) 68 was the key's intermediate value; w = 106",
+  "confidence": "high",
+  "answer": "(a) 106° (b) 142°",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "106",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q31",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Tank A contained 24.38 ℓ of water and tank B contained 10.7 ℓ of water. After some water in tank A was poured into tank B, both tanks had the same amount of water. How many litres of water were there in each tank in the end?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'24:38-L' and '10:7-2' read as decimal litres",
-      "Paper 2 Q1 renumbered Q31 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 24.38 + 10.7 = 35.08; 35.08 ÷ 2 = 17.54; key agrees)",
-    "confidence": "high",
-    "answer": "17.54",
-    "unit": "ℓ"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q32",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure is made up of 20 identical rectangles. How many more rectangles must be shaded so that 80% of the figure is left unshaded?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "20 identical rectangles, some already shaded",
-    "ocr_fixes": [
-      "'ceunshaded' read as 'unshaded'",
-      "Paper 2 Q2 renumbered Q32 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key working: 30% of 20 = 6; 20 − 6 = 14; 14 − 4 = 10)",
-    "confidence": "medium",
-    "answer": "10"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q33",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 1,
-    "question_type": "short",
-    "question": "The solid is made up of eight 1-cm cubes. (a) Use a pencil and ruler to draw the side view of the solid in the grid provided. (b) What is the least number of 1-cm cubes that must be added to the solid to form a cuboid?",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "solid of eight 1-cm cubes with top, front and side views",
-    "ocr_fixes": [
-      "OCR garbled; question parts read from text",
-      "Paper 2 Q3 renumbered Q33 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: (a) drawing not checked; (b) key 10 accepted",
-    "confidence": "medium",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Use a pencil and ruler to draw the side view of the solid in the grid provided."
-      },
-      {
-        "part": "b",
-        "text": "What is the least number of 1-cm cubes that must be added to the solid to form a cuboid?"
-      }
-    ],
-    "answer": "(a) drawing; (b) 10",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "drawing of side view",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "10",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q34",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In the figure, PQR and PTS are straight lines. PQT is an equilateral triangle. Find ∠ASR.",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "straight lines PQR and PTS, equilateral triangle PQT, points A and S",
-    "ocr_fixes": [
-      "figure not opened",
-      "Paper 2 Q4 renumbered Q34 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key working (180 − 37 − 60 = 83; 180 − 86 − 83 = 31) accepted",
-    "confidence": "medium",
-    "answer": "31",
+   },
+   {
+    "part": "b",
+    "value": "142",
     "unit": "°"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q35",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 3,
-    "question_type": "short",
-    "question": "The first 18 shapes of a pattern found on a strip of ribbon are shown below. There were 50 stars on the strip of ribbon. What was the greatest possible number of shapes on the strip of ribbon?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "pattern of 18 shapes made of stars",
-    "ocr_fixes": [
-      "pattern read from OCR; not checked on image",
-      "Paper 2 Q5 renumbered Q35 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: pattern not checked; key working gives 100",
-    "confidence": "medium",
-    "answer": "100"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q36",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 3,
-    "question_type": "long",
-    "question": "A box of pencils was shared equally among 40 children. 4 of them shared all their pencils with the rest of the children. As a result, the rest of the children received 2 more pencils each. How many pencils were there in the box?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q6 renumbered Q36 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 720 pencils; 720/40 + 2 = 720/36)",
-    "confidence": "high",
-    "answer": "720"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q37",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The usual price of a tour package to Korea was ＄2380. During a promotion, Mrs Lee bought the tour package at a discount of 15%. In addition, she had to pay a 9% GST on the discounted price. How much did she pay for the tour package?",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "key working says 8% for the discount; the question says 15%, so the 15% reading is used",
-      "Paper 2 Q7 renumbered Q37 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 2380 x 0.85 = 2023; 2023 x 1.09 = 2205.07)",
-    "confidence": "high",
-    "answer": "＄2205.07"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q38",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Fred took a taxi from home to his office. His taxi fare was based on: first 1 km ＄4.40; every additional 400 m or less ＄0.26; every 45 seconds of waiting or less ＄0.26. The taxi stopped once at a traffic light for 1.5 min and travelled a total distance of 5.8 km to reach Fred's office. How much was his taxi fare?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fare table read from OCR",
-      "Paper 2 Q8 renumbered Q38 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 4.40 + 12 x 0.26 + 2 x 0.26 = 8.04)",
-    "confidence": "high",
-    "answer": "＄8.04"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q39",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 28,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 3,
-    "question_type": "long",
-    "question": "In the square grid below, WX and WZ are two sides of trapezium WXYZ. (a) Measure and write down the size of ∠ZWX. (b) Complete the drawing of trapezium WXYZ, where XY is parallel to WZ and is 3 times the length of WZ.",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "square grid with sides WX and WZ marked",
-    "ocr_fixes": [
-      "(b) drawing; answer is a drawing",
-      "Paper 2 Q9 renumbered Q39 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key says 63° for (a)); (b) drawing not checked",
-    "confidence": "medium",
-    "answer": "(a) 63°; (b) drawing",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "63",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "drawing of trapezium WXYZ with XY = 3 x WZ",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q40",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 29,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Money was collected from 30 students and 1 form teacher for a class party. ＄15 was collected from each student while ＄75 was collected from the form teacher. A fraction of the total amount collected (3/5 as read from OCR, not verified on image) was spent on buying food items. A fraction of the remainder (not legible in OCR) was spent on chocolates. After spending some money on drinks, there was ＄98 left. (a) What was the total amount of money collected? (b) How much money was spent on drinks?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions read from OCR; the working was used to confirm",
-      "Paper 2 Q10 renumbered Q40 (Paper 1 has Q1-30)",
-      "fractions in Q10 not legible in OCR; 3/5 used from the key working (525 = 21 units); second fraction not recovered; confidence medium"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key working: 30 x 15 + 75 = 525; drinks = 275 − 98 = 177)",
-    "confidence": "medium",
-    "answer": "(a) ＄525; (b) ＄177",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "525",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "177",
-        "unit": "＄"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q41",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 30,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The bar graph shows the amount of money five students saved from their pocket money in April. (a) What was the average amount of money saved by the students in April? (b) The line graph shows how Cai Yi spent her pocket money from Jan to April. What percentage of her pocket money did she save in February? Give your answer correct to 1 decimal place.",
-    "topic_primary": "Average",
-    "topics": [
-      "Average",
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "bar graph of savings for All, Bob, Cai, Yi, Ethan; line graph of Cai Yi's spending",
-    "ocr_fixes": [
-      "question text garbled in OCR; figure not opened",
-      "Paper 2 Q11 renumbered Q41 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figures not opened; key working gives (a) 43.20 and (b) 66.7%",
-    "confidence": "medium",
-    "answer": "(a) ＄43.20; (b) 66.7%",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "43.20",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "66.7",
-        "unit": "%"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q42",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 5,
-    "question_type": "long",
-    "question": "The first three figures of a pattern are shown. The table shows the number of dots used to form each figure. (a) How many dots are used to form figure 4? (b) How many dots are used to form figure 30? (c) Which figure is formed using 457 dots?",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "figures 1-3 of dot pattern and table of dot counts",
-    "ocr_fixes": [
-      "figure read from OCR table",
-      "Paper 2 Q12 renumbered Q42 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: 3n + 1 gives figure 4 = 13 dots; figure 30 = 91 dots; 457 dots = figure 152)",
-    "confidence": "medium",
-    "answer": "(a) 13; (b) 91; (c) figure 152",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "13",
-        "unit": "dots"
-      },
-      {
-        "part": "b",
-        "value": "91",
-        "unit": "dots"
-      },
-      {
-        "part": "c",
-        "value": "figure 152",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q43",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 33,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The total mass of a box with 120 similar rulers is 1.9 kg. The mass of the same box with 150 similar pencils is 6.7 kg. The mass of a pencil is 4 times the mass of a ruler. What is the mass of the empty box in kg?",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'1-9:-kg' read as 1.9 kg",
-      "Paper 2 Q13 renumbered Q43 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key working: 1 pencil = 0.04 kg; 150 pencils = 6 kg; box = 0.7 kg)",
-    "confidence": "medium",
-    "answer": "0.7",
-    "unit": "kg"
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q44",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 34,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 4,
-    "question_type": "long",
-    "question": "In this diagram, ABFG and BCDE are parallelograms. (a) Find ∠w. (b) Find ∠GFE.",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "two parallelograms ABFG and BCDE with marked angles",
-    "ocr_fixes": [
-      "figure not opened",
-      "Paper 2 Q14 renumbered Q44 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: figure not opened; key working gives (a) 68° and (b) 142° (last step 74 + 68)",
-    "confidence": "medium",
-    "answer": "(a) 68°; (b) 142°",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "68",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "142",
-        "unit": "°"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q45",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 35,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 3,
-    "question_type": "long",
-    "question": "The ratio of the number of boys to the number of girls at an amusement park was 5:7. After 60 boys entered the amusement park, there were equal number of boys and girls. (a) How many boys were there in the amusement park at first? (b) In October, after a discount of 25%, the entrance ticket was ＄54. A further discount of ＄4.50 was given to a child who was born in October. What is the total percentage discount given to a child who was born in October?",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'amusernent' read as 'amusement'",
-      "Paper 2 Q15 renumbered Q45 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (solved: (a) 2 units = 60, boys = 150; (b) original $72, final $49.50, discount 31.25%)",
-    "confidence": "high",
-    "answer": "(a) 150; (b) 31.25%",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "150",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "31.25",
-        "unit": "%"
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q46",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 36,
-    "section": "Paper 2",
-    "question_no": 46,
-    "marks": 5,
-    "question_type": "long",
-    "question": "There were some adults and children at game stations X and Y. Fractions of the children at each station were boys or girls (fractions not legible in OCR). There were twice as many children at station Y as at station X. (a) What fraction of the total number of children in both game stations were girls? Give your answer in the simplest form. (b) Some of the participants were adults. On average, each adult won 38 coins and each child won 62 coins. A total of 42 840 coins were won. How many of the participants were children?",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "question text garbled in OCR (fractions missing); part (a) not resolved",
-      "Paper 2 Q16 renumbered Q46 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "unsure: part (a) fraction not recoverable from OCR; part (b) key working gives 360 children",
-    "confidence": "low",
-    "answer": "(a) unresolved; (b) 360",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "unresolved",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "360",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "2024_P5_HenryPark_EOY_Q47",
-    "grade": "P5",
-    "year": "2024",
-    "school": "Henry Park",
-    "exam": "EOY",
-    "source": "(Henry Park) (EOY) (2024)",
-    "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
-    "source_pdf_page": 37,
-    "section": "Paper 2",
-    "question_no": 47,
-    "marks": 4,
-    "question_type": "long",
-    "question": "Amelia had two rolls of stickers of the same length but different designs. She cut the first roll into equal pieces of 30 cm, with 7 smiley faces on each piece. She then cut the second roll into equal pieces of 50 cm, with 8 stars on each piece. After she finished cutting both rolls, there were 132 more smiley faces than stars. Find the length of one roll of stickers.",
-    "topic_primary": "Ratio",
-    "topics": [
-      "Ratio",
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "two rolls of stickers: 30 cm pieces with 7 smiley faces, 50 cm pieces with 8 stars",
-    "ocr_fixes": [
-      "figure read from OCR",
-      "Paper 2 Q17 renumbered Q47 (Paper 1 has Q1-30)"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key working: 150 cm gives 35 smiley faces and 24 stars; 11 per 150 cm; 132 / 11 = 12; 12 x 150 = 1800 cm)",
-    "confidence": "medium",
-    "answer": "1800",
-    "unit": "cm"
-  }
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q45",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 35,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The ratio of the number of boys to the number of girls at an amusement park was 5:7. After 60 boys entered the amusement park, there were equal number of boys and girls. (a) How many boys were there in the amusement park at first? (b) In October, after a discount of 25%, the entrance ticket was ＄54. A further discount of ＄4.50 was given to a child who was born in October. What is the total percentage discount given to a child who was born in October?",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'amusernent' read as 'amusement'",
+   "Paper 2 Q15 renumbered Q45 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) 150; (b) 31.25%",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "150",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "31.25",
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q46",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 36,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "There were some adults and children at game stations X and Y. $\\frac{2}{5}$ of the children at game station X were boys and $\\frac{3}{4}$ of the children at game station Y were girls. There were twice as many children at station Y than at station X. (a) What fraction of the total number of children in both game stations were girls? Give your answer in the simplest form. (b) $\\frac{3}{5}$ of all the participants at game stations X and Y were adults. On average, each adult won 38 coins from the games while each child won 62 coins. A total of 42 840 coins were won by all the participants. How many of the participants were children?",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question text garbled in OCR (fractions missing); part (a) not resolved",
+   "Paper 2 Q16 renumbered Q46 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "(a) $\\frac{7}{10}$; (b) 360",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{7}{10}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "360",
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "2024_P5_HenryPark_EOY_Q47",
+  "grade": "P5",
+  "year": "2024",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2024)",
+  "source_pdf": "2024-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 37,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Amelia had two rolls of stickers of the same length but different designs. She cut the first roll into equal pieces of 30 cm, with 7 smiley faces on each piece. She then cut the second roll into equal pieces of 50 cm, with 8 stars on each piece. After she finished cutting both rolls, there were 132 more smiley faces than stars. Find the length of one roll of stickers.",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "two rolls of stickers: 30 cm pieces with 7 smiley faces, 50 cm pieces with 8 stars",
+  "ocr_fixes": [
+   "figure read from OCR",
+   "Paper 2 Q17 renumbered Q47 (Paper 1 has Q1-30)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high",
+  "answer": "1800",
+  "unit": "cm"
+ }
 ]

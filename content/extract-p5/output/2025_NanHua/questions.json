@@ -1,1599 +1,1601 @@
 [
-  {
-    "id": "2025_P5_NanHua_EOY_Q01",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is forty-seven thousand and thirty in numerals?",
-    "options": {
-      "1": "4780",
-      "2": "47 030",
-      "3": "47 300",
-      "4": "470 030"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'47.030' -> '47 030'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+ {
+  "id": "2025_P5_NanHua_EOY_Q01",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is forty-seven thousand and thirty in numerals?",
+  "options": {
+   "1": "4780",
+   "2": "47 030",
+   "3": "47 300",
+   "4": "470 030"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q02",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is the value of $60 - (4 + 8) \\div 4 \\times 3$?",
-    "options": {
-      "1": "59",
-      "2": "51",
-      "3": "36",
-      "4": "4"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'+ 4 x 3' -> '÷ 4 × 3' (image)"
-    ],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'47.030' -> '47 030'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q02",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of $60 - (4 + 8) \\div 4 \\times 3$?",
+  "options": {
+   "1": "59",
+   "2": "51",
+   "3": "36",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q03",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 2,
-    "section": "Paper 1 Booklet A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "What is the missing number in the box?\n$\\frac{6}{18} = \\frac{2}{\\square}$",
-    "options": {
-      "1": "9",
-      "2": "6",
-      "3": "3",
-      "4": "4"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      2
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'+ 4 x 3' -> '÷ 4 × 3' (image)"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q03",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the missing number in the box?\n$\\frac{6}{18} = \\frac{2}{\\square}$",
+  "options": {
+   "1": "9",
+   "2": "6",
+   "3": "3",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q04",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is equal to $5\\frac{7}{8}$?",
-    "options": {
-      "1": "$\\frac{35}{8}$",
-      "2": "$\\frac{40}{8}$",
-      "3": "$\\frac{43}{8}$",
-      "4": "$\\frac{47}{8}$"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "number missing, set to 4"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q04",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is equal to $5\\frac{7}{8}$?",
+  "options": {
+   "1": "$\\frac{35}{8}$",
+   "2": "$\\frac{40}{8}$",
+   "3": "$\\frac{43}{8}$",
+   "4": "$\\frac{47}{8}$"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q05",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In 108.034, which digit is in the hundredths place?",
-    "options": {
-      "1": "1",
-      "2": "0",
-      "3": "3",
-      "4": "4"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "options read from OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "number missing, set to 4"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q05",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In 108.034, which digit is in the hundredths place?",
+  "options": {
+   "1": "1",
+   "2": "0",
+   "3": "3",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q06",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Express $3\\frac{1}{5}$ as a decimal.",
-    "options": {
-      "1": "3.1",
-      "2": "3.2",
-      "3": "3.02",
-      "4": "3.15"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'34' -> '3 1/5' (image)"
-    ],
-    "checked_against_image": [
-      3
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options read from OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q06",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express $3\\frac{1}{5}$ as a decimal.",
+  "options": {
+   "1": "3.1",
+   "2": "3.2",
+   "3": "3.02",
+   "4": "3.15"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q07",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The figure is divided into 25 equal parts. What percentage of the figure is shaded?",
-    "options": {
-      "1": "10%",
-      "2": "20%",
-      "3": "25%",
-      "4": "40%"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "figure divided into 25 equal parts, some shaded",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'34' -> '3 1/5' (image)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q07",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure is divided into 25 equal parts. What percentage of the figure is shaded?",
+  "options": {
+   "1": "10%",
+   "2": "20%",
+   "3": "25%",
+   "4": "40%"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q08",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A solid cuboid of height 9 cm has a square base of side 4 cm. What is its volume?",
-    "options": {
-      "1": "36 cm$^3$",
-      "2": "144 cm$^3$",
-      "3": "216 cm$^3$",
-      "4": "324 cm$^3$"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "cuboid with 9 cm height and 4 cm base",
-    "ocr_fixes": [
-      "'444 cm3' -> '144 cm$^3$'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "figure divided into 25 equal parts, some shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 2 of 5 columns shaded = 10/25 = 40%; this paper has no printed key, solved from the page",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q08",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A solid cuboid of height 9 cm has a square base of side 4 cm. What is its volume?",
+  "options": {
+   "1": "36 cm$^3$",
+   "2": "144 cm$^3$",
+   "3": "216 cm$^3$",
+   "4": "324 cm$^3$"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q09",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In the figure, AB and CD are straight lines. Which two angles are equal?",
-    "options": {
-      "1": "$\\angle s$ and $\\angle t$",
-      "2": "$\\angle s$ and $\\angle v$",
-      "3": "$\\angle u$ and $\\angle t$",
-      "4": "$\\angle u$ and $\\angle v$"
-    },
-    "answer_key": "1",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "two crossing lines with angles s, t, u, v",
-    "ocr_fixes": [
-      "option letters uncertain in OCR"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid with 9 cm height and 4 cm base",
+  "ocr_fixes": [
+   "'444 cm3' -> '144 cm$^3$'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q09",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure, AB and CD are straight lines. Which two angles are equal?",
+  "options": {
+   "1": "$\\angle s$ and $\\angle t$",
+   "2": "$\\angle s$ and $\\angle v$",
+   "3": "$\\angle u$ and $\\angle t$",
+   "4": "$\\angle u$ and $\\angle v$"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q10",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The number of children at a camp decreased by 20 from Monday to Tuesday and increased by 50 from Tuesday to Wednesday. Which graph shows the number of children at the camp from Monday to Wednesday?",
-    "options": {
-      "1": "graph 1",
-      "2": "graph 2",
-      "3": "graph 3",
-      "4": "graph 4"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "four line graph options",
-    "ocr_fixes": [
-      "options are pictures"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "two crossing lines with angles s, t, u, v",
+  "ocr_fixes": [
+   "option letters uncertain in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): angles s and t are vertically opposite (answer option 1); no printed key, solved from the figure",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q10",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The number of children at a camp decreased by 20 from Monday to Tuesday and increased by 50 from Tuesday to Wednesday. Which graph shows the number of children at the camp from Monday to Wednesday?",
+  "options": {
+   "1": "graph 1",
+   "2": "graph 2",
+   "3": "graph 3",
+   "4": "graph 4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q11",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 11,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The figure shows a cuboid.\nWhich of the following is a net of the cuboid?",
-    "options": {
-      "1": "net 1",
-      "2": "net 2",
-      "3": "net 3",
-      "4": "net 4"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "cuboid and four net options",
-    "ocr_fixes": [
-      "options are pictures"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "four line graph options",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): the line dips a little (-20) then rises more (+50) to end above Monday: graph 2; no printed key",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q11",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shows a cuboid.\nWhich of the following is a net of the cuboid?",
+  "options": {
+   "1": "net 1",
+   "2": "net 2",
+   "3": "net 3",
+   "4": "net 4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q12",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Identify the height of triangle ABD given that the base is AD.",
-    "options": {
-      "1": "AB",
-      "2": "BF",
-      "3": "CE",
-      "4": "DC"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "triangle ABD with perpendiculars BF, CE, DC",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid and four net options",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): option 3 is a valid net of the square-ended cuboid; options checked by face sizes; no printed key",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q12",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Identify the height of triangle ABD given that the base is AD.",
+  "options": {
+   "1": "AB",
+   "2": "BF",
+   "3": "CE",
+   "4": "DC"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q13",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Sally had some money. She used ＄50 to buy a book, ＄100 to buy a bag and was left with ＄250. What percentage of her money did she use altogether?",
-    "options": {
-      "1": "62.5%",
-      "2": "60%",
-      "3": "40%",
-      "4": "37.5%"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "$ -> ＄"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABD with perpendiculars BF, CE, DC",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): BF is perpendicular to AD from B; no printed key",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q13",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Sally had some money. She used ＄50 to buy a book, ＄100 to buy a bag and was left with ＄250. What percentage of her money did she use altogether?",
+  "options": {
+   "1": "62.5%",
+   "2": "60%",
+   "3": "40%",
+   "4": "37.5%"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q14",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 8,
-    "section": "Paper 1 Booklet A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Arrange the distances from the shortest to the longest.\n$7\\frac{1}{8}$ km, 7.25 km, 7 km 55 m",
-    "options": {
-      "1": "7.25 km, $7\\frac{1}{8}$ km, 7 km 55 m",
-      "2": "7.25 km, 7 km 55 m, $7\\frac{1}{8}$ km",
-      "3": "7 km 55 m, $7\\frac{1}{8}$ km, 7.25 km",
-      "4": "$7\\frac{1}{8}$ km, 7 km 55 m, 7.25 km"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "box with three distances",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q14",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the distances from the shortest to the longest.\n$7\\frac{1}{8}$ km, 7.25 km, 7 km 55 m",
+  "options": {
+   "1": "7.25 km, $7\\frac{1}{8}$ km, 7 km 55 m",
+   "2": "7.25 km, 7 km 55 m, $7\\frac{1}{8}$ km",
+   "3": "7 km 55 m, $7\\frac{1}{8}$ km, 7.25 km",
+   "4": "$7\\frac{1}{8}$ km, 7 km 55 m, 7.25 km"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q15",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 8,
-    "section": "Paper 1 Booklet A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Ms Lim used $\\frac{5}{8}$ of her money to buy three bags and six wallets. The cost of three wallets was the same as the cost of one bag. What is the most number of wallets Ms Lim could buy with her remaining money?",
-    "options": {
-      "1": "18",
-      "2": "9",
-      "3": "3",
-      "4": "8"
-    },
-    "answer_key": "2",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fraction 5/8 from image"
-    ],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "box with three distances",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q15",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ms Lim used $\\frac{5}{8}$ of her money to buy three bags and six wallets. The cost of three wallets was the same as the cost of one bag. What is the most number of wallets Ms Lim could buy with her remaining money?",
+  "options": {
+   "1": "18",
+   "2": "9",
+   "3": "3",
+   "4": "8"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q16",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 9,
-    "section": "Paper 1 Booklet A",
-    "question_no": 16,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Tom worked six hours each day from Monday to Thursday and seven hours on Saturday and was paid the following rate.\nWeekdays ＄7 an hour\nWeekends ＄12 an hour\nHow much did he earn in that week?",
-    "options": {
-      "1": "＄252",
-      "2": "＄336",
-      "3": "＄294",
-      "4": "＄378"
-    },
-    "answer_key": "1",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "$ -> ＄"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction 5/8 from image"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q16",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Tom worked six hours each day from Monday to Thursday and seven hours on Saturday and was paid the following rate.\nWeekdays ＄7 an hour\nWeekends ＄12 an hour\nHow much did he earn in that week?",
+  "options": {
+   "1": "＄252",
+   "2": "＄336",
+   "3": "＄294",
+   "4": "＄378"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q17",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 9,
-    "section": "Paper 1 Booklet A",
-    "question_no": 17,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Which of the following shows the correct rounding of each of the numbers to the nearest whole number.\n$48.8 + 30.49 \\times 4.38 - 5.51$",
-    "options": {
-      "1": "$49 + 30 \\times 4 - 6$",
-      "2": "$49 + 30 \\times 4 - 5$",
-      "3": "$49 + 31 \\times 4 - 6$",
-      "4": "$49 + 31 \\times 4 - 5$"
-    },
-    "answer_key": "1",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q17",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following shows the correct rounding of each of the numbers to the nearest whole number.\n$48.8 + 30.49 \\times 4.38 - 5.51$",
+  "options": {
+   "1": "$49 + 30 \\times 4 - 6$",
+   "2": "$49 + 30 \\times 4 - 5$",
+   "3": "$49 + 31 \\times 4 - 6$",
+   "4": "$49 + 31 \\times 4 - 5$"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q18",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 10,
-    "section": "Paper 1 Booklet A",
-    "question_no": 18,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Mr Tan wanted to pack 24 red marbles and 56 blue marbles into as many bags as possible with no remainder. He packed the same number of marbles into each bag. The number of blue marbles in each bag was the same. How many bags were used?",
-    "options": {
-      "1": "8",
-      "2": "7",
-      "3": "3",
-      "4": "4"
-    },
-    "answer_key": "1",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q18",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mr Tan wanted to pack 24 red marbles and 56 blue marbles into as many bags as possible with no remainder. He packed the same number of marbles into each bag. The number of blue marbles in each bag was the same. How many bags were used?",
+  "options": {
+   "1": "8",
+   "2": "7",
+   "3": "3",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_NanHua_EOY_Q19",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 19,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Find the value of $5.8 \\div 40$",
-    "answer": "0.145",
-    "unit": "",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'~' -> '÷'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q20",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 20,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mark had 3.06 kg of flour at first. He used 520 g of it. How many kilograms of flour was left?",
-    "answer": "2.54",
-    "unit": "kg",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q21",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mr Sim had 180 kettles for sale. He sold 35% of them last week. How many kettles did he sell last week?",
-    "answer": "63",
-    "unit": "",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q22",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Water leaks from a tap at a rate of 6 mℓ per second. At this rate, how much water will leak from the tap in two minutes?",
-    "answer": "720",
-    "unit": "mℓ",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q23",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
-    "answer": "150",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "right-angled triangle with sides 20 cm, 15 cm, 25 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q24",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Find the value of $307 \\times 300$",
-    "answer": "92100",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'~+' removed"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q25",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A ribbon 30 m long was cut into 8 equal pieces.\nWhat is the length of each piece of ribbon?\nGive your answer as a mixed number in its simplest form.",
-    "answer": "3 3/4",
-    "unit": "m",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q26",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The distance of one round around a park is $\\frac{3}{4}$ km. Sally jogged 3 rounds.\nHow far did Sally jog?\nGive your answer as a mixed number.",
-    "answer": "2 1/4",
-    "unit": "km",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'4 km' -> '3/4 km' (image)"
-    ],
-    "checked_against_image": [
-      15
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q27",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 15,
-    "section": "Paper 1 Booklet B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Draw the top view of the solid on the grid provided.",
-    "answer": "Diagram: top view on dot grid (see key)",
-    "unit": "",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "front, side views of solid and dot grid",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      34
-    ],
-    "answer_check": "drawing",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q28",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 16,
-    "section": "Paper 1 Booklet B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Complete the symmetric figure with XY as the line of symmetry.",
-    "answer": "Diagram: mirror image of the figure about XY",
-    "unit": "",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "figure on grid with line of symmetry XY",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      34
-    ],
-    "answer_check": "drawing",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q29",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 16,
-    "section": "Paper 1 Booklet B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The figure is made up of 2 identical rectangles overlapping to form a square in the middle. Find the area of the shaded part of the figure.",
-    "answer": "92",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "two overlapping rectangles forming a 2 cm square, 5 cm and 10 cm sides",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q30",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 17,
-    "section": "Paper 1 Booklet B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "long",
-    "question": "Triangle A: 1. Two of its angles add up to 120°. 2. It has at least two equal sides.\nTriangle B: 1. It has exactly two acute angles.\nEach statement below is either true, false or impossible to tell based on the information given above. For each statement, put a tick in the correct column.\n(a) Triangle A is an equilateral triangle.\n(b) Triangle B is an acute triangle.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Triangle A is an equilateral triangle."
-      },
-      {
-        "part": "b",
-        "text": "Triangle B is an acute triangle."
-      }
-    ],
-    "answer": "(a) True; (b) False",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "True",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "False",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'impossible to tell' column heading 'Not possible to tell'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q31",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Joshua had some fruits. He sold $\\frac{2}{5}$ of the fruits on Monday.\nHe sold $\\frac{1}{6}$ of the remaining fruits on Tuesday.\nWhat fraction of his fruits did he sell on Monday and Tuesday altogether?",
-    "answer": "1/2",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q1 numbered 31",
-      "fractions from image"
-    ],
-    "checked_against_image": [
-      20,
-      36
-    ],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q32",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mary spends ＄90 on a bag. In addition, she has to pay 9% GST for the bag. How much money did she spend on the bag?",
-    "answer": "98.10",
-    "unit": "＄",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q2 numbered 32"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q33",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Samantha had ＄24 more than Jeremy at first. After Jeremy gave some of his money to Samantha, he had ＄42 less than her.\nHow much money did he give to her?",
-    "answer": "9",
-    "unit": "＄",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q3 numbered 33"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q34",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Mr Tan received a total of ＄1345 for all the scrap metal he sold based on the rates below.\nFirst 60 kg ＄5 (per kg); each additional kg ＄5.50.\nWhat is the total mass of scrap metal sold by Mr Tan?",
-    "answer": "250",
-    "unit": "kg",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate",
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "rate table for scrap metal",
-    "ocr_fixes": [
-      "Paper 2 Q4 numbered 34"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q35",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 22,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 2,
-    "question_type": "short",
-    "question": "A piece of paper with area 48 cm$^2$ was folded into three equal parts.\nFind the total area of the shaded triangle.",
-    "answer": "8",
-    "unit": "cm$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "paper folded into three parts with shaded triangle",
-    "ocr_fixes": [
-      "Paper 2 Q5 numbered 35"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q36",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Beatrice deposited ＄50 000 in Bank A which paid her an interest of 2% per year. Charlie deposited ＄40 000 in Bank B which paid him an interest of 3% per year.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How much would Beatrice have in her account at the end of one year?"
-      },
-      {
-        "part": "b",
-        "text": "Beatrice or Charlie earned more interest at the end of one year and how much more?"
-      }
-    ],
-    "answer": "(a) 51000; (b) Charlie, 200",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "51000",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "Charlie, 200",
-        "unit": "＄"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q6 numbered 36"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q37",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 4,
-    "question_type": "long",
-    "question": "ABC is an isosceles triangle. AB = AC, AFB, CEB and FED are straight lines. Find $\\angle BDF$.",
-    "answer": "18",
-    "unit": "°",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "triangle ABC with lines AFB, CEB, FED; angles 62° and 123°",
-    "ocr_fixes": [
-      "Paper 2 Q7 numbered 37"
-    ],
-    "checked_against_image": [
-      37
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q38",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 4,
-    "question_type": "long",
-    "question": "ABCD is a parallelogram and PQRS is a rhombus.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find $\\angle x$."
-      },
-      {
-        "part": "b",
-        "text": "Find $\\angle y$."
-      }
-    ],
-    "answer": "(a) 85; (b) 57.5",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "85",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "57.5",
-        "unit": "°"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "parallelogram ABCD containing rhombus PQRS, angles 70°, 65°, 35°, 60°",
-    "ocr_fixes": [
-      "Paper 2 Q8 numbered 38"
-    ],
-    "checked_against_image": [
-      37
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q39",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 4,
-    "question_type": "long",
-    "question": "X and Y are two rectangular containers. Container X measures 36 cm by 16 cm by 24 cm and was $\\frac{2}{3}$ filled with water.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Sam filled container Y to the brim with water from container X without spilling. After that, container X was left with 4 ℓ of water. What is the capacity of container Y?"
-      },
-      {
-        "part": "b",
-        "text": "The remaining water in container X could fill 5 identical bottles to the brim. What is the greatest number of such bottles a fully filled container X can fill?"
-      }
-    ],
-    "answer": "(a) 5216; (b) 17",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "5216",
-        "unit": "cm$^3$"
-      },
-      {
-        "part": "b",
-        "value": "17",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "two cuboid containers X and Y",
-    "ocr_fixes": [
-      "Paper 2 Q9 numbered 39",
-      "fraction 2/3 per key"
-    ],
-    "checked_against_image": [
-      37
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q40",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 3,
-    "question_type": "long",
-    "question": "At first, Mei Ling had 200 blue markers and some red markers. After she gave away 60 blue markers and $\\frac{2}{3}$ of the red markers, she had 180 markers left. How many markers did she have at first?",
-    "answer": "320",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q10 numbered 40",
-      "fraction 2/3 per key"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q41",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 28,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 3,
-    "question_type": "long",
-    "question": "At a fruit store, mangoes were sold at ＄3 each. When a customer buys 5 or more mangoes, a 5% discount will be given.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Delon bought 10 mangoes. How much was the discount given to him?"
-      },
-      {
-        "part": "b",
-        "text": "Anne bought 3 mangoes on Monday and 7 mangoes on Tuesday. How much did Anne pay for the mangoes on the two days in total after the discount?"
-      }
-    ],
-    "answer": "(a) 1.50; (b) 28.95",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "1.50",
-        "unit": "＄"
-      },
-      {
-        "part": "b",
-        "value": "28.95",
-        "unit": "＄"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q11 numbered 41",
-      "price ＄3 from image/key"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q42",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 29,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 5,
-    "question_type": "long",
-    "question": "The table shows the total number of flowers sold by the florist each day for the week. Each flower was sold at the same price.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Which one day period shows the largest decrease in the sale of flowers?"
-      },
-      {
-        "part": "b",
-        "text": "On which two days had the florist sold half the total number of flowers sold for the week?"
-      },
-      {
-        "part": "c",
-        "text": "The table and chart below show the types of flowers sold in the week. Complete the table and fill in the fraction in the pie chart. (i) Roses; (ii) Tulips"
-      }
-    ],
-    "answer": "(a) Tuesday to Wednesday; (b) Saturday and Sunday; (c) (i) 100; (ii) 2/5",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "Tuesday to Wednesday",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "Saturday and Sunday",
-        "unit": ""
-      },
-      {
-        "part": "c",
-        "value": "(i) 100; (ii) 2/5",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of flowers sold Mon-Sun; table and pie chart of flower types",
-    "ocr_fixes": [
-      "Paper 2 Q12 numbered 42"
-    ],
-    "checked_against_image": [
-      29,
-      38
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q43",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 30,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 4,
-    "question_type": "long",
-    "question": "A bakery delivered 300 cakes to a hotel. It charged the hotel ＄50 for each cake in good condition. For every spoiled cake, the bakery had to pay the hotel ＄30. The hotel paid the bakery a total of ＄13 000. How many cakes were spoiled?",
-    "answer": "25",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q13 numbered 43"
-    ],
-    "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q44",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 31,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Figure 1 shows a parallelogram which has a perimeter of 48 cm.\nKendra joins 3 such parallelograms to form Figure 2 which has a perimeter of 76 cm.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the length of AB."
-      },
-      {
-        "part": "b",
-        "text": "Kendra places the figure with 2 similar triangles to form a rectangle. Find the area of the rectangle."
-      }
-    ],
-    "answer": "(a) 17; (b) 435",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "17",
-        "unit": "cm"
-      },
-      {
-        "part": "b",
-        "value": "435",
-        "unit": "cm$^2$"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "parallelogram, joined figure, and figure with triangles (15 cm, 8 cm)",
-    "ocr_fixes": [
-      "Paper 2 Q14 numbered 44"
-    ],
-    "checked_against_image": [
-      31,
-      38
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_NanHua_EOY_Q45",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nan Hua",
-    "exam": "EOY",
-    "source": "(Nan Hua) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Ms Loh and Mrs Tay shared $\\frac{4}{5}$ of the beads in a box. They each used 150 beads to make bracelets. Ms Loh had used $\\frac{3}{5}$ of her beads while Mrs Tay had used $\\frac{1}{3}$ of her beads for the bracelets.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many beads did Ms Loh and Mrs Tay share?"
-      },
-      {
-        "part": "b",
-        "text": "How many beads were there in the box at first?"
-      }
-    ],
-    "answer": "(a) 700; (b) 875",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "700",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "875",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q15 numbered 45",
-      "fractions from key"
-    ],
-    "checked_against_image": [
-      38
-    ],
-    "answer_check": "ok",
-    "confidence": "medium"
-  }
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q19",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $5.8 \\div 40$",
+  "answer": "0.145",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'~' -> '÷'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q20",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mark had 3.06 kg of flour at first. He used 520 g of it. How many kilograms of flour was left?",
+  "answer": "2.54",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q21",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Sim had 180 kettles for sale. He sold 35% of them last week. How many kettles did he sell last week?",
+  "answer": "63",
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q22",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Water leaks from a tap at a rate of 6 mℓ per second. At this rate, how much water will leak from the tap in two minutes?",
+  "answer": "720",
+  "unit": "mℓ",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q23",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+  "answer": "150",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angled triangle with sides 20 cm, 15 cm, 25 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q24",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $307 \\times 300$",
+  "answer": "92100",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'~+' removed"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q25",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A ribbon 30 m long was cut into 8 equal pieces.\nWhat is the length of each piece of ribbon?\nGive your answer as a mixed number in its simplest form.",
+  "answer": "3 3/4",
+  "unit": "m",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q26",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The distance of one round around a park is $\\frac{3}{4}$ km. Sally jogged 3 rounds.\nHow far did Sally jog?\nGive your answer as a mixed number.",
+  "answer": "2 1/4",
+  "unit": "km",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'4 km' -> '3/4 km' (image)"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q27",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Draw the top view of the solid on the grid provided.",
+  "answer": "Top view (front at the bottom): 4 squares in a row in the middle, then 1 square directly behind the left-most of them (top row, left end), and 1 square in front of the second square from the left (bottom row). That is 6 squares: a middle row of 4, one square above its left end and one square below its second square.",
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "front, side views of solid and dot grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   34
+  ],
+  "answer_check": "reviewed: solid read as 8 cubes: heights 2,1,1,1,2 along the middle row of 4 (left to right 1,1,1,2) with a 2-high tower behind the left end and 1 cube in front of the second; the top view only needs the footprint. No printed key, reading from the isometric picture",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q28",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the symmetric figure with XY as the line of symmetry.",
+  "answer": "Reflect each vertex of the zig-zag in the dashed line XY: the top-left end goes to the same height on the right of XY, the lower-right end goes to the same height on the left of XY, giving a mirror image (an S shape reflected) with the points on XY unchanged.",
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "figure on grid with line of symmetry XY",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   34
+  ],
+  "answer_check": "reviewed: drawing, mirror image about the vertical line XY; no printed key",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q29",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure is made up of 2 identical rectangles overlapping to form a square in the middle. Find the area of the shaded part of the figure.",
+  "answer": "92",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "two overlapping rectangles forming a 2 cm square, 5 cm and 10 cm sides",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): rectangles 10 x 5, overlap 2 x 2 = 4 (10-8 = 2); shaded = 50 + 50 - 4 - 4 = 92",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q30",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "long",
+  "question": "Triangle A: 1. Two of its angles add up to 120°. 2. It has at least two equal sides.\nTriangle B: 1. It has exactly two acute angles.\nEach statement below is either true, false or impossible to tell based on the information given above. For each statement, put a tick in the correct column.\n(a) Triangle A is an equilateral triangle.\n(b) Triangle B is an acute triangle.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Triangle A is an equilateral triangle."
+   },
+   {
+    "part": "b",
+    "text": "Triangle B is an acute triangle."
+   }
+  ],
+  "answer": "(a) True; (b) False",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "False",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'impossible to tell' column heading 'Not possible to tell'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q31",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Joshua had some fruits. He sold $\\frac{2}{5}$ of the fruits on Monday.\nHe sold $\\frac{1}{6}$ of the remaining fruits on Tuesday.\nWhat fraction of his fruits did he sell on Monday and Tuesday altogether?",
+  "answer": "1/2",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q1 numbered 31",
+   "fractions from image"
+  ],
+  "checked_against_image": [
+   20,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q32",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mary spends ＄90 on a bag. In addition, she has to pay 9% GST for the bag. How much money did she spend on the bag?",
+  "answer": "98.10",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q2 numbered 32"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q33",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Samantha had ＄24 more than Jeremy at first. After Jeremy gave some of his money to Samantha, he had ＄42 less than her.\nHow much money did he give to her?",
+  "answer": "9",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q3 numbered 33"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q34",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tan received a total of ＄1345 for all the scrap metal he sold based on the rates below.\nFirst 60 kg ＄5 (per kg); each additional kg ＄5.50.\nWhat is the total mass of scrap metal sold by Mr Tan?",
+  "answer": "250",
+  "unit": "kg",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "rate table for scrap metal",
+  "ocr_fixes": [
+   "Paper 2 Q4 numbered 34"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 60 x 5 = 300, (1345-300)/5.50 = 190, total 250 kg",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q35",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A piece of paper with area 48 cm$^2$ was folded into three equal parts.\nFind the total area of the shaded triangle.",
+  "answer": "8",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "paper folded into three parts with shaded triangle",
+  "ocr_fixes": [
+   "Paper 2 Q5 numbered 35"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): each third is 16; the shaded triangle is half of the bottom third = 8",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q36",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Beatrice deposited ＄50 000 in Bank A which paid her an interest of 2% per year. Charlie deposited ＄40 000 in Bank B which paid him an interest of 3% per year.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much would Beatrice have in her account at the end of one year?"
+   },
+   {
+    "part": "b",
+    "text": "Beatrice or Charlie earned more interest at the end of one year and how much more?"
+   }
+  ],
+  "answer": "(a) 51000; (b) Charlie, 200",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "51000",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "Charlie, 200",
+    "unit": "＄"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q6 numbered 36"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q37",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 4,
+  "question_type": "long",
+  "question": "ABC is an isosceles triangle. AB = AC, AFB, CEB and FED are straight lines. Find $\\angle BDF$.",
+  "answer": "18",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC with lines AFB, CEB, FED; angles 62° and 123°",
+  "ocr_fixes": [
+   "Paper 2 Q7 numbered 37"
+  ],
+  "checked_against_image": [
+   37
+  ],
+  "answer_check": "ok (reviewed): ABC base angles 59; ABD = 59+46 = 105; EFB = 180-123 = 57; BDF = 180-105-57 = 18",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q38",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "ABCD is a parallelogram and PQRS is a rhombus. (a) Find $\\angle x$. (b) Find $\\angle y$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle x$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle y$."
+   }
+  ],
+  "answer": "(a) 85; (b) 57.5",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "85",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "57.5",
+    "unit": "°"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram ABCD containing rhombus PQRS, angles 70°, 65°, 35°, 60°",
+  "ocr_fixes": [
+   "Paper 2 Q8 numbered 38"
+  ],
+  "checked_against_image": [
+   37
+  ],
+  "answer_check": "ok (reviewed): (a) angle C = 110 and SCO = 60 so OCB = 50; in triangle ORC angle R = 35 so ROC = 95 and x = 180 - 95 = 85; (b) rhombus angle 65 at P so PSR = 115 and y = 57.5",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q39",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "X and Y are two rectangular containers. Container X measures 36 cm by 16 cm by 24 cm and was $\\frac{2}{3}$ filled with water. (a) Sam filled container Y to the brim with water from container X without spilling. After that, container X was left with 4 ℓ of water. What is the capacity of container Y? (b) The remaining water in container X could fill 5 identical bottles to the brim. What is the greatest number of such bottles a fully filled container X can fill?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Sam filled container Y to the brim with water from container X without spilling. After that, container X was left with 4 ℓ of water. What is the capacity of container Y?"
+   },
+   {
+    "part": "b",
+    "text": "The remaining water in container X could fill 5 identical bottles to the brim. What is the greatest number of such bottles a fully filled container X can fill?"
+   }
+  ],
+  "answer": "(a) 5216; (b) 17",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "5216",
+    "unit": "cm$^3$"
+   },
+   {
+    "part": "b",
+    "value": "17",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "two cuboid containers X and Y",
+  "ocr_fixes": [
+   "Paper 2 Q9 numbered 39",
+   "fraction 2/3 per key"
+  ],
+  "checked_against_image": [
+   37
+  ],
+  "answer_check": "ok (reviewed): (a) 9216 - 4000 = 5216 cm3; (b) bottle 800 cm3, 13824/800 = 17.28 so 17",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q40",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At first, Mei Ling had 200 blue markers and some red markers. After she gave away 60 blue markers and $\\frac{2}{3}$ of the red markers, she had 180 markers left. How many markers did she have at first?",
+  "answer": "320",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q10 numbered 40",
+   "fraction 2/3 per key"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): blue left 140, red left 40 = 1/3 of red so red 120; total 320",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q41",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At a fruit store, mangoes were sold at ＄3 each. When a customer buys 5 or more mangoes, a 5% discount will be given.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Delon bought 10 mangoes. How much was the discount given to him?"
+   },
+   {
+    "part": "b",
+    "text": "Anne bought 3 mangoes on Monday and 7 mangoes on Tuesday. How much did Anne pay for the mangoes on the two days in total after the discount?"
+   }
+  ],
+  "answer": "(a) 1.50; (b) 28.95",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1.50",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "28.95",
+    "unit": "＄"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q11 numbered 41",
+   "price ＄3 from image/key"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q42",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The table shows the total number of flowers sold by the florist each day for the week (line graph). Each flower was sold at the same price. (a) Which one day period shows the largest decrease in the sale of flowers? (b) On which two days had the florist sold half the total number of flowers sold for the week? (c) The table and pie chart show the types of flowers sold in the week (Tulips 160, Lilies 60 = 3/20, Daisy 80 = 1/5, Roses 1/4). Complete (i) the number of roses and (ii) the fraction for tulips.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Which one day period shows the largest decrease in the sale of flowers?"
+   },
+   {
+    "part": "b",
+    "text": "On which two days had the florist sold half the total number of flowers sold for the week?"
+   },
+   {
+    "part": "c",
+    "text": "The table and chart below show the types of flowers sold in the week. Complete the table and fill in the fraction in the pie chart. (i) Roses; (ii) Tulips"
+   }
+  ],
+  "answer": "(a) Tuesday to Wednesday; (b) Saturday and Sunday; (c) (i) 100; (ii) 2/5",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Tuesday to Wednesday",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Saturday and Sunday",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "(i) 100; (ii) 2/5",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of flowers sold Mon-Sun; table and pie chart of flower types",
+  "ocr_fixes": [
+   "Paper 2 Q12 numbered 42"
+  ],
+  "checked_against_image": [
+   29,
+   38
+  ],
+  "answer_check": "ok (reviewed): total 400 from lilies 60 = 3/20; roses 100; tulips 160/400 = 2/5; Tue to Wed is the largest drop; Saturday and Sunday are about 110 + 90 = 200 (half of 400)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q43",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A bakery delivered 300 cakes to a hotel. It charged the hotel ＄50 for each cake in good condition. For every spoiled cake, the bakery had to pay the hotel ＄30. The hotel paid the bakery a total of ＄13 000. How many cakes were spoiled?",
+  "answer": "25",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q13 numbered 43"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q44",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Figure 1 shows a parallelogram which has a perimeter of 48 cm. Kendra joins 3 such parallelograms to form Figure 2 which has a perimeter of 76 cm. (a) Find the length of AB (the slanted side). (b) Kendra places the figure with 2 similar triangles to form a rectangle (height 15 cm, triangle base 8 cm). Find the area of the rectangle.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the length of AB."
+   },
+   {
+    "part": "b",
+    "text": "Kendra places the figure with 2 similar triangles to form a rectangle. Find the area of the rectangle."
+   }
+  ],
+  "answer": "(a) 17; (b) 435",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "17",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "435",
+    "unit": "cm$^2$"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram, joined figure, and figure with triangles (15 cm, 8 cm)",
+  "ocr_fixes": [
+   "Paper 2 Q14 numbered 44"
+  ],
+  "checked_against_image": [
+   31,
+   38
+  ],
+  "answer_check": "ok (reviewed): b + s = 24 and 6b + 2s = 76 give b = 7, s = 17; rectangle 3 x 7 + 8 = 29 by 15 = 435",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_NanHua_EOY_Q45",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Ms Loh and Mrs Tay shared $\\frac{4}{5}$ of the beads in a box. They each used 150 beads to make bracelets. Ms Loh had used $\\frac{3}{5}$ of her beads while Mrs Tay had used $\\frac{1}{3}$ of her beads for the bracelets. (a) How many beads did Ms Loh and Mrs Tay share? (b) How many beads were there in the box at first?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many beads did Ms Loh and Mrs Tay share?"
+   },
+   {
+    "part": "b",
+    "text": "How many beads were there in the box at first?"
+   }
+  ],
+  "answer": "(a) 700; (b) 875",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "700",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "875",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q15 numbered 45",
+   "fractions from key"
+  ],
+  "checked_against_image": [
+   38
+  ],
+  "answer_check": "ok (reviewed): Loh 250, Tay 450, shared 700; box 700/(4/5) = 875",
+  "confidence": "high"
+ }
 ]

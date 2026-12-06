@@ -1,1772 +1,1775 @@
 [
-  {
-    "id": "2025_P5_Nanyang_EOY_Q01",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 1,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "In 96.452, which digit is in the tenths place?",
-    "options": {
-      "1": "5",
-      "2": "2",
-      "3": "9",
-      "4": "4"
-    },
-    "answer_key": "4",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+ {
+  "id": "2025_P5_Nanyang_EOY_Q01",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In 96.452, which digit is in the tenths place?",
+  "options": {
+   "1": "5",
+   "2": "2",
+   "3": "9",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q02",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 3,
-    "section": "Paper 1 Booklet A",
-    "question_no": 2,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following is the same as 30 400 m?",
-    "options": {
-      "1": "3.04 km",
-      "2": "30.04 km",
-      "3": "30.4 km",
-      "4": "304 km"
-    },
-    "answer_key": "3",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "options decimal points restored"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q02",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 30 400 m?",
+  "options": {
+   "1": "3.04 km",
+   "2": "30.04 km",
+   "3": "30.4 km",
+   "4": "304 km"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q03",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 3,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A photocopier prints 40 pages per minute. At the same rate, how many minutes will it take to print 240 pages?",
-    "options": {
-      "1": "12",
-      "2": "8",
-      "3": "6",
-      "4": "4"
-    },
-    "answer_key": "3",
-    "topic_primary": "Rate",
-    "topics": [
-      "Rate"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options decimal points restored"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q03",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A photocopier prints 40 pages per minute. At the same rate, how many minutes will it take to print 240 pages?",
+  "options": {
+   "1": "12",
+   "2": "8",
+   "3": "6",
+   "4": "4"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q04",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 4,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Priya baked 72 chocolate buns, 80 custard buns and 48 kaya buns. What percentage of the buns Priya baked were kaya buns?",
-    "options": {
-      "1": "24%",
-      "2": "36%",
-      "3": "40%",
-      "4": "48%"
-    },
-    "answer_key": "1",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q04",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Priya baked 72 chocolate buns, 80 custard buns and 48 kaya buns. What percentage of the buns Priya baked were kaya buns?",
+  "options": {
+   "1": "24%",
+   "2": "36%",
+   "3": "40%",
+   "4": "48%"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q05",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 4,
-    "section": "Paper 1 Booklet A",
-    "question_no": 5,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "There were 750 people at a concert. 30% of them were adults and the rest were children. How many adults were at the concert?",
-    "options": {
-      "1": "70",
-      "2": "225",
-      "3": "300",
-      "4": "525"
-    },
-    "answer_key": "2",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q05",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 750 people at a concert. 30% of them were adults and the rest were children. How many adults were at the concert?",
+  "options": {
+   "1": "70",
+   "2": "225",
+   "3": "300",
+   "4": "525"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q06",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 5,
-    "section": "Paper 1 Booklet A",
-    "question_no": 6,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "The pie chart below shows the number of fruits sold by Mr Tan. The number of strawberries sold was 4 times as many as the number of apples sold.\nHow many watermelons were sold?",
-    "options": {
-      "1": "130",
-      "2": "260",
-      "3": "325",
-      "4": "650"
-    },
-    "answer_key": "3",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Angles",
-      "Ratio"
-    ],
-    "has_figure": true,
-    "figure_note": "pie chart: Strawberry 520, Apple, Grape, Watermelon with a right-angle mark",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      5
-    ],
-    "answer_check": "solved: assumed grape sector is a right angle (watermelon 90 degrees); medium",
-    "confidence": "medium"
+  "answer_key": "2",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q06",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The pie chart below shows the number of fruits sold by Mr Tan. The number of strawberries sold was 4 times as many as the number of apples sold.\nHow many watermelons were sold?",
+  "options": {
+   "1": "130",
+   "2": "260",
+   "3": "325",
+   "4": "650"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q07",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 6,
-    "section": "Paper 1 Booklet A",
-    "question_no": 7,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which pair of lines are parallel?",
-    "options": {
-      "1": "BC and ED",
-      "2": "AE and CD",
-      "3": "EB and ED",
-      "4": "EB and BC"
-    },
-    "answer_key": "2",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "square grid with points A, B, C, D, E joined",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      6
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Angles",
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart: Strawberry 520, Apple, Grape, Watermelon with a right-angle mark",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed): strawberry:apple 4:1 so apple 130 = 36 deg; grape and watermelon each a right angle; total 1300, watermelon 90 deg = 325",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q07",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which pair of lines are parallel?",
+  "options": {
+   "1": "BC and ED",
+   "2": "AE and CD",
+   "3": "EB and ED",
+   "4": "EB and BC"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q08",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 7,
-    "section": "Paper 1 Booklet A",
-    "question_no": 8,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Find the area of shaded triangle ABD.",
-    "options": {
-      "1": "160 cm$^2$",
-      "2": "210 cm$^2$",
-      "3": "232 cm$^2$",
-      "4": "320 cm$^2$"
-    },
-    "answer_key": "1",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "right-angle figure: AB = 16 cm, BC = 5 cm, CD = 20 cm, AD = 29 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      7
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with points A, B, C, D, E joined",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed): AE and CD both go 1 right-ish: (80,-304) and (76,-310) grid units, parallel",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q08",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the area of shaded triangle ABD.",
+  "options": {
+   "1": "160 cm$^2$",
+   "2": "210 cm$^2$",
+   "3": "232 cm$^2$",
+   "4": "320 cm$^2$"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q09",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 8,
-    "section": "Paper 1 Booklet A",
-    "question_no": 9,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "Which of the following are right-angled triangles?",
-    "options": {
-      "1": "A and B",
-      "2": "A and C",
-      "3": "B and C",
-      "4": "B and D"
-    },
-    "answer_key": "1",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "four triangles A-D on a square grid",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      8
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "medium"
+  "answer_key": "1",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angle figure: AB = 16 cm, BC = 5 cm, CD = 20 cm, AD = 29 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed): 1/2 x 16 x 20 = 160 cm2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q09",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following are right-angled triangles?",
+  "options": {
+   "1": "A and B",
+   "2": "A and C",
+   "3": "B and C",
+   "4": "B and D"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q10",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 9,
-    "section": "Paper 1 Booklet A",
-    "question_no": 10,
-    "marks": 1,
-    "question_type": "mcq",
-    "question": "A rectangular tank is partially filled with 1-cm cubes as shown below.\nHow many more such cubes are needed to fill the tank completely?",
-    "options": {
-      "1": "13",
-      "2": "90",
-      "3": "92",
-      "4": "105"
-    },
-    "answer_key": "3",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "tank partly filled with cubes along two edges",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      9
-    ],
-    "answer_check": "solved: estimated 5 x 7 x 3 = 105 total less 13 placed (medium)",
-    "confidence": "low"
+  "answer_key": "3",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "four triangles A-D on a square grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "reviewed: stored key was 1 (A and B) but A is not right-angled (apex about 81 deg; its sides are not perpendicular on the grid), B has a right angle at the top, C is a right triangle with sides along grid lines; the student's worked copy also chose (3) B and C",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q10",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A rectangular tank is partially filled with 1-cm cubes as shown below.\nHow many more such cubes are needed to fill the tank completely?",
+  "options": {
+   "1": "13",
+   "2": "90",
+   "3": "92",
+   "4": "105"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q11",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 10,
-    "section": "Paper 1 Booklet A",
-    "question_no": 11,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The figure is made up of 5 squares. Some squares are divided equally into 2 triangles. What fraction of the figure is shaded?",
-    "options": {
-      "1": "$\\frac{2}{5}$",
-      "2": "$\\frac{1}{2}$",
-      "3": "$\\frac{3}{5}$",
-      "4": "$\\frac{4}{5}$"
-    },
-    "answer_key": "1",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "row of 5 squares, 4 half-squares shaded",
-    "ocr_fixes": [
-      "option 4 read as 4/5 (OCR '<<')"
-    ],
-    "checked_against_image": [
-      10
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "medium"
+  "answer_key": "3",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "tank partly filled with cubes along two edges",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok (reviewed): tank 5 x 7 x 3 = 105 cubes, 13 placed, 92 more",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q11",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure is made up of 5 squares. Some squares are divided equally into 2 triangles. What fraction of the figure is shaded?",
+  "options": {
+   "1": "$\\frac{2}{5}$",
+   "2": "$\\frac{1}{2}$",
+   "3": "$\\frac{3}{5}$",
+   "4": "$\\frac{4}{5}$"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q12",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 10,
-    "section": "Paper 1 Booklet A",
-    "question_no": 12,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Arrange the following fractions from the smallest to the largest.\n$\\frac{3}{4}$, $\\frac{1}{2}$, $\\frac{5}{8}$",
-    "options": {
-      "1": "$\\frac{1}{2}$, $\\frac{3}{4}$, $\\frac{5}{8}$",
-      "2": "$\\frac{5}{8}$, $\\frac{3}{4}$, $\\frac{1}{2}$",
-      "3": "$\\frac{3}{4}$, $\\frac{5}{8}$, $\\frac{1}{2}$",
-      "4": "$\\frac{1}{2}$, $\\frac{5}{8}$, $\\frac{3}{4}$"
-    },
-    "answer_key": "4",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "fractions rebuilt from OCR digits"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "row of 5 squares, 4 half-squares shaded",
+  "ocr_fixes": [
+   "option 4 read as 4/5 (OCR '<<')"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok (reviewed): 4 half-squares shaded of 5 squares = 2/5",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q12",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following fractions from the smallest to the largest.\n$\\frac{3}{4}$, $\\frac{1}{2}$, $\\frac{5}{8}$",
+  "options": {
+   "1": "$\\frac{1}{2}$, $\\frac{3}{4}$, $\\frac{5}{8}$",
+   "2": "$\\frac{5}{8}$, $\\frac{3}{4}$, $\\frac{1}{2}$",
+   "3": "$\\frac{3}{4}$, $\\frac{5}{8}$, $\\frac{1}{2}$",
+   "4": "$\\frac{1}{2}$, $\\frac{5}{8}$, $\\frac{3}{4}$"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q13",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 11,
-    "section": "Paper 1 Booklet A",
-    "question_no": 13,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The table below shows the number of cars sold by a car shop from March to June.\nMarch 28, April 16, May 40, June 36\nWhich of the following bar graphs best represents the data shown in the table?",
-    "options": {
-      "1": "bar graph 1",
-      "2": "bar graph 2",
-      "3": "bar graph 3",
-      "4": "bar graph 4"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "table and four bar graph options",
-    "ocr_fixes": [
-      "options are pictures"
-    ],
-    "checked_against_image": [
-      11
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions rebuilt from OCR digits"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q13",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table below shows the number of cars sold by a car shop from March to June.\nMarch 28, April 16, May 40, June 36\nWhich of the following bar graphs best represents the data shown in the table?",
+  "options": {
+   "1": "bar graph 1",
+   "2": "bar graph 2",
+   "3": "bar graph 3",
+   "4": "bar graph 4"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q14",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet A",
-    "question_no": 14,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The figure below shows a number line. Which of the following is closest to the value of Y?",
-    "options": {
-      "1": "39 080",
-      "2": "39 090",
-      "3": "39 800",
-      "4": "39 900"
-    },
-    "answer_key": "3",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "number line from 39 000 to 40 000 with arrow Y",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      12
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table and four bar graph options",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok (reviewed): graph 4 matches ratios 28:16:40:36 (bar heights .70,.39,1,.90 of May)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q14",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below shows a number line. Which of the following is closest to the value of Y?",
+  "options": {
+   "1": "39 080",
+   "2": "39 090",
+   "3": "39 800",
+   "4": "39 900"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q15",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 12,
-    "section": "Paper 1 Booklet A",
-    "question_no": 15,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The cost of a laptop was ＄4098. A washing machine cost ＄1258 more than the laptop. Find the total cost of 70 such washing machines.",
-    "options": {
-      "1": "＄286 360",
-      "2": "＄286 860",
-      "3": "＄322 860",
-      "4": "＄374 920"
-    },
-    "answer_key": "4",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "$ -> ＄"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 39 000 to 40 000 with arrow Y",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (reviewed): scale marks every 100; Y is between 39 800 and 39 900, closest to 39 800",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q15",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The cost of a laptop was ＄4098. A washing machine cost ＄1258 more than the laptop. Find the total cost of 70 such washing machines.",
+  "options": {
+   "1": "＄286 360",
+   "2": "＄286 860",
+   "3": "＄322 860",
+   "4": "＄374 920"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q16",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet A",
-    "question_no": 16,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Mary had 52.8 ℓ of orange juice. She poured all the orange juice equally into 600 small cups. How many litres of orange juice did each small cup contain?",
-    "options": {
-      "1": "0.088",
-      "2": "0.88",
-      "3": "38",
-      "4": "88"
-    },
-    "answer_key": "1",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "'fof' -> 'ℓ of'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q16",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mary had 52.8 ℓ of orange juice. She poured all the orange juice equally into 600 small cups. How many litres of orange juice did each small cup contain?",
+  "options": {
+   "1": "0.088",
+   "2": "0.88",
+   "3": "38",
+   "4": "88"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q17",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 13,
-    "section": "Paper 1 Booklet A",
-    "question_no": 17,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "Jane and Ali cooked the same amount of soup to sell. When Jane packed her soup in packets of 2.5 ℓ, she had 1.5 ℓ of soup left unpacked. When Ali packed all his soup in packets of 1.5 ℓ, he had no soup remaining and had 5 more packets of soup than Jane. How much soup did Jane have at first?",
-    "options": {
-      "1": "9 ℓ",
-      "2": "16.5 ℓ",
-      "3": "21.5 ℓ",
-      "4": "29 ℓ"
-    },
-    "answer_key": "2",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "options: units 'ℓ' read as '2' in OCR; '16.52' -> '16.5 ℓ'"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "medium"
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'fof' -> 'ℓ of'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q17",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet A",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Jane and Ali cooked the same amount of soup to sell. When Jane packed her soup in packets of 2.5 ℓ, she had 1.5 ℓ of soup left unpacked. When Ali packed all his soup in packets of 1.5 ℓ, he had no soup remaining and had 5 more packets of soup than Jane. How much soup did Jane have at first?",
+  "options": {
+   "1": "9 ℓ",
+   "2": "16.5 ℓ",
+   "3": "21.5 ℓ",
+   "4": "29 ℓ"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q18",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 14,
-    "section": "Paper 1 Booklet A",
-    "question_no": 18,
-    "marks": 2,
-    "question_type": "mcq",
-    "question": "The table below shows the number of books read by students in a school. $\\frac{5}{12}$ of the students read at least 4 books. Part of the table is smeared with ink.\nNumber of books read: 2, 3, 4, 5, 6; Number of students: 66, 74, 20, (smeared), (smeared)\nWhich statement(s) is/are not possible to tell?\nA The total number of students is 240.\nB The number of students who read 6 books is twice the number of students who read 5 books.\nC Most students read 3 books.",
-    "options": {
-      "1": "B only",
-      "2": "C only",
-      "3": "B and C only",
-      "4": "A, B and C"
-    },
-    "answer_key": "3",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions",
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "table with smeared cells",
-    "ocr_fixes": [
-      "fraction 5/12 from image"
-    ],
-    "checked_against_image": [
-      14
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options: units 'ℓ' read as '2' in OCR; '16.52' -> '16.5 ℓ'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q18",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet A",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table below shows the number of books read by students in a school. $\\frac{5}{12}$ of the students read at least 4 books. Part of the table is smeared with ink.\nNumber of books read: 2, 3, 4, 5, 6; Number of students: 66, 74, 20, (smeared), (smeared)\nWhich statement(s) is/are not possible to tell?\nA The total number of students is 240.\nB The number of students who read 6 books is twice the number of students who read 5 books.\nC Most students read 3 books.",
+  "options": {
+   "1": "B only",
+   "2": "C only",
+   "3": "B and C only",
+   "4": "A, B and C"
   },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q19",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 17,
-    "section": "Paper 1 Booklet B",
-    "question_no": 19,
-    "marks": 2,
-    "question_type": "long",
-    "question": "(a) Find the value of $100 \\div (24 - 14) + 8 \\times 10$.\n(b) Round 32 409 to the nearest hundred.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the value of $100 \\div (24 - 14) + 8 \\times 10$."
-      },
-      {
-        "part": "b",
-        "text": "Round 32 409 to the nearest hundred."
-      }
-    ],
-    "answer": "(a) 90; (b) 32 400",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "90",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "32 400",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      17
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q20",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 18,
-    "section": "Paper 1 Booklet B",
-    "question_no": 20,
-    "marks": 2,
-    "question_type": "long",
-    "question": "(a) Express $\\frac{9}{4}$ as a decimal.\n(b) Find the value of $3 \\div 8$. Express your answer as a decimal correct to 2 decimal places.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Express $\\frac{9}{4}$ as a decimal."
-      },
-      {
-        "part": "b",
-        "text": "Find the value of $3 \\div 8$. Express your answer as a decimal correct to 2 decimal places."
-      }
-    ],
-    "answer": "(a) 2.25; (b) 0.38",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "2.25",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "0.38",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      18
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q21",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 19,
-    "section": "Paper 1 Booklet B",
-    "question_no": 21,
-    "marks": 2,
-    "question_type": "long",
-    "question": "(a) Find the value of $\\frac{7}{6} \\times 5$. Express your answer as a mixed number.\n(b) Find the value of $\\frac{6}{7} \\times \\frac{14}{9}$. Express your answer as a mixed number in its simplest form.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the value of $\\frac{7}{6} \\times 5$. Express your answer as a mixed number."
-      },
-      {
-        "part": "b",
-        "text": "Find the value of $\\frac{6}{7} \\times \\frac{14}{9}$. Express your answer as a mixed number in its simplest form."
-      }
-    ],
-    "answer": "(a) 5 5/6; (b) 1 1/3",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "5 5/6",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "1 1/3",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      19
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q22",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 20,
-    "section": "Paper 1 Booklet B",
-    "question_no": 22,
-    "marks": 2,
-    "question_type": "long",
-    "question": "The solid below is made up of 1-cm cubes.\n(a) How many 1-cm cubes are there in the solid?\n(b) What is the volume of the cube shown below?",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many 1-cm cubes are there in the solid?"
-      },
-      {
-        "part": "b",
-        "text": "What is the volume of the cube shown below?"
-      }
-    ],
-    "answer": "(a) 11; (b) 729",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "11",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "729",
-        "unit": "cm$^3$"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "stack of 1-cm cubes (staircase) and a cube with side 9 cm",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      20
-    ],
-    "answer_check": "unsure: (a) cube count read from a 3-D drawing; (b) 9 x 9 x 9",
-    "confidence": "low"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q23",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 21,
-    "section": "Paper 1 Booklet B",
-    "question_no": 23,
-    "marks": 2,
-    "question_type": "long",
-    "question": "(a) Find $\\angle x$.\n(b) ADE is a straight line. Find $\\angle BDE$.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find $\\angle x$."
-      },
-      {
-        "part": "b",
-        "text": "ADE is a straight line. Find $\\angle BDE$."
-      }
-    ],
-    "answer": "(a) 36; (b) 139",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "36",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "139",
-        "unit": "°"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Angles",
-    "topics": [
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "angles round a point (145°, 179°, x) and line ADE with angle 41°",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      21
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q24",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 22,
-    "section": "Paper 1 Booklet B",
-    "question_no": 24,
-    "marks": 2,
-    "question_type": "long",
-    "question": "(a) ABC is a triangle and AB = AC. Find $\\angle CAB$.\n(b) PQRS is a trapezium. PQ // SR, $\\angle QRS = 82^\\circ$, $\\angle QPS = 126^\\circ$ and $\\angle PSQ = 30^\\circ$. Find $\\angle QSR$.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "ABC is a triangle and AB = AC. Find $\\angle CAB$."
-      },
-      {
-        "part": "b",
-        "text": "PQRS is a trapezium. PQ // SR, $\\angle QRS = 82^\\circ$, $\\angle QPS = 126^\\circ$ and $\\angle PSQ = 30^\\circ$. Find $\\angle QSR$."
-      }
-    ],
-    "answer": "(a) 116; (b) 24",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "116",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "24",
-        "unit": "°"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles",
-      "Angles",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "isosceles triangle ABC with 32°; trapezium PQRS",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      22
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q25",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 1 Booklet B",
-    "question_no": 25,
-    "marks": 2,
-    "question_type": "short",
-    "question": "In a camp, $\\frac{2}{7}$ of the children were girls and the rest were boys. There were 120 more boys than girls. How many boys were there?",
-    "answer": "200",
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      23
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q26",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 23,
-    "section": "Paper 1 Booklet B",
-    "question_no": 26,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Aileen saved ＄3.20 every day from 1st June 2025. A few days later, Bernard started to save. He saved an equal amount of money each day. At the end of 7th June 2025, Bernard saved ＄14.40. At the end of 9th June 2025, Aileen's total savings and Bernard's total savings were the same. How much did Bernard save each day?",
-    "answer": "7.20",
-    "unit": "＄",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "$ -> ＄"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q27",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 24,
-    "section": "Paper 1 Booklet B",
-    "question_no": 27,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The table below shows the parking charges at a car park.\nFor the first hour ＄1.90\nFor every additional $\\frac{1}{2}$ hour or part thereof ＄1.10\nMrs Sim parked her car at the car park for 3 h 40 min. How much did she pay in total for the parking charges?",
-    "answer": "8.50",
-    "unit": "＄",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "table of parking charges",
-    "ocr_fixes": [
-      "1/2 hour read from image"
-    ],
-    "checked_against_image": [
-      24
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q28",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 25,
-    "section": "Paper 1 Booklet B",
-    "question_no": 28,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Jia Hao was given ＄120 each month. He spent some money and saved the remaining amount of money each month. The line graph below shows the amount of money he spent from March to July.\nFind the total amount of money Jia Hao saved in May and June.",
-    "answer": "52",
-    "unit": "＄",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals"
-    ],
-    "has_figure": true,
-    "figure_note": "line graph of money spent March-July (about 64, 76, 88, 100, 112)",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      25
-    ],
-    "answer_check": "solved: no key; values read from graph",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q29",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 26,
-    "section": "Paper 1 Booklet B",
-    "question_no": 29,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Ahmad stacked 12 unit cubes and glued them together to form the solid below.\nDraw the front view and the side view of the solid on the grids below.",
-    "answer": "Diagram: front view and side view drawn on dot grids (drawing question, no key)",
-    "unit": "",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid"
-    ],
-    "has_figure": true,
-    "figure_note": "solid of 12 cubes with Top, Front and Side view arrows, and two dot grids",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      26
-    ],
-    "answer_check": "drawing, no key",
-    "confidence": "low"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q30",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 27,
-    "section": "Paper 1 Booklet B",
-    "question_no": 30,
-    "marks": 2,
-    "question_type": "short",
-    "question": "ABCD is a square and AG = GB = DH = HC. AGB and DHC are straight lines. Find the total area of the shaded triangles.",
-    "answer": "64",
-    "unit": "m$^2$",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "square ABCD side 16 m with G, H midpoints and two shaded triangles",
-    "ocr_fixes": [],
-    "checked_against_image": [
-      27
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q31",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 31,
-    "section": "Paper 2",
-    "question_no": 31,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The bar graph below shows the number of bicycles sold at a shop from January to June.\nHow many bicycles were sold from January to May?",
-    "answer": "106",
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "bar graph of bicycles sold Jan-Jun (12, 30, 26, 18, 20, 14)",
-    "ocr_fixes": [
-      "Paper 2 Q1 numbered 31"
-    ],
-    "checked_against_image": [
-      31
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q32",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 32,
-    "marks": 2,
-    "question_type": "short",
-    "question": "The length of Rope A is $5\\frac{3}{4}$ m. Rope B is $1\\frac{3}{5}$ m shorter than Rope A.\nWhat is the length of Rope B? Express your answer as a mixed number.",
-    "answer": "4 3/20",
-    "unit": "m",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q2 numbered 32"
-    ],
-    "checked_against_image": [
-      32
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q33",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 32,
-    "section": "Paper 2",
-    "question_no": 33,
-    "marks": 2,
-    "question_type": "short",
-    "question": "John bought 7 packets of potatoes. The mass of each packet of potatoes was $1\\frac{3}{8}$ kg. Find the total mass of the 7 packets of potatoes that John bought. Express your answer as a mixed number.",
-    "answer": "9 5/8",
-    "unit": "kg",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q3 numbered 33"
-    ],
-    "checked_against_image": [
-      32
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q34",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 33,
-    "section": "Paper 2",
-    "question_no": 34,
-    "marks": 2,
-    "question_type": "short",
-    "question": "Wee Kiat bought a television set.\nThe price tag reads ＄1300 (price before GST).\nHow much did Wee Kiat pay for the television set, including 9% GST?",
-    "answer": "1417",
-    "unit": "＄",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage"
-    ],
-    "has_figure": true,
-    "figure_note": "television with price tag ＄1300 before GST",
-    "ocr_fixes": [
-      "Paper 2 Q4 numbered 34"
-    ],
-    "checked_against_image": [
-      31
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q35",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 34,
-    "section": "Paper 2",
-    "question_no": 35,
-    "marks": 2,
-    "question_type": "long",
-    "question": "ABCD is a quadrilateral. BCD is an isosceles triangle. BC = CD, $\\angle BDC = 58^\\circ$ and $\\angle ABD = 57^\\circ$.\nThe figure above is not drawn to scale. Each statement is either true, false, or not possible to tell from the information given. Put a tick to indicate your answer.\n(1) $\\angle BCD = 58^\\circ$.\n(2) $\\angle BAD = 64^\\circ$.\n(3) ABCD is a rhombus.",
-    "question_parts": [
-      {
-        "part": "1",
-        "text": "$\\angle BCD = 58^\\circ$."
-      },
-      {
-        "part": "2",
-        "text": "$\\angle BAD = 64^\\circ$."
-      },
-      {
-        "part": "3",
-        "text": "ABCD is a rhombus."
-      }
-    ],
-    "answer": "(1) False; (2) Not possible to tell; (3) False",
-    "answer_parts": [
-      {
-        "part": "1",
-        "value": "False",
-        "unit": ""
-      },
-      {
-        "part": "2",
-        "value": "Not possible to tell",
-        "unit": ""
-      },
-      {
-        "part": "3",
-        "value": "False",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Triangles",
-    "topics": [
-      "Triangles",
-      "Angles",
-      "Parallelogram, Rhombus and Trapezium"
-    ],
-    "has_figure": true,
-    "figure_note": "quadrilateral ABCD with diagonal BD, angles 57° and 58°",
-    "ocr_fixes": [
-      "Paper 2 Q5 numbered 35"
-    ],
-    "checked_against_image": [
-      34
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q36",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 35,
-    "section": "Paper 2",
-    "question_no": 36,
-    "marks": 3,
-    "question_type": "long",
-    "question": "In the square grid, two sides of a parallelogram PQRS have been drawn.\n(a) Complete the drawing of the parallelogram PQRS. [1]\n(b) QR forms one side of a triangle QRT in which $\\angle QRT$ is a right angle and RQ = RT. Complete the drawing of the triangle QRT within the grid. Parallelogram PQRS does not overlap with triangle QRT. [2]",
-    "answer": "Diagram: parallelogram PQRS and triangle QRT drawn on the grid (drawing question, no key)",
-    "unit": "",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Triangles"
-    ],
-    "has_figure": true,
-    "figure_note": "square grid with two sides of parallelogram PQRS",
-    "ocr_fixes": [
-      "Paper 2 Q6 numbered 36"
-    ],
-    "checked_against_image": [
-      35
-    ],
-    "answer_check": "drawing, no key",
-    "confidence": "low"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q37",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 36,
-    "section": "Paper 2",
-    "question_no": 37,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Ryan baked 750 cookies. He sold 50% of the cookies and gave $\\frac{2}{3}$ of the remaining cookies to his neighbour. He then ate some cookies and had 80 cookies left. What percentage of the cookies baked did Ryan eat?",
-    "answer": "6",
-    "unit": "%",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q7 numbered 37"
-    ],
-    "checked_against_image": [
-      36
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q38",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 36,
-    "section": "Paper 2",
-    "question_no": 38,
-    "marks": 3,
-    "question_type": "long",
-    "question": "Charlene had ＄102 less than Bernice. After Charlene gave Bernice ＄90, Bernice had 5 times as much as what Charlene had left. How much money did Charlene have at first?",
-    "answer": "160.50",
-    "unit": "＄",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers",
-      "Decimals"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q8 numbered 38",
-      "$ -> ＄"
-    ],
-    "checked_against_image": [
-      36
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q39",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 37,
-    "section": "Paper 2",
-    "question_no": 39,
-    "marks": 4,
-    "question_type": "long",
-    "question": "A rectangular tank measuring 32 cm by 12 cm by 20 cm was empty at first. There were 3 identical bottles which were completely filled with water. Mr Kim poured all the water from the 3 bottles into the tank. In the end, the tank was $\\frac{1}{5}$ filled with water.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What was the volume of water in each bottle? Express your answer in litres."
-      },
-      {
-        "part": "b",
-        "text": "How much more water was needed to fill the tank to the brim?"
-      }
-    ],
-    "answer": "(a) 0.512; (b) 6144",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "0.512",
-        "unit": "ℓ"
-      },
-      {
-        "part": "b",
-        "value": "6144",
-        "unit": "cm$^3$"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Volume of Cube and Cuboid",
-    "topics": [
-      "Volume of Cube and Cuboid",
-      "Fractions"
-    ],
-    "has_figure": true,
-    "figure_note": "3 bottles pouring into a 32 cm by 12 cm by 20 cm tank",
-    "ocr_fixes": [
-      "Paper 2 Q9 numbered 39"
-    ],
-    "checked_against_image": [
-      37
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q40",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 38,
-    "section": "Paper 2",
-    "question_no": 40,
-    "marks": 4,
-    "question_type": "long",
-    "question": "There were some fruits in a crate. $\\frac{4}{9}$ of them were strawberries and $\\frac{2}{3}$ of the remainder were mangoes. The rest of them were pineapples. There were 105 more strawberries than pineapples.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many mangoes were there?"
-      },
-      {
-        "part": "b",
-        "text": "How many fruits were there in the crate?"
-      }
-    ],
-    "answer": "(a) 150; (b) 405",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "150",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "405",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Fractions",
-    "topics": [
-      "Fractions"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q10 numbered 40"
-    ],
-    "checked_against_image": [
-      38
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q41",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 39,
-    "section": "Paper 2",
-    "question_no": 41,
-    "marks": 4,
-    "question_type": "long",
-    "question": "The figure is made up of a rectangle PQUV, a square RSTU and a triangle PRT. QRU and VUT are straight lines. UT = 6 cm and QR = 4 cm. The perimeter of rectangle PQUV is 46 cm.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find the length of PQ."
-      },
-      {
-        "part": "b",
-        "text": "Find the area of triangle PRT."
-      }
-    ],
-    "answer": "(a) 13; (b) 27",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "13",
-        "unit": "cm"
-      },
-      {
-        "part": "b",
-        "value": "27",
-        "unit": "cm$^2$"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Area of Triangle",
-    "topics": [
-      "Area of Triangle"
-    ],
-    "has_figure": true,
-    "figure_note": "rectangle PQUV, square RSTU and triangle PRT",
-    "ocr_fixes": [
-      "Paper 2 Q11 numbered 41"
-    ],
-    "checked_against_image": [
-      39
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q42",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 40,
-    "section": "Paper 2",
-    "question_no": 42,
-    "marks": 4,
-    "question_type": "long",
-    "question": "In the figure below, EFGH is a parallelogram and EJK is an isosceles triangle. FG is parallel to KJ. $\\angle EHG = 70^\\circ$ and JE = JK.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Find $\\angle x$."
-      },
-      {
-        "part": "b",
-        "text": "Find $\\angle y$."
-      }
-    ],
-    "answer": "(a) 40; (b) 110",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "40",
-        "unit": "°"
-      },
-      {
-        "part": "b",
-        "value": "110",
-        "unit": "°"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Parallelogram, Rhombus and Trapezium",
-    "topics": [
-      "Parallelogram, Rhombus and Trapezium",
-      "Triangles",
-      "Angles"
-    ],
-    "has_figure": true,
-    "figure_note": "parallelogram EFGH with isosceles triangle EJK, angles x and y",
-    "ocr_fixes": [
-      "Paper 2 Q12 numbered 42"
-    ],
-    "checked_against_image": [
-      40
-    ],
-    "answer_check": "solved: no key; (b) y read as angle above HG (medium)",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q43",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 41,
-    "section": "Paper 2",
-    "question_no": 43,
-    "marks": 5,
-    "question_type": "long",
-    "question": "Peter has some 20-cent coins and 50-cent coins. The number of 20-cent coins is four times as many as the number of 50-cent coins. The value of the 20-cent coins is ＄11.40 more than the value of the 50-cent coins.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "How many fewer 50-cent coins than 20-cent coins does Peter have?"
-      },
-      {
-        "part": "b",
-        "text": "How much money does Peter have?"
-      }
-    ],
-    "answer": "(a) 114; (b) 49.40",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "114",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "49.40",
-        "unit": "＄"
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Decimals",
-    "topics": [
-      "Decimals",
-      "Ratio"
-    ],
-    "has_figure": false,
-    "figure_note": "",
-    "ocr_fixes": [
-      "Paper 2 Q13 numbered 43",
-      "$ -> ＄"
-    ],
-    "checked_against_image": [],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q44",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 42,
-    "section": "Paper 2",
-    "question_no": 44,
-    "marks": 5,
-    "question_type": "long",
-    "question": "The pie chart below shows the different coloured beads Rahim has. $\\frac{1}{5}$ of the beads Rahim has are red. The number of yellow beads is 4 times as many as the number of blue beads.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "What percentage of the beads are blue?"
-      },
-      {
-        "part": "b",
-        "text": "Rahim has a total of 600 beads after he is given some purple beads. $\\frac{1}{3}$ of the beads Rahim has now are purple. The pie chart below shows the different coloured beads Rahim has after he is given some purple beads. How many green beads are there?"
-      }
-    ],
-    "answer": "(a) 11; (b) 100",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "11",
-        "unit": "%"
-      },
-      {
-        "part": "b",
-        "value": "100",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Percentage",
-    "topics": [
-      "Percentage",
-      "Fractions",
-      "Ratio"
-    ],
-    "has_figure": true,
-    "figure_note": "two pie charts of coloured beads (Red, Green, Blue, Yellow; then with Purple)",
-    "ocr_fixes": [
-      "Paper 2 Q14 numbered 44"
-    ],
-    "checked_against_image": [
-      42,
-      43
-    ],
-    "answer_check": "solved: no key; assumes green sector is a right angle (25%), medium",
-    "confidence": "medium"
-  },
-  {
-    "id": "2025_P5_Nanyang_EOY_Q45",
-    "grade": "P5",
-    "year": "2025",
-    "school": "Nanyang",
-    "exam": "EOY",
-    "source": "(Nanyang) (EOY) (2025)",
-    "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
-    "source_pdf_page": 44,
-    "section": "Paper 2",
-    "question_no": 45,
-    "marks": 5,
-    "question_type": "long",
-    "question": "The figures below are formed by squares of the same size.\nFigure 1: 5 squares, Figure 2: 8, Figure 3: 11, Figure 4: 14.",
-    "question_parts": [
-      {
-        "part": "a",
-        "text": "Complete the table below for Figure 5."
-      },
-      {
-        "part": "b",
-        "text": "How many squares are there in Figure 29?"
-      },
-      {
-        "part": "c",
-        "text": "Which figure will have 311 squares?"
-      }
-    ],
-    "answer": "(a) 17; (b) 89; (c) 103",
-    "answer_parts": [
-      {
-        "part": "a",
-        "value": "17",
-        "unit": ""
-      },
-      {
-        "part": "b",
-        "value": "89",
-        "unit": ""
-      },
-      {
-        "part": "c",
-        "value": "103",
-        "unit": ""
-      }
-    ],
-    "unit": "",
-    "topic_primary": "Whole Numbers",
-    "topics": [
-      "Whole Numbers"
-    ],
-    "has_figure": true,
-    "figure_note": "C-shaped square patterns Figures 1-4 and table",
-    "ocr_fixes": [
-      "Paper 2 Q15 numbered 45"
-    ],
-    "checked_against_image": [
-      44
-    ],
-    "answer_check": "no key in PDF (page 47+ is a student's handwritten copy); solved: no key",
-    "confidence": "high"
-  }
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table with smeared cells",
+  "ocr_fixes": [
+   "fraction 5/12 from image"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed): 5/12 read 4+ so 7/12 = 66+74 = 140, total 240 (A can be told); s5+s6 = 80 so B and C cannot be told: B and C only",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q19",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "long",
+  "question": "(a) Find the value of $100 \\div (24 - 14) + 8 \\times 10$.\n(b) Round 32 409 to the nearest hundred.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the value of $100 \\div (24 - 14) + 8 \\times 10$."
+   },
+   {
+    "part": "b",
+    "text": "Round 32 409 to the nearest hundred."
+   }
+  ],
+  "answer": "(a) 90; (b) 32 400",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "90",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "32 400",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q20",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "long",
+  "question": "(a) Express $\\frac{9}{4}$ as a decimal.\n(b) Find the value of $3 \\div 8$. Express your answer as a decimal correct to 2 decimal places.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Express $\\frac{9}{4}$ as a decimal."
+   },
+   {
+    "part": "b",
+    "text": "Find the value of $3 \\div 8$. Express your answer as a decimal correct to 2 decimal places."
+   }
+  ],
+  "answer": "(a) 2.25; (b) 0.38",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "2.25",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "0.38",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q21",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "long",
+  "question": "(a) Find the value of $\\frac{7}{6} \\times 5$. Express your answer as a mixed number.\n(b) Find the value of $\\frac{6}{7} \\times \\frac{14}{9}$. Express your answer as a mixed number in its simplest form.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the value of $\\frac{7}{6} \\times 5$. Express your answer as a mixed number."
+   },
+   {
+    "part": "b",
+    "text": "Find the value of $\\frac{6}{7} \\times \\frac{14}{9}$. Express your answer as a mixed number in its simplest form."
+   }
+  ],
+  "answer": "(a) 5 5/6; (b) 1 1/3",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "5 5/6",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "1 1/3",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q22",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The solid below is made up of 1-cm cubes.\n(a) How many 1-cm cubes are there in the solid?\n(b) What is the volume of the cube shown below?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many 1-cm cubes are there in the solid?"
+   },
+   {
+    "part": "b",
+    "text": "What is the volume of the cube shown below?"
+   }
+  ],
+  "answer": "(a) 11; (b) 729",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "11",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "729",
+    "unit": "cm$^3$"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "stack of 1-cm cubes (staircase) and a cube with side 9 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "reviewed: (b) 9 x 9 x 9 = 729 cm3 ok; (a) cube count 11 read from the 3-D drawing, not fully certain (no key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q23",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "long",
+  "question": "(a) Find $\\angle x$.\n(b) ADE is a straight line. Find $\\angle BDE$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle x$."
+   },
+   {
+    "part": "b",
+    "text": "ADE is a straight line. Find $\\angle BDE$."
+   }
+  ],
+  "answer": "(a) 36; (b) 139",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "36",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "139",
+    "unit": "°"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angles round a point (145°, 179°, x) and line ADE with angle 41°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok (reviewed): around a point: x = 360-145-179 = 36; ADE straight so BDE = 180-41 = 139",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q24",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "long",
+  "question": "(a) ABC is a triangle and AB = AC. Find $\\angle CAB$.\n(b) PQRS is a trapezium. PQ // SR, $\\angle QRS = 82^\\circ$, $\\angle QPS = 126^\\circ$ and $\\angle PSQ = 30^\\circ$. Find $\\angle QSR$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "ABC is a triangle and AB = AC. Find $\\angle CAB$."
+   },
+   {
+    "part": "b",
+    "text": "PQRS is a trapezium. PQ // SR, $\\angle QRS = 82^\\circ$, $\\angle QPS = 126^\\circ$ and $\\angle PSQ = 30^\\circ$. Find $\\angle QSR$."
+   }
+  ],
+  "answer": "(a) 116; (b) 24",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "116",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "24",
+    "unit": "°"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "isosceles triangle ABC with 32°; trapezium PQRS",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok (reviewed): (a) C = B = 32 so CAB = 116; (b) PQS = 180-126-30 = 24 = QSR (alternate angles)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q25",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In a camp, $\\frac{2}{7}$ of the children were girls and the rest were boys. There were 120 more boys than girls. How many boys were there?",
+  "answer": "200",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q26",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Aileen saved ＄3.20 every day from 1st June 2025. A few days later, Bernard started to save. He saved an equal amount of money each day. At the end of 7th June 2025, Bernard saved ＄14.40. At the end of 9th June 2025, Aileen's total savings and Bernard's total savings were the same. How much did Bernard save each day?",
+  "answer": "7.20",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q27",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the parking charges at a car park.\nFor the first hour ＄1.90\nFor every additional $\\frac{1}{2}$ hour or part thereof ＄1.10\nMrs Sim parked her car at the car park for 3 h 40 min. How much did she pay in total for the parking charges?",
+  "answer": "8.50",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table of parking charges",
+  "ocr_fixes": [
+   "1/2 hour read from image"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q28",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jia Hao was given ＄120 each month. He spent some money and saved the remaining amount of money each month. The line graph below shows the amount of money he spent from March to July.\nFind the total amount of money Jia Hao saved in May and June.",
+  "answer": "52",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of money spent March-July (about 64, 76, 88, 100, 112)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok (reviewed): spent: Mar 64, Apr 76, May 88, Jun 100, Jul 112; saved May 32 + Jun 20 = 52",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q29",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Ahmad stacked 12 unit cubes and glued them together to form the solid below.\nDraw the front view and the side view of the solid on the grids below.",
+  "answer": "Diagram: front view and side view drawn on dot grids (drawing question, no key)",
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of 12 cubes with Top, Front and Side view arrows, and two dot grids",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "unsure: drawing question without key; 12-cube solid (tall column of 4, left stack of 2 with a cube behind, row of 4 at floor level); views not verified",
+  "confidence": "low",
+  "excluded": true,
+  "excluded_reason": "drawing answer with no key and an unreadable solid in the scan"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q30",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a square and AG = GB = DH = HC. AGB and DHC are straight lines. Find the total area of the shaded triangles.",
+  "answer": "64",
+  "unit": "m$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD side 16 m with G, H midpoints and two shaded triangles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok (reviewed): AG=GB=DH=HC=8 m; two triangles share the heights summing to 16 m, area = 1/2 x 8 x 16 = 64 m2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q31",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The bar graph below shows the number of bicycles sold at a shop from January to June.\nHow many bicycles were sold from January to May?",
+  "answer": "106",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of bicycles sold Jan-Jun (12, 30, 26, 18, 20, 14)",
+  "ocr_fixes": [
+   "Paper 2 Q1 numbered 31"
+  ],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok (reviewed): 12+30+26+18+20 = 106 (matches the student's copy)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q32",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The length of Rope A is $5\\frac{3}{4}$ m. Rope B is $1\\frac{3}{5}$ m shorter than Rope A.\nWhat is the length of Rope B? Express your answer as a mixed number.",
+  "answer": "4 3/20",
+  "unit": "m",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q2 numbered 32"
+  ],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q33",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "John bought 7 packets of potatoes. The mass of each packet of potatoes was $1\\frac{3}{8}$ kg. Find the total mass of the 7 packets of potatoes that John bought. Express your answer as a mixed number.",
+  "answer": "9 5/8",
+  "unit": "kg",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q3 numbered 33"
+  ],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q34",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Wee Kiat bought a television set.\nThe price tag reads ＄1300 (price before GST).\nHow much did Wee Kiat pay for the television set, including 9% GST?",
+  "answer": "1417",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "television with price tag ＄1300 before GST",
+  "ocr_fixes": [
+   "Paper 2 Q4 numbered 34"
+  ],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q35",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "long",
+  "question": "ABCD is a quadrilateral. BCD is an isosceles triangle. BC = CD, $\\angle BDC = 58^\\circ$ and $\\angle ABD = 57^\\circ$.\nThe figure above is not drawn to scale. Each statement is either true, false, or not possible to tell from the information given. Put a tick to indicate your answer.\n(1) $\\angle BCD = 58^\\circ$.\n(2) $\\angle BAD = 64^\\circ$.\n(3) ABCD is a rhombus.",
+  "question_parts": [
+   {
+    "part": "1",
+    "text": "$\\angle BCD = 58^\\circ$."
+   },
+   {
+    "part": "2",
+    "text": "$\\angle BAD = 64^\\circ$."
+   },
+   {
+    "part": "3",
+    "text": "ABCD is a rhombus."
+   }
+  ],
+  "answer": "(1) False; (2) Not possible to tell; (3) False",
+  "answer_parts": [
+   {
+    "part": "1",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "2",
+    "value": "Not possible to tell",
+    "unit": ""
+   },
+   {
+    "part": "3",
+    "value": "False",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral ABCD with diagonal BD, angles 57° and 58°",
+  "ocr_fixes": [
+   "Paper 2 Q5 numbered 35"
+  ],
+  "checked_against_image": [
+   34
+  ],
+  "answer_check": "ok (reviewed): BCD = 64 (not 58) false; BAD cannot be found: not possible to tell; if rhombus AB parallel DC would need 57+58+64=179 not 180: false",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q36",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 35,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the square grid, two sides of a parallelogram PQRS have been drawn.\n(a) Complete the drawing of the parallelogram PQRS. [1]\n(b) QR forms one side of a triangle QRT in which $\\angle QRT$ is a right angle and RQ = RT. Complete the drawing of the triangle QRT within the grid. Parallelogram PQRS does not overlap with triangle QRT. [2]",
+  "answer": "(a) P, Q on the top grid line 4 units apart (P 4 squares left of Q); S is 4 squares left of R on R's grid row, so PQRS has sides PQ and SR both 4 units horizontal. (b) T is 5 squares right and 3 squares down from R (RT perpendicular to RQ, RT = RQ), so triangle QRT lies to the right of the parallelogram",
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with two sides of parallelogram PQRS",
+  "ocr_fixes": [
+   "Paper 2 Q6 numbered 36"
+  ],
+  "checked_against_image": [
+   35
+  ],
+  "answer_check": "reviewed: drawing without key; P(5,1), Q(9,1), R(6,6) on the grid, S = (2,6), T = (11,9)",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q37",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 36,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Ryan baked 750 cookies. He sold 50% of the cookies and gave $\\frac{2}{3}$ of the remaining cookies to his neighbour. He then ate some cookies and had 80 cookies left. What percentage of the cookies baked did Ryan eat?",
+  "answer": "6",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q7 numbered 37"
+  ],
+  "checked_against_image": [
+   36
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q38",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 36,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Charlene had ＄102 less than Bernice. After Charlene gave Bernice ＄90, Bernice had 5 times as much as what Charlene had left. How much money did Charlene have at first?",
+  "answer": "160.50",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q8 numbered 38",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   36
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q39",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 37,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A rectangular tank measuring 32 cm by 12 cm by 20 cm was empty at first. There were 3 identical bottles which were completely filled with water. Mr Kim poured all the water from the 3 bottles into the tank. In the end, the tank was $\\frac{1}{5}$ filled with water.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the volume of water in each bottle? Express your answer in litres."
+   },
+   {
+    "part": "b",
+    "text": "How much more water was needed to fill the tank to the brim?"
+   }
+  ],
+  "answer": "(a) 0.512; (b) 6144",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "0.512",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "6144",
+    "unit": "cm$^3$"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "3 bottles pouring into a 32 cm by 12 cm by 20 cm tank",
+  "ocr_fixes": [
+   "Paper 2 Q9 numbered 39"
+  ],
+  "checked_against_image": [
+   37
+  ],
+  "answer_check": "ok (reviewed): tank 32x12x20 = 7680, 1/5 = 1536 for 3 bottles, 512 cm3 = 0.512 l each; 6144 cm3 more",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q40",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 38,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There were some fruits in a crate. $\\frac{4}{9}$ of them were strawberries and $\\frac{2}{3}$ of the remainder were mangoes. The rest of them were pineapples. There were 105 more strawberries than pineapples.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many mangoes were there?"
+   },
+   {
+    "part": "b",
+    "text": "How many fruits were there in the crate?"
+   }
+  ],
+  "answer": "(a) 150; (b) 405",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "150",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "405",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q10 numbered 40"
+  ],
+  "checked_against_image": [
+   38
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q41",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 39,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure is made up of a rectangle PQUV, a square RSTU and a triangle PRT. QRU and VUT are straight lines. UT = 6 cm and QR = 4 cm. The perimeter of rectangle PQUV is 46 cm.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the length of PQ."
+   },
+   {
+    "part": "b",
+    "text": "Find the area of triangle PRT."
+   }
+  ],
+  "answer": "(a) 13; (b) 27",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "13",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "27",
+    "unit": "cm$^2$"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle PQUV, square RSTU and triangle PRT",
+  "ocr_fixes": [
+   "Paper 2 Q11 numbered 41"
+  ],
+  "checked_against_image": [
+   39
+  ],
+  "answer_check": "ok (reviewed): QU = 6+4 = 10; PQ = 23-10 = 13; shaded triangle PRT = 27 cm2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q42",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 40,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In the figure below, EFGH is a parallelogram and EJK is an isosceles triangle. FG is parallel to KJ. $\\angle EHG = 70^\\circ$ and JE = JK.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle x$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle y$."
+   }
+  ],
+  "answer": "(a) 40; (b) 110",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "40",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "110",
+    "unit": "°"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram EFGH with isosceles triangle EJK, angles x and y",
+  "ocr_fixes": [
+   "Paper 2 Q12 numbered 42"
+  ],
+  "checked_against_image": [
+   40
+  ],
+  "answer_check": "ok (reviewed): JK parallel FG: EKJ = 70, isosceles so x = 40; y = 180-70 = 110",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q43",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 41,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Peter has some 20-cent coins and 50-cent coins. The number of 20-cent coins is four times as many as the number of 50-cent coins. The value of the 20-cent coins is ＄11.40 more than the value of the 50-cent coins.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many fewer 50-cent coins than 20-cent coins does Peter have?"
+   },
+   {
+    "part": "b",
+    "text": "How much money does Peter have?"
+   }
+  ],
+  "answer": "(a) 114; (b) 49.40",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "114",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "49.40",
+    "unit": "＄"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q13 numbered 43",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q44",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 42,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The pie chart below shows the different coloured beads Rahim has. $\\frac{1}{5}$ of the beads Rahim has are red. The number of yellow beads is 4 times as many as the number of blue beads.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What percentage of the beads are blue?"
+   },
+   {
+    "part": "b",
+    "text": "Rahim has a total of 600 beads after he is given some purple beads. $\\frac{1}{3}$ of the beads Rahim has now are purple. The pie chart below shows the different coloured beads Rahim has after he is given some purple beads. How many green beads are there?"
+   }
+  ],
+  "answer": "(a) 11; (b) 100",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "11",
+    "unit": "%"
+   },
+   {
+    "part": "b",
+    "value": "100",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "two pie charts of coloured beads (Red, Green, Blue, Yellow; then with Purple)",
+  "ocr_fixes": [
+   "Paper 2 Q14 numbered 44"
+  ],
+  "checked_against_image": [
+   42,
+   43
+  ],
+  "answer_check": "ok (reviewed): green is a right angle = 25%, red 20%, yellow+blue 55% in ratio 4:1 so blue 11%; 600 beads, purple 1/3 so 400 before, green 25% = 100",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Nanyang_EOY_Q45",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 44,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The figures below are formed by squares of the same size.\nFigure 1: 5 squares, Figure 2: 8, Figure 3: 11, Figure 4: 14.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the table below for Figure 5."
+   },
+   {
+    "part": "b",
+    "text": "How many squares are there in Figure 29?"
+   },
+   {
+    "part": "c",
+    "text": "Which figure will have 311 squares?"
+   }
+  ],
+  "answer": "(a) 17; (b) 89; (c) 103",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "17",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "89",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "103",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "C-shaped square patterns Figures 1-4 and table",
+  "ocr_fixes": [
+   "Paper 2 Q15 numbered 45"
+  ],
+  "checked_against_image": [
+   44
+  ],
+  "answer_check": "ok (reviewed): solved independently; agrees with the student's worked copy (no printed key)",
+  "confidence": "high"
+ }
 ]

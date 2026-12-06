@@ -20,3 +20,7 @@ Pages opened: 2, 3, 4, 5, 6, 7, 8, 9, 12, 16, 18, 20, 33.
 - has_figure changes: none. figure_refs added: none.
 - Q05: the question line at the top removed (crop starts at the number line).
 - Q23: the instruction line "Draw the front view of the figure..." between the solid and the grid whited out.
+
+
+## Answer review
+- all flagged: checked against the key (pages 33-36) and own working/figures. MCQ answers Q5 3, Q9 4, Q10 4 (CG), Q12 1, Q13 3 (170), Q14 1 (3/8), Q15 2 (25), Q16 2, Q17 3, Q18 3 all agree with the key. Q20 text completed; Q22 11 00; Q29 72; Q38/Q43/Q45 question text completed; Q40 65/25; Q42 8/53 and pistachio 151.20; Q44 120. No answer changed. Drawings Q23 (medium) and Q24 described.

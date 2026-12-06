@@ -30,7 +30,7 @@
       "blank digit slot kept as printed"
     ],
     "checked_against_image": [],
-    "answer_check": "solved:6 = key 3",
+    "answer_check": "ok (reviewed): tenths digit of 87.65 is 6, option 3; matches the handwritten answer-key copy",
     "confidence": "high"
   },
   {
@@ -96,7 +96,7 @@
     "checked_against_image": [
       3
     ],
-    "answer_check": "solved:AF (grid vectors, dot product 0)",
+    "answer_check": "ok (reviewed): AF meets FD at the right angle marked at F; matches answer-key copy (1)",
     "confidence": "high"
   },
   {
@@ -226,7 +226,7 @@
     "checked_against_image": [
       5
     ],
-    "answer_check": "solved:28 (1/2 x 8 x 7)",
+    "answer_check": "ok (reviewed): triangle ABE: base AE = 8, height BC = 7, area = 28 cm2; matches key copy",
     "confidence": "high"
   },
   {
@@ -260,7 +260,7 @@
     "checked_against_image": [
       5
     ],
-    "answer_check": "solved:3 (A and D symmetric)",
+    "answer_check": "ok (reviewed): A and D are symmetric (isosceles); B is a right-angled triangle (not obtuse), C is not equilateral, D is not right-angled; matches key copy",
     "confidence": "high"
   },
   {
@@ -315,7 +315,7 @@
       "3": "12 cm³",
       "4": "13 cm³"
     },
-    "answer_key": "2",
+    "answer_key": "4",
     "topic_primary": "Volume of Cube and Cuboid",
     "topics": [
       "Volume of Cube and Cuboid"
@@ -326,8 +326,8 @@
     "checked_against_image": [
       6
     ],
-    "answer_check": "unsure: cube count from a small isometric drawing, not recounted",
-    "confidence": "low"
+    "answer_check": "reviewed: earlier record said option 2 (10 cm3) without a recount; the answer-key copy counts 3 cubes in the top layer + 10 in the bottom layer = 13 cm3 (option 4). A recount of the small isometric drawing supports two layers but the hidden cubes cannot be fully verified, so medium",
+    "confidence": "medium"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q11",
@@ -398,7 +398,7 @@
     "checked_against_image": [
       7
     ],
-    "answer_check": "solved:2/21 < 1/10 < 2/7 < 1/3 = option 3",
+    "answer_check": "ok (reviewed): 2/21 < 1/10 < 2/7 < 1/3 (0.095 < 0.1 < 0.286 < 0.333), option 3; matches key copy",
     "confidence": "high"
   },
   {
@@ -432,7 +432,7 @@
     "checked_against_image": [
       8
     ],
-    "answer_check": "solved:140/5 = 28",
+    "answer_check": "ok (reviewed): (0+24+36+36+44)/5 = 140/5 = 28; matches key copy",
     "confidence": "high"
   },
   {
@@ -467,7 +467,7 @@
     "checked_against_image": [
       8
     ],
-    "answer_check": "solved:320 per week = 8x, x = 40",
+    "answer_check": "ok (reviewed): 12800/40 = 320 per week = 8 units (Mon-Wed 2 units each, Thu-Fri 1 unit each), 1 unit = 40 on Friday; matches key copy",
     "confidence": "high"
   },
   {
@@ -485,10 +485,10 @@
     "question_type": "mcq",
     "question": "A tank contained 5.4 ℓ of water. All the water was poured into three empty bottles. The first bottle contained twice as much water as the second bottle. The second bottle contained 3 times as much water as the third bottle. How much water was there in the second bottle?",
     "options": {
-      "1": "2.708 ℓ",
-      "2": "1.628 ℓ",
-      "3": "0.908 ℓ",
-      "4": "0.548 ℓ"
+      "1": "2.70 ℓ",
+      "2": "1.62 ℓ",
+      "3": "0.90 ℓ",
+      "4": "0.54 ℓ"
     },
     "answer_key": "2",
     "topic_primary": "Ratio",
@@ -505,8 +505,8 @@
     "checked_against_image": [
       9
     ],
-    "answer_check": "solved:1.62 l (option 2)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): options re-read from the page (OCR had 2.708 etc.): 10 units = 5.4 l, 1 unit = 0.54 l, second bottle = 3 units = 1.62 l, option 2; matches the circled answer in the key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q16",
@@ -535,7 +535,7 @@
     "checked_against_image": [
       12
     ],
-    "answer_check": "solved:7",
+    "answer_check": "ok (reviewed): (87-21)/6 - 4 = 11 - 4 = 7; matches key",
     "confidence": "high"
   },
   {
@@ -566,7 +566,7 @@
     "checked_against_image": [
       12
     ],
-    "answer_check": "solved:0.375",
+    "answer_check": "ok (reviewed): 3/8 = 0.375; matches key",
     "confidence": "high"
   },
   {
@@ -597,7 +597,7 @@
     "checked_against_image": [
       13
     ],
-    "answer_check": "solved:180 - 31 - 90 = 59",
+    "answer_check": "ok (reviewed): 180-90-31 = 59; matches key",
     "confidence": "high"
   },
   {
@@ -629,7 +629,7 @@
     "checked_against_image": [
       13
     ],
-    "answer_check": "solved:180 - 84 - 43 = 53",
+    "answer_check": "ok (reviewed): 180-84-43 = 53; matches key",
     "confidence": "high"
   },
   {
@@ -657,7 +657,7 @@
     "checked_against_image": [
       14
     ],
-    "answer_check": "solved:54/81 = 2/3, 9 x 2/3 = 6",
+    "answer_check": "ok (reviewed): 54:81 = 6:9 so the missing number is 6; matches key",
     "confidence": "high"
   },
   {
@@ -686,7 +686,7 @@
     "checked_against_image": [
       14
     ],
-    "answer_check": "solved:6 x 6 x 15 = 540",
+    "answer_check": "ok (reviewed): 6 x 6 x 15 = 540 cm3; matches key",
     "confidence": "high"
   },
   {
@@ -716,7 +716,7 @@
     "checked_against_image": [
       14
     ],
-    "answer_check": "solved:10/84 = 5/42",
+    "answer_check": "ok (reviewed): 2/7 x 5/12 = 10/84 = 5/42; matches key",
     "confidence": "high"
   },
   {
@@ -747,7 +747,7 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "solved:4 x 3/4 - 3/10 = 2.7 (2 7/10)",
+    "answer_check": "ok (reviewed): 4 x 3/4 = 3 l, 3 - 3/10 = 2.7 l; matches key",
     "confidence": "high"
   },
   {
@@ -777,7 +777,7 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "solved:180 - 62 = 118",
+    "answer_check": "ok (reviewed): co-interior angles in a parallelogram: 180-62 = 118; matches key",
     "confidence": "high"
   },
   {
@@ -808,7 +808,7 @@
     "checked_against_image": [
       16
     ],
-    "answer_check": "solved:7 x 24.50 = 171.50; 171.50 - 5 = 166.50",
+    "answer_check": "ok (reviewed): 7 x 24.50 = 171.50, minus 5 = 166.50; matches key",
     "confidence": "high"
   },
   {
@@ -836,7 +836,7 @@
     "checked_against_image": [
       16
     ],
-    "answer_check": "solved:396 x 65 = 25740, rounds to 26000",
+    "answer_check": "ok (reviewed): 396 x 65 = 25 740, to the nearest thousand 26 000; matches key",
     "confidence": "high"
   },
   {
@@ -865,7 +865,7 @@
     "checked_against_image": [
       16
     ],
-    "answer_check": "solved:50 x 0.92 = 46",
+    "answer_check": "ok (reviewed): discount 8% of 50 = 4, price after discount = 46 (the key page shows only the discount line 50 x 8/100 = 4, the question asks for the price after discount, so 46)",
     "confidence": "high"
   },
   {
@@ -894,8 +894,10 @@
     "checked_against_image": [
       17
     ],
-    "answer_check": "unsure: drawing question, no answer key value",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): description read from the answer-key drawing (front view 3 wide, left 2 high; side view 3 wide, right end 2 high)",
+    "confidence": "high",
+    "answer": "Front view: bottom row of 3 squares with a top row of 2 squares above the left two squares (L-shaped staircase, left aligned). Side view: bottom row of 3 squares with 1 square on top at the right end.",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q29",
@@ -924,8 +926,8 @@
     "checked_against_image": [
       18
     ],
-    "answer_check": "unsure: key worked as 12x4=48, 48x2=96; figure not reopened",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): bottom is split 3 : 1 by the point; F (3 parts) = 3 x H, so the whole bottom base = 4 parts and rectangle = 4 x 2 x H = 96 cm2 (H = 12 = half of 1 part x height); matches key 12 x 4 = 48, x 2 = 96",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q30",
@@ -952,7 +954,7 @@
     "checked_against_image": [
       18
     ],
-    "answer_check": "solved:7n + 63 = 11(n + 1), n = 13",
+    "answer_check": "ok (reviewed): (63-7)/(11-7) = 14 boys after joining, 13 at first; matches key",
     "confidence": "high"
   },
   {
@@ -984,7 +986,7 @@
     "checked_against_image": [
       20
     ],
-    "answer_check": "solved:5 21/40",
+    "answer_check": "ok (reviewed): 2 1/8 + 3 2/5 = 5 21/40 (page text re-read: 3 2/5 l on Tuesday); matches the key copy",
     "confidence": "high"
   },
   {
@@ -1016,7 +1018,7 @@
     "checked_against_image": [
       20
     ],
-    "answer_check": "solved:4 x 24/5 = 19 1/5",
+    "answer_check": "ok (reviewed): Wednesday to Saturday is 4 days: 4 x 4 4/5 = 19 1/5 km; matches key copy",
     "confidence": "high"
   },
   {
@@ -1047,7 +1049,7 @@
     "checked_against_image": [
       20
     ],
-    "answer_check": "solved:7 x 47 - 6 x 45 = 59",
+    "answer_check": "ok (reviewed): 7 x 47 - 6 x 45 = 329 - 270 = 59 kg; matches key copy",
     "confidence": "high"
   },
   {
@@ -1080,8 +1082,8 @@
     "checked_against_image": [
       21
     ],
-    "answer_check": "solved:angle ABD 121 so DBC 59 = DCB; BDC 62; ADB = 90 - 62 = 28 (matches worked key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): BD = CD so angle DBC = 180-121 = 59 and angle BCD = 59, angle BDC = 62, angle ADB = 90-62 = 28; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q35",
@@ -1112,7 +1114,7 @@
     "checked_against_image": [
       22
     ],
-    "answer_check": "solved:7 friends, 0.7 x 7 + 0.4 = 5.3",
+    "answer_check": "ok (reviewed): differences 0.4 + 0.3 = 0.7 over 0.1 per friend = 7 friends; 7 x 0.7 + 0.4 = 5.3 m; matches key copy",
     "confidence": "high"
   },
   {
@@ -1173,8 +1175,8 @@
     "checked_against_image": [
       23
     ],
-    "answer_check": "unsure: key read from worked solution; graph not reopened",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): graph read (scale 4 per small division): Week 1 16, Week 2 40, Week 3 20, Week 4 60 (key copy shows 64-4); (a) Week 2 (twice 20), (b) 60, (c) 40-16 = 24; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q37",
@@ -1205,7 +1207,7 @@
     "checked_against_image": [
       24
     ],
-    "answer_check": "solved:apple 0.75, pear 1.20, 2 x 1.20 + 0.75 = 3.15",
+    "answer_check": "ok (reviewed): apple = pear - 0.45, 2 apples = pear + 0.30 so apple = 0.75, pear = 1.20; 2 pears + 1 apple = 3.15; matches key copy",
     "confidence": "high"
   },
   {
@@ -1237,7 +1239,7 @@
     "checked_against_image": [
       24
     ],
-    "answer_check": "solved:20% of 85 = 17, 68 pencils left, 50 erasers left, 10 given",
+    "answer_check": "ok (reviewed): 20% of 85 = 17 gone, 68 pencils left, 118-68 = 50 erasers left, 60-50 = 10 given away; matches key copy",
     "confidence": "high"
   },
   {
@@ -1276,8 +1278,10 @@
     "checked_against_image": [
       25
     ],
-    "answer_check": "unsure: drawing question, no key value",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): constructed from the grid; the key copy shows a trapezium with S left of R and a rhombus to the right of QR, with a note that more than one answer is possible; QR measured as about 1 across, 5 down",
+    "confidence": "medium",
+    "answer": "(a) PQ is 4 squares long, so SR must be 8 squares long, parallel to PQ: S is 8 squares to the left of R on the same row as R; join RS and SP. (b) rhombus QRYZ on the other side of QR from the trapezium: choose a segment v of the same length as QR (QR is 1 square across and 5 down, so v can be 5 squares right and 1 up) and put Z = Q + v, Y = R + v; join QZ, ZY, YR (more than one answer is possible, as the answer-key copy notes)",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q40",
@@ -1329,8 +1333,8 @@
     "checked_against_image": [
       26
     ],
-    "answer_check": "solved:180/4 x 11 = 495; (i) total >= 675 so false; (ii) 3/8 of 180 not whole so false; (iii) 165 < 180 true",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): (a) 180/4 x 11 = 495; (b) (i) total is at least 675, so 645 is false, (ii) 3 : 8 would need 67.5 red balls, not a whole number: false, (iii) 495/3 = 165 < 180: true; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q41",
@@ -1382,8 +1386,8 @@
     "checked_against_image": [
       27
     ],
-    "answer_check": "solved:5/7 of book = 210, book 294; read = 2/7 x 294 + 35 = 119",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 175+35 = 210 = 5 units (of 7), 1u = 42, total 294; read = 2u + 35 = 84+35 = 119; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q42",
@@ -1437,8 +1441,8 @@
     "checked_against_image": [
       28
     ],
-    "answer_check": "unsure: fraction of container filled read as 5/6 from worked solution; bottle capacity 575 vs 576 OCR",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 15x10x8 x 5/6 = 1000 mL; 6500-1000 = 5500, 5500/575 = 9.56, so 9 bottles; capacity 575 and fraction 5/6 re-read from the page; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q43",
@@ -1489,8 +1493,8 @@
     "checked_against_image": [
       29
     ],
-    "answer_check": "solved:A=330, B=316, C=216, D=18",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 4A - (14+114+312) = 880 so A = 330, D = 330-312 = 18; B-C = 114-14 = 100; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q44",
@@ -1542,8 +1546,8 @@
     "checked_against_image": [
       30
     ],
-    "answer_check": "solved:(a) 1/2 x 13 x 3 = 19.5; (b) rectangle 17x5=85 + (GCDE 55 - GHE 19.5) = 120.5",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): (a) 1/2 x 13 x 3 = 19.5; (b) 30 - 19.5 = 10.5, + 25 + 85 = 120.5; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q45",
@@ -1595,8 +1599,8 @@
     "checked_against_image": [
       31
     ],
-    "answer_check": "solved:(a) (180-68)/2 = 56; (b) 12",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): (a) angle DAC = (180-68)/2 = 56; (b) AB = AE gives angle EAB = 44, so angle CAE = 56-44 = 12; matches key copy",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_Nanyang_EOY_Q46",
@@ -1647,7 +1651,7 @@
     "checked_against_image": [
       32
     ],
-    "answer_check": "solved:(a) 68/8 = 8.5; (b) 700 - 75 x 8.5 = 62.5",
+    "answer_check": "ok (reviewed): 68/8 = 8.5 l per min; 75 x 8.5 = 637.5, 700-637.5 = 62.5 l; matches key copy",
     "confidence": "high"
   },
   {
@@ -1707,7 +1711,7 @@
     "checked_against_image": [
       33
     ],
-    "answer_check": "solved:total = n(n+1)/2; white = ((n or n+1)/2)^2; grey 12, white 9, total 21; fig10 white 25; fig77 total 3003",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): grey/white/total pattern: Figure 6 = 12 grey, 9 white, total 21; white in Figure 10 = 5^2 = 25; total in Figure 77 = 77 x 78 / 2 = 3003; matches key copy",
+    "confidence": "high"
   }
 ]

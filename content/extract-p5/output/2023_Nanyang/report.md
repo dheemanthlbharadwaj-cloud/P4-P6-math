@@ -31,3 +31,15 @@
 - has_figure: no changes. Q37 is text only and stays off.
 - figure_refs: none.
 - Still imperfect: Q24 bar graph is a degraded scan (scan quality only).
+
+## Answer review
+
+- Q09: **2**. Interior angles of the hexagon: two top corners acute, the two lower-right corners about 80 (acute), the reflex corner (>90) and the left-middle corner (about 167, >90). So 2 angles exceed 90. Matches key 2.
+- Q20: **62**. Measured on the scan: BAC about 62-63 degrees; key 62.
+- Q24: **42**. Bars read X about 58, Y about 34, Z about 75-76. 76-34 = 42 per key (my read 41.7). Matches key.
+- Q28: **(a) drawing: side view on the grid (as in key) (b) 5**. Part (b) 5 per key; cube structure partly hidden, not independently re-derived. Part (a) is a drawing answered per key.
+- Q29: **197**. DG = 25 = L + 8 so rectangle is 17 x 8 (area 136 each). Coordinates D(0,0), B(17,8), F(25,19), H(17,2): shaded quadrilateral area 75. Unshaded = 2 x 136 - 75 = 197. Matches key.
+- Q30: **159**. Sum 462. Abel (1?6, shortest, below mean 154) at most 146. Then Bernard + Carl = 316 with Bernard < Carl; lowest Carl = 159 (Bernard 157). Matches key.
+- Q38: **(a) drawing: a rhombus with BC as one side, its other vertices on grid dots, all four sides equal to BC, lying on the side of BC away from triangle ABC (no overlap). (b) drawing: a parallelogram ACFG with AG half the length of AB (AG along grid dots, AG parallel to CF, CF = AG), lying on the side of AC away from B (no overlap with triangle ABC).**. Drawing question; described from the requirements (many valid drawings).
+- Q44: **(a) 256; (b) 384**. E centre, F midpoint of AE, G midpoint of DC. (a) triangle BDG: base DG 16, height 32 = 256. (b) shaded polygon F(8,8) B(32,0) G(16,32) D(0,32) E(16,16): shoelace gives 384. Part (b) derived by me; confirmed consistent with (a).
+- Q47: **(a) grey 18, white 18, total 36; (b) 40; (c) 2500**. Total = (n+1)^2. Odd figures: grey = white = 2 x ((n+1)/2)^2, so Fig 5: 18, 18, 36. Even figures k=n/2: white 2k(k+1): Fig 8 (k=4) = 40. (c) Fig 49 total = 50^2 = 2500. Matches stored answers.

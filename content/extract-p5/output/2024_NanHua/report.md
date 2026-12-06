@@ -35,3 +35,43 @@ Fixed (manual crop; question text, options, footers and answer boxes removed): Q
 has_figure: no changes. The keyword check of the has_figure=false questions found only Q13 (number pattern) and Q29 (clock time) in text, so no change.
 figure_refs: none added.
 Still imperfect: none known. Q22 has the angle figure and the table in one crop, with the text between them whited out.
+
+## Answer review
+
+- Q02: **3**. Options are 3/5, 4/7, 4/9, 6/11; only 4/9 is below 1/2. Matches key 3. Question and options fixed.
+- Q03: **3**. 5.825 rounds to 5.83.
+- Q04: **3**. 20 is a multiple of both 4 and 10.
+- Q05: **3**. 36 + 180/9 = 56.
+- Q06: **4**. Checked on figure: AB and ED are both vertical, so parallel. Key 4.
+- Q07: **1**. Options fixed from the page: (1) a=c (vertical angles), (2) a=d, (3) b=c, (4) b=d. Angles a and c are vertically opposite. Key 1.
+- Q08: **1**. 60/300 = 20%.
+- Q09: **2**. AE is perpendicular to line BC extended (right angle at E): height. Key 2.
+- Q10: **3**. 60 kg 70 g = 60070 g.
+- Q11: **2**. 4 h = 240 min; 240/20 = 12.
+- Q12: **1**. 5K - 50 = K + 62 gives K = 28.
+- Q13: **1**. Period 4 (N H P S); 73 = 18 x 4 + 1, so N.
+- Q14: **4**. Key 4 (solid (4)); front/top view shading is lost in the scan so it was not independently re-derived.
+- Q15: **3**. Table: up to 100 g $0.60, every additional 100 g $1.00. 80 g = $0.60; 140 g = $0.60 + $1.00 = $1.60; total $2.20. Key 3.
+- Q18: **15.4**. 0.22 x 70 = 15.4.
+- Q19: **512**. Cube edge 8 cm per key; 8^3 = 512.
+- Q20: **91**. 0.35 x 260 = 91.
+- Q21: **(a) 8/9; (b) 1/6**. (a) 2/9 x 4 = 8/9. (b) 3 squares; shaded = 2 of 4 triangles in one square = half a square, so 1/6. Matches key. Question text fixed.
+- Q22: **(a) 158°; (b) Farid**. (a) angles 75 and 127 (not 78): k = 360-75-127 = 158. (b) Farid 10.5 s is fastest. Question text fixed.
+- Q23: **(a) 5.8 ℓ, 5 1/4 ℓ, 5 ℓ 90 mℓ; (b) 420 bottles**. (a) 5.8 > 5.25 > 5.09. (b) 7 x 60 = 420.
+- Q24: **(a) ＄3; (b) 6 km**. Graph: $3 for first km (flat to 2 km); $15 at 6 km. Key.
+- Q25: **90**. Figure shows angle ADB = 35 (text said 36). Diagonals of a rhombus meet at 90, so BEC = 90 (also 180-35-55). Matches key. Question text fixed.
+- Q26: **(a) True; (b) Not possible to tell**. (a) 4/6 = 2/3: True. (b) no actual amounts: Not possible to tell. Statement (a) is 2/3. Matches key.
+- Q27: **30**. Small rectangle b by L with L = 2b; area 6b^2 = 54, b = 3, L = 6; ABCD is 9 by 6; perimeter 30.
+- Q28: **＄48**. 2% of 2400 = 48.
+- Q30: **40**. Fold along DE: angle ADE = (90-50)/2 = 20; AED = 70; AEB = 180-70-70 = 40.
+- Q32: **North**. NW is bearing 315; 315 degrees anticlockwise gives bearing 0, North.
+- Q34: **62**. Two triangles total 360: 360 - 94 - 142 = 124 = two vertical angles of 62 each; u = 62.
+- Q35: **48**. Triangles CDE and CDF each 96; overlap CDG = 72; union 120; shaded = 120 - 72 = 48.
+- Q36: **＄2800**. Dimensions are 25 1/4 m and 18 1/2 m (not 25.4, 18.5): perimeter 87.5 m x $32 = $2800. Question text fixed.
+- Q37: **19**. (208 - 75)/7 = 19.
+- Q39: **6 ℓ 19 mℓ**. Tank is 1/3 filled: 7 cm deep; 35x30x7 = 7350 cm3; cube 1331 cm3; 6019 cm3 = 6 L 19 mL. Matches key. Question text fixed.
+- Q43: **(a) 30; (b) Day 3**. Day 6 unsold about 40 so 110 sold in 6 days; 7 x 20 = 140; day 7 sold 30. Largest drop is Day 2 to Day 3 (110 to about 68). Matches key.
+- Q44: **(a) 45° (b) 70°**. (a) ADE = 180-60-75 = 45. (b) CED = 30; AED = 75; CEB = 75; (180-75)/3 = 35; BCE = 70. From the key (Q14).
+- Q45: **(a) Draw D 2 squares to the left and 3 squares up from A, then the horizontal line DC of length 10 squares (C is 3 right and 3 up from B), and join D to A: trapezium ABCD with CD = 2 x AB. (b) Mark E 5 squares directly below A (AE = AB = 5) and join B to E.**. Drawing. From the key: grid dots 5 squares from A to B. (a) D is 2 squares left of A and 3 up; C is 3 right and 3 up of B; DC is 10 squares (2 x AB) and horizontal. (b) E is 5 squares directly below A (AE = AB, right angle at A); join B to E.
+- Q46: **96**. Per set of 24 cupcakes ($75) and 24 cookies ($60) = $135; 540/135 = 4 sets; 4 x 24 = 96 cookies.
+- Q47: **768**. Fractions read from page: kept 3/8, gave 3/4 of the remainder to relatives. Sold = 1/4 of 5/8 = 5/32 of total ; $140 / $7 = 20 groups of 6 = 120 notebooks = 5/32; total 32 x 24 = 768. Matches key.

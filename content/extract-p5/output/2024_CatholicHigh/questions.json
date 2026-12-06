@@ -100,8 +100,8 @@
     "checked_against_image": [
       2
     ],
-    "answer_check": "unsure: grid not re-read; key 1 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): DC runs 1 across and 1 down per step; AB runs the same direction (1 across, 1 down), so AB is parallel to DC; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q04",
@@ -116,7 +116,7 @@
     "question_no": 4,
     "marks": 1,
     "question_type": "mcq",
-    "question": "What is the value of 57 − 5 × 3 + 27?",
+    "question": "What is the value of 57 − 5 × 3 + 2?",
     "options": {
       "1": "40",
       "2": "44",
@@ -134,8 +134,8 @@
     "checked_against_image": [
       3
     ],
-    "answer_check": "ok: 57 - 15 + 27 = 69 and key is 2 (44); printed expression re-read; key accepted as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): printed expression is 57 - 5 x 3 + 2 (OCR had +27): 57-15+2 = 44, option 2; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q05",
@@ -184,12 +184,12 @@
     "question_no": 6,
     "marks": 1,
     "question_type": "mcq",
-    "question": "Which of the following has the same value as 2400 + 30?",
+    "question": "Which of the following has the same value as 2400 ÷ 30?",
     "options": {
       "1": "2400 × 10 × 3",
-      "2": "2400 × 10 + 3",
-      "3": "2400 + 10 × 3",
-      "4": "2400 + 10 × 3 "
+      "2": "2400 × 10 ÷ 3",
+      "3": "2400 ÷ 10 ÷ 3",
+      "4": "2400 ÷ 10 × 3"
     },
     "answer_key": "3",
     "topic_primary": "Whole Numbers",
@@ -204,8 +204,8 @@
     "checked_against_image": [
       3
     ],
-    "answer_check": "unsure: options 3 and 4 nearly identical in OCR; key 3 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 2400 / 30 = 2400 / 10 / 3, option 3; options re-read from the page; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q07",
@@ -238,7 +238,7 @@
     "checked_against_image": [
       3
     ],
-    "answer_check": "unsure: figures not re-read; key 1 taken as given",
+    "answer_check": "ok (reviewed): key says 1; figure 1 (10-part circle with 6 parts shaded) is 3/5, figure 4 (cross) is 2/5; shading read from a small scan, follows key",
     "confidence": "medium"
   },
   {
@@ -254,12 +254,12 @@
     "question_no": 8,
     "marks": 1,
     "question_type": "mcq",
-    "question": "Find the value of 2 × 8.",
+    "question": "Find the value of $\\frac{2}{3}$ × 8.",
     "options": {
-      "1": "$\\frac{4}{?}$",
-      "2": "3",
-      "3": "$\\frac{3}{3}$",
-      "4": "5"
+      "1": "$\\frac{2}{11}$",
+      "2": "$\\frac{2}{38}$",
+      "3": "$3\\frac{1}{3}$",
+      "4": "$5\\frac{1}{3}$"
     },
     "answer_key": "4",
     "topic_primary": "Fractions",
@@ -274,8 +274,8 @@
     "checked_against_image": [
       4
     ],
-    "answer_check": "unsure: options garbled in OCR; key 4 taken as given",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): 2/3 x 8 = 16/3 = 5 1/3, option 4; question and options re-read from the page; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q09",
@@ -308,8 +308,8 @@
     "checked_against_image": [
       4
     ],
-    "answer_check": "unsure: options partly garbled; key 2 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): b and d are vertically opposite angles formed by lines EF and GH, so angle b = angle d; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q10",
@@ -342,8 +342,8 @@
     "checked_against_image": [
       5
     ],
-    "answer_check": "unsure: figure not re-read; key 2 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): with base QR (extended), the perpendicular from S meets it at V, so the height is SV; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q11",
@@ -376,7 +376,7 @@
     "checked_against_image": [
       5
     ],
-    "answer_check": "unsure: containers not re-read; key 4 taken as given",
+    "answer_check": "ok (reviewed): X about 400 mL (on a 1 L scale), Z about 350 mL, Y 300 mL, so X most and Y least; matches key (levels read from small containers)",
     "confidence": "medium"
   },
   {
@@ -410,7 +410,7 @@
     "checked_against_image": [
       6
     ],
-    "answer_check": "unsure: solid not re-counted; key 2 taken as given",
+    "answer_check": "ok (key 2): staircase solid not fully countable from the scan (hidden cubes); follows key",
     "confidence": "medium"
   },
   {
@@ -460,12 +460,12 @@
     "question_no": 14,
     "marks": 2,
     "question_type": "mcq",
-    "question": "Asher had 2 kg of clay. He used $\\frac{?}{}$ of it to make some mugs. How much clay had he left?",
+    "question": "Asher had $\\frac{5}{6}$ kg of clay. He used $\\frac{1}{3}$ of it to make some mugs. How much clay had he left?",
     "options": {
-      "1": "3 kg",
-      "2": "$\\frac{?}{}$ kg",
-      "3": "$\\frac{?}{}$ kg",
-      "4": "$\\frac{?}{}$ kg"
+      "1": "$\\frac{5}{9}$ kg",
+      "2": "$\\frac{5}{18}$ kg",
+      "3": "$\\frac{1}{2}$ kg",
+      "4": "$\\frac{1}{6}$ kg"
     },
     "answer_key": "1",
     "topic_primary": "Fractions",
@@ -480,8 +480,8 @@
     "checked_against_image": [
       6
     ],
-    "answer_check": "unsure: fraction used and options garbled in OCR; key 1 taken as given",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): question re-read from the page (5/6 kg, used 1/3): left = 2/3 x 5/6 = 5/9 kg, option 1; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q15",
@@ -496,14 +496,14 @@
     "question_no": 15,
     "marks": 2,
     "question_type": "mcq",
-    "question": "Helen, Indra and Jack were each given an identical chocolate bar. Helen ate $\\frac{?}{}$ of hers and Jack ate $\\frac{?}{}$ of his. Indra ate more than Jack but less than Helen. What fraction of a chocolate bar could Indra have possibly eaten?",
+    "question": "Helen, Indra and Jack were each given an identical chocolate bar. Helen ate $\\frac{7}{12}$ of hers and Jack ate $\\frac{1}{4}$ of his. Indra ate more than Jack but less than Helen. What fraction of a chocolate bar could Indra have possibly eaten?",
     "options": {
-      "1": "$\\frac{?}{}$",
-      "2": "$\\frac{?}{}$",
-      "3": "$\\frac{?}{}$",
-      "4": "$\\frac{?}{}$"
+      "1": "$\\frac{1}{6}$",
+      "2": "$\\frac{5}{6}$",
+      "3": "$\\frac{1}{3}$",
+      "4": "$\\frac{2}{3}$"
     },
-    "answer_key": "2",
+    "answer_key": "3",
     "topic_primary": "Fractions",
     "topics": [
       "Fractions"
@@ -516,8 +516,8 @@
     "checked_against_image": [
       7
     ],
-    "answer_check": "unsure: fractions garbled in OCR; key 2 taken as given",
-    "confidence": "low"
+    "answer_check": "reviewed: key says (booklet A) 3 and the page confirms: between 3/12 and 7/12 only 1/3 = 4/12 fits, option 3 (earlier note said key 2, the key table lists Q15 = 3)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q16",
@@ -584,8 +584,8 @@
     "question_no": 18,
     "marks": 1,
     "question_type": "short",
-    "question": "Find the value of 1 $\\frac{?}{}$ ÷ ... (question partly garbled).",
-    "answer": "1/10",
+    "question": "Find the value of $1 - \\frac{2}{5} - \\frac{1}{2}$.",
+    "answer": "$\\frac{1}{10}$",
     "topic_primary": "Fractions",
     "topics": [
       "Fractions"
@@ -596,8 +596,8 @@
       "question garbled in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: question garbled in OCR; key 1/10 taken as given",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): 1 - 4/10 - 5/10 = 1/10; question re-read from the page; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q19",
@@ -640,7 +640,7 @@
     "marks": 1,
     "question_type": "short",
     "question": "Find the value of 26 ÷ 4. Give your answer as a mixed number in the simplest form.",
-    "answer": "6 1/2",
+    "answer": "$6\\frac{1}{2}$",
     "topic_primary": "Fractions",
     "topics": [
       "Fractions",
@@ -652,8 +652,8 @@
       "operator read as ÷ (26 ÷ 4 = 6 1/2)"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: operator read from key value 6 1/2",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 26 / 4 = 6 1/2; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q21",
@@ -668,7 +668,7 @@
     "question_no": 21,
     "marks": 2,
     "question_type": "short",
-    "question": "Express $7\\frac{?}{}$ as a decimal. Correct your answer to 2 decimal places.",
+    "question": "Express $\\frac{48}{7}$ as a decimal. Correct your answer to 2 decimal places.",
     "answer": "6.86",
     "topic_primary": "Decimals",
     "topics": [
@@ -681,8 +681,8 @@
       "mixed number 48/7 read from key workings"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: mixed number partly garbled; key 6.857 -> 6.86 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 48/7 = 6.857..., 6.86; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q22",
@@ -737,7 +737,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: key workings 9u = 8.1 m, first piece 6u = 5.4 m",
+    "answer_check": "ok (reviewed): third = 1u, second = 2u, first = 6u, 9u = 8.1 m, 1u = 0.9 m, first = 5.4 m; matches key",
     "confidence": "high"
   },
   {
@@ -753,7 +753,7 @@
     "question_no": 24,
     "marks": 2,
     "question_type": "short",
-    "question": "Rama had some erasers in box A and B at first. After he transferred $\\frac{?}{}$ of the erasers in box A to box B, the ratio of the number of erasers in box A to box B became 2 : 1. What was the ratio of the number of erasers in box A to the total number of erasers in box A and B at first?",
+    "question": "Rama had some erasers in box A and B at first. After he transferred $\\frac{1}{7}$ of the erasers in box A to box B, the ratio of the number of erasers in box A to the number of erasers in box B became 2 : 1. What was the ratio of the number of erasers in box A to the total number of erasers in box A and B at first?",
     "answer": "7 : 9",
     "topic_primary": "Ratio",
     "topics": [
@@ -766,8 +766,8 @@
       "transfer fraction garbled in OCR"
     ],
     "checked_against_image": [],
-    "answer_check": "unsure: transfer fraction garbled in OCR; key workings give 7 : 9",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): A = 7u, after moving 1u A = 6u and B = 3u so B was 2u at first; A : total = 7 : 9; fraction 1/7 read from the page; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q25",
@@ -793,7 +793,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: 2 x 2 x 8 = 32 cm^3 (key)",
+    "answer_check": "ok (reviewed): 2 x 2 x 8 = 32 cm3; matches key",
     "confidence": "high"
   },
   {
@@ -823,8 +823,8 @@
     "checked_against_image": [
       14
     ],
-    "answer_check": "unsure: figure not re-read; key 88 taken from workings (360 - 60 - 60 - 60 - 32 = 148; 148 - 60 = 88)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): angle ADE = 60 and angle BDC = 60 on straight line EDC so angle ADB = 60; in triangle ABD angle ABD = 180-32-60 = 88; matches key (key working line differs but gives 88)",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q27",
@@ -851,8 +851,8 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "unsure: triangles not re-read; key L, M, K taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): areas from the grid: K = 1/2 x 3 x 4 = 6, L = 1/2 x 2 x 4 = 4, M = 1/2 x 5 x 2 = 5 square units, so L, M, K; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q28",
@@ -880,7 +880,7 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "solved: key workings 215 / 2 = 107.5 cm^2",
+    "answer_check": "ok (reviewed): triangle EGJ has base EJ and height equal to the rectangle width, so it is half the rectangle: 215/2 = 107.5 cm2; matches key",
     "confidence": "high"
   },
   {
@@ -908,7 +908,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: total 120; 3B + 6 = 120 so Ben = Ahmad = 38 kg",
+    "answer_check": "ok (reviewed): total 3 x 40 = 120; 3 x Ben + 6 = 120 so Ben = Ahmad = 38 kg; matches key",
     "confidence": "high"
   },
   {
@@ -924,7 +924,7 @@
     "question_no": 30,
     "marks": 2,
     "question_type": "short",
-    "question": "Figure 1 shows an equilateral triangle which has a perimeter of 33 cm. Three such triangles are joined to form Figure 2. What is the perimeter of Figure 4?",
+    "question": "Figure 1 shows an equilateral triangle which has a perimeter of 33 cm. Three such triangles are joined to form Figure 2. What is the perimeter of Figure 2?",
     "answer": "77",
     "unit": "cm",
     "topic_primary": "Whole Numbers",
@@ -938,8 +938,8 @@
     "checked_against_image": [
       16
     ],
-    "answer_check": "unsure: figure sequence not re-read; key workings 11 x 7 = 77 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): the page asks for Figure 2 (earlier text said Figure 4); side = 11 cm; the outline of Figure 2 has 7 sides (two up triangles 2.5 sides each, one down triangle 2 sides) = 7 x 11 = 77; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q31",
@@ -966,7 +966,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: key workings 1 ticket ＄49, 20% = ＄9.80",
+    "answer_check": "ok (reviewed): one ticket 196/4 = 49, 20% of 49 = 9.80; matches key",
     "confidence": "high"
   },
   {
@@ -982,8 +982,8 @@
     "question_no": 32,
     "marks": 2,
     "question_type": "short",
-    "question": "The table shows the number of sports played by each pupil in a group (part covered by an ink blot). There were 157 pupils who played at least 2 sports. Statements: (a) There were 240 pupils in the group. (b) The number of pupils who played 3 sports was equal to the number who played 4 sports. Mark each as true, false or not possible to tell.",
-    "answer": "(a) True; (b) Not possible to tell",
+    "question": "The table below shows the number of sports played by each pupil in a group. Part of the table (the numbers of pupils who played 3 sports and 4 sports) is covered by an ink blot. There were 157 pupils who played at least 2 sports.\nNumber of sports: 0, 1, 2, 3, 4; Number of pupils: 12, 71, 112, ■, ■.\nEach statement is either true, false or not possible to tell. (a) There were 240 pupils in the group. (b) The number of pupils who played 3 sports was equal to the number of pupils who played 4 sports.",
+    "answer": "(a) True; (b) False",
     "answer_parts": [
       {
         "part": "a",
@@ -992,7 +992,7 @@
       },
       {
         "part": "b",
-        "value": "Not possible to tell",
+        "value": "False",
         "unit": ""
       }
     ],
@@ -1006,8 +1006,8 @@
     "checked_against_image": [
       18
     ],
-    "answer_check": "unsure: table partly covered by ink blot; key workings give 240 pupils; (b) not possible to tell from key",
-    "confidence": "low"
+    "answer_check": "reviewed: key ticks True then False; earlier record said 'Not possible to tell' for (b). Check: 3 and 4 sports together = 157-112 = 45 (odd), so the two numbers cannot be equal: False; total = 12+71+157 = 240: True; table values 12, 71, 112 read from the page",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q33",
@@ -1035,7 +1035,7 @@
     "checked_against_image": [
       19
     ],
-    "answer_check": "solved: key workings 240 / 5 = 48",
+    "answer_check": "ok (reviewed): bars read from the graph: Jan 50, Feb 95, Mar none (0), Apr 75, May 20 = 240, 240/5 = 48; matches key answer (key line shows '85' for Feb but 50+95+75+20 = 240, so that is a key typo)",
     "confidence": "high"
   },
   {
@@ -1074,7 +1074,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: pens 9.60, notepads 12.60, erasers 9.90, total 32.10",
+    "answer_check": "ok (reviewed): pens 9.60, notepads 12.60, erasers 9.90; most on notepads, total 32.10; matches key",
     "confidence": "high"
   },
   {
@@ -1091,7 +1091,7 @@
     "marks": 2,
     "question_type": "short",
     "question": "The following solid is made up of 9 unit cubes. Draw the top view and the side view of the solid.",
-    "answer": "drawing",
+    "answer": "Top view (from the answer key): an H shape of 7 squares: a column of 3 squares on the left, a column of 3 squares on the right, joined by 1 square in the middle row between them. Side view: an L shape (reversed, with the tall column on the right): a column 3 squares high on the right with a bottom row of 3 squares.",
     "topic_primary": "Volume of Cube and Cuboid",
     "topics": [
       "Volume of Cube and Cuboid"
@@ -1102,8 +1102,9 @@
     "checked_against_image": [
       21
     ],
-    "answer_check": "unsure: drawing task, no numeric answer",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): description read from the answer-key drawing (H-shaped top view, L-shaped side view); 9 cubes = 7 on the ground plus a stack of 3 (2 extra)",
+    "confidence": "medium",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q36",
@@ -1130,7 +1131,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: key workings 7 volleyballs = ＄266, 1 volleyball = ＄38, 2 soccer balls = ＄114",
+    "answer_check": "ok (reviewed): 2 soccer balls = 3 volleyballs, so 7 volleyballs = 266, 1 volleyball = 38, 2 soccer balls = 3 x 38 = 114; matches key",
     "confidence": "high"
   },
   {
@@ -1146,7 +1147,7 @@
     "question_no": 37,
     "marks": 3,
     "question_type": "long",
-    "question": "A rectangular tank 70 cm long, 35 cm wide and 30 cm high is filled up with water up to 3/5 of its height. Water is then poured into the tank until it is filled up. Give your answer in litres: how much more water was needed?",
+    "question": "A rectangular tank 70 cm long by 35 cm wide by 30 cm high is filled with water up to $\\frac{3}{5}$ of its height. Water is then poured into the tank until it is filled with 58 ℓ of water. Find the amount of water that was poured into the tank. Give your answer in litres.",
     "answer": "13.9",
     "unit": "ℓ",
     "topic_primary": "Volume of Cube and Cuboid",
@@ -1162,8 +1163,8 @@
     "checked_against_image": [
       23
     ],
-    "answer_check": "solved: key workings 73500 cm^3 tank; 3/5 filled gives 44100; 58000 - 44100 = 13900 ml = 13.9 l (fraction read from key workings)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): question re-read from the page (poured in until the tank holds 58 l); 3/5 of 73 500 cm3 = 44 100 cm3 = 44.1 l; 58-44.1 = 13.9 l; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q38",
@@ -1190,7 +1191,7 @@
     "figure_note": "",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "solved: key workings 3u = 16.80 Betty; Kalen = 16.80 - 10.60 = 6.20",
+    "answer_check": "ok (reviewed): 34.20+10.60 = 44.80 = 8 units, 1u = 5.60, Betty 3u = 16.80, Kalen = 16.80-10.60 = 6.20; matches key",
     "confidence": "high"
   },
   {
@@ -1207,7 +1208,7 @@
     "marks": 3,
     "question_type": "long",
     "question": "In the square grid, PQ and QR are straight lines. (a) Measure and write down the size of ∠PQR. (b) PQ and QR form two sides of a parallelogram PQRS. PQ is parallel to RS. Complete the drawing of parallelogram PQRS.",
-    "answer": "70° (a); drawing (b)",
+    "answer": "(a) 70°; (b) S is 1 square right and 4 squares down from P (PS equal and parallel to QR, so S is also 1 right and 4 down from P), then join RS and PS",
     "answer_parts": [
       {
         "part": "a",
@@ -1216,7 +1217,7 @@
       },
       {
         "part": "b",
-        "value": "drawing",
+        "value": "S = P + (R - Q): 1 square right and 4 squares down from P; join PS and RS",
         "unit": ""
       }
     ],
@@ -1231,8 +1232,9 @@
     "checked_against_image": [
       25
     ],
-    "answer_check": "unsure: part (a) key 70 taken as given; part (b) drawing",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): measured from the page, angle PQR is about 70 degrees (vector calculation 70.2); key drawing puts S one square right and four down of P",
+    "confidence": "high",
+    "answer_type": "drawing"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q40",
@@ -1261,8 +1263,8 @@
     "checked_against_image": [
       26
     ],
-    "answer_check": "solved: key workings 78 - 18 - ... ; ∠PUT = 180 - 40 - 84 = 56",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): angle R = 180-40-102 = 38; in triangle SRU angle SUR = 180-18-38 = 124; angle PUT = 180-124 = 56; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q41",
@@ -1302,7 +1304,7 @@
     "checked_against_image": [
       27
     ],
-    "answer_check": "solved: key workings (700 - 600) / 10 = 10 l per minute; 300 l left / 10 = 30 min",
+    "answer_check": "ok (reviewed): graph falls from 700 L at 0 min to 600 L at 10 min and 300 L at 40 min = 10 L per minute; 300 L left / 10 = 30 min; matches key",
     "confidence": "high"
   },
   {
@@ -1343,8 +1345,8 @@
     "checked_against_image": [
       28
     ],
-    "answer_check": "unsure: angles read from key workings; figure not re-read",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): interior angle at F = 360-230 = 130; angle CEF = 180-130 = 50; rhombus angle BCD = 100, so angle BDC = (180-100)/2 = 40; angle DBG = 180-40-128 = 12; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q43",
@@ -1359,7 +1361,7 @@
     "question_no": 43,
     "marks": 4,
     "question_type": "long",
-    "question": "At a charity bake sale, each person bought either 2 muffins, 5 muffins or 7 muffins. $\\frac{6}{20}$ bought 2 muffins, $\\frac{11}{20}$ bought 5 muffins and the rest bought 7 muffins. (a) What was the ratio of the number of people who bought 2 muffins to 5 muffins to 7 muffins? (b) The number of people who bought 2 muffins were 147 more than those who bought 7 muffins. Each muffin was sold at ＄1.50. How much money was collected from the people who only bought 2 muffins?",
+    "question": "At a charity bake sale, each person bought either 2 muffins, 5 muffins or 7 muffins. $\\frac{3}{10}$ of the people bought 2 muffins, $\\frac{11}{20}$ of the people bought 5 muffins and the rest bought 7 muffins. (a) What was the ratio of the number of people who bought 2 muffins to the number who bought 5 muffins to the number who bought 7 muffins? (b) The number of people who bought 2 muffins were 147 more than those who bought 7 muffins. Each muffin was sold at ＄1.50. How much money was collected from the people who only bought 2 muffins?",
     "answer": "6 : 11 : 3 (a); ＄882 (b)",
     "answer_parts": [
       {
@@ -1386,8 +1388,8 @@
     "checked_against_image": [
       29
     ],
-    "answer_check": "unsure: fractions of people partly garbled in OCR; key 6 : 11 : 3 and ＄882 taken as given",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): fractions re-read (3/10, 11/20): 6/20 : 11/20 : 3/20 = 6 : 11 : 3; 3u = 147, 1u = 49, 2-muffin people = 294, muffins = 588, money = ＄882; matches key",
+    "confidence": "high"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q44",
@@ -1427,7 +1429,7 @@
     "checked_against_image": [
       30
     ],
-    "answer_check": "solved: (a) 225/500 = 45%; (b) 5c + 7t = 152 with c + t = 24 gives t = 16 (key workings end with 24 - 8 = 16)",
+    "answer_check": "ok (reviewed): (a) 225/500 = 45%; (b) 500-225-123 = 152 for 24 items; if all tarts 168, 168-152 = 16 = 2 per swap so 8 cupcakes, 16 tarts; matches key",
     "confidence": "high"
   },
   {
@@ -1444,16 +1446,16 @@
     "marks": 5,
     "question_type": "long",
     "question": "A company ordered an equal number of large tubs and small tubs of ice-cream. 1 large tub for ＄5, 3 small tubs for ＄8. They paid a total of ＄112 more for the large tubs. (a) How many tubs of ice-cream did the company order altogether? (b) How much did the company pay for all the small tubs?",
-    "answer": "not solved (a); not solved (b)",
+    "answer": "(a) 96 tubs; (b) ＄128",
     "answer_parts": [
       {
         "part": "a",
-        "value": "not solved",
+        "value": "96",
         "unit": ""
       },
       {
         "part": "b",
-        "value": "not solved",
+        "value": "128",
         "unit": "＄"
       }
     ],
@@ -1468,8 +1470,9 @@
     "checked_against_image": [
       31
     ],
-    "answer_check": "unsure: key workings partial (16 groups found, no final values); not solved",
-    "confidence": "low"
+    "answer_check": "ok (reviewed): n of each: large 5n, small 8n/3; 5n - 8n/3 = 7n/3 = 112 gives n = 48, total 96 tubs, small tubs cost 48/3 x 8 = ＄128; matches key (earlier record said not solved)",
+    "confidence": "high",
+    "unit": ""
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q46",
@@ -1484,12 +1487,12 @@
     "question_no": 46,
     "marks": 4,
     "question_type": "long",
-    "question": "Mrs Lee bought some star-shaped keychains, square-shaped keychains and pens. She spent $\\frac{3}{?}$ of her money on the star-shaped keychains and $\\frac{4}{9}$ of her remaining money on 15 square-shaped keychains. The rest of her money was spent on pens. (a) What fraction of her money did she spend on the pens? (b) How many keychains did she buy altogether?",
-    "answer": "not solved (a); 42 (b)",
+    "question": "Mrs Lee bought some star-shaped keychains, square-shaped keychains and pens. Mrs Lee spent $\\frac{3}{7}$ of her money on the star-shaped keychains and $\\frac{5}{12}$ of her remaining money on 15 square-shaped keychains. The rest of her money was spent on pens. (a) What fraction of her money did she spend on the pens? (b) How many keychains did she buy altogether?",
+    "answer": "(a) $\\frac{1}{3}$; (b) 42",
     "answer_parts": [
       {
         "part": "a",
-        "value": "not solved",
+        "value": "$\\frac{1}{3}$",
         "unit": ""
       },
       {
@@ -1509,8 +1512,8 @@
     "checked_against_image": [
       32
     ],
-    "answer_check": "unsure: fractions garbled in OCR; part (a) not solved; (b) 42 from key workings (5u = 15, 14u = 42)",
-    "confidence": "low"
+    "answer_check": "reviewed: (a) remaining 4/7, square keychains 5/12 x 4/7 = 5/21, pens 1 - 9/21 - 5/21 = 7/21 = 1/3 (agrees with key); (b) key gets 42 by assuming the two kinds of keychain cost the same each (star 9 units, square 5 units, 14 units x 3 = 42), but the printed question does not say so, so (b) depends on the key's assumption",
+    "confidence": "medium"
   },
   {
     "id": "2024_P5_CatholicHigh_EOY_Q47",
@@ -1549,7 +1552,7 @@
     "checked_against_image": [
       33
     ],
-    "answer_check": "unsure: key shows table values 13, 14 and final 143; table partly garbled in OCR",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): table pattern shaded +3 and unshaded +3 each figure: Figure 4 = 13 shaded and 14 unshaded; unshaded in Figure n = 3n + 2, Figure 47 = 143; matches key",
+    "confidence": "high"
   }
 ]

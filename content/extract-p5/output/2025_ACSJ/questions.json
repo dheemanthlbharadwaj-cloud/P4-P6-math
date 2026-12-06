@@ -172,8 +172,8 @@
     "checked_against_image": [
       3
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q06",
@@ -312,8 +312,8 @@
     "checked_against_image": [
       5
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q10",
@@ -346,8 +346,8 @@
     "checked_against_image": [
       6
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q11",
@@ -416,7 +416,7 @@
     "checked_against_image": [
       7
     ],
-    "answer_check": "solved:13 ok",
+    "answer_check": "ok (reviewed against key pages 33-36)",
     "confidence": "high"
   },
   {
@@ -450,7 +450,7 @@
     "checked_against_image": [
       7
     ],
-    "answer_check": "solved:170 ok",
+    "answer_check": "ok (reviewed against key pages 33-36)",
     "confidence": "high"
   },
   {
@@ -484,8 +484,8 @@
     "checked_against_image": [
       8
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q15",
@@ -519,8 +519,8 @@
     "checked_against_image": [
       8
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q16",
@@ -556,7 +556,7 @@
     "checked_against_image": [
       9
     ],
-    "answer_check": "solved:85 ok",
+    "answer_check": "ok (reviewed against key pages 33-36)",
     "confidence": "high"
   },
   {
@@ -593,7 +593,7 @@
     "checked_against_image": [
       9
     ],
-    "answer_check": "solved:5:45 pm ok",
+    "answer_check": "ok (reviewed against key pages 33-36)",
     "confidence": "high"
   },
   {
@@ -629,8 +629,8 @@
     "checked_against_image": [
       10
     ],
-    "answer_check": "solved:14 ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q19",
@@ -695,7 +695,7 @@
     "question_no": 20,
     "marks": 2,
     "question_type": "short",
-    "question": "Answer both parts.",
+    "question": "(a) Find the value of $\\frac{2}{5} + \\frac{1}{4}$. (b) The figure is made up of 4 identical squares. What fraction of the figure is shaded?",
     "question_parts": [
       {
         "part": "a",
@@ -706,7 +706,7 @@
         "text": "The figure is made up of 4 identical squares. What fraction of the figure is shaded?"
       }
     ],
-    "answer": "a) $\\frac{13}{20}$; b) $\\frac{5}{16}$",
+    "answer": "(a) $\\frac{13}{20}$ (b) $\\frac{5}{16}$",
     "answer_parts": [
       {
         "part": "a",
@@ -729,8 +729,8 @@
     "checked_against_image": [
       12
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q21",
@@ -807,8 +807,8 @@
     "checked_against_image": [
       13
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): 20 x 1/4 = 5 litres, graph shows 5 litres left at 11 00",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q23",
@@ -824,7 +824,7 @@
     "marks": 2,
     "question_type": "short",
     "question": "The figure below is made up of 9 unit cubes. Draw the front view of the figure in the given square grid below.",
-    "answer": "Drawing of the front view on the grid",
+    "answer": "Drawing: front view on the grid as in the key: a bottom row of 4 squares, with the second square from the left built up to 3 squares high (heights 1, 3, 1, 1 from left to right).",
     "topic_primary": "Volume of Cube and Cuboid",
     "topics": [
       "Volume of Cube and Cuboid"
@@ -835,8 +835,9 @@
     "checked_against_image": [
       14
     ],
-    "answer_check": "ok (drawing in key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): drawing read from the key grid; heights inferred from the key outline, medium",
+    "confidence": "medium",
+    "answer_type": "drawing"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q24",
@@ -852,7 +853,7 @@
     "marks": 2,
     "question_type": "short",
     "question": "In the square grid, AB and BC are straight lines. Draw and label a trapezium ABCD where AB is parallel to DC and DC is twice as long as AB.",
-    "answer": "Drawing of trapezium ABCD with D chosen so that DC is parallel to AB and twice its length",
+    "answer": "Drawing: C is 6 squares left of B along the bottom line; D is 4 squares right and 4 squares up from C, so DC is parallel to AB (AB goes 2 right, 2 up) and twice as long; join CD and DA.",
     "topic_primary": "Parallelogram, Rhombus and Trapezium",
     "topics": [
       "Parallelogram, Rhombus and Trapezium"
@@ -863,8 +864,9 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "ok (drawing in key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high",
+    "answer_type": "drawing"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q25",
@@ -892,8 +894,8 @@
     "checked_against_image": [
       15
     ],
-    "answer_check": "ok (key; working garbled)",
-    "confidence": "low"
+    "answer_check": "ok per key (42 + 180 + 23 = 245, reflex angle h); working consistent with the figure",
+    "confidence": "medium"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q26",
@@ -1008,8 +1010,8 @@
     "checked_against_image": [
       18
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q30",
@@ -1282,7 +1284,7 @@
     "question_no": 38,
     "marks": 4,
     "question_type": "long",
-    "question": "A rectangular tank measuring 45 cm by 24 cm by 27 cm was $\\frac{1}{3}$ filled with water at first.",
+    "question": "A tank measuring 45 cm by 24 cm by 27 cm was $\\frac{1}{3}$ filled with water at first. (a) How much more water was needed to fill the rectangular tank completely? (b) Dillon turned on a tap and let water flow into the tank at a rate of 1.35 ℓ per minute. After 15 minutes, he turned off the tap. How much water had overflowed? Express your answer in litres.",
     "question_parts": [
       {
         "part": "a",
@@ -1293,7 +1295,7 @@
         "text": "Dillon turned on a tap and let water flow into the tank at a rate of 1.35 ℓ per minute. After 15 minutes, he turned off the tap. How much water had overflowed? Express your answer in litres."
       }
     ],
-    "answer": "a) 19440; b) 0.81",
+    "answer": "(a) 19440 cm³; (b) 0.81 ℓ",
     "answer_parts": [
       {
         "part": "a",
@@ -1318,8 +1320,8 @@
     "checked_against_image": [
       25
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q39",
@@ -1397,7 +1399,7 @@
         "text": "Find $\\angle CDF$."
       }
     ],
-    "answer": "a) 65; b) 25",
+    "answer": "(a) 65°; (b) 25°",
     "answer_parts": [
       {
         "part": "a",
@@ -1421,8 +1423,8 @@
     "checked_against_image": [
       27
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q41",
@@ -1479,7 +1481,7 @@
         "text": "Which ice cream flavour did the shop earn the most money from the sale of this ice cream flavour? What was the amount of money earned?"
       }
     ],
-    "answer": "a) $\\frac{8}{53}$; b) Pistachio, ＄151.20",
+    "answer": "(a) $\\frac{8}{53}$ (vanilla); (b) Pistachio, ＄151.20",
     "answer_parts": [
       {
         "part": "a",
@@ -1503,8 +1505,8 @@
     "checked_against_image": [
       29
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q43",
@@ -1519,7 +1521,7 @@
     "question_no": 43,
     "marks": 4,
     "question_type": "long",
-    "question": "Ken and Helen went shopping with a total amount of ＄345. Ken spent twice as much money as Helen. The amount Helen had left was ＄26 more than what she had spent. She had twice as much money left as Ken.",
+    "question": "Ken and Helen went shopping with a total amount of ＄345. Ken spent twice as much as Helen. The amount Helen had left was ＄26 more than what she had spent. She had twice as much money left as Ken. (a) How much money did Ken spend? (b) How much money did Helen have at first?",
     "question_parts": [
       {
         "part": "a",
@@ -1530,7 +1532,7 @@
         "text": "How much money did Helen have at first?"
       }
     ],
-    "answer": "a) 136; b) 162",
+    "answer": "(a) ＄136; (b) ＄162",
     "answer_parts": [
       {
         "part": "a",
@@ -1553,8 +1555,8 @@
     "checked_against_image": [
       30
     ],
-    "answer_check": "ok (key; (b) 162 as printed)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): Helen spent 68, Ken spent 136, Helen had 162; key agrees",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q44",
@@ -1583,8 +1585,8 @@
     "checked_against_image": [
       31
     ],
-    "answer_check": "solved:120 ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key pages 33-36)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_ACSJ_EOY_Q45",
@@ -1599,7 +1601,7 @@
     "question_no": 45,
     "marks": 5,
     "question_type": "long",
-    "question": "Figure A is a square formed using 2 identical tiles. Figure B is a rectangle formed by rearranging the tiles. The area of Figure A is 81 m$^2$. Figure C shows a rectangular path formed by using the tile pattern of Figure B. The path is continuous and completely covered. It has an area of 2106 m$^2$.",
+    "question": "Figure A is a square formed using 2 identical tiles. Figure B is a rectangle formed by rearranging the tiles. The area of Figure A is 81 m$^2$. Figure C shows a rectangular path formed by using the tile pattern of Figure B. The path is continuous and completely covered. It has an area of 2106 m$^2$. (a) What is the length of Figure B? (b) What is the perimeter of the path?",
     "question_parts": [
       {
         "part": "a",
@@ -1610,7 +1612,7 @@
         "text": "What is the perimeter of the path?"
       }
     ],
-    "answer": "a) 13.5; b) 714",
+    "answer": "(a) 13.5 m; (b) 714 m",
     "answer_parts": [
       {
         "part": "a",
@@ -1634,7 +1636,7 @@
     "checked_against_image": [
       32
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed against key): B is 13.5 by 6 (area 81); path 351 long (26 copies of B), perimeter 2 x (351+6) = 714",
+    "confidence": "high"
   }
 ]

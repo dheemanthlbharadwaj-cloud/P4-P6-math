@@ -20,3 +20,18 @@
 - Q42: square ABCD with E kept; (a)/(b) text and footer excluded.
 - Q43: Figure 1 shaded design with 28 cm / 10 cm labels kept; question sentences, (a) and footer excluded.
 - Q45: figures 1-4 and the completed table kept with the printed numbers restored (no longer blanked); (a) sentence and mark [1] whited out.
+
+## Answer review
+- Q14: option 1.
+- Q24: Question fractions fixed to 1/2 and 3/4 (were misread as 1/3, 1/2); answer 385 g unchanged.
+- Q27: Drawing; text answer: C is 6 right and 2 up from B (matches key figure).
+- Q28: (a) 45%, (b) 72; derived and matches key.
+- Q33: (a) drawing, text from key figure (medium); (b) 24.
+- Q37: (a) 68, (b) 134; key lines exist and agree.
+- Q38: (a) 29 cm, (b) 1.39 m; key agrees.
+- Q41: (a) 65, (b) 12 00 to 13 00, (c) 17.5%; key agrees.
+- Q43: (a) 230 cm2, (b) 290 cm; key agrees.
+- Q5: option 4 (40%), counted 8 shaded.
+- Q6: option 2 (BC).
+- Q8: option 3.
+- Q9: option 4.

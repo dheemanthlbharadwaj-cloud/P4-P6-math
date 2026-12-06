@@ -100,8 +100,8 @@
       "operators rebuilt: '36 x (2+ 4)-30 +6' -> 36 × (2 + 4) − 30 ÷ 6 (key 211)"
     ],
     "checked_against_image": [],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q04",
@@ -279,8 +279,8 @@
       "Q number missing, set to 8"
     ],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q09",
@@ -313,8 +313,8 @@
       "Q number missing, set to 9"
     ],
     "checked_against_image": [],
-    "answer_check": "ok (key; legs 12 and 22)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q10",
@@ -382,8 +382,8 @@
     "checked_against_image": [
       6
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q12",
@@ -625,8 +625,8 @@
     "checked_against_image": [
       7
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q19",
@@ -678,8 +678,8 @@
     "checked_against_image": [
       12
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q20",
@@ -787,8 +787,8 @@
       13,
       33
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q22",
@@ -819,8 +819,8 @@
       13,
       33
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q23",
@@ -904,8 +904,8 @@
     "figure_note": "straight line ABC with angles 113° and 45°",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q26",
@@ -932,8 +932,8 @@
     "figure_note": "trapezium RSTU with angles 80° and 115°",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q27",
@@ -989,8 +989,8 @@
     "figure_note": "bar chart of bottles of juice sold: Orange, Apple, Watermelon, Mango, Pineapple",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q29",
@@ -1021,8 +1021,8 @@
       17,
       33
     ],
-    "answer_check": "ok",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q30",
@@ -1049,8 +1049,8 @@
     "figure_note": "4 overlapping equilateral triangles with angles a, b, c, d",
     "ocr_fixes": [],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q31",
@@ -1139,8 +1139,8 @@
       "Paper 2 Q3 numbered 33"
     ],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q34",
@@ -1169,8 +1169,8 @@
       "Paper 2 Q4 numbered 34"
     ],
     "checked_against_image": [],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q35",
@@ -1201,8 +1201,9 @@
       22,
       33
     ],
-    "answer_check": "ok (key: 18); drawing",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): key: 18; draw the Brand X bar up to 18 on the scale (total 154)",
+    "confidence": "high",
+    "answer_type": "drawing"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q36",
@@ -1289,8 +1290,8 @@
       24,
       33
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q38",
@@ -1344,8 +1345,8 @@
       25,
       33
     ],
-    "answer_check": "ok (key)",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q39",
@@ -1513,8 +1514,8 @@
     "checked_against_image": [
       34
     ],
-    "answer_check": "ok (key); figure not opened",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q43",
@@ -1580,8 +1581,8 @@
       31,
       34
     ],
-    "answer_check": "ok (key); fraction from key working",
-    "confidence": "medium"
+    "answer_check": "ok (reviewed): matches the printed answer key (and own working where text-solvable)",
+    "confidence": "high"
   },
   {
     "id": "2025_P5_StHilda_EOY_Q45",

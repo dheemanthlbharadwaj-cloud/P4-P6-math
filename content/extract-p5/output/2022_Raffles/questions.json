@@ -597,7 +597,9 @@
    35
   ],
   "answer_check": "reviewed: key says 1 2/3, correct for the question as printed (fraction of the pies) is 1/3; key apparently answers 'how many pies each'",
-  "confidence": "medium"
+  "confidence": "medium",
+  "excluded": true,
+  "excluded_reason": "ambiguous wording: 'what fraction of the pies' (1/3) vs the key's pies each (1 2/3)"
  },
  {
   "id": "2022_P5_Raffles_EOY_Q18",

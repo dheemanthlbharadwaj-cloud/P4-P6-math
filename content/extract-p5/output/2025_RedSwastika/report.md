@@ -28,3 +28,11 @@
 - Q45: triangle JEH / square EFGH figure kept; question text and (a) excluded.
 - Q42: now shows both pie charts (page 32) and the bar graph (page 33), stacked into one file (see figures.json note).
 - Q42 note: the file stacks the page 32 pie charts (bbox 470,780,2080,1650) over the page 33 bar graph (bbox 670,555,1740,1420); first bbox in figures.json, second in its "stacked" entry.
+
+## Answer review
+23 flagged questions reviewed. Key pages 37-40 cover Paper 1 and Paper 2 Q1-Q7 only; Paper 2 Q8 onward (ids Q40-Q45) have no key and were solved from the page images.
+Changed: Q42(a)(1) Not possible to tell -> False (notebooks A = 0.4T, pencils B = 0.2T). Q26, Q34 answers made precise (drawings). Q21 stays 0.63 (key prints 0.625 in its working but 0.635 as the answer, a typo).
+Question text completed: Q33, Q40, Q41, Q42, Q43, Q44, Q45.
+Confirmed: Q05 5.06, Q07 14 55, Q08 4, Q09 2, Q10 1, Q16 3, Q17 3, Q18 4, Q20 2.75, Q24 56, Q27 111, Q28 220, Q33 146, Q37 150, Q40 78 l and 15 min, Q43 17/32 and 224, Q44 48 and 170.40, Q45 84.5 and 295.75.
+Uncertain: Q41(c).
+

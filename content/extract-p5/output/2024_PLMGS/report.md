@@ -42,3 +42,19 @@
 - Q30 and Q45 were cut too tall: they ran into the question text (Q45) or the "End of Booklet" footer (Q30). Both now end at the bottom of their figures.
 - Q45 and Q30 were checked on a sheet of the two fixed crops.
 - Q30 final bbox 305,690,1818,1135: the question line "What is the length of AB?" sat below the figure and the A and D labels were cut at the left, so both were fixed.
+
+
+## Answer review
+- all 47 flagged: checked against the key (pages 37-43) and own working; MCQ keys Q1-Q15 agree with the key table. Changes below.
+- 2024_P5_PLMGS_EOY_Q16: question text fixed to 1 - 1/4 - 1/6; answer 7/12 (was unsolved).
+- 2024_P5_PLMGS_EOY_Q20: 80 degrees (was unmeasured).
+- 2024_P5_PLMGS_EOY_Q22: (a) 3/8 (b) 36.7.
+- 2024_P5_PLMGS_EOY_Q26: blue fraction read as 5/9 from the key; 1/6.
+- 2024_P5_PLMGS_EOY_Q28: drawing: April bar 7 gridlines high.
+- 2024_P5_PLMGS_EOY_Q29: 24 books (was undetermined).
+- 2024_P5_PLMGS_EOY_Q34: drawing description from the key (medium).
+- 2024_P5_PLMGS_EOY_Q35: True, True, False (was unread).
+- 2024_P5_PLMGS_EOY_Q39: question text fixed (black = 1/4 of red; sold 1/3 and 5/8); 17/30 and 270.
+- 2024_P5_PLMGS_EOY_Q44: (a) 26 women (was missing); (b) 208; question text fixed (2/3 men, 1/5 women).
+- 2024_P5_PLMGS_EOY_Q45: CHANGED (b) 81 -> 54.
+- 2024_P5_PLMGS_EOY_Q09: key 3, not re-derived (medium).
