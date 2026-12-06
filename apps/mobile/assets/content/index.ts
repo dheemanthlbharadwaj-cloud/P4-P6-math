@@ -14,6 +14,24 @@ export interface GradeContent {
 }
 
 const registry: Partial<Record<Grade, GradeContent>> = {
+  P3: {
+    bundle: require("./P3/questions.json") as QuestionBundle,
+    curriculum: require("./P3/curriculum.json") as Curriculum,
+    figures: require("./P3/figures").figures as GradeContent["figures"],
+    figureStore: (require("./P3/figures") as { figureStore?: FigureStore }).figureStore,
+  },
+  P4: {
+    bundle: require("./P4/questions.json") as QuestionBundle,
+    curriculum: require("./P4/curriculum.json") as Curriculum,
+    figures: require("./P4/figures").figures as GradeContent["figures"],
+    figureStore: (require("./P4/figures") as { figureStore?: FigureStore }).figureStore,
+  },
+  P5: {
+    bundle: require("./P5/questions.json") as QuestionBundle,
+    curriculum: require("./P5/curriculum.json") as Curriculum,
+    figures: require("./P5/figures").figures as GradeContent["figures"],
+    figureStore: (require("./P5/figures") as { figureStore?: FigureStore }).figureStore,
+  },
   P6: {
     bundle: require("./P6/questions.json") as QuestionBundle,
     curriculum: require("./P6/curriculum.json") as Curriculum,

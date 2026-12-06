@@ -10,6 +10,9 @@ import { SchoolPicker } from "../../src/components/SchoolPicker";
 import { Paywall } from "../../src/components/Paywall";
 import { FriendRequests } from "../../src/components/FriendRequests";
 import { RemindersCard } from "../../src/components/RemindersCard";
+import { GradeToggle } from "../../src/components/GradeToggle";
+import { showGradeToggle } from "../../src/logic/grades";
+import { getAvailableGrades } from "../../src/services/grade";
 import { TopBar } from "../../src/components/TopBar";
 import { useToast } from "../../src/components/Toast";
 import { copyText, openLink, shareText } from "../../src/services/share";
@@ -162,6 +165,13 @@ export default function ProfileTab() {
         {msg ? <Text style={{ fontFamily: fonts.display, color: colors.ink, backgroundColor: colors.highlight, padding: 10, borderRadius: 12 }} onPress={() => setMsg(null)}>{msg}</Text> : null}
 
         <Columns columns={columns}>
+        {showGradeToggle(getAvailableGrades()) ? (
+          <Card>
+            <H2>My grade</H2>
+            <Body style={{ color: colors.inkSoft, marginVertical: 6 }}>Pick the grade to practise. Each grade keeps its own stars, levels and wrong answers.</Body>
+            <GradeToggle />
+          </Card>
+        ) : null}
         <Card>
           <H2>My details</H2>
           <TextInput style={[field, { marginTop: 8 }]} value={name} onChangeText={setName} placeholder="Full name" placeholderTextColor={colors.muted} accessibilityLabel="Full name" />

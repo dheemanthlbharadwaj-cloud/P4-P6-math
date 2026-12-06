@@ -5,6 +5,7 @@ import { applyLevelResult, emptyGradeProgress, mergeGradeProgress, unlockTopic }
 import { rememberKeyQuestion } from "../logic/keyQuestion";
 import { persistStorage, STORE_PREFIX } from "./storage";
 import { getTopics } from "../content";
+import { learntFor } from "../logic/grades";
 
 interface ProgressState {
   grades: Partial<Record<Grade, GradeProgress>>;
@@ -35,8 +36,10 @@ export const useProgress = create<ProgressState>()(
       },
       ensureGrade: (grade, initialTopics = []) => {
         // No topic marked learnt: the first topic's map starts open, so there is always somewhere to play.
-        const first = getTopics(grade)[0]?.id;
-        const topics = initialTopics.length || !first ? initialTopics : [first];
+        const all = getTopics(grade);
+        const first = all[0]?.id;
+        const learnt = learntFor(all.map((t) => t.id), initialTopics); // ids of another grade's maps are ignored
+        const topics = learnt.length || !first ? learnt : [first];
         const g = get().grades[grade];
         if (g) {
           // merge any newly-marked-learnt topics (and open the first map if none is open yet)

@@ -3,6 +3,7 @@ import { FlatList, Pressable, Text, View, type NativeScrollEvent, type NativeSyn
 import { useRouter } from "expo-router";
 import type { LevelNo } from "@p6/shared";
 import { Body, Button, CenterModal, H2, Screen } from "../../src/components/ui";
+import { GradeToggle } from "../../src/components/GradeToggle";
 import { TopBar } from "../../src/components/TopBar";
 import { TopicMapPage } from "../../src/components/TopicMapPage";
 import { TopicPicker } from "../../src/components/TopicPicker";
@@ -23,7 +24,13 @@ import { useLayout } from "../../src/theme/layout";
 const MAP_MIN_WIDTH = 380;
 const DIVIDER = 3;
 
+/** One map screen per grade: switching grade remounts it, so the page index, key popup and scroll start fresh. */
 export default function MapTab() {
+  const grade = useProfile((s) => s.grade);
+  return <MapScreen key={grade} />;
+}
+
+function MapScreen() {
   const router = useRouter();
   const { width: windowWidth } = useWindowDimensions();
   const { wide } = useLayout();
@@ -89,7 +96,7 @@ export default function MapTab() {
 
   return (
     <Screen>
-      <TopBar />
+      <TopBar right={<View style={{ marginLeft: "auto" }}><GradeToggle compact /></View>} />
       <View style={{ flexDirection: "row", alignItems: "center", paddingHorizontal: 8, paddingVertical: 4, backgroundColor: colors.bg, borderBottomWidth: 3, borderBottomColor: colors.border }}>
         <Pressable onPress={() => go(index - 1)} disabled={index === 0} accessibilityLabel="Previous topic" style={{ width: 48, height: 48, alignItems: "center", justifyContent: "center", opacity: index === 0 ? 0.3 : 1 }}>
           <Text style={{ fontSize: 30, fontFamily: fonts.display, color: colors.ink }}>‹</Text>

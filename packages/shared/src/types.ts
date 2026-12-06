@@ -1,8 +1,24 @@
 // Shared contract between content pipeline, backend and mobile app.
 // Changes go through the integrator — keep additive and backwards compatible.
 
-export type Grade = "P4" | "P5" | "P6";
-export const ACTIVE_GRADES: Grade[] = ["P6"];
+export type Grade = "P3" | "P4" | "P5" | "P6";
+export const ACTIVE_GRADES: Grade[] = ["P3", "P4", "P5", "P6"];
+
+/** The editor's Firestore collection (project primary-math-sg, database "default") that holds a grade's question bank. */
+export function editorCollection(grade: Grade): string {
+  return grade === "P6" ? "questions" : `questions_${grade.toLowerCase()}`;
+}
+
+/**
+ * Topic order (= map order, swipe order) of the grades whose editor docs have no subtopic/chapter (P3-P5): the map node of
+ * a question is its topic_primary and the topics come in this fixed order. P6 takes its map from the editor's chapters.
+ * Same lists as content/extract-p3/validate.py TOPIC_LISTS.
+ */
+export const GRADE_TOPIC_ORDER: Partial<Record<Grade, string[]>> = {
+  P3: ["Whole Numbers", "Addition and Subtraction", "Multiplication and Division", "Money", "Length, Mass and Volume", "Time", "Fractions", "Area and Perimeter", "Angles", "Perpendicular and Parallel Lines", "Bar Graphs"],
+  P4: ["Whole Numbers", "Factors and Multiples", "Four Operations", "Fractions", "Decimals", "Money", "Time", "Area and Perimeter", "Angles", "Rectangles and Squares", "Line Symmetry", "Tables and Line Graphs"],
+  P5: ["Whole Numbers", "Fractions", "Decimals", "Percentage", "Ratio", "Rate", "Area of Triangle", "Volume of Cube and Cuboid", "Angles", "Triangles", "Parallelogram, Rhombus and Trapezium", "Average"],
+};
 
 export type Difficulty = "LV1" | "LV2" | "LV3";
 export type LevelNo = 1 | 2 | 3;

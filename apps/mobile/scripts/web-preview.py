@@ -17,6 +17,7 @@ Phone builds are untouched: index.web.ts exists only while this script runs.
 
     python scripts/web-preview.py [--base /|.|/sub/] [--figures DIR]  (DIR: a folder with manifest.json + the .webp files, read for their pixel sizes)
 """
+import atexit
 import glob
 import hashlib
 import json
@@ -31,12 +32,14 @@ from urllib.parse import quote
 from PIL import Image
 
 APP = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+CONTENT = os.path.join(APP, "assets", "content")
 GRADE = "P6"
-FIG_DIR = os.path.join(APP, "assets", "content", GRADE, "figures")
-WEB_REGISTRY = os.path.join(FIG_DIR, "index.web.ts")
+FIG_DIR = os.path.join(CONTENT, GRADE, "figures")
+# Every grade that has a bundle (P3, P4, P5, P6). P6 keys stay the plain question id; other grades use "<grade>:<id>"
+# (src/content/useFigure.ts webFigureKey), so ids can never collide across grades.
+GRADES = [g for g in ("P3", "P4", "P5", "P6") if os.path.exists(os.path.join(CONTENT, g, "questions.json")) and os.path.exists(os.path.join(CONTENT, g, "figures", "manifest.json"))]
 EXPORT = os.path.join(APP, "dist-web-raw")
 OUT = os.path.join(APP, "dist-preview")
-SOURCE_INFO = os.path.join(APP, "assets", "content", GRADE, "source-info.json")
 CLOUD_MAX_W = 1200  # Cloudinary caps the delivered width (figures stay sharp on desktop; never upscaled)
 CLOUD_TRANSFORM = f"f_auto,q_auto,w_{CLOUD_MAX_W},c_limit"
 
@@ -44,17 +47,18 @@ REGISTRY_TS = """// TEMPORARY web-preview registry written by scripts/web-previe
 // The page loads only the figure index at start-up (globalThis.__P6_KNOWN__); each figure is fetched the first time it is
 // needed by the page's loader (globalThis.__P6_LOAD__, looked up in the map) and kept in __P6_FIGS__.
 type Fig = { uri: string; width: number; height: number };
+const P = "__PREFIX__"; // "" for P6, "<grade>:" for the other grades (keys of the page's figure map)
 type G = { __P6_FIGS__?: Record<string, Fig>; __P6_KNOWN__?: Record<string, unknown>; __P6_LOAD__?: (id: string) => Promise<Fig | undefined> };
 const g = globalThis as unknown as G;
 const loaded = (): Record<string, Fig> => g.__P6_FIGS__ ?? {};
 export const figures = new Proxy({} as Record<string, number>, {
-  get: (_t, id) => (typeof id === "string" ? (loaded()[id] as unknown as number) : undefined),
-  has: (_t, id) => typeof id === "string" && id in loaded(),
+  get: (_t, id) => (typeof id === "string" ? (loaded()[P + id] as unknown as number) : undefined),
+  has: (_t, id) => typeof id === "string" && P + id in loaded(),
 });
 export const figureStore = {
-  peek: (id: string) => loaded()[id],
-  has: (id: string) => id in loaded() || id in (g.__P6_KNOWN__ ?? {}),
-  ensure: (id: string): Promise<Fig | undefined> => (loaded()[id] ? Promise.resolve(loaded()[id]) : g.__P6_LOAD__ ? g.__P6_LOAD__(id) : Promise.resolve(undefined)),
+  peek: (id: string) => loaded()[P + id],
+  has: (id: string) => P + id in loaded() || P + id in (g.__P6_KNOWN__ ?? {}),
+  ensure: (id: string): Promise<Fig | undefined> => (loaded()[P + id] ? Promise.resolve(loaded()[P + id]) : g.__P6_LOAD__ ? g.__P6_LOAD__(P + id) : Promise.resolve(undefined)),
   ensureAll: () => Promise.resolve(), // the page already downloaded what it could; the rest is fetched when shown
 };
 """
@@ -75,10 +79,10 @@ def cloud_url(url):
     return head + marker + CLOUD_TRANSFORM + "/" + quote(tail, safe="/:@!$&'()*+,;=~-._%")
 
 
-def build_figure_map(fig_dir, manifest):
+def build_figure_map(fig_dir, manifest, source_info, prefix=""):
     """question id -> [delivery URL, width, height] for every bundled figure that has an editor URL.
     Size = the committed bundled file (the same picture as the Cloudinary original), capped like the delivery."""
-    sources = json.load(open(SOURCE_INFO, encoding="utf8"))["figureSources"]
+    sources = json.load(open(source_info, encoding="utf8"))["figureSources"]
     out, no_url = {}, []
     for key in sorted(manifest):
         url = sources.get(key)
@@ -88,7 +92,7 @@ def build_figure_map(fig_dir, manifest):
         w, h = Image.open(os.path.join(fig_dir, manifest[key])).size
         if w > CLOUD_MAX_W:
             w, h = CLOUD_MAX_W, max(1, round(h * CLOUD_MAX_W / w))
-        out[key] = [cloud_url(url), w, h]
+        out[prefix + key] = [cloud_url(url), w, h]
     return out, no_url
 
 
@@ -98,24 +102,32 @@ def main():
         base = sys.argv[sys.argv.index("--base") + 1]
     if base != ".":
         base = "/" + base.strip("/") + "/" if base.strip("/") else "/"
-    fig_dir = os.path.abspath(sys.argv[sys.argv.index("--figures") + 1]) if "--figures" in sys.argv else FIG_DIR
-    manifest = json.load(open(os.path.join(fig_dir, "manifest.json"), encoding="utf8"))
-    files_by_key = {k: os.path.join(fig_dir, v) for k, v in manifest.items()}
-    missing = [k for k, f in files_by_key.items() if not os.path.exists(f)]
-    if missing:
-        sys.exit(f"manifest lists {len(missing)} missing figure files, e.g. {missing[:3]}")
-    figure_map, no_url = build_figure_map(fig_dir, manifest)
-    if len(figure_map) < len(manifest) * 0.95:
-        sys.exit(f"only {len(figure_map)} of {len(manifest)} figures have an editor URL in source-info.json, e.g. {no_url[:3]}")
-    os.makedirs(FIG_DIR, exist_ok=True)
-    with open(WEB_REGISTRY, "w") as f:
-        f.write(REGISTRY_TS)
+    figure_map, no_url, web_registries = {}, [], []
+    for grade in GRADES:
+        gdir = os.path.join(CONTENT, grade, "figures")
+        # `--figures DIR` overrides where the P6 figure files are read from (their pixel sizes only)
+        fig_dir = os.path.abspath(sys.argv[sys.argv.index("--figures") + 1]) if grade == GRADE and "--figures" in sys.argv else gdir
+        manifest = json.load(open(os.path.join(fig_dir, "manifest.json"), encoding="utf8"))
+        missing = [k for k in manifest if not os.path.exists(os.path.join(fig_dir, manifest[k]))]
+        if missing:
+            sys.exit(f"{grade}: manifest lists {len(missing)} missing figure files, e.g. {missing[:3]}")
+        fmap, miss = build_figure_map(fig_dir, manifest, os.path.join(CONTENT, grade, "source-info.json"), "" if grade == GRADE else f"{grade}:")
+        if len(fmap) < len(manifest) * 0.95:
+            sys.exit(f"{grade}: only {len(fmap)} of {len(manifest)} figures have an editor URL in source-info.json, e.g. {miss[:3]}")
+        figure_map.update(fmap)
+        no_url += [(k if grade == GRADE else f"{grade}:{k}") for k in miss]
+        reg = os.path.join(gdir, "index.web.ts")
+        with open(reg, "w") as f:
+            f.write(REGISTRY_TS.replace("__PREFIX__", "" if grade == GRADE else f"{grade}:"))
+        web_registries.append(reg)
+        atexit.register(lambda r=reg: os.path.exists(r) and os.remove(r))  # also on an early exit
     try:
         shutil.rmtree(EXPORT, ignore_errors=True)
         run(f"EXPO_PUBLIC_DEV_TOOLS=1 npx expo export --platform web --clear --output-dir {EXPORT}", APP)  # test build: Dev Tools on; --clear so config (Firebase keys, emulators) changes always apply
     finally:
-        if os.path.exists(WEB_REGISTRY):
-            os.remove(WEB_REGISTRY)
+        for reg in web_registries:
+            if os.path.exists(reg):
+                os.remove(reg)
 
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT)

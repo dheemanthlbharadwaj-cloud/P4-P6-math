@@ -28,6 +28,8 @@ export interface WebFigure {
   /** Fetches the picture again. */
   retry: () => void;
 }
+/** Key of a figure in the web page's figure map: the plain question id for P6 (unchanged), "<grade>:<id>" for other grades. */
+export const webFigureKey = (grade: Grade, id: string): string => (grade === "P6" ? id : `${grade}:${id}`);
 export type ShownFigure = FigureImage | RemoteFigure | WebFigure;
 
 export const isRemoteFigure = (f: ShownFigure | undefined): f is RemoteFigure => typeof f === "object" && f !== null && "remote" in f;
@@ -59,11 +61,11 @@ export function useFigure(grade: Grade, figureKey: string | undefined, questionI
   const bundled = ready ?? (loaded && loaded.key === figureKey ? loaded.img : undefined);
   // Web: re-fetch (the page's loader drops the old blob and downloads the picture again), then render again.
   const retry = useCallback(() => {
-    (globalThis as { __P6_RELOAD__?: (id: string) => Promise<unknown> }).__P6_RELOAD__?.(figureKey ?? "")?.catch(() => {});
+    (globalThis as { __P6_RELOAD__?: (id: string) => Promise<unknown> }).__P6_RELOAD__?.(webFigureKey(grade, figureKey ?? ""))?.catch(() => {});
     setLoaded(null);
     setFailedKey(null);
     setTries((t) => t + 1);
-  }, [figureKey]);
+  }, [grade, figureKey]);
   if (remoteUri) return { remote: true, uri: remoteUri, fallback: bundled };
   if (Platform.OS === "web" && figureKey) return { web: true, img: bundled, failed: !bundled && failedKey === figureKey, retry };
   return bundled;

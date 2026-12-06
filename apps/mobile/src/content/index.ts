@@ -1,13 +1,19 @@
 // Content access layer. Screens NEVER import the generated JSON/registry directly: use these helpers.
-// Every API takes `grade` (only P6 has data today; P4/P5 drop in as new bundles in assets/content/).
+// Every API takes `grade` (any grade with a bundle in assets/content/: P3, P4, P5, P6).
 import type { Curriculum, Grade, LevelNo, Question, QuestionPatch, SubtopicNode, TopicMap } from "@p6/shared";
 import { availableGrades, contentFor, hasContent } from "../../assets/content";
 import type { FigureImage } from "./figpack";
 import { allLv1From, levelIdsFrom, levelQuestionsFrom, poolFrom, questionFrom, unlockCandidatesFrom, unlockQuestionFrom, type PatchMap, type PoolFilter, type Source } from "./overlay";
+import { orderGrades } from "../logic/grades";
 import { retiredIds } from "../logic/patches";
 import { useQuestionPatches } from "../store/questionPatches";
 
 export { hasContent };
+
+/** The grades that have a bundle, in toggle order (P3, P4, P5, P6). */
+export function getAvailableGrades(): Grade[] {
+  return orderGrades(availableGrades);
+}
 
 export function getCurriculum(grade: Grade): Curriculum {
   return contentFor(grade).curriculum;

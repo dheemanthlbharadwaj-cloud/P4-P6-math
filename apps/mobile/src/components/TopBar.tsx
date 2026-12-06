@@ -15,12 +15,13 @@ export function Stat({ icon, text, tint }: { icon: number | { uri: string }; tex
 }
 
 /** Hearts (a daily allowance, refilled at midnight). `topic` shows the current map's topic name (map screen). */
-export function TopBar({ topic }: { topic?: string }) {
+export function TopBar({ topic, right }: { topic?: string; right?: React.ReactNode }) {
   const m = useMeters();
   return (
     <View style={styles.wrap}>
       <View style={styles.row}>
         <Stat icon={uiAssets.icons.heart as number} text={m.subscribed ? "∞" : `${m.hearts}/${MAX_HEARTS}`} />
+        {right}
       </View>
       {topic ? (
         <Text style={styles.topic} numberOfLines={1} accessibilityRole="header">

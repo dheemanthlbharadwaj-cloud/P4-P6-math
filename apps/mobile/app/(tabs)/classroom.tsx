@@ -11,7 +11,13 @@ import { useQuestionPatches } from "../../src/store/questionPatches";
 import { colors, fonts, space } from "../../src/theme/colors";
 import { useLayout } from "../../src/theme/layout";
 
+/** Remounted per grade so the chosen topics are never another grade's. */
 export default function ClassroomTab() {
+  const grade = useProfile((s) => s.grade);
+  return <ClassroomScreen key={grade} />;
+}
+
+function ClassroomScreen() {
   const router = useRouter();
   const { wide, columns } = useLayout();
   const grade = useProfile((s) => s.grade);
