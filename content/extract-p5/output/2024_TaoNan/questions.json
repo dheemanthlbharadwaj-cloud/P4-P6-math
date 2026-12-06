@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "2024_P5_TaoNan_EOY_Q01",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is six million, thirty-five thousand and twenty in numerals?",
+    "options": {
+      "1": "6 035 020",
+      "2": "6 035 200",
+      "3": "6 350 020",
+      "4": "6 350 200"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q02",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $8.16 \\div 40$",
+    "options": {
+      "1": "0.204",
+      "2": "0.240",
+      "3": "2.04",
+      "4": "2.40"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+' -> $\\div$"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q03",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is equal to $6\\frac{2}{7}$?",
+    "options": {
+      "1": "$\\frac{12}{7}$",
+      "2": "$\\frac{16}{7}$",
+      "3": "$\\frac{44}{7}$",
+      "4": "$\\frac{48}{7}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q04",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is symmetrical?",
+    "options": {
+      "1": "spider web",
+      "2": "hourglass",
+      "3": "butterfly",
+      "4": "sun-like flower shape"
+    },
+    "answer_key": "4",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "four pictures: web, hourglass, butterfly, flower",
+    "ocr_fixes": [
+      "options are pictures, described in words"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q05",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure is divided into 25 equal squares. What percentage of the figure is shaded?",
+    "options": {
+      "1": "11%",
+      "2": "25%",
+      "3": "44%",
+      "4": "56%"
+    },
+    "answer_key": "3",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "grid of 25 squares with a shaded triangle shape",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q06",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is 25 minutes before the time shown on the clock?",
+    "options": {
+      "1": "16 30",
+      "2": "16 40",
+      "3": "17 30",
+      "4": "17 40"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "analogue clock",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q07",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+    "options": {
+      "1": "480 cm$^2$",
+      "2": "520 cm$^2$",
+      "3": "960 cm$^2$",
+      "4": "1248 cm$^2$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle with sides 20 cm, 48 cm and 52 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "solved:480 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q08",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Betty used $\\frac{3}{8}$ of her flour to bake a cake and $\\frac{1}{5}$ of the remaining flour to bake cookies. What fraction of her flour did she use to bake cookies?",
+    "options": {
+      "1": "$\\frac{1}{5}$",
+      "2": "$\\frac{1}{8}$",
+      "3": "$\\frac{4}{5}$",
+      "4": "$\\frac{5}{8}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "solved:1/8 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q09",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The number of people visiting the funfair decreased by 30 from January to February and increased by 60 from February to March. Which graph shows the number of people at the funfair from January to March?",
+    "options": {
+      "1": "graph 1",
+      "2": "graph 2",
+      "3": "graph 3",
+      "4": "graph 4"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "four line graphs of number of people, January to March",
+    "ocr_fixes": [
+      "options are graphs (1)-(4)"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q10",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Ahmad had ＄200. He spent ＄60 on a bag and saved the rest of the money. What percentage of his money did Ahmad save?",
+    "options": {
+      "1": "70%",
+      "2": "60%",
+      "3": "30%",
+      "4": "40%"
+    },
+    "answer_key": "1",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q11",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the value of $80 - (15 + 25) \\div 5 + 15$?",
+    "options": {
+      "1": "87",
+      "2": "85",
+      "3": "33",
+      "4": "23"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+ 5' -> $\\div$ 5 (only reading that gives key 87)"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "solved:87 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q12",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which decimal is greater than 1.07 but smaller than 1.15?",
+    "options": {
+      "1": "(option 1 not printed in the scan)",
+      "2": "(option 2 not printed in the scan)",
+      "3": "(option 3 not printed in the scan)",
+      "4": "(option 4 not printed in the scan)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'smaller 1.15' -> 'smaller than 1.15'",
+      "option values are blank in the source scan"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "unsure: options missing in source; key 1 used",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q13",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Aminah, Ban Leong and Colin share some stickers in the ratio 1 : 6 : 2. The biggest share is 54 stickers. What is Colin's share?",
+    "options": {
+      "1": "6",
+      "2": "9",
+      "3": "12",
+      "4": "18"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'43.' -> 13."
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q14",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "ABCD is a rectangle and BE = CE. Find $\\angle ABE$.",
+    "options": {
+      "1": "18°",
+      "2": "36°",
+      "3": "45°",
+      "4": "54°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with point E and angle 72°",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "solved:36 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q15",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of a square and two identical rectangles. The area of the square is 36 cm$^2$. Find the perimeter of the figure.",
+    "options": {
+      "1": "44 cm",
+      "2": "48 cm",
+      "3": "56 cm",
+      "4": "66 cm"
+    },
+    "answer_key": "1",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square with two rectangles, one side 10 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q16",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $23 \\div 9$. Express your answer as a mixed number in the simplest form.",
+    "answer": "$2\\frac{5}{9}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'23 + 9' -> 23 ÷ 9 (key 23/9 = 2 5/9)"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q17",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "How many minutes are there in $1\\frac{3}{5}$ h?",
+    "answer": "96",
+    "unit": "min",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from key"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q18",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle GFH$.",
+    "answer": "53",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle GFH",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q19",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Draw the minute hand after it makes a $\\frac{1}{4}$ turn clockwise.",
+    "answer": "Minute hand pointing at 6 (drawing)",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "analogue clock",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (key working)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q20",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "The graph shows the points scored by 5 classes during Sports Day. How many points did Class 4B score?",
+    "answer": "56",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of points scored by classes 4A-4E",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q21",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Draw the following cuboid on the isometric grid provided. PQ has been drawn for you.",
+    "answer": "Drawing of the cuboid (2 units by 2 units by 4 units) on the isometric dot grid",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with 4 units, 2 units, 2 units and isometric dot grid",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok (drawing)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q22",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "6000 mℓ of paint was poured into 5 containers equally. How many litres of paint were there in one container? Express your answer as a decimal.",
+    "answer": "1.2",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q23",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the ratio of the length of String A to the length of String B. Give your answer in the simplest form.",
+    "answer": "1 : 4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "two strings A and B measured on a ruler 0 to 10",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok (key 2:8)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q24",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the time taken by 5 swimmers to complete a race.\nA 14.2 s; B 15.0 s; C 13.9 s; D 13.7 s; E 14.3 s.\nWho was first in the race?",
+    "answer": "D",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table of swimmers and times",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q25",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Dora folds 12 paper cranes in 10 minutes. At this rate, how many paper cranes can Dora fold in 15 minutes?",
+    "answer": "18",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q26",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the number line, what is the value represented by X? Round your answer to 1 decimal place.",
+    "answer": "6.3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line between 6 and 7 with arrow X",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q27",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There are 140 students in the hall. 75% of the students are boys. How many girls are there?",
+    "answer": "35",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q28",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jane had some water in her bottle. After she drank half the amount, she added in another $\\frac{4}{5}$ ℓ. There were $1\\frac{1}{3}$ ℓ of water left in the bottle. How many litres of water were there in the bottle at first? Express your answer as a mixed number in the simplest form.",
+    "answer": "$1\\frac{1}{15}$",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from key working"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q29",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There were 30 lampposts along a road. The lampposts were at the same distance apart. The distance between the first and third lamppost was 90 m. What was the distance between the first and the last lamppost?",
+    "answer": "1305",
+    "unit": "m",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q30",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph shows the temperature of water in a tank from 20 00 to 21 00. For how many minutes was the temperature of the water 40°C and above?",
+    "answer": "40",
+    "unit": "min",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of temperature against time",
+    "ocr_fixes": [
+      "'27 00' -> 21 00 (axis 2000 to 2100)"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q31",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Emerlyn had 3.45 m of string. She used 102 cm of it to tie a parcel and cut another 4 pieces of string, each 33 cm long, to wrap some presents. How much string did she have left?",
+    "answer": "1.11",
+    "unit": "m",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q32",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A pastry chef takes 27 minutes to decorate a cake. At this rate, how much time is needed to decorate 8 cakes?",
+    "answer": "3 h 36 min",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "3 h 36 min",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q33",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of 4 identical squares. Find the sum of $\\angle k$, $\\angle m$ and $\\angle n$.",
+    "answer": "135",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "four identical squares with angles k, m, n",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q34",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of 2 rectangles, A and B, overlapping each other. Given that $\\frac{1}{6}$ of rectangle A is shaded while $\\frac{1}{4}$ of rectangle B is shaded, what fraction of the figure is unshaded?",
+    "answer": "$\\frac{8}{9}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "overlapping rectangles A and B with shaded overlap",
+    "ocr_fixes": [
+      "fractions inferred (1/6 and 1/4) to match key (3+5)/(6+3)"
+    ],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "solved:8/9 ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q35",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jolie decorated the room with green and blue lights. The green light blinked every 6 minutes and the blue light blinked every 8 minutes. Both lights were turned on at the same time. After how many minutes did all the lights blink together for the 7th time?",
+    "answer": "168",
+    "unit": "min",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q36",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "$\\frac{3}{5}$ of the tank was filled with water. Another 7 ℓ of water was poured into the tank, and some water overflowed. What was the volume of water that overflowed in litres?",
+    "answer": "0.04",
+    "unit": "ℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid tank with dimensions 29 cm, 24 cm, 25 cm",
+    "ocr_fixes": [
+      "tank dimensions from key working (29 x 24 x 25)"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q37",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mr Low took a taxi from home to his office. His taxi fare was based on the charges shown.\nFirst 1 km: ＄4.40; Every additional 500 m or less: ＄0.35.\nMr Low travelled 3.4 km. How much was his taxi fare?",
+    "answer": "6.15",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "taxi charges table",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q38",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mdm Su paid ＄26.40 for 15 pairs of scissors and 9 pencils. The total cost of a pair of scissors and a pencil was ＄2.40. Find the cost of a pair of scissors.",
+    "answer": "0.80",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q39",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mrs Lim bought some beads for Ahmad and Bala. For every 8 beads Ahmad took, Bala took 5 beads. In the end, Ahmad had 216 more beads than Bala. How many beads did Mrs Lim buy?",
+    "answer": "936",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Anmad' -> 'Ahmad', 'Bata' -> 'Bala'"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q40",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure below is made up of identical rectangles. How many more rectangles should be shaded so that the ratio of number of shaded rectangles to the number of unshaded rectangles is 3 : 5?",
+    "answer": "3",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "grid of identical rectangles, some shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q41",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "ABC and XYZ are identical right-angled triangles. The total area of the shaded parts is 130 cm$^2$. Find the area of the unshaded part.",
+    "answer": "37",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping right-angled triangles ABC and XYZ, sides 12 cm and 17 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q42",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "EFGC is a trapezium with EF parallel to CG, ABCD is a square and CE = BE. $\\angle CEF = 90^\\circ$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle FGC$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle CBE$."
+      }
+    ],
+    "answer": "a) 70; b) 50",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "70",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "50",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "trapezium EFGC with square ABCD, angles 110° and 230°",
+    "ocr_fixes": [
+      "'46°' -> 12"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q43",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The interest rates Rise Bank and Shine Bank pay on the amounts deposited are shown.\nRise Bank: up to ＄50 000, 1% per year; above ＄50 000, 2.5% per year. Shine Bank: up to ＄100 000, 1.5% per year; above ＄100 000, 2% per year.\nMr Ali wants to deposit ＄90 000 into a bank. Which bank, Rise Bank or Shine Bank, should he deposit his money so that he will earn more interest at the end of one year? What is the difference in the amount of interest earned between the two banks?",
+    "answer": "Rise Bank; ＄900",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "Rise Bank, difference ＄900",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "interest rate tables of two banks",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q44",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows the ferry schedule to Bintan Island (Indonesia) from Marina Ferry Terminal (Singapore).\nBR Ferry: 12 10, 13 10, 1h 10min, Mon, Wed, Fri; Sinde Ferry: 12 20, 17 05, 2h, Mon, Thu, Fri; Majestic Ferry: 11 30, 13 10, 1h 40min, Tue, Wed; Fast Ferry: 08 10, 10 15, 1h 20min, Wed, Thu, Fri.\nNote: Bintan (Indonesia) Time is one hour behind Singapore Time (e.g. if it is 13 00 in Bintan, it will be 14 00 in Singapore).\nMrs Lim is planning for a ferry ride to Bintan Island on a Wednesday. A local tour guide will pick her up at 13 30 (Bintan Time).",
+    "question_parts": [
+      {
+        "part": "a(i)",
+        "text": "Which operator should she choose to purchase her ferry ticket, in order for her to arrive at a time nearest to 13 30 (Bintan time)?"
+      },
+      {
+        "part": "a(ii)",
+        "text": "What will be the departure and arrival times of the ride? Departure Time (Singapore Time); Arrival Time (Bintan Time)"
+      },
+      {
+        "part": "b",
+        "text": "The local tour guide will have to wait for at least 20 minutes if Mrs Lim chooses this operator. Which operator is it?"
+      }
+    ],
+    "answer": "a(i)) BR Ferry; a(ii)) Departure 12 10; arrival 12 20 (Bintan time); b) Majestic Ferry",
+    "answer_parts": [
+      {
+        "part": "a(i)",
+        "value": "BR Ferry",
+        "unit": ""
+      },
+      {
+        "part": "a(ii)",
+        "value": "Departure 12 10; arrival 12 20 (Bintan time)",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "Majestic Ferry",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "ferry schedule table",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "unsure: key for a(ii) garbled (shows 13 20 / 13 10); derived from table",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q45",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The average mass of some boxes was 66 kg. When Jane recorded the mass of these boxes, she wrongly indicated one box's mass as 95 kg when it should have been 59 kg. As a result, the average mass was wrongly calculated as 69 kg. How many boxes were there?",
+    "answer": "12",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q46",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "At a marathon, $\\frac{4}{7}$ of the runners were male. $\\frac{3}{4}$ of the male runners and 30 female runners completed the race. $\\frac{2}{5}$ of the runners did not complete the race.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the runners who completed the race were females?"
+      },
+      {
+        "part": "b",
+        "text": "How many fewer female runners than male runners were there in the marathon?"
+      }
+    ],
+    "answer": "a) $\\frac{2}{7}$; b) 25",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{2}{7}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "25",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'46°' -> 16",
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok (key 6/21)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_TaoNan_EOY_Q47",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The numbers below represent the seat numbers at a theatre. The first 5 rows of the seat arrangement are shown.\nRow 1 (1 seat): 1; Row 2 (2 seats): 3 5; Row 3 (3 seats): 7 9 11; Row 4 (4 seats): 13 15 17 19; Row 5 (5 seats): 21 23 25 27 29.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the greatest seat number in Row 9."
+      },
+      {
+        "part": "b",
+        "text": "Maya's seat number is 53. Which Row is she seated at?"
+      },
+      {
+        "part": "c",
+        "text": "Each of the statements below is either true, false or not possible to tell from the information given. Put a tick to indicate your answer. (i) The seat number in the theatre is always an odd number. (ii) For a seat capacity of 210, at least 21 rows are needed."
+      }
+    ],
+    "answer": "a) 89; b) 7; c) (i) True; (ii) False",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "89",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "7",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "(i) True; (ii) False",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "seat number arrangement by rows",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

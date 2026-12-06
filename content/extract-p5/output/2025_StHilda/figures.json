@@ -1,0 +1,405 @@
+{
+ "2025_P5_StHilda_EOY_Q08": {
+  "bbox": [
+   780,
+   1650,
+   1725,
+   2100
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_StHilda_EOY_Q09": {
+  "bbox": [
+   770,
+   455,
+   1760,
+   975
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_StHilda_EOY_Q10": {
+  "bbox": [
+   974,
+   2011,
+   1398,
+   2523
+  ],
+  "size": [
+   424,
+   512
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1771,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q13": {
+  "bbox": [
+   930,
+   580,
+   1450,
+   1082
+  ],
+  "size": [
+   520,
+   502
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   474,
+   1653
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q14": {
+  "bbox": [
+   551,
+   1785,
+   1599,
+   2404
+  ],
+  "size": [
+   1048,
+   619
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1653,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q19": {
+  "bbox": [
+   639,
+   1067,
+   1408,
+   1220
+  ],
+  "size": [
+   769,
+   153
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2030,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   667,
+   1822
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q24": {
+  "bbox": [
+   604,
+   1594,
+   1359,
+   2102
+  ],
+  "size": [
+   755,
+   508
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1992,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   1384,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q25": {
+  "bbox": [
+   742,
+   663,
+   1604,
+   1249
+  ],
+  "size": [
+   862,
+   586
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2001,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   448,
+   1671
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q26": {
+  "bbox": [
+   665,
+   1737,
+   1414,
+   2309
+  ],
+  "size": [
+   749,
+   572
+  ],
+  "whited_words": [
+   "="
+  ],
+  "ink_regions": 2,
+  "column_x": 2001,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1671,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q28": {
+  "bbox": [
+   480,
+   1400,
+   1940,
+   2300
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_StHilda_EOY_Q30": {
+  "bbox": [
+   794,
+   1697,
+   1595,
+   2194
+  ],
+  "size": [
+   801,
+   497
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1995,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   1448,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P5_StHilda_EOY_Q33": {
+  "bbox": [
+   642,
+   485,
+   1449,
+   1232
+  ],
+  "size": [
+   807,
+   747
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2001,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   349,
+   1650
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q34": {
+  "bbox": [
+   487,
+   1904,
+   1471,
+   2527
+  ],
+  "size": [
+   984,
+   623
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2001,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   1650,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q35": {
+  "bbox": [
+   487,
+   513,
+   1865,
+   1379
+  ],
+  "size": [
+   1378,
+   866
+  ],
+  "whited_words": [
+   "40"
+  ],
+  "ink_regions": 1,
+  "column_x": 1969,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   364,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q36": {
+  "bbox": [
+   509,
+   735,
+   1773,
+   1129
+  ],
+  "size": [
+   1264,
+   394
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1975,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   607,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q37": {
+  "bbox": [
+   430,
+   650,
+   1520,
+   1865
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_StHilda_EOY_Q38": {
+  "bbox": [
+   370,
+   540,
+   1900,
+   1465
+  ],
+  "page": 25,
+  "manual": true,
+  "whited": [
+   [
+    370,
+    1050,
+    830,
+    1115
+   ],
+   [
+    1780,
+    1070,
+    1850,
+    1125
+   ]
+  ]
+ },
+ "2025_P5_StHilda_EOY_Q41": {
+  "bbox": [
+   530,
+   690,
+   1880,
+   1335
+  ],
+  "size": [
+   1350,
+   645
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1941,
+  "picture_options": false,
+  "page": 28,
+  "band": [
+   0,
+   3508
+  ],
+  "band_from": "none",
+  "manual": true
+ },
+ "2025_P5_StHilda_EOY_Q42": {
+  "bbox": [
+   349,
+   683,
+   1905,
+   1354
+  ],
+  "size": [
+   1556,
+   671
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1946,
+  "picture_options": false,
+  "page": 29,
+  "band": [
+   453,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_StHilda_EOY_Q44": {
+  "bbox": [
+   715,
+   858,
+   1691,
+   1635
+  ],
+  "size": [
+   976,
+   777
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1949,
+  "picture_options": false,
+  "page": 31,
+  "band": [
+   411,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

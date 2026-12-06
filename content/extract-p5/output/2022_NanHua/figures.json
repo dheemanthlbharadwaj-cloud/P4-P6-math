@@ -1,0 +1,392 @@
+{
+ "2022_P5_NanHua_EOY_Q05": {
+  "bbox": [
+   433,
+   1169,
+   1337,
+   2071
+  ],
+  "size": [
+   904,
+   902
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1066,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_NanHua_EOY_Q08": {
+  "bbox": [
+   370,
+   2040,
+   2110,
+   2440
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q09": {
+  "bbox": [
+   390,
+   445,
+   2125,
+   705
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q10": {
+  "bbox": [
+   600,
+   1715,
+   1305,
+   2075
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q11": {
+  "bbox": [
+   394,
+   590,
+   1953,
+   925
+  ],
+  "size": [
+   1559,
+   335
+  ],
+  "whited_words": [],
+  "ink_regions": 7,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   476,
+   1306
+  ],
+  "band_from": "index"
+ },
+ "2022_P5_NanHua_EOY_Q14": {
+  "bbox": [
+   390,
+   590,
+   1400,
+   1360
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q20": {
+  "bbox": [
+   484,
+   1859,
+   1064,
+   2324
+  ],
+  "size": [
+   580,
+   465
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1915,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   1638,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P5_NanHua_EOY_Q24": {
+  "bbox": [
+   690,
+   530,
+   1615,
+   1060
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q25": {
+  "bbox": [
+   310,
+   680,
+   1930,
+   865
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q26": {
+  "bbox": [
+   375,
+   437,
+   1080,
+   1388
+  ],
+  "size": [
+   705,
+   951
+  ],
+  "whited_words": [
+   "and"
+  ],
+  "ink_regions": 2,
+  "column_x": 1951,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   370,
+   1858
+  ],
+  "band_from": "index"
+ },
+ "2022_P5_NanHua_EOY_Q27": {
+  "bbox": [
+   330,
+   2140,
+   1060,
+   2650
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q28": {
+  "bbox": [
+   330,
+   540,
+   1935,
+   1400
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": [
+   [
+    330,
+    540,
+    1420,
+    572
+   ],
+   [
+    326,
+    1225,
+    356,
+    1360
+   ]
+  ]
+ },
+ "2022_P5_NanHua_EOY_Q29": {
+  "bbox": [
+   340,
+   450,
+   1856,
+   1358
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q30": {
+  "bbox": [
+   230,
+   622,
+   1940,
+   1368
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": [
+   [
+    1004,
+    1200,
+    1036,
+    1368
+   ]
+  ]
+ },
+ "2022_P5_NanHua_EOY_Q32": {
+  "bbox": [
+   355,
+   1639,
+   1959,
+   2777
+  ],
+  "size": [
+   1604,
+   1138
+  ],
+  "whited_words": [
+   "Each",
+   "of",
+   "the",
+   "statements",
+   "below",
+   "is",
+   "either",
+   "true,",
+   "false",
+   "or",
+   "impossible",
+   "to",
+   "tell",
+   "from",
+   "the",
+   "information",
+   "given.",
+   "For",
+   "each",
+   "statement,",
+   "put",
+   "a",
+   "tick",
+   "(V",
+   ")",
+   "to",
+   "indicate",
+   "your",
+   "answer."
+  ],
+  "ink_regions": 2,
+  "column_x": 1989,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   1509,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_NanHua_EOY_Q35": {
+  "bbox": [
+   445,
+   482,
+   1805,
+   1235
+  ],
+  "size": [
+   1360,
+   753
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1990,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   349,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_NanHua_EOY_Q38": {
+  "bbox": [
+   395,
+   570,
+   1960,
+   1095
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q39": {
+  "bbox": [
+   365,
+   571,
+   1993,
+   1142
+  ],
+  "size": [
+   1628,
+   571
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2002,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   314,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_NanHua_EOY_Q40": {
+  "bbox": [
+   360,
+   605,
+   1748,
+   1412
+  ],
+  "page": 26,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q43": {
+  "bbox": [
+   500,
+   490,
+   1830,
+   1215
+  ],
+  "page": 29,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_NanHua_EOY_Q44": {
+  "bbox": [
+   330,
+   470,
+   1940,
+   2500
+  ],
+  "page": 30,
+  "manual": true,
+  "whited": [
+   [
+    330,
+    1460,
+    1430,
+    1590
+   ],
+   [
+    1300,
+    1890,
+    1950,
+    1975
+   ],
+   [
+    330,
+    2005,
+    1480,
+    2075
+   ]
+  ]
+ },
+ "2022_P5_NanHua_EOY_Q45": {
+  "bbox": [
+   790,
+   480,
+   1700,
+   1400
+  ],
+  "page": 31,
+  "manual": true,
+  "whited": []
+ }
+}

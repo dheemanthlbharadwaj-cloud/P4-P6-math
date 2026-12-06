@@ -1,0 +1,344 @@
+{
+ "2021_P5_Nanyang_EOY_Q07": {
+  "bbox": [
+   491,
+   1461,
+   2003,
+   2557
+  ],
+  "size": [
+   1512,
+   1096
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   1293,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q08": {
+  "bbox": [
+   780,
+   495,
+   1500,
+   1440
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q09": {
+  "bbox": [
+   555,
+   565,
+   2060,
+   2050
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q10": {
+  "bbox": [
+   740,
+   470,
+   2130,
+   1380
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q19": {
+  "bbox": [
+   580,
+   630,
+   1830,
+   1660
+  ],
+  "page": 12,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q20": {
+  "bbox": [
+   843,
+   2099,
+   1341,
+   2963
+  ],
+  "size": [
+   498,
+   864
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1943,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_Nanyang_EOY_Q23": {
+  "bbox": [
+   762,
+   478,
+   1217,
+   992
+  ],
+  "size": [
+   455,
+   514
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   345,
+   1482
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_Nanyang_EOY_Q24": {
+  "bbox": [
+   390,
+   1610,
+   2200,
+   2175
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q28": {
+  "bbox": [
+   786,
+   750,
+   1697,
+   1420
+  ],
+  "size": [
+   911,
+   670
+  ],
+  "whited_words": [
+   "Front",
+   "View",
+   ".",
+   "\u00b0",
+   ".",
+   "\u00b0",
+   ",",
+   "\u00b0",
+   ".",
+   "Side",
+   "View"
+  ],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   393,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_Nanyang_EOY_Q29": {
+  "bbox": [
+   557,
+   626,
+   1250,
+   1089
+  ],
+  "size": [
+   693,
+   463
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   349,
+   1553
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_Nanyang_EOY_Q30": {
+  "bbox": [
+   843,
+   1773,
+   1554,
+   2072
+  ],
+  "size": [
+   711,
+   299
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   1553,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_Nanyang_EOY_Q34": {
+  "bbox": [
+   830,
+   1850,
+   1520,
+   2660
+  ],
+  "page": 21,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q35": {
+  "bbox": [
+   670,
+   644,
+   1872,
+   1343
+  ],
+  "size": [
+   1202,
+   699
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   348,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q38": {
+  "bbox": [
+   775,
+   831,
+   1784,
+   1594
+  ],
+  "size": [
+   1009,
+   763
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   346,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q40": {
+  "bbox": [
+   751,
+   425,
+   1625,
+   659
+  ],
+  "size": [
+   874,
+   234
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 26,
+  "band": [
+   351,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q42": {
+  "bbox": [
+   592,
+   946,
+   1276,
+   1405
+  ],
+  "size": [
+   684,
+   459
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 28,
+  "band": [
+   444,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q44": {
+  "bbox": [
+   845,
+   578,
+   2037,
+   1275
+  ],
+  "size": [
+   1192,
+   697
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 30,
+  "band": [
+   373,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_Nanyang_EOY_Q46": {
+  "bbox": [
+   530,
+   540,
+   2070,
+   1020
+  ],
+  "page": 32,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_Nanyang_EOY_Q47": {
+  "bbox": [
+   450,
+   495,
+   1830,
+   1215
+  ],
+  "page": 33,
+  "manual": true,
+  "whited": []
+ }
+}

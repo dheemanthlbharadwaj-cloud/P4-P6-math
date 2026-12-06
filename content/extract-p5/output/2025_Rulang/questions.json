@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "2025_P5_Rulang_EOY_Q01",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value of the digit 5 in 50 983?",
+    "options": {
+      "1": "50",
+      "2": "500",
+      "3": "5000",
+      "4": "50 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q02",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$70\\,000 + 3000 + 600 + 2 =$",
+    "options": {
+      "1": "70 362",
+      "2": "73 062",
+      "3": "73 602",
+      "4": "73 620"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q03",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What fraction of the stars are shaded?",
+    "options": {
+      "1": "$\\frac{3}{7}$",
+      "2": "$\\frac{4}{7}$",
+      "3": "$\\frac{1}{2}$",
+      "4": "$\\frac{3}{4}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "7 stars, 3 shaded",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q04",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is equal to $4\\frac{7}{8}$?",
+    "options": {
+      "1": "$\\frac{28}{8}$",
+      "2": "$\\frac{32}{8}$",
+      "3": "$\\frac{39}{8}$",
+      "4": "$\\frac{47}{8}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing, set to 4",
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q05",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$60 + \\frac{6}{10} + \\frac{6}{100} =$",
+    "options": {
+      "1": "60.06",
+      "2": "60.66",
+      "3": "60.066",
+      "4": "60.606"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression '60+ 79+ 700' rebuilt as 60 + 6/10 + 6/100 (key 2)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q06",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Candice folds 3 stars in 5 minutes. At this rate, how many stars can Candice fold in 30 minutes?",
+    "options": {
+      "1": "15",
+      "2": "18",
+      "3": "90",
+      "4": "150"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing, set to 6",
+      "'G3)' -> '(3)'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q07",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure is divided into 20 equal parts. What percentage of the figure is shaded?",
+    "options": {
+      "1": "15%",
+      "2": "75%",
+      "3": "3%",
+      "4": "4%"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "grid of 20 parts, 15 shaded",
+    "ocr_fixes": [
+      "Q number missing, set to 7"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q08",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A solid cuboid of height 10 cm has a square base of side 5 cm. What is its volume?",
+    "options": {
+      "1": "50 cm$^3$",
+      "2": "100 cm$^3$",
+      "3": "250 cm$^3$",
+      "4": "500 cm$^3$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with height 10 cm and square base side 5 cm",
+    "ocr_fixes": [
+      "Q number missing, set to 8"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q09",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which angle is a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with angles a, b, c, d",
+    "ocr_fixes": [
+      "Q number missing, set to 9"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q10",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "PQ and RS are straight lines. Which of the following is true?",
+    "options": {
+      "1": "$\\angle a = \\angle e$",
+      "2": "$\\angle b = \\angle d$",
+      "3": "$\\angle a + \\angle c = 180^\\circ$",
+      "4": "$\\angle c + \\angle d = 180^\\circ$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two crossing lines PQ and RS with angles a-e",
+    "ocr_fixes": [
+      "option letters from OCR (uncertain)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q11",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "GHJ is a right-angled triangle. Find $\\angle y$.",
+    "options": {
+      "1": "20°",
+      "2": "40°",
+      "3": "60°",
+      "4": "80°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle GHJ with angle 30° at J",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q12",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "EFGH is a rhombus. Find $\\angle a$.",
+    "options": {
+      "1": "32°",
+      "2": "58°",
+      "3": "64°",
+      "4": "116°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus EFGH with diagonal EG and angle 64° at F",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q13",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "$\\frac{3}{4} \\times \\frac{6}{7} =$",
+    "options": {
+      "1": "$\\frac{1}{14}$",
+      "2": "$\\frac{2}{14}$",
+      "3": "$\\frac{6}{14}$",
+      "4": "$\\frac{9}{14}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression rebuilt from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q14",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Tan has 20 bags of rice and 10 bags of salt. Each bag of rice has a mass of 4.25 kg. Each bag of salt has a mass of 1.7 kg. What is the total mass of all the bags of rice and salt?",
+    "options": {
+      "1": "85 kg",
+      "2": "86.7 kg",
+      "3": "102 kg",
+      "4": "178.5 kg"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'102ke' -> '102 kg'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q15",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Lee parked her car at a mall from 1:30 pm to 8:00 pm. The parking rates were as follows:\nFrom 6:00 am to 6:00 pm ＄1.50 per hour or part thereof\nFrom 6:00 pm to 6:00 am ＄2\nHow much did she pay for her parking charges?",
+    "options": {
+      "1": "＄8",
+      "2": "＄9.50",
+      "3": "＄11.50",
+      "4": "＄12"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of parking rates",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q16",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There are 500 pupils in the school hall. 40% of them are girls. How many girls are there?",
+    "options": {
+      "1": "8",
+      "2": "20",
+      "3": "200",
+      "4": "300"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q17",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of 2 squares, ABFG and CDEF. Find the area of triangle CDG.",
+    "options": {
+      "1": "18 cm$^2$",
+      "2": "30 cm$^2$",
+      "3": "36 cm$^2$",
+      "4": "60 cm$^2$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two squares ABFG and CDEF with triangle CDG",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q18",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A rectangular glass tank is partially filled with 1-cm cubes as shown. How many more 1-cm cubes are needed to fill the tank completely?",
+    "options": {
+      "1": "206",
+      "2": "207",
+      "3": "208",
+      "4": "209"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "glass tank partly filled with 1-cm cubes",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q19",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Find the value of\n(a) $280 \\times 27$\n(b) $5405 \\div 5$",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "$280 \\times 27$"
+      },
+      {
+        "part": "b",
+        "text": "$5405 \\div 5$"
+      }
+    ],
+    "answer": "(a) 7560; (b) 1081",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "7560",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "1081",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'540545' -> '5405 ÷ 5' (key)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q20",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Find the value of\n(a) $\\frac{2}{9} \\times 4$\n(b) $\\frac{1}{3} \\times \\frac{4}{5}$",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "$\\frac{2}{9} \\times 4$"
+      },
+      {
+        "part": "b",
+        "text": "$\\frac{1}{3} \\times \\frac{4}{5}$"
+      }
+    ],
+    "answer": "(a) 8/9; (b) 4/15",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8/9",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "4/15",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q21",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jenny had 2.05 kg of flour at first. She used 450 g of it. How many kilograms of flour was left?",
+    "answer": "1.6",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q22",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Find the value of\n(a) $0.45 \\times 70$\n(b) $4.5 \\div 300$",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "$0.45 \\times 70$"
+      },
+      {
+        "part": "b",
+        "text": "$4.5 \\div 300$"
+      }
+    ],
+    "answer": "(a) 31.5; (b) 0.015",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "31.5",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "0.015",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'45+300' -> '4.5 ÷ 300' (key)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q23",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Name the two angles that are greater than 90°.",
+    "answer": "∠a and ∠c",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with angles a, b, c, d",
+    "ocr_fixes": [
+      "answer from key"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q24",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{3}{8}$ as a percentage.",
+    "answer": "37.5",
+    "unit": "%",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction from key"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q25",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The pie chart below shows the favourite sports of the children in a class. What percentage of the children chose basketball as their favourite sport?",
+    "answer": "55",
+    "unit": "%",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart of volleyball, football, basketball",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q26",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Joy had 8 m of ribbon. She cut it equally into 10 pieces. What was the length of each piece of ribbon? Express your answer as a fraction in its simplest form.",
+    "answer": "4/5",
+    "unit": "m",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q27",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Draw the top view and front view of the given solid on the grid below.",
+    "answer": "Diagram: top view and front view drawn on the dot grids (drawing question)",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "3-D solid and two dot grids",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "drawing",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q28",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of a rectangle and 2 shaded triangles. Find the total area of the shaded triangles.",
+    "answer": "132",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle 24 cm by 11 cm with 2 shaded triangles",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q29",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, FGH is a straight line. EF = EG. $\\angle FEG = 50^\\circ$. Find $\\angle EGH$.",
+    "answer": "115",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "isosceles triangle EFG with FGH straight",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q30",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "long",
+    "question": "In the figure below, AB, BC, CD and DA are straight lines. AB is parallel to DC. AD is parallel to BC.\nEach statement below is either true, false or not possible to tell from the information given. For each statement, put a tick in the correct column.\n(1) $\\angle DAB = \\angle DCB$.\n(2) $\\angle ABC + \\angle ADC = 180^\\circ$.\n(3) ABCD is a trapezium.",
+    "question_parts": [
+      {
+        "part": "1",
+        "text": "$\\angle DAB = \\angle DCB$."
+      },
+      {
+        "part": "2",
+        "text": "$\\angle ABC + \\angle ADC = 180^\\circ$."
+      },
+      {
+        "part": "3",
+        "text": "ABCD is a trapezium."
+      }
+    ],
+    "answer": "(1) True; (2) False; (3) False",
+    "answer_parts": [
+      {
+        "part": "1",
+        "value": "True",
+        "unit": ""
+      },
+      {
+        "part": "2",
+        "value": "False",
+        "unit": ""
+      },
+      {
+        "part": "3",
+        "value": "False",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11,
+      26
+    ],
+    "answer_check": "ok (key; (2) key says False)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q31",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Tan bought an oven for ＄1035. After a down payment of ＄90, he paid the remaining amount in monthly payments of ＄135 each. How many months did Mr Tan take to pay the remaining amount?",
+    "answer": "7",
+    "unit": "months",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 numbered 31",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q32",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A sum of money was shared among Amy, Betty and Clara. Amy received ＄260 more than Betty. Clara received 4 times as much money as Amy. Betty received ＄227. How much more money did Clara receive than Amy?",
+    "answer": "1461",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2 numbered 32",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q33",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Darren had 240 stamps. $\\frac{1}{8}$ of them were from Malaysia, $\\frac{1}{6}$ of them were from Japan and the rest of the stamps were from Singapore. How many stamps were from Singapore?",
+    "answer": "170",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q3 numbered 33",
+      "fractions 1/8, 1/6 from key"
+    ],
+    "checked_against_image": [
+      13,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q34",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sally spent a certain amount of money in 7 days. She spent ＄5 on the first day, and $\\frac{3}{8}$ of the remainder on the second day. She spent a total of ＄10 over the remaining 5 days. How much money did she spend over the 7 days?",
+    "answer": "21",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q4 numbered 34",
+      "fraction 3/8 from key"
+    ],
+    "checked_against_image": [
+      14,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q35",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\angle WOY$ and $\\angle XOZ$ are right angles. $\\angle WOX + \\angle YOZ = \\angle XOY$. Find $\\angle XOY$.",
+    "answer": "60",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with rays OW, OX, OY, OZ",
+    "ocr_fixes": [
+      "Paper 2 Q5 numbered 35",
+      "'XKOZ' -> 'XOZ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q36",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The solid below is made up of 1-cm cubes. How many more 1-cm cubes must be added to the solid such that the solid formed is the smallest possible cube?",
+    "answer": "195",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 1-cm cubes",
+    "ocr_fixes": [
+      "Paper 2 Q6 numbered 36"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q37",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Apples were sold at 5 for ＄3.20 and pears were sold at 3 for ＄4.90. Mr Lee bought an equal number of apples and pears to sell at a carnival. He spent ＄551.30 more on the pears than on the apples. How many apples did he buy?",
+    "answer": "555",
+    "unit": "",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q7 numbered 37",
+      "'camival' -> 'carnival'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q38",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Ellie and Freya had an equal number of beads at first. After Ellie gave Freya 24 beads, Freya had 5 times as many beads as Ellie. How many beads did they have altogether?",
+    "answer": "72",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q8 numbered 38"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:72; key lines partly unreadable",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q39",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Gary and Henry had the same amount of sugar at first. After each of them used some sugar to bake a cake, Henry had 5.46 kg less sugar than Gary. Henry used 4 times as much sugar as Gary to bake the cake.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much sugar did Henry use?"
+      },
+      {
+        "part": "b",
+        "text": "Gary had 6.5 kg of sugar left. How much sugar did both boys have altogether at first?"
+      }
+    ],
+    "answer": "(a) 7.28; (b) 16.64",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "7.28",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "16.64",
+        "unit": "kg"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q9 numbered 39"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q40",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A rectangular tank measuring 45 cm by 18 cm by 36 cm was $\\frac{2}{9}$ filled with water as shown. Mrs Tay had 12 identical bottles that were completely filled with water. She poured all the water from the bottles into the tank and it became $\\frac{1}{2}$ filled with water.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much water was in the tank at first?"
+      },
+      {
+        "part": "b",
+        "text": "What was the capacity of each bottle?"
+      }
+    ],
+    "answer": "(a) 6480; (b) 675",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "6480",
+        "unit": "mℓ"
+      },
+      {
+        "part": "b",
+        "value": "675",
+        "unit": "mℓ"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "tank 45 cm by 18 cm by 36 cm",
+    "ocr_fixes": [
+      "Paper 2 Q10 numbered 40",
+      "fractions 2/9 and 1/2 from key"
+    ],
+    "checked_against_image": [
+      19,
+      29
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q41",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a Science exhibition, $\\frac{1}{2}$ of the entrance tickets were sold at full price and $\\frac{3}{7}$ of the tickets were sold at half price. The remaining 45 tickets were given away free of charge. The full price of each ticket was ＄38.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many tickets were there altogether?"
+      },
+      {
+        "part": "b",
+        "text": "What was the total amount of money collected from the sale of all the tickets?"
+      }
+    ],
+    "answer": "(a) 630; (b) 17100",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "630",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "17100",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q11 numbered 41"
+    ],
+    "checked_against_image": [
+      20,
+      29
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q42",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mrs Yeo had some oranges. She threw away $\\frac{2}{9}$ of the oranges, which were rotten. She gave $\\frac{1}{3}$ of the remainder to her neighbours. She then sold the rest of the oranges at 4 for ＄2.20. She received ＄231 from the sale of the oranges.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the oranges did she give to her neighbours?"
+      },
+      {
+        "part": "b",
+        "text": "How many oranges did she have altogether at first?"
+      }
+    ],
+    "answer": "(a) 7/27; (b) 810",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "7/27",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "810",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q12 numbered 42",
+      "fractions 2/9, 1/3 from key"
+    ],
+    "checked_against_image": [
+      21,
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q43",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Two identical watches are sold at discounted prices in Store A and Store B during a sale. (Store A: usual price ＄350, 15% discount; Store B: usual price ＄320, 10% discount)",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the price of the watch in Store A after the discount is given?"
+      },
+      {
+        "part": "b",
+        "text": "Mr Neo wants to buy the watch from Store B. How much cheaper will the watch cost in Store B than in Store A during the sale?"
+      }
+    ],
+    "answer": "(a) 297.50; (b) 9.50",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "297.50",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "9.50",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "two shop discount notices for Store A and Store B",
+    "ocr_fixes": [
+      "Paper 2 Q13 numbered 43",
+      "prices and discounts from key"
+    ],
+    "checked_against_image": [
+      22,
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q44",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "In the figure, a rectangular piece of paper EFGH was folded along HJ. $\\angle EHK = 34^\\circ$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle HKJ$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle JHK$."
+      },
+      {
+        "part": "c",
+        "text": "Find $\\angle KJF$."
+      }
+    ],
+    "answer": "(a) 90; (b) 28; (c) 56",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "90",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "28",
+        "unit": "°"
+      },
+      {
+        "part": "c",
+        "value": "56",
+        "unit": "°"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "folded rectangle EFGH along HJ, angle 34°",
+    "ocr_fixes": [
+      "Paper 2 Q14 numbered 44"
+    ],
+    "checked_against_image": [
+      23,
+      31
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_Rulang_EOY_Q45",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Rulang",
+    "exam": "EOY",
+    "source": "(Rulang) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-Rulang.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "In the figure below, ABCE is a trapezium with AB parallel to EC. $\\angle ABC = 116^\\circ$, $\\angle BAE = 93^\\circ$ and $\\angle BDC = 87^\\circ$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle BDE$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle DBC$."
+      },
+      {
+        "part": "c",
+        "text": "Circle the words that describe ABDE in the statement. Since AB (is / is not) parallel to ED and AE (is / is not) parallel to BD, ABDE is a (parallelogram / trapezium)."
+      }
+    ],
+    "answer": "(a) 93; (b) 29; (c) is; is not; trapezium",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "93",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "29",
+        "unit": "°"
+      },
+      {
+        "part": "c",
+        "value": "is; is not; trapezium",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "trapezium ABCE with point D on EC, angles 93°, 116°, 87°",
+    "ocr_fixes": [
+      "Paper 2 Q15 numbered 45"
+    ],
+    "checked_against_image": [
+      24,
+      31
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

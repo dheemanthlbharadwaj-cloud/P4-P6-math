@@ -1,0 +1,1806 @@
+[
+ {
+  "id": "2022_P5_Raffles_EOY_Q01",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 8.03 kg?",
+  "options": {
+   "1": "83 g",
+   "2": "803 g",
+   "3": "8030 g",
+   "4": "8300 g"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q1 options re-read from image: (4) 8300 g"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q02",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In 51.027, which digit is in the tenths place?",
+  "options": {
+   "1": "0",
+   "2": "2",
+   "3": "5",
+   "4": "7"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q03",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express $\\frac{11}{4}$ as a decimal.",
+  "options": {
+   "1": "2.34",
+   "2": "2.43",
+   "3": "2.72",
+   "4": "2.75"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'2,75' -> '2.75'",
+   "fraction restored"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q04",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Round 39 521 to the nearest thousand.",
+  "options": {
+   "1": "39 000",
+   "2": "39 500",
+   "3": "40 000",
+   "4": "40 521"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'38 §24' -> '39 521'",
+   "options (4) read from image",
+   "Q number 4 missing in OCR"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q05",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The length of a rectangle is $\\frac{7}{9}$ m and the breadth is 6 m. Find the area of the rectangle.",
+  "options": {
+   "1": "$2\\frac{1}{3}$ m$^2$",
+   "2": "$4\\frac{2}{3}$ m$^2$",
+   "3": "$6\\frac{7}{9}$ m$^2$",
+   "4": "$13\\frac{5}{9}$ m$^2$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q06",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the square grid, point ______ is south-west of point R.",
+  "options": {
+   "1": "P",
+   "2": "Q",
+   "3": "S",
+   "4": "T"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with points P, Q, R, S, T and a north arrow",
+  "ocr_fixes": [
+   "Q number 6 missing"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q07",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Jane and 4 of her classmates spent an average of ＄16.40 at a cafe. How much did they spend altogether?",
+  "options": {
+   "1": "＄82.00",
+   "2": "＄65.60",
+   "3": "＄4.10",
+   "4": "＄3.28"
+  },
+  "answer_key": "1",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options (3) '＄4.40' -> '＄4.10' (image)"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q08",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The solid is made up of 1-cm unit cubes. What is the volume of the solid?",
+  "options": {
+   "1": "7 cm$^3$",
+   "2": "8 cm$^3$",
+   "3": "9 cm$^3$",
+   "4": "10 cm$^3$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "staircase solid of unit cubes on dot paper",
+  "ocr_fixes": [
+   "'4-cm' -> '1-cm'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q09",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In a class of 36 pupils, there are 9 pupils who wear spectacles. What is the percentage of pupils who do not wear spectacles?",
+  "options": {
+   "1": "25%",
+   "2": "27%",
+   "3": "75%",
+   "4": "80%"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q10",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In Singa Primary School, $\\frac{4}{9}$ of the pupils are girls. What is the ratio of the number of boys to the number of girls in Singa Primary School?",
+  "options": {
+   "1": "5 : 4",
+   "2": "5 : 9",
+   "3": "4 : 5",
+   "4": "4 : 9"
+  },
+  "answer_key": "1",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q11",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The thickness of a book is 2.04 cm. What is the height of 90 such books stacked on top of one another? Give your answer in metres.",
+  "options": {
+   "1": "1.836 m",
+   "2": "18.36 m",
+   "3": "183.6 m",
+   "4": "1836 m"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "stack of books",
+  "ocr_fixes": [
+   "options from image"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q12",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The rectangle is made up of 2 identical squares. Find the total area of the shaded triangles.",
+  "options": {
+   "1": "16 cm$^2$",
+   "2": "32 cm$^2$",
+   "3": "64 cm$^2$",
+   "4": "128 cm$^2$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle of two squares (8 cm) with two shaded triangles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q13",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure, WXY and WYZ are isosceles triangles. Find $\\angle WXY$.",
+  "options": {
+   "1": "20°",
+   "2": "40°",
+   "3": "45°",
+   "4": "60°"
+  },
+  "answer_key": "2",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangles WXY and WYZ sharing side WY, reflex angle 340° at Z",
+  "ocr_fixes": [
+   "'48.' -> '13.'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q14",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Anette had $\\frac{7}{8}$ m of ribbon. She used $\\frac{3}{4}$ of it to tie a flower bouquet. How much ribbon had she left?",
+  "options": {
+   "1": "$\\frac{1}{8}$ m",
+   "2": "$\\frac{7}{32}$ m",
+   "3": "$\\frac{21}{32}$ m",
+   "4": "$1\\frac{5}{8}$ m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q15",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Terry had some ＄2, ＄5, and ＄10 notes in his wallet. He had 12 notes and the total value of the notes was ＄71. How many ＄5-notes did he have?",
+  "options": {
+   "1": "7",
+   "2": "2",
+   "3": "3",
+   "4": "5"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (4) 5 per image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q16",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $12 \\div (4 - 2) \\times 3$.",
+  "answer": "18",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'12 + (4-2)' -> '12 \\div (4 - 2)'"
+  ],
+  "checked_against_image": [
+   10,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q17",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Mr Pang baked 5 pies and gave them to 3 of his neighbours. Each neighbour received an equal share of the pies. What fraction of the pies did each neighbour receive?",
+  "answer": "$\\frac{1}{3}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "answer is key's 1 2/3 (pies each); strictly 'fraction of the pies' would be 1/3"
+  ],
+  "checked_against_image": [
+   10,
+   35
+  ],
+  "answer_check": "reviewed: key says 1 2/3, correct for the question as printed (fraction of the pies) is 1/3; key apparently answers 'how many pies each'",
+  "confidence": "medium"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q18",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Express 2095 m in km.",
+  "answer": "2.095",
+  "unit": "km",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q19",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{18}{5} \\times \\frac{11}{12}$. Give your answer as a mixed number in the simplest form.",
+  "answer": "$3\\frac{3}{10}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11,
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q20",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In the figure, AGD, BGE and CGF are straight lines. Find $\\angle FGE$.",
+  "answer": "9",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "three straight lines through G with 43° and 128° marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q21",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of the following.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "$700 \\times 2.8$"
+   },
+   {
+    "part": "b",
+    "text": "$650.4 \\div 40$"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1960",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "16.26",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'650.4 + 40' -> '650.4 \\div 40'",
+   "number 21 read as 1"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q22",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the missing number in the box?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "$9 : 15 = 6 : \\square$"
+   },
+   {
+    "part": "b",
+    "text": "The amount of sugar a baker used was $\\frac{2}{5}$ of the amount of flour he used to bake a cake. What was the ratio of the amount of sugar used to the amount of flour used?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "10",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "2 : 5",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q23",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "An empty container weighs $\\frac{1}{6}$ kg. The mass of the container with a ball in it is $\\frac{5}{12}$ kg. What is the mass of 30 balls? Give your answer as a mixed number in its simplest form.",
+  "answer": "$7\\frac{1}{2}$",
+  "unit": "kg",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q24",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a quadrilateral. GDCF is a straight line.\nEach statement below is either true, false or impossible to tell from the information given. For each statement, put a tick in the correct column.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "$\\angle BCD = 65^\\circ$."
+   },
+   {
+    "part": "b",
+    "text": "The sum of $\\angle ADC$ and $\\angle BCD$ is 180°."
+   },
+   {
+    "part": "c",
+    "text": "ABCD is a trapezium."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "False",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral ABCD with angles 72°, 75°, 25° marked and line GDCF; true/false table",
+  "ocr_fixes": [
+   "'780°' -> '180°'"
+  ],
+  "checked_against_image": [
+   14,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q25",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD, EFGH and WXYZ are squares. E, F, G, H, W, X, Y, Z are all midpoints. CD is 12 cm.\nFind the total area of the shaded parts.",
+  "answer": "36",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "three nested squares with shaded triangles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q26",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "At an exercise session, there were 500 participants. 50% of them were children. 40% of the children were girls. How many girls were there?",
+  "answer": "100",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q27",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Liba had 3 times as many fiction books as non-fiction books. She donated $\\frac{1}{6}$ of her fiction books and some non-fiction books. In the end, she was left with $\\frac{3}{4}$ of her books. What fraction of her non-fiction books did she donate? Give your answer in fraction in its simplest form.",
+  "answer": "$\\frac{1}{2}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q28",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "At a concert, the number of adults to the number of children is 8 : 3. The ratio of the number of females to the total number of people is 15 : 33. $\\frac{1}{3}$ of the adults are women. What is the ratio of the number of girls to the number of women?",
+  "answer": "7 : 8",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'8-3' -> '8 : 3'; '1/3' restored"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q29",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A machine can print 2400 pages in 1 hour. How many pages can it print in 45 minutes at this rate?",
+  "answer": "1800",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q30",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Ravi had some marbles. He took 1000 marbles and placed them into 3 boxes, A, B and C. He then added 275 marbles to Box C and doubled the number of marbles in Box A. He took out 300 marbles from Box B. In the end, there was an equal number of marbles in all the 3 boxes. How many marbles were there in Box A at first?",
+  "answer": "195",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q31",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The table shows the charges for delivering items within Singapore by a company. How much will Mrs Sammy have to pay the company for the delivery of an item that weighs 36.2 kg?",
+  "answer": "37.50",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table: not over 5 kg ＄14; 15 kg ＄17; 30 kg ＄20; per additional 1 kg or part thereof ＄2.50",
+  "ocr_fixes": [
+   "table values read from image"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q32",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The price of an air-fryer is ＄135. Mr Henderson bought it at a discount of 15%. How much did he pay for the air-fryer?",
+  "answer": "114.75",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q33",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "long",
+  "question": "Jacob had 8 litres of juice. He poured the juice into some cups for his friends. Each cup contained 0.24 ℓ of juice. How much juice did he have left?",
+  "answer": "80",
+  "unit": "mℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'¢' -> 'ℓ'"
+  ],
+  "checked_against_image": [
+   20,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q34",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "long",
+  "question": "11 lamp posts are placed equally apart along Hill Road. The distance between the 1st lamp post and the 5th lamp post is $23\\frac{1}{7}$ m. What is the distance from the 1st lamp post to the last lamp post? Give your answer as a mixed number in the simplest form.",
+  "answer": "$57\\frac{6}{7}$",
+  "unit": "m",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'235 m' -> '23 1/7 m' (image)"
+  ],
+  "checked_against_image": [
+   20,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q35",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "long",
+  "question": "WXYZ is a quadrilateral. WZ is parallel to XY. VZX is a straight line. Find $\\angle WZX$.",
+  "answer": "31",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "quadrilateral WXYZ with diagonal VZX, angles 112° at Y and 143° at Z",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q36",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Rani used squares and circles to form figures to follow a pattern as shown.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Which figure has 10 shaded circles?"
+   },
+   {
+    "part": "b",
+    "text": "How many circles and squares are there altogether in Figure 123?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Figure 9",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "371",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "Figures 1-3 of squares with shaded and unshaded circles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q37",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The graph shows the number of visitors at Jelly Museum from Monday to Friday.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "There were 3680 more visitors on Tuesday than on Monday. How many visitors were there on Friday?"
+   },
+   {
+    "part": "b",
+    "text": "What was the total number of visitors from Monday to Friday?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "11040",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "35880",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph, visitors Mon-Fri, no scale marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q38",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Mr Theng earned ＄4038 in July. He spent $\\frac{1}{3}$ of it on rent and $\\frac{3}{8}$ of the remainder on food.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much money did he spend on rent?"
+   },
+   {
+    "part": "b",
+    "text": "How much money had he left?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1346",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "1682.50",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   24,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q39",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Mr Tan wanted to fill the tank with water to the brim. He used 6 beakers of water to fill $\\frac{1}{7}$ of the tank.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many more beakers of water would he need to fill the tank to the brim?"
+   },
+   {
+    "part": "b",
+    "text": "Find the volume of 1 beaker."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "36",
+    "unit": "beakers"
+   },
+   {
+    "part": "b",
+    "value": "160",
+    "unit": "cm³"
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "tank 28 cm by 15 cm by 16 cm with water layer, and a beaker",
+  "ocr_fixes": [
+   "'1/7' restored"
+  ],
+  "checked_against_image": [
+   25,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q40",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Jalyn spent ＄96 on grocery and $\\frac{1}{5}$ of her remaining money on transport. She was left with $\\frac{8}{15}$ of her money. How much money did she have at first?",
+  "answer": "288",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   26,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q41",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A florist sells bouquets of flowers at ＄15 per bouquet. When a customer buys 3 or more bouquets, a discount of 5% will be given on the total bill.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Kelly bought 6 bouquets. How much was the discount given to her?"
+   },
+   {
+    "part": "b",
+    "text": "Mrs Aishah paid ＄513 after discount for some bouquets of flowers. How many bouquets of flowers did she buy?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "4.50",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "36",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'(2)' -> '(a)'; number 11 read as 71"
+  ],
+  "checked_against_image": [
+   27,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q42",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The table shows the number of hours Maggie worked in a restaurant.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the average number of hours she worked per day?"
+   },
+   {
+    "part": "b",
+    "text": "Maggie is paid ＄8.50 per hour. What is the total amount of money she earned in 1 week?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "6",
+    "unit": "h"
+   },
+   {
+    "part": "b",
+    "value": "357",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Mon to Thur 6 h, Fri to Sat 9 h, Sun 0 h per day",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   28,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q43",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The mass of some fruits at a store is shown. Mdm Spencer bought 3 durians and 4 apples.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the mass of an apple? Give your answer in kg."
+   },
+   {
+    "part": "b",
+    "text": "Mdm Spencer could carry a maximum mass of 10 kg of fruits. How many more durians could she buy if she were to carry all the fruits herself?"
+   }
+  ],
+  "answer": "(a) 0.08 kg (b) 2",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "0.08",
+    "unit": "kg"
+   },
+   {
+    "part": "b",
+    "value": "2",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "two weighing scales: 1 apple and 2 durians; 3 apples and 1 durian",
+  "ocr_fixes": [
+   "scale readings not re-read; answers follow key and consistent working"
+  ],
+  "checked_against_image": [
+   29,
+   37
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q44",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Every child was given 2 bags of cookies. Each bag contained either 10 chocolate cookies or 15 butter cookies. There were 88 children and they received 2345 cookies altogether. How many butter cookies did the children receive?",
+  "answer": "1755",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q14 number read as 14"
+  ],
+  "checked_against_image": [
+   30,
+   38
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q45",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure shows a piece of paper folded at its two corners. WX is parallel to ZY.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle XYZ$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle v$."
+   }
+  ],
+  "answer": "None",
+  "unit": "°",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "114",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "40",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium before folding (64°, 66°) and pentagon after folding (102°, 66°, angle v)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   31,
+   38
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q46",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "A rectangular wall is covered by identical smaller rectangular tiles.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "The perimeter of the wall is 1144 cm. Find the length of the wall."
+   },
+   {
+    "part": "b",
+    "text": "Find the area of one rectangular tile."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "416",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "1352",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "wall covered by rectangular tiles in alternating pattern",
+  "ocr_fixes": [
+   "'pre rectangular' -> 'one rectangular'"
+  ],
+  "checked_against_image": [
+   32,
+   38
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_Raffles_EOY_Q47",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The number of bangles to the number of necklaces sold in an accessory shop was 4 : 3. The shop received ＄2100 altogether from selling the bangles and necklaces. The amount received from selling the bangles was ＄348 more than the amount received from selling the necklaces. Each bangle cost ＄1 more than each necklace.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much money was received from selling the necklaces?"
+   },
+   {
+    "part": "b",
+    "text": "How many necklaces were sold in the shop?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "876",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "42",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   33,
+   38
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

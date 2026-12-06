@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q01",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is sixty-nine thousand and twelve in numerals?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "6912",
+      "2": "69012",
+      "3": "69120",
+      "4": "690012"
+    },
+    "answer_key": "2"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q02",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following has the same value as $8400 \\div 60$?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option text garbled in OCR (8400+3+20 read as printed)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 8400/60 = 8400/3/20; key 3",
+    "confidence": "high",
+    "options": {
+      "1": "$4200 \\div 3 \\div 20$",
+      "2": "$4200 \\div 6 \\div 20$",
+      "3": "$8400 \\div 3 \\div 20$",
+      "4": "$8400 \\div 30 \\div 20$"
+    },
+    "answer_key": "3"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q03",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Simplify the expression 72 ÷ (12 − 8) × 3 + 6.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'72 +(12~8)*x3+6' read as 72 ÷ (12 − 8) × 3 + 6"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "12",
+      "2": "2",
+      "3": "60",
+      "4": "162"
+    },
+    "answer_key": "3"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q04",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Write $\\frac{4}{25}$ as a decimal.",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question text garbled; key 2 accepted"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 4/25 = 0.16; key 2; question text fixed",
+    "confidence": "high",
+    "options": {
+      "1": "0.016",
+      "2": "0.16",
+      "3": "0.425",
+      "4": "4.25"
+    },
+    "answer_key": "2"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q05",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number 7.568, which digit is in the tenths place?",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'(8) 7' read as option 3"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "5",
+      "2": "6",
+      "3": "7",
+      "4": "8"
+    },
+    "answer_key": "1"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q06",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the area of the shaded triangle.",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "shaded triangle with base or height 9 cm",
+    "ocr_fixes": [
+      "units read from OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 1/2 x 4 x 9 = 18 cm2; key 1",
+    "confidence": "high",
+    "options": {
+      "1": "18 cm²",
+      "2": "30 cm²",
+      "3": "40 cm²",
+      "4": "67.5 cm²"
+    },
+    "answer_key": "1"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q07",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure is made up of 20 identical triangles. What percentage of the figure is shaded?",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "20 identical triangles, some shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 4 of 20 triangles shaded = 20%; key 2",
+    "confidence": "high",
+    "options": {
+      "1": "25%",
+      "2": "20%",
+      "3": "5%",
+      "4": "4%"
+    },
+    "answer_key": "2"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q08",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A machine can print 3 posters in 2 minutes. At this rate, how many posters can it print in 18 minutes?",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "6",
+      "2": "9",
+      "3": "12",
+      "4": "27"
+    },
+    "answer_key": "4"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q09",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Jamie had 200 green and yellow marbles. 40% of the marbles are green. How many green marbles did he have?",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "40",
+      "2": "60",
+      "3": "80",
+      "4": "120"
+    },
+    "answer_key": "3"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q10",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A solid cuboid of height 10 cm has a square base of side 6 cm. Find its volume.",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with height 10 cm and square base 6 cm",
+    "ocr_fixes": [
+      "units garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "60 cm³",
+      "2": "240 cm³",
+      "3": "360 cm³",
+      "4": "600 cm³"
+    },
+    "answer_key": "3"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q11",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure, AOC and BOD are straight lines. Find ∠ODC.",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "straight lines AOC and BOD meeting at O, point D and C marked",
+    "ocr_fixes": [
+      "question number read as 41 by OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): vertical angles: 75; ODC = 180-75-59 = 46; key 1",
+    "confidence": "high",
+    "options": {
+      "1": "46°",
+      "2": "59°",
+      "3": "62°",
+      "4": "75°"
+    },
+    "answer_key": "1"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q12",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is formed by cutting a rectangle from a square. Find the perimeter of the figure.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "square with rectangle cut out; labels 25 cm, 18 cm, 15 cm",
+    "ocr_fixes": [
+      "option '123m' read as 123 cm"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): perimeter of 25 cm square 100 + 2 x 15 = 130 cm; key 4",
+    "confidence": "high",
+    "options": {
+      "1": "52 cm",
+      "2": "58 cm",
+      "3": "123 cm",
+      "4": "130 cm"
+    },
+    "answer_key": "4"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q13",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There were 21 boys in Primary 5 Integrity. The number of boys was 7 more than the number of girls. Find the ratio of the number of girls to the total number of pupils.",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "options": {
+      "1": "2:3",
+      "2": "2:5",
+      "3": "4:3",
+      "4": "4:7"
+    },
+    "answer_key": "2"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q14",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number line, what is likely to be the value of A when rounded to the nearest 2 decimal places?",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line with tick marks and point A",
+    "ocr_fixes": [
+      "number-line ticks not read from image"
+    ],
+    "checked_against_image": [],
+    "answer_check": "reviewed: A is just left of the 7.625 tick so rounds likely to 7.62; key 3 (7.63 would be the answer if A were exactly 7.625)",
+    "confidence": "medium",
+    "options": {
+      "1": "7.48",
+      "2": "7.49",
+      "3": "7.62",
+      "4": "7.63"
+    },
+    "answer_key": "3"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q15",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Bar graph of favourite hobbies of pupils in 5 Kindness (boys and girls). Which statement is true?",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of hobbies by boys and girls",
+    "ocr_fixes": [
+      "bar heights not read from image"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "options": {
+      "1": "Half of the boys like reading.",
+      "2": "There is an equal number of boys and girls in the class.",
+      "3": "The most popular hobby for the class is playing games.",
+      "4": "An equal number of pupils like playing sports and listening to music."
+    },
+    "answer_key": "4"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q16",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{1}{3} + \\frac{2}{5}$.",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question text illegible in OCR; fractions read as '3 5' and '2 4' are unclear"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (reviewed): 1/3+2/5 = 11/15; key",
+    "confidence": "high",
+    "answer": "$\\frac{11}{15}$"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q17",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{5}{6} \\times \\frac{1}{2}$.",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question text illegible in OCR"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (reviewed): 5/6 x 1/2 = 5/12; key",
+    "confidence": "high",
+    "answer": "$\\frac{5}{12}$"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q18",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $7 \\div 35$. Give your answer as a fraction in the simplest form.",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question text illegible in OCR"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (reviewed): 7 / 35 = 1/5; key",
+    "confidence": "high",
+    "answer": "$\\frac{1}{5}$"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q19",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 30.3 x 300.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "9090"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q20",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "In triangle ACD, where the base is AD, its corresponding height is ______. (Figure needed.)",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ACD with base AD and height marked",
+    "ocr_fixes": [
+      "question text cut in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "EC"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q21",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The mass of the bag of rice is measured using the scale. (a) What is the mass of the bag of rice in kilograms? (b) What is the mass in grams?",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "weighing scale showing the bag of rice",
+    "ocr_fixes": [
+      "scale reading not read from image"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "(a) 4.4 kg; (b) 4400 g",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "4.4",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "4400",
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q22",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the temperatures of cities W, X, Y and Z. (a) When Albert was at some of these cities, the temperature was 10°C. Name the cities. (b) Name the city with the smallest difference in temperatures. Find its difference.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of lowest and highest temperatures for W, X, Y, Z",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "(a) W and Z; (b) W, 7 °C",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "W and Z",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "W, 7",
+        "unit": "°C"
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q23",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, name the smallest angle (a) and the two angles that are greater than 90° (b).",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with labelled angles a to e",
+    "ocr_fixes": [
+      "figure not opened"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "(a) e; (b) a and d",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "e",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "a and d",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q24",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write down the first 2 common multiples of 6 and 9.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "18 and 36"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q25",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Peiling finished reading a storybook with 256 pages in 8 days. What was the average number of pages she read each day?",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "32",
+    "unit": "pages"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q26",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Four numbers are given below: $2\\frac{1}{8}$, $2\\frac{4}{5}$, 2.18, 2.108. Which is the largest? Which is the smallest?",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "four decimal numbers listed",
+    "ocr_fixes": [
+      "numbers partly illegible in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): numbers 2 1/8, 2 4/5, 2.18, 2.108; largest 2 4/5, smallest 2.108; key",
+    "confidence": "high",
+    "answer": "Largest: $2\\frac{4}{5}$; Smallest: 2.108",
+    "answer_parts": [
+      {
+        "part": "largest",
+        "value": "$2\\frac{4}{5}$",
+        "unit": ""
+      },
+      {
+        "part": "smallest",
+        "value": "2.108",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q27",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Singapore Airlines flight SQ 5870 took off from Singapore at 23 25 and landed in Beijing at 05 30 the next day. What was the flight duration? Express the answer in hours and minutes.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "6 h 5 min"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q28",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, what is the least number of additional squares that must be shaded to make AB a line of symmetry?",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line AB",
+    "ocr_fixes": [
+      "figure not opened"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "5",
+    "unit": "squares"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q29",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A farmer packed 56 apples into bags and 72 pears into boxes. Each bag contained the same number of apples and each box the same number of pears, with no fruit left over. He used an equal number of bags and boxes for both fruits. What was the least possible number of apples in each bag?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "7"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q30",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Chan paid ＄5.70 for her parking fees on a weekday morning. What was the longest possible duration she had parked in the mall?",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "parking charges table",
+    "ocr_fixes": [
+      "parking table read from OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): solved and matches printed key",
+    "confidence": "high",
+    "answer": "3.5 h",
+    "unit": "h"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q31",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Tan and his wife went to the movies and both are above 65 years old. They get a 20% discount for Senior Citizens aged above 65 on the usual price of ＄12.50 per ticket. How much did they pay for the movie tickets altogether?",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 renumbered Q31 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: 80% of $12.50 = $10; 2 x $10 = $20)",
+    "confidence": "high",
+    "answer": "＄20"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q32",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The number of people visiting the zoo in a year is 1 380 000 when rounded to the nearest thousand. What is the largest possible number of people visiting the zoo?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2 renumbered Q32 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: 1 380 499)",
+    "confidence": "high",
+    "answer": "1 380 499"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q33",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sue had a bottle of cooking oil. She used an equal amount of oil each day. At the end of the 2nd day she had 1240 ml of oil left. At the end of the 4th day she had 1090 ml left. How much oil did Sue use each day? Leave your answer in ml.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'1.09 £' read as 1090 ml",
+      "Paper 2 Q3 renumbered Q33 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: (1240 − 1090) / 2 = 75)",
+    "confidence": "high",
+    "answer": "75",
+    "unit": "ml"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q34",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A pail with a capacity of 12 ℓ was filled with paint. Caleb transferred the paint into containers, each able to hold 400 ml. In the end 2 ℓ of paint was left in the pail. How many containers did he use?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pail and container diagram",
+    "ocr_fixes": [
+      "container count from working",
+      "Paper 2 Q4 renumbered Q34 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok (working: (12 − 2) ℓ = 10000 ml; 10000 / 400 = 25)",
+    "confidence": "high",
+    "answer": "25",
+    "unit": "containers"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q35",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Chan sent a set of cards weighing 260 g to her friend in Malaysia. Using the overseas postage table, how much did she pay for sending the cards?",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "overseas postage rate table",
+    "ocr_fixes": [
+      "Paper 2 Q5 renumbered Q35 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok (working: $1.50 + $1.20 + $1.20 = $3.90)",
+    "confidence": "high",
+    "answer": "＄3.90"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q36",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Alistair and Bevan had stickers in the ratio 13 : 3. Both of them had a total of 272 stickers. (a) How many stickers did Bevan have? (b) Edwin had 3 times as many stickers as Bevan. How many stickers did Edwin have?",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q6 renumbered Q36 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: 16 units = 272, 1 unit = 17, Bevan 51, Edwin 153)",
+    "confidence": "high",
+    "answer": "(a) 51; (b) 153",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "51",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "153",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q37",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The square grid shows the positions of 8 points. (a) Fill in the blanks with North, South, East or West. (b) Faris stood at one of the points facing B. After he turned 90° clockwise he faced point C. Which point was Faris at? (c) Meiling was standing at Point E facing Point D. She turned 135° anti-clockwise. Which point was she facing in the end?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A to H and compass",
+    "ocr_fixes": [
+      "grid not opened; answers from key page",
+      "Paper 2 Q7 renumbered Q37 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "(a) East, North; (b) D; (c) H",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "East, North",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "D",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "H",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q38",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Sandy spent $\\frac{5}{7}$ of her money and Kevin spent $\\frac{2}{5}$ of his money. After that, they had the same amount of money left. The total amount of money left was ＄180. How much did they have altogether at first?",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled in OCR; the working gives 12 units = $180",
+      "Paper 2 Q8 renumbered Q38 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok (reviewed): S:K spent 5/7 and 2/5, left 2/7 and 3/5 equal so 21:10, 31u, left 12u=180, u=15, total 465; key",
+    "confidence": "high",
+    "answer": "＄465"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q39",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mr Sunil's salary was ＄4250. He donated part of it to Charity A and Charity B in the ratio of 4 : 1. The amount he donated to Charity A was ＄340. (a) How much did he donate to both charities? (b) Find the percentage of Mr Sunil's salary that was donated to both charities.",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q9 renumbered Q39 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: 1 unit = $85; both = 5 units = $425; 425 / 4250 = 10%)",
+    "confidence": "high",
+    "answer": "(a) ＄425; (b) 10%",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "425",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "10",
+        "unit": "%"
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q40",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows the prices of concert tickets: adult ＄23, child ＄15. The number of adult tickets sold was 6 times the number of child tickets sold. A total of ＄20 196 was collected. How much was collected from the sale of the adult tickets?",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$20196' read as $20 196",
+      "Paper 2 Q10 renumbered Q40 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: 132 child-units x 6 = 792 adult tickets; 792 x $23 = $18216)",
+    "confidence": "high",
+    "answer": "＄18216"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q41",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Miss Lim bought identical notebooks. For every 4 notebooks bought she received the 5th free. Each notebook cost ＄2.45. She gave the cashier ＄65 and received ＄3.75 change. How many notebooks did she get altogether?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q11 renumbered Q41 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: $61.25 / 2.45 = 25 paid; 6 free; total 31)",
+    "confidence": "high",
+    "answer": "31"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q42",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure, ABC and ADE are identical equilateral triangles. ∠HAE is a right angle. G and F are points on line BC. ∠BAF = ∠CAF. (a) Find ∠CAF. (b) Find ∠FGD.",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two identical equilateral triangles ABC and ADE with points F, G, H",
+    "ocr_fixes": [
+      "figure not opened; answers from working",
+      "Paper 2 Q12 renumbered Q42 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "(a) 30°; (b) 60°",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "30",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "60",
+        "unit": "°"
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q43",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mark received 2 Bs and 2 Cs in a public speaking competition. His average score was 74. Based on the grade table, what was the lowest possible score he received for Delivery? (Scores: Content 68, Audience Engagement 80, Body Language ?, Delivery ?.)",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "grade table and score table for five criteria",
+    "ocr_fixes": [
+      "scores read from OCR table",
+      "Paper 2 Q13 renumbered Q43 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "64"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q44",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Anson has a triangular piece of paper ABC with AB = BC, ∠ABC = 38° and ∠DEC = 34°. ADC and BEC are straight lines. He folded the paper along line DE. (a) Find ∠x. (b) Find ∠y.",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC folded along DE, showing before and after folding",
+    "ocr_fixes": [
+      "angle labels read from OCR; 2x and 2y in OCR taken as ∠x and ∠y",
+      "Paper 2 Q14 renumbered Q44 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "(a) 75°; (b) 112°",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "75",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "112",
+        "unit": "°"
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q45",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A rectangular piece of wood had a breadth of 112 cm. It was cut into 7 smaller identical rectangles as shown. Find the area of the piece of wood before it was cut.",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle cut into 7 identical rectangles with dimension labels",
+    "ocr_fixes": [
+      "figure not opened; area 17920 cm² from working",
+      "Paper 2 Q15 renumbered Q45 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "17920",
+    "unit": "cm²"
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q46",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 34,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Study the pattern of white and grey squares in Figures 1 to 4. (a) How many white squares are there in Figure 5? (b) In which figure will there be 101 white squares? (c) In which figure will there be 256 grey squares?",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pattern figures 1 to 4 of white and grey squares with table",
+    "ocr_fixes": [
+      "Paper 2 Q16 renumbered Q46 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (working: figure 5 = 11 white; 101 white = figure 50; 256 grey = figure 16)",
+    "confidence": "high",
+    "answer": "(a) 11; (b) Figure 50; (c) Figure 16",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "11",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "Figure 50",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "Figure 16",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "2024_P5_MahaBodhi_EOY_Q47",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 35,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Aini saves 1/4 of her salary every month. In December, she saved ＄50 more than what she usually saves. With the remaining money, she spent 1/5 of it on a pair of shoes, ＄40 on transport and ＄200 on food. How much did she save in December?",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from OCR; check against working",
+      "Paper 2 Q17 renumbered Q47 (Paper 1 has Q1-30)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): matches printed key (worked solution in key pages)",
+    "confidence": "high",
+    "answer": "＄470"
+  }
+]

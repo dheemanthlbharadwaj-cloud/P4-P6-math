@@ -1,0 +1,1831 @@
+[
+ {
+  "id": "2022_P5_NanHua_EOY_Q01",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In 527.196, which digit is in the hundredths place?",
+  "options": {
+   "1": "1",
+   "2": "5",
+   "3": "6",
+   "4": "9"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q1 text 'in 527.196' kept as printed"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q02",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of $3 + 4 \\times 12 - 8$.",
+  "options": {
+   "1": "19",
+   "2": "28",
+   "3": "43",
+   "4": "76"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'3+4%x 12-8' -> '3 + 4 \\times 12 - 8'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q03",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "200 students went to a concert. 120 of the students are male. What is the ratio of the number of female students to the number of male students?",
+  "options": {
+   "1": "2 : 3",
+   "2": "2 : 5",
+   "3": "3 : 2",
+   "4": "5 : 3"
+  },
+  "answer_key": "1",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q04",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of $0.015 \\times 4000$.",
+  "options": {
+   "1": "0.6",
+   "2": "6",
+   "3": "60",
+   "4": "600"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'*' -> '\\times'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q05",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A picture is drawn on a square grid.\nWhat percentage of the square grid is not shaded?",
+  "options": {
+   "1": "8%",
+   "2": "17%",
+   "3": "32%",
+   "4": "68%"
+  },
+  "answer_key": "4",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "5 by 5 square grid with shaded triangles and a rectangle",
+  "ocr_fixes": [
+   "question number 5 missing in OCR"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q06",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Bala receives a weekly allowance of ＄60. He saves ＄12 each week. What percentage of Bala's allowance did he spend?",
+  "options": {
+   "1": "12%",
+   "2": "20%",
+   "3": "48%",
+   "4": "80%"
+  },
+  "answer_key": "4",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q07",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Mr Tan drove for 4 h 35 min and reached Malacca at 02 45. What time did Mr Tan start driving?",
+  "options": {
+   "1": "6.20 a.m.",
+   "2": "6.20 p.m.",
+   "3": "10.10 a.m.",
+   "4": "10.10 p.m."
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q08",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The table below shows the rate for printing T-shirts at a printing shop.\nThe Book Club printed 50 T-shirts for their 50 members. How much did the club pay for the T-shirts?",
+  "options": {
+   "1": "＄250",
+   "2": "＄400",
+   "3": "＄440",
+   "4": "＄500"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "table: first 20 T-shirts ＄10 each, every additional T-shirt ＄8 each",
+  "ocr_fixes": [
+   "'207-shitns' -> 'First 20 T-shirts'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q09",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The table below shows the number of mistakes some children made in a test.\nWhat is the average number of mistakes made by the children in the test?",
+  "options": {
+   "1": "6",
+   "2": "2",
+   "3": "3",
+   "4": "12"
+  },
+  "answer_key": "2",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Ali 0, Ben 4, Caili 2, Dorothy 0, Enwei 3, Faridah 3",
+  "ocr_fixes": [
+   "question number 9 missing in OCR"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q10",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which statement about the figure below is true?",
+  "options": {
+   "1": "$\\angle c = 90^\\circ$",
+   "2": "$\\angle a = \\angle e$",
+   "3": "$\\angle c + \\angle d + \\angle e = 180^\\circ$",
+   "4": "$\\angle a + \\angle b + \\angle c = 180^\\circ$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "right trapezium with diagonal and marked angles a, b, c, d, e",
+  "ocr_fixes": [
+   "options re-typed from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q11",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which figure below has the most number of lines of symmetry?",
+  "options": {
+   "1": "regular pentagon",
+   "2": "sun with eight triangles",
+   "3": "smiley face",
+   "4": "cross shape"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "four shapes numbered (1)-(4): pentagon, sun, face, cross",
+  "ocr_fixes": [
+   "options are drawings; option text is a description of each shape"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q12",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Ng is 45 years old. She is 5 times the age of her son. What is the ratio of Mrs Ng's age to their total age 3 years later?",
+  "options": {
+   "1": "4 : 5",
+   "2": "5 : 6",
+   "3": "6 : 7",
+   "4": "9 : 10"
+  },
+  "answer_key": "1",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q13",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Aini bought a blouse at ＄24 and a skirt that cost twice as much. The amount of money she had left was ＄50 when rounded to the nearest ＄10. What was the possible amount of money she had at first?",
+  "options": {
+   "1": "＄86",
+   "2": "＄90",
+   "3": "＄116",
+   "4": "＄126"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q14",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, AOB, COD and EOF are straight lines. $\\angle FOD = 52^\\circ$. Find $\\angle AOC + \\angle BOE$.",
+  "options": {
+   "1": "52°",
+   "2": "104°",
+   "3": "128°",
+   "4": "180°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "three straight lines through O with 52° marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q15",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ken started saving some pocket money on Monday. Each day, he saved ＄0.30 more than the day before. He saved a total of ＄15.50 from Monday to Friday. How much did he save on Tuesday?",
+  "options": {
+   "1": "＄2.50",
+   "2": "＄2.80",
+   "3": "＄3.10",
+   "4": "＄3.40"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question number 15 missing in OCR"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q16",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "$\\frac{6}{8} = \\frac{\\square}{12}$\nWhat is the missing number in the box?",
+  "answer": "9",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q17",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{3}{4} - \\frac{1}{8}$.",
+  "answer": "$\\frac{5}{8}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q18",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Susan's mass is 24 kg. Susan's mass is 8 kg less than Karen's mass. Find the ratio of Karen's mass to Susan's mass. Give your answer in its simplest form.",
+  "answer": "4 : 3",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q19",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "At a sale, Mr Samy wanted to buy a television set that cost ＄1300 before discount. He was given a 20% discount. How much did Mr Samy have to pay for the television set?",
+  "answer": "1040",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q20",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "The box below is filled with some 1-cm cubes. What is the volume of the box?",
+  "answer": "36",
+  "unit": "cm³",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "transparent box with some 1-cm cubes stacked inside",
+  "ocr_fixes": [
+   "answer 36 taken from key (cube count not re-counted)"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q21",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Answer the following.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Arrange these numbers in decreasing order.\n14 827, 17 482, 14 278"
+   },
+   {
+    "part": "b",
+    "text": "Round 39 506 to the nearest thousand."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "17 482, 14 827, 14 278",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "40 000",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q22",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Answer the following.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "A 5 m rope is cut into 9 equal pieces. What is the length of each piece?"
+   },
+   {
+    "part": "b",
+    "text": "Express 3006 cm in metres."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{5}{9}$",
+    "unit": "m"
+   },
+   {
+    "part": "b",
+    "value": "30.06",
+    "unit": "m"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "garbled 'A 5 m rope' read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q23",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Answer the following.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Multiply. Express your answer as a fraction in its simplest form.\n$\\frac{5}{9} \\times \\frac{3}{10}$"
+   },
+   {
+    "part": "b",
+    "text": "Express $\\frac{1}{6}$ as a decimal correct to 2 decimal places."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{1}{6}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "0.17",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   12,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q24",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "(a) Measure and write down the size of $\\angle ABC$. The square grid shows the positions of points A, B, C, D, E, F, G and H. (b) Aini was standing at one of the points facing F. When she turned 90° clockwise, she ended up facing point C. At which point was Aini standing at?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Measure and write down the size of $\\angle ABC$."
+   },
+   {
+    "part": "b",
+    "text": "Aini was standing at one of the points facing F. When she turned 90° clockwise, she ended up facing point C. At which point was Aini standing at?"
+   }
+  ],
+  "answer": "(a) 70° (b) B",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "70",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "B",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC to measure; square grid with points A-H and a north arrow",
+  "ocr_fixes": [
+   "measurement answer taken from key"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed): angle measured from the figure about 70 degrees; (b) from B, F is south-east, 90 deg clockwise gives south-west = C",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q25",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the number of buns sold by a baker on the different days of a week. Some of the data is missing. Fill in the missing data with the information given.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "The baker sold a total of 267 buns from Monday to Friday. How many buns did he sell on Thursday?"
+   },
+   {
+    "part": "b",
+    "text": "The average number of buns sold on Saturday and Sunday is 70 buns. How many buns were sold on Saturday?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "47",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "68",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table Mon 52, Tue 60, Wed 43, Thu (a), Fri 65, Sat (b), Sun 72",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q26",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "GHJK is a parallelogram and FGH is an isosceles triangle. $\\angle FHG = 40^\\circ$ and $\\angle HJK = 80^\\circ$. Find $\\angle FGK$.",
+  "answer": "150",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram GHJK with triangle FGH on top",
+  "ocr_fixes": [
+   "'GHUK' -> 'GHJK'"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q27",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Draw a cuboid that has half the volume of the cuboid shown on the isometric grid.",
+  "answer": "Any cuboid of volume 6 cubic units drawn on the isometric grid, e.g. 3 units by 2 units by 1 unit (the given cuboid is 3 x 2 x 2 = 12 cubic units)",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 3 units by 2 units by 2 units and a blank isometric dot grid",
+  "ocr_fixes": [
+   "'2?' -> '27'"
+  ],
+  "checked_against_image": [
+   15,
+   36
+  ],
+  "answer_check": "reviewed: given cuboid 3 x 2 x 2 = 12, half = 6; drawing question, e.g. 3 x 2 x 1",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q28",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of an equilateral triangle, a square and a rectangle. The length of the rectangle is twice its breadth. The area of the square is 36 cm². Find the perimeter of the figure.",
+  "answer": "54",
+  "unit": "cm",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "equilateral triangle with a square and a rectangle on two sides",
+  "ocr_fixes": [
+   "'cm?' -> 'cm²'"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q29",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A triangle ABC is drawn on the square grid. (a) Using the line PQ, draw a parallelogram PQRS such that it has the same perimeter as triangle ABC. (b) Draw a triangle ADC such that triangle ADC has the same area as triangle ABC and $\\angle ACD = 90°$. Triangle ADC does not overlap triangle ABC.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Using the line PQ, draw a parallelogram PQRS such that it has the same perimeter as triangle ABC."
+   },
+   {
+    "part": "b",
+    "text": "Draw a triangle ADC such that triangle ADC has the same area as triangle ABC and $\\angle ACD = 90^\\circ$. Triangle ADC does not overlap triangle ABC."
+   }
+  ],
+  "answer": "(a) PQ goes 2 right and 3 up, the same length as AB, and AC = 4 units, so make PS = 4 units: S is 4 squares to the right of P and R is 4 squares to the right of Q (PS and QR horizontal). (b) AC = 4 units, area ABC = 6 square units, so CD = 3 units: D is 3 squares directly below C.",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Drawing: S 4 squares right of P, R 4 squares right of Q",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Drawing: D 3 squares straight below C",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with triangle ABC and line PQ",
+  "ocr_fixes": [
+   "'ZACD' -> angle ACD"
+  ],
+  "checked_against_image": [
+   17,
+   36
+  ],
+  "answer_check": "reviewed: grid units AC=4, height of B above AC=3, AB=BC=(2,3); perimeter 4+2*AB; area 6",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q30",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The graphs below show the total number of bottles Machines A and B filled from the start. Both machines started working at the same time.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many more bottles did Machine B fill than Machine A in 10 minutes?"
+   },
+   {
+    "part": "b",
+    "text": "How long will it take for both machines to fill 180 bottles together?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "10",
+    "unit": "bottles"
+   },
+   {
+    "part": "b",
+    "value": "20",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "two line graphs: Machine A and Machine B bottles vs time",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q31",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "long",
+  "question": "What is the sum of all the common factors of 16 and 36?",
+  "answer": "7",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q32",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The figure below is made up of 3 triangles.\nEach of the statements below is either true, false or impossible to tell from the information given. For each statement, put a tick to indicate your answer.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "$\\angle a + \\angle b + \\angle c$ is less than 180°."
+   },
+   {
+    "part": "b",
+    "text": "$\\angle a + \\angle b + \\angle d$ is more than 180°."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "True",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Not possible to tell",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "three triangles sharing sides with angles a, b, c, d marked",
+  "ocr_fixes": [
+   "statement symbols re-typed from image"
+  ],
+  "checked_against_image": [
+   20,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q33",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "long",
+  "question": "Joseph spent $\\frac{1}{4}$ of his money on a pair of shoes and $\\frac{1}{2}$ of the remainder on a basketball. He was left with ＄84. How much did he spend on the two items?",
+  "answer": "140",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q34",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "long",
+  "question": "At a party, there were 24 adults. There were 15 more boys than adults. The number of girls was twice the number of adults. Find the ratio of the number of girls to the number of boys to the number of adults in the simplest form.",
+  "answer": "16 : 13 : 8",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q35",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "long",
+  "question": "Find the area of the shaded part.",
+  "answer": "57.5",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 23 cm by 11 cm with a shaded triangle (6 cm marked)",
+  "ocr_fixes": [
+   "'5S' -> '5'"
+  ],
+  "checked_against_image": [
+   22,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q36",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A group of boys had an average of 130 game cards. Another boy with 210 game cards joined the group and the average number of game cards became 150. How many boys were there in the group at first?",
+  "answer": "3",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q37",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Mrs Rani borrows ＄72 000 from the bank to buy a car. The bank charges 2.8% interest per year. How much interest does Mrs Rani have to pay each month?",
+  "answer": "168",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'borraws' -> 'borrows'"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q38",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, ABC is an isosceles triangle and CDEF is a rhombus. AC = BC and $\\angle CFE = 134^\\circ$. Find $\\angle BAC$.",
+  "answer": "67",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC and rhombus CDEF sharing vertex C",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q39",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Container X is a cubical tank of edge 11 cm. It was completely filled with water. The water was then poured into Container Y until it was $\\frac{3}{4}$ full.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much water was there in Container Y?"
+   },
+   {
+    "part": "b",
+    "text": "How much water was left in Container X?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "432",
+    "unit": "cm³"
+   },
+   {
+    "part": "b",
+    "value": "899",
+    "unit": "cm³"
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "cubical tank X (11 cm) and cuboid tank Y (18 cm long, 8 cm high, water level 4 cm)",
+  "ocr_fixes": [
+   "'Z full' -> '3/4 full'"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q40",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At first, a tank was half-filled with water. A tap was turned on for 25 minutes for more water to flow into the tank. It was then turned off. The line graph shows the volume of water in the tank over 25 minutes.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many litres of water flowed into the tank in one minute?"
+   },
+   {
+    "part": "b",
+    "text": "How many more minutes must the tap be turned on to fill the tank to its brim?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "2",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "10",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of volume (litres) against time (min), 70 to 120 litres over 25 min",
+  "ocr_fixes": [
+   "'tumed' -> 'turned'"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q41",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In a Mathematics quiz, there were a total of 40 questions. Participants were awarded 4 marks for each correct answer, 1 mark for each question left blank and deducted 2 marks for each wrong answer. Emily left 7 questions blank and scored a total of 103 marks for the quiz. How many questions did she answer correctly?",
+  "answer": "27",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'teft' -> 'left'",
+   "'correcily' -> 'correctly'"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q42",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Jack had ＄9.60 less than Jill at first. After Jill gave some of her money to Jack, he had ＄30 more than her. Jack's money became 4 times of Jill's money. (a) How much money did they have in all? (b) How much money did Jill give Jack?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much money did they have in all?"
+   },
+   {
+    "part": "b",
+    "text": "How much money did Jill give Jack?"
+   }
+  ],
+  "answer": "(a) ＄50 (b) ＄19.80",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "50",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "19.80",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "OCR noise removed"
+  ],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok (reviewed): 3u=30, u=10, total 50; Jack at first 20.20; gave 40-20.20=19.80",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q43",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The picture below shows the distance between Mr Ho's house, the library and his office.\nHouse to library $18\\frac{1}{3}$ km, library to office $20\\frac{4}{9}$ km, house to office $35\\frac{5}{6}$ km.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the total distance Mr Ho travels to his office and back home on days that he does not go to the library?"
+   },
+   {
+    "part": "b",
+    "text": "On Fridays, Mr Ho stops over at the library on his way home. How much longer does he need to travel on Fridays?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$71\\frac{2}{3}$",
+    "unit": "km"
+   },
+   {
+    "part": "b",
+    "value": "$2\\frac{17}{18}$",
+    "unit": "km"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "route diagram house - library - office with distances",
+  "ocr_fixes": [
+   "distances read from image"
+  ],
+  "checked_against_image": [
+   29,
+   38
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q44",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The bar graph below shows the different coloured shirts sold by a shop in a day.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the shirts sold were black? Leave your answer as the simplest form."
+   },
+   {
+    "part": "b",
+    "text": "The table shows the price of the shirts for each colour (Red ＄10, Blue ＄10, Yellow ＄10, White ＄5, Black ＄6). How much did the shop collect from the sale of all the shirts?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{15}{46}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "1390",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of shirts sold by colour, and price table",
+  "ocr_fixes": [
+   "table prices read from image"
+  ],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q45",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below shows a square being divided into two smaller squares, A and B and two rectangles, C and D. The area of B is 4 times the area of A. The perimeter of D is 62 cm longer than the perimeter of A.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the perimeter of square A."
+   },
+   {
+    "part": "b",
+    "text": "Find the total area of the figure."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "124",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "8649",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "large square divided into squares A (top left), B (bottom right) and rectangles C, D",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q46",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Kumar and Larry were paid a total of ＄3850 for a job they did. Kumar was paid ＄2030 more than Larry.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much was Larry paid for the job?"
+   },
+   {
+    "part": "b",
+    "text": "Kumar and Larry were paid based on the number of days they worked. Kumar worked 3 times as many days as Larry. Kumar was paid ＄5 more than Larry per day. How many days did Kumar work?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "910",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "42",
+    "unit": "days"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_NanHua_EOY_Q47",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Nan Hua",
+  "exam": "EOY",
+  "source": "(Nan Hua) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-NanHua.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Kaiwen spent $\\frac{1}{2}$ of her money on 6 cupcakes and 6 cookies. The price of a cookie is $\\frac{1}{3}$ the price of a cupcake. She bought some more cookies with $\\frac{2}{3}$ of her remaining money. How many cookies did she buy altogether?",
+  "answer": "22",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   33,
+   39
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

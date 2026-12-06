@@ -1,0 +1,1713 @@
+[
+  {
+    "id": "2024_P5_Nanyang_EOY_Q01",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 2,
+    "section": "Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number 87.65, the digit ___ is in the tenths place.",
+    "options": {
+      "1": "8",
+      "2": "7",
+      "3": "6",
+      "4": "5"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "blank digit slot kept as printed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:6 = key 3",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q02",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 2,
+    "section": "Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express 7045 grams in kilograms.",
+    "options": {
+      "1": "7.045 kg",
+      "2": "7.45 kg",
+      "3": "70.45 kg",
+      "4": "704.5 kg"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q03",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the square grid below, which line is perpendicular to FD?",
+    "options": {
+      "1": "AF",
+      "2": "BC",
+      "3": "BE",
+      "4": "ED"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A-F, lines AF, BC, BE, ED",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "solved:AF (grid vectors, dot product 0)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q04",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A printer can print 12 pages in 60 seconds. How long will this printer take to print 30 pages?",
+    "options": {
+      "1": "24 seconds",
+      "2": "120 seconds",
+      "3": "126 seconds",
+      "4": "150 seconds"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q05",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Susan baked 80 cupcakes. 56 of them were strawberry cupcakes and the rest were chocolate cupcakes. What percentage of the cupcakes baked were strawberry cupcakes?",
+    "options": {
+      "1": "24%",
+      "2": "30%",
+      "3": "56%",
+      "4": "70%"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q06",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Muthu had ＄220. He spent 20% of his money. How much money did he spend?",
+    "options": {
+      "1": "＄14",
+      "2": "＄44",
+      "3": "＄176",
+      "4": "＄200"
+    },
+    "answer_key": "2",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q07",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, AEC is a straight line and BC is perpendicular to AC. AE = 8 cm, BE = 10 cm and BC = 7 cm. What is the area of triangle ABE?",
+    "options": {
+      "1": "28 cm²",
+      "2": "40 cm²",
+      "3": "56 cm²",
+      "4": "80 cm²"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABE with straight line AEC, BC perpendicular, labels 8 cm, 10 cm, 7 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "solved:28 (1/2 x 8 x 7)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q08",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the square grids below, which of the following is true for the following triangles?",
+    "options": {
+      "1": "B is an obtuse-angled triangle.",
+      "2": "C is an equilateral triangle.",
+      "3": "A and D are isosceles triangles.",
+      "4": "B and D are right-angled triangles."
+    },
+    "answer_key": "3",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "four triangles A, B, C, D drawn on square grids",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "solved:3 (A and D symmetric)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q09",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In a class of 45 children, 27 are girls and the rest are boys. What is the ratio of the number of boys to the number of girls?",
+    "options": {
+      "1": "2 : 3",
+      "2": "3 : 2",
+      "3": "3 : 5",
+      "4": "5 : 3"
+    },
+    "answer_key": "1",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q10",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure below shows a solid formed using 1-cm cubes. What is the volume of the solid?",
+    "options": {
+      "1": "9 cm³",
+      "2": "10 cm³",
+      "3": "12 cm³",
+      "4": "13 cm³"
+    },
+    "answer_key": "2",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 1-cm cubes, isometric view",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "unsure: cube count from a small isometric drawing, not recounted",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q11",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "1/3 of a number is 15. What is the number?",
+    "options": {
+      "1": "5",
+      "2": "12",
+      "3": "18",
+      "4": "45"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question written as 1/3 of a number (OCR fraction glyph)"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q12",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange the following fractions from the smallest to the greatest: 1/10, 2/7, 1/3, 2/21.",
+    "options": {
+      "1": "1/3, 1/10, 2/7, 2/21",
+      "2": "2/21, 2/7, 1/10, 1/3",
+      "3": "2/21, 1/10, 2/7, 1/3",
+      "4": "1/10, 1/3, 2/21, 2/7"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction options written as a/b; options (1)-(4) as printed"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "solved:2/21 < 1/10 < 2/7 < 1/3 = option 3",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q13",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Find the average of the following 5 numbers: 0, 24, 36, 36, 44.",
+    "options": {
+      "1": "28",
+      "2": "35",
+      "3": "36",
+      "4": "140"
+    },
+    "answer_key": "1",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "solved:140/5 = 28",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q14",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Peter made a total of 12 800 keychains in 40 weeks. The number of keychains he made each day from Monday to Wednesday was twice as many as the number of keychains he made each day from Thursday to Friday. He did not make any keychains on Saturdays and Sundays. How many keychains did he make every Friday?",
+    "options": {
+      "1": "32",
+      "2": "40",
+      "3": "46",
+      "4": "64"
+    },
+    "answer_key": "2",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "solved:320 per week = 8x, x = 40",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q15",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 9,
+    "section": "Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A tank contained 5.4 ℓ of water. All the water was poured into three empty bottles. The first bottle contained twice as much water as the second bottle. The second bottle contained 3 times as much water as the third bottle. How much water was there in the second bottle?",
+    "options": {
+      "1": "2.708 ℓ",
+      "2": "1.628 ℓ",
+      "3": "0.908 ℓ",
+      "4": "0.548 ℓ"
+    },
+    "answer_key": "2",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option values OCR'd as 2.708, 1.628, 0.908, 0.548; solved value 1.62 matches option 2 (1.628 read for 1.62)",
+      "tank unit read as ℓ"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "solved:1.62 l (option 2)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q16",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of (87 − 3 × 7) ÷ 6 − (2 + 2).",
+    "answer": "7",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR '+6' read as ÷ 6"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "solved:7",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q17",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 3/8. Express your answer as a decimal.",
+    "answer": "0.375",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR '3+ 8' read as 3/8"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "solved:0.375",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q18",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "In the figure below, AOC and BOE are straight lines. ∠AOE = 31° and ∠DOE = 90°. Find ∠COD.",
+    "answer": "59",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "straight lines AOC and BOE with points D and angle marks 31 and 90",
+    "ocr_fixes": [
+      "OCR 'ZAOE' etc read as angle symbols"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "solved:180 - 31 - 90 = 59",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q19",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "XYZ is a triangle. ∠XYZ = 84° and ∠YZX = 43°. Find ∠ZXY.",
+    "answer": "53",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle XYZ with angles 84 and 43 marked",
+    "ocr_fixes": [
+      "'ZYZX' read as ∠YZX; 'isatriangle' read as 'is a triangle'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "solved:180 - 84 - 43 = 53",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q20",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the missing number in the box? [ ] : 9 = 54 : 81",
+    "answer": "6",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "solved:54/81 = 2/3, 9 x 2/3 = 6",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q21",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A cuboid of height 15 cm has a square base of 6 cm. What is the volume of the cuboid?",
+    "answer": "540",
+    "unit": "cm³",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with height 15 cm and square base 6 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "solved:6 x 6 x 15 = 540",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q22",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the product of 2/7 and 5/12? Express your answer as a fraction in the simplest form.",
+    "answer": "5/42",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions 2/7 and 5/12 OCR'd as '7 and 12'; read from image"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "solved:10/84 = 5/42",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q23",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ahmad bought 4 bottles of oil. Each bottle contained 3/4 litres of oil. He then used 3/10 litres of oil. How many litres of oil had Ahmad left?",
+    "answer": "2.7",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image (OCR lost them)"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "solved:4 x 3/4 - 3/10 = 2.7 (2 7/10)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q24",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, ABCD is a parallelogram. ∠ABC = 62°. Find ∠DAB.",
+    "answer": "118",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with 62 degree angle at B",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "solved:180 - 62 = 118",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q25",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A tin of paint costs ＄24.50. Steve needs to buy 7 tins of paint, but he is short of ＄5. How much money does Steve have?",
+    "answer": "166.50",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'＄24.50' OCR read as 24.50 with currency sign"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "solved:7 x 24.50 = 171.50; 171.50 - 5 = 166.50",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q26",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A factory produced some toys. All the toys were placed into boxes of 65 with no left over. There were 396 such boxes. Round the number of toys produced by the factory to the nearest thousand.",
+    "answer": "26000",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "solved:396 x 65 = 25740, rounds to 26000",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q27",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the price of the backpack after a discount of 8%? Usual price: ＄50",
+    "answer": "46",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "solved:50 x 0.92 = 46",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q28",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Louis built a solid using 8 unit cubes. Draw the front view and the side view of the solid on the grids below.",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "top, front and side views of the 8-cube solid; drawing grids",
+    "ocr_fixes": [
+      "question stem: 'Louis built a solid using 8 unit cubes.' with top/front/side view figures"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "unsure: drawing question, no answer key value",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q29",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangle is made up of 4 triangles E, F, G and H. The area of triangle F is 3 times the area of triangle H. The area of triangle H is 12 cm². What is the area of the rectangle?",
+    "answer": "96",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle divided into 4 triangles E, F, G, H",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "unsure: key worked as 12x4=48, 48x2=96; figure not reopened",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q30",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "At first, the average number of coins owned by a group of boys was 7. A new boy who owned 63 coins joined the group and the new average number of coins owned by the boys became 11. How many boys were there at first?",
+    "answer": "13",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "solved:7n + 63 = 11(n + 1), n = 13",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q31",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Tan used 2 1/8 ℓ of water on Monday. He used 3 2/5 ℓ of water on Tuesday. How much water did Mr Tan use on both days? Give your answer as a mixed number in the simplest form.",
+    "answer": "5 21/40",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q1 renumbered 31"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "solved:5 21/40",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q32",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sandy jogged 4 4/5 km each day last week. What was the total distance she jogged from Wednesday to Saturday last week? Give your answer as a mixed number in the simplest form.",
+    "answer": "19 1/5",
+    "unit": "km",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q2 renumbered 32"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "solved:4 x 24/5 = 19 1/5",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q33",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The average mass of 6 girls and 1 boy is 47 kg. The average mass of the girls is 45 kg. What is the mass of the boy?",
+    "answer": "59",
+    "unit": "kg",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q3 renumbered 33"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "solved:7 x 47 - 6 x 45 = 59",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q34",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ACD is a right-angled triangle. ∠ADC = 90°. BD = CD. Find ∠ADB.",
+    "answer": "28",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle ACD with point B on AC, BD = CD, angle 121 at B",
+    "ocr_fixes": [
+      "printed Paper 2 Q4 renumbered 34",
+      "first draft answer 62 corrected to 28 after figure check"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "solved:angle ABD 121 so DBC 59 = DCB; BDC 62; ADB = 90 - 62 = 28 (matches worked key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q35",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Meili has a roll of ribbon to give to a group of friends. If she gives 0.7 m of ribbon to each of her friends, she will have 0.4 m of ribbon left. If she gives 0.8 m of ribbon to each of her friends, she will be short of 0.3 m of ribbon. What is the length of the roll of ribbon Meili has?",
+    "answer": "5.3",
+    "unit": "m",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q5 renumbered 35; name read as Meili"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "solved:7 friends, 0.7 x 7 + 0.4 = 5.3",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q36",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "short",
+    "question": "The line graph below shows the amount of money Liling saved each week over a period of 4 weeks. (a) In which week did Liling save twice the amount of money she saved in Week 3? (b) How much did Liling save in Week 4? (c) How much less money did Liling save in Week 1 than in Week 2?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "In which week did Liling save twice the amount of money she saved in Week 3?"
+      },
+      {
+        "part": "b",
+        "text": "How much did Liling save in Week 4?"
+      },
+      {
+        "part": "c",
+        "text": "How much less money did Liling save in Week 1 than in Week 2?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Week 2",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "60",
+        "unit": "＄"
+      },
+      {
+        "part": "c",
+        "value": "24",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of savings for weeks 1 to 4",
+    "ocr_fixes": [
+      "printed Paper 2 Q6 renumbered 36"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "unsure: key read from worked solution; graph not reopened",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q37",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "short",
+    "question": "Two apples cost ＄0.30 more than a pear. The pear costs ＄0.45 more than each apple. How much will 2 such pears and 1 such apple cost altogether?",
+    "answer": "3.15",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q7 renumbered 37"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "solved:apple 0.75, pear 1.20, 2 x 1.20 + 0.75 = 3.15",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q38",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "short",
+    "question": "At first, Mary had 60 erasers and 85 pencils. After she gave away some erasers and 20% of the pencils, she had a total of 118 erasers and pencils left. How many erasers did Mary give away?",
+    "answer": "10",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q8 renumbered 38",
+      "pencils 85 read from OCR '85' (worked solution uses 85)"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "solved:20% of 85 = 17, 68 pencils left, 50 erasers left, 10 given",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q39",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "short",
+    "question": "Lines PQ and QR are drawn on a square grid inside a box. By joining dots on the grid with straight lines, (a) draw a trapezium PQRS such that PQ is parallel to SR and SR is twice the length of PQ. (b) draw a rhombus QRYZ such that it does not overlap with trapezium PQRS.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Draw a trapezium PQRS such that PQ is parallel to SR and SR is twice the length of PQ."
+      },
+      {
+        "part": "b",
+        "text": "Draw a rhombus QRYZ such that it does not overlap with trapezium PQRS."
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with lines PQ and QR in a box; drawing task",
+    "ocr_fixes": [
+      "printed Paper 2 Q9 renumbered 39"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "unsure: drawing question, no key value",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q40",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "short",
+    "question": "A bag contained some green balls and some yellow balls in the ratio 4:11. The number of green balls in the bag is 180. (a) How many yellow balls are there in the bag? (b) Mrs Singh added some red balls into the bag. Each of the statements below is either true, false or not possible to tell from the information given. (i) The total number of balls in the bag is 645. (ii) The ratio of the number of red balls to the number of green balls is 3 : 8. (iii) After Mrs Singh packed the yellow balls equally into 3 boxes, the number of yellow balls in each box is less than the number of green balls in the bag.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many yellow balls are there in the bag?"
+      },
+      {
+        "part": "b",
+        "text": "Statements: (i) total number of balls is 645; (ii) red to green ratio is 3 : 8; (iii) yellow balls in each of 3 equal boxes is less than the number of green balls."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "495",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "(i) False; (ii) False; (iii) True",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q10 renumbered 40",
+      "'40' OCR read as Q10"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "solved:180/4 x 11 = 495; (i) total >= 675 so false; (ii) 3/8 of 180 not whole so false; (iii) 165 < 180 true",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q41",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 3,
+    "question_type": "short",
+    "question": "Sam read 35 pages more than 2/7 of his storybook. There were 175 pages left to be read. (a) What was the total number of pages in his storybook? (b) How many pages did Sam read?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the total number of pages in his storybook?"
+      },
+      {
+        "part": "b",
+        "text": "How many pages did Sam read?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "294",
+        "unit": "pages"
+      },
+      {
+        "part": "b",
+        "value": "119",
+        "unit": "pages"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 2/7 read from OCR fragments and worked solution",
+      "printed Paper 2 Q11 renumbered 41"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "solved:5/7 of book = 210, book 294; read = 2/7 x 294 + 35 = 119",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q42",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 3,
+    "question_type": "short",
+    "question": "Kevin had a pail containing 6500 mℓ of water. He poured water from the pail into an empty rectangular container measuring 15 cm by 10 cm by 8 cm until the rectangular container was 5/6 filled with water. (a) Find the volume of water Kevin poured into the rectangular container. (b) The remaining amount of water left in the pail was then poured into empty identical bottles. Each bottle was filled to the brim. The capacity of each bottle was 575 mℓ. How many such bottles were completely filled with water?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the volume of water Kevin poured into the rectangular container."
+      },
+      {
+        "part": "b",
+        "text": "How many such bottles were completely filled with water?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1000",
+        "unit": "mℓ"
+      },
+      {
+        "part": "b",
+        "value": "9",
+        "unit": "bottles"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular container 15 cm x 10 cm x 8 cm, pail",
+    "ocr_fixes": [
+      "fraction 5/6 not legible in OCR (worked solution implies 1000 mℓ of 1200 cm³)",
+      "bottle capacity read as 575 mℓ (worked solution has 576 mℓ); both give 9",
+      "printed Paper 2 Q12 renumbered 42"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "unsure: fraction of container filled read as 5/6 from worked solution; bottle capacity 575 vs 576 OCR",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q43",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "short",
+    "question": "A factory worker packed 880 marbles into four boxes, A, B, C and D. Box A had the greatest number of marbles and Box D had the least number of marbles. The differences between the number of marbles in Box A and the number of marbles in the other three boxes were 14, 114 and 312. (a) Find the difference in the number of marbles between Box B and Box C. (b) How many marbles were there in Box D?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the difference in the number of marbles between Box B and Box C."
+      },
+      {
+        "part": "b",
+        "text": "How many marbles were there in Box D?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "100",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "18",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q13 renumbered 43",
+      "differences assumed to be A-B=14, A-C=114, A-D=312"
+    ],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "solved:A=330, B=316, C=216, D=18",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q44",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "short",
+    "question": "The outline of figure ABDEHG below is formed by a square, a rectangle and 2 triangles. BCD, GJE and GFC are straight lines. EG = 13 cm, FG = 12 cm, HJ = 3 cm and BC = CD = 5 cm. (a) Find the area of triangle GHE. (b) Find the area of figure ABDEHG.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the area of triangle GHE."
+      },
+      {
+        "part": "b",
+        "text": "Find the area of figure ABDEHG."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "19.5",
+        "unit": "cm²"
+      },
+      {
+        "part": "b",
+        "value": "120.5",
+        "unit": "cm²"
+      }
+    ],
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "composite figure ABDEHG with rectangle, square and triangles; labels EG 13, FG 12, HJ 3, CD 5",
+    "ocr_fixes": [
+      "printed Paper 2 Q14 renumbered 44",
+      "(b) worked answer read as 20.5 by OCR; recomputed as 120.5"
+    ],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "solved:(a) 1/2 x 13 x 3 = 19.5; (b) rectangle 17x5=85 + (GCDE 55 - GHE 19.5) = 120.5",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q45",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "short",
+    "question": "In the figure below, ABCD is a rhombus. AE = CD and ∠ADC = 68°. (a) Find ∠DAC. (b) Find ∠CAE.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠DAC."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠CAE."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "56",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "12",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus ABCD with point E on the extension, angle 68 at D",
+    "ocr_fixes": [
+      "printed Paper 2 Q15 renumbered 45"
+    ],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "solved:(a) (180-68)/2 = 56; (b) 12",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q46",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "short",
+    "question": "A tap was turned on to fill an empty 68-litre tank. It took 8 minutes to fill the tank completely. (a) What was the rate of flow of water from the tap in litres per minute? (b) The same tap was used to fill an empty 700-litre tank and was turned off after 75 minutes. How much more water was needed to completely fill the 700-litre tank?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the rate of flow of water from the tap in litres per minute?"
+      },
+      {
+        "part": "b",
+        "text": "How much more water was needed to completely fill the 700-litre tank?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8.5",
+        "unit": "ℓ per min"
+      },
+      {
+        "part": "b",
+        "value": "62.5",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "68-litre tank and 700-litre tank",
+    "ocr_fixes": [
+      "printed Paper 2 Q16 renumbered 46"
+    ],
+    "checked_against_image": [
+      32
+    ],
+    "answer_check": "solved:(a) 68/8 = 8.5; (b) 700 - 75 x 8.5 = 62.5",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_Nanyang_EOY_Q47",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Nanyang",
+    "exam": "EOY",
+    "source": "(Nanyang) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-Nanyang.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Eric uses grey squares and white squares to form figures that follow a pattern as shown below. (a) The table below shows the number of grey squares and white squares for the first five figures. Complete the table for Figure 6. (b) Find the number of white squares in Figure 10. (c) Find the total number of squares in Figure 77.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Complete the table for Figure 6."
+      },
+      {
+        "part": "b",
+        "text": "Find the number of white squares in Figure 10."
+      },
+      {
+        "part": "c",
+        "text": "Find the total number of squares in Figure 77."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "grey 12, white 9, total 21",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "25",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "3003",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pattern Figures 1 to 5 of grey and white squares; table",
+    "ocr_fixes": [
+      "printed Paper 2 Q17 renumbered 47"
+    ],
+    "checked_against_image": [
+      33
+    ],
+    "answer_check": "solved:total = n(n+1)/2; white = ((n or n+1)/2)^2; grey 12, white 9, total 21; fig10 white 25; fig77 total 3003",
+    "confidence": "medium"
+  }
+]

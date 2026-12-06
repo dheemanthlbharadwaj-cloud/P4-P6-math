@@ -1,0 +1,1582 @@
+[
+ {
+  "id": "2025_P5_Rosyth_EOY_Q01",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of $33 - (6 + 12) \\div 3$?",
+  "options": {
+   "1": "36",
+   "2": "13",
+   "3": "27",
+   "4": "31"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'(@ + 12) +3' -> '(6 + 12) ÷ 3' (key 27)",
+   "options read: 36"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q02",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of the digit 2 in 10 245?",
+  "options": {
+   "1": "20",
+   "2": "200",
+   "3": "2000",
+   "4": "20 000"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q03",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the scale below, what is the value of M?",
+  "options": {
+   "1": "5.3",
+   "2": "5.6",
+   "3": "5.03",
+   "4": "5.06"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "number scale with 4.8, 4.9, 5.0 and M",
+  "ocr_fixes": [
+   "option 2 '546' -> 5.6"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q04",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The ratio of the shaded area of the circle to the unshaded area of the circle is 1 : 4. Which of the following figures below represents the given ratio?",
+  "options": {
+   "1": "A",
+   "2": "B",
+   "3": "C",
+   "4": "D"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "four circles A-D with shaded parts",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q05",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, AB and CD are straight lines. Which two angles are equal?",
+  "options": {
+   "1": "$\\angle x$ and $\\angle y$",
+   "2": "$\\angle x$ and $\\angle z$",
+   "3": "$\\angle w$ and $\\angle y$",
+   "4": "$\\angle w$ and $\\angle z$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "two crossing straight lines with angles w, x, y, z",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q06",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, PQR is an equilateral triangle. Find $\\angle a$.",
+  "options": {
+   "1": "100°",
+   "2": "140°",
+   "3": "260°",
+   "4": "320°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "equilateral triangle PQR with angle a marked outside",
+  "ocr_fixes": [
+   "'POR' -> 'PQR'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q07",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure below shows a right-angled triangle. Find the area of the triangle.",
+  "options": {
+   "1": "120 cm$^2$",
+   "2": "130 cm$^2$",
+   "3": "240 cm$^2$",
+   "4": "312 cm$^2$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angled triangle with sides 24 cm, 10 cm, 26 cm",
+  "ocr_fixes": [
+   "option 4 '3412' -> 312"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q08",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What fraction of the stars are shaded?",
+  "options": {
+   "1": "$\\frac{4}{9}$",
+   "2": "$\\frac{5}{9}$",
+   "3": "$\\frac{1}{2}$",
+   "4": "$\\frac{4}{5}$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "row of 9 stars, 5 shaded",
+  "ocr_fixes": [
+   "Q number missing, set to 8"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q09",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Jon had 200 stickers. He gave 90 stickers to his friend. What percentage of his stickers did Jon give to his friend?",
+  "options": {
+   "1": "10%",
+   "2": "45%",
+   "3": "55%",
+   "4": "90%"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing, set to 9"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q10",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The total marks obtained by 4 students is 60. What is the average number of marks obtained by the 4 students?",
+  "options": {
+   "1": "15",
+   "2": "56",
+   "3": "64",
+   "4": "240"
+  },
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q11",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "John stacked 7 boxes as shown in the diagram below.\nEach box had a mass of 10 kg 8 g. Find the total mass of the 7 boxes.",
+  "options": {
+   "1": "756 kg",
+   "2": "75.6 kg",
+   "3": "70.56 kg",
+   "4": "70.056 kg"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "stack of 7 boxes",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q12",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ken saved $\\frac{1}{4}$ of his allowance and spent $\\frac{3}{5}$ of the remaining allowance on food. He had ＄72 left. How much was his allowance?",
+  "options": {
+   "1": "＄120",
+   "2": "＄180",
+   "3": "＄240",
+   "4": "＄480"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions from image",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q13",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below shows 3 identical squares and a triangle. The area of each square is 36 cm$^2$. Find the area of the figure.",
+  "options": {
+   "1": "324 cm$^2$",
+   "2": "378 cm$^2$",
+   "3": "468 cm$^2$",
+   "4": "558 cm$^2$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "3 squares and a triangle, 30 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q14",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Matthew had ＄25 more than Amy. When Amy gave Matthew ＄20, Matthew had 6 times as much money as Amy. How much money did Amy have at first?",
+  "options": {
+   "1": "＄29",
+   "2": "＄33",
+   "3": "＄78",
+   "4": "＄108"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q15",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Ben shared a sum of money equally with Carla. To buy a present for their mother, Ben spent $\\frac{1}{6}$ of his money and Carla spent ＄45 of her money. In the end, $\\frac{3}{4}$ of the original sum of money was left. What was the original sum of money shared by Ben and Carla?",
+  "options": {
+   "1": "＄135",
+   "2": "＄180",
+   "3": "＄270",
+   "4": "＄540"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions from image",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q16",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Express $3\\frac{7}{25}$ as a decimal.",
+  "answer": "3.28",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "denominator 25 and numerator 7 from image"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q17",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $24 \\times 400$.",
+  "answer": "9600",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q18",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{1}{2} \\times \\frac{5}{8}$.",
+  "answer": "5/16",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q19",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Which line in the square grid is parallel to AF?",
+  "answer": "CD",
+  "unit": "",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with lines AF, CD, etc.",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q20",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In the figure below, PQRS is a rectangle. Find $\\angle a$.",
+  "answer": "40",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle with a diagonal and angles 38° and 12°",
+  "ocr_fixes": [
+   "'PRS' -> 'PQRS' inferred"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q21",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Two cups and a jug contain 2.33 litres of water. The volume of water in each cup is the same. The volume of water in one cup is 1.61 litres less than the volume of water in the jug. Find the volume of water in each cup.",
+  "answer": "0.24",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "solved:0.24 differs from key 0.242 (key looks like a typo; 3c + 1.61 = 2.33)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q22",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jill had ＄400. She spent 20% of her money on books. How much money did Jill spend on books?",
+  "answer": "80",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q23",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The table below shows the number of blue pens and red pens in 4 boxes.\nBox A: Red 17, Blue 12; Box B: 10, 18; Box C: 13, 12; Box D: 11, 15",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Which coloured pen has a greater number? Circle the correct answer. Red / Blue"
+   },
+   {
+    "part": "b",
+    "text": "All the pens are repacked such that each box contained the same number of pens. How many pens are there in each box now?"
+   }
+  ],
+  "answer": "(a) Blue; (b) 27",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Blue",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "27",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table of red and blue pens in boxes A-D",
+  "ocr_fixes": [
+   "(a) letter 'fay' -> (a)"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q24",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A box of toys was shared equally among 10 children. 3 of them gave all of their toys to the rest of the children. As a result, the rest of the children received 6 more toys each. How many toys were there in the box?",
+  "answer": "140",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q25",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below shows a line AB drawn on a grid.\nABX is an isosceles triangle. $\\angle ABX$ is 90° and AB = BX. Draw and label triangle ABX on the grid above.",
+  "answer": "Diagram: point X plotted so that ABX is a right-angled isosceles triangle (drawing question)",
+  "unit": "",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "dot grid with line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   35
+  ],
+  "answer_check": "drawing",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q26",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "There are 248 marbles in a box. The ratio of the number of red marbles to the number of blue marbles is 3 : 1. The rest of the 60 marbles are green. How many blue marbles are there in the box?",
+  "answer": "47",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "246 -> 248 (image; key 47 needs 248)"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q27",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "PQRS is a parallelogram and NRS is an equilateral triangle. ST is a straight line. Find $\\angle PST$.",
+  "answer": "15",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram PQRS with triangle NRS, angle 105° marked",
+  "ocr_fixes": [
+   "'2PST' -> angle PST"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q28",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The following diagram shows triangles P, Q and R on a grid.\nArrange the triangles from the smallest area to the biggest area.",
+  "answer": "P, R, Q",
+  "unit": "",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "three triangles P, Q, R on a square grid",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q29",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of squares. The area of the smallest square is 4 cm$^2$. The area of the biggest square is 81 cm$^2$. Find the area of the figure.",
+  "answer": "134",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "figure made of squares of different sizes",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q30",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Ron cut a piece of paper into the shape of an isosceles right-angled triangle ABC, where AB = BC. He folded the triangle along the dotted lines DE and DH as shown below. Find $\\angle x$.",
+  "answer": "70",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "folded triangle ABC with dotted lines DE, DH",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q31",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A solid cuboid of height 12.5 cm has a square base of side 4.7 cm. What is its volume?",
+  "answer": "276.125",
+  "unit": "cm$^3$",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 12.5 cm by 4.7 cm",
+  "ocr_fixes": [
+   "Paper 2 Q1 numbered 31"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q32",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the postal charges for sending a letter to Indonesia.\nFirst 15 g ＄0.55; every additional 5 g ＄0.10\nMadeline sent a letter weighing 37 g to Indonesia. How much did she pay in total?",
+  "answer": "1.05",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q2 numbered 32"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q33",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The price of one cookie from a bakery is ＄1.80. When a customer buys 3 cookies, he will receive one more for free. Ben paid ＄39.60 for his cookies. How many cookies did Ben receive altogether?",
+  "answer": "29",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q3 numbered 33"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q34",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Benny scored an average of 36 points for three games. How many points must he score in the fourth game if he wants to get an average score of 40.7 points?",
+  "answer": "54.8",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q4 numbered 34"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q35",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a parallelogram. Find $\\angle CFG$.",
+  "answer": "49",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram ABCD with lines EF, FG and angles 65°, 41°",
+  "ocr_fixes": [
+   "Paper 2 Q5 numbered 35"
+  ],
+  "checked_against_image": [
+   36
+  ],
+  "answer_check": "ok (key); figure not opened",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q36",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A table and a cupboard cost ＄1345 altogether. $\\frac{1}{3}$ of the cost of the table was ＄75 more than $\\frac{1}{4}$ of the cost of the cupboard. How much more did the table cost than the cupboard?",
+  "answer": "65",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q6 numbered 36"
+  ],
+  "checked_against_image": [
+   23,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q37",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "ABC is a triangle. EC and BF are straight lines and DC = BC. Find $\\angle BAC$.",
+  "answer": "41",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC with line EC through D, angles 113° and 108°",
+  "ocr_fixes": [
+   "Paper 2 Q7 numbered 37"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q38",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Anthony made some pies and muffins. He sold each pie at ＄7 and each muffin at ＄3. The ratio of the number of pies sold to the number of muffins sold is 1 : 8. Anthony collected ＄589 altogether. How many pies did he sell?",
+  "answer": "19",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q8 numbered 38"
+  ],
+  "checked_against_image": [
+   34
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q39",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The figure shows two stacks of identical paper cups. There are 5 cups in the shorter stack and 13 cups in the longer one. The length of the shorter stack is 11 cm and the length of the longer stack is 15 cm.\nRicky wants to pack the paper cups as a single stack into a box 0.6 m long. What is the most number of paper cups that he can pack into the box?",
+  "answer": "103",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "two stacks of paper cups (11 cm and 15 cm) and a box 0.6 m long",
+  "ocr_fixes": [
+   "Paper 2 Q9 numbered 39"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q40",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The figure below is made up of a square ABCF of side 16 cm and 2 identical triangles AFE and AFG. CD = DF and AD = DE. Find the area of the figure.",
+  "answer": "448",
+  "unit": "cm$^2$",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCF with point D and triangles AFE, AFG",
+  "ocr_fixes": [
+   "Paper 2 Q10 numbered 40"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q41",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mike had a rectangular tank 45 cm long and 40 cm wide. It was $\\frac{3}{8}$ filled with water. The height of the water level in the tank was 12 cm.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many more litres of water were needed to fill the tank completely?"
+   },
+   {
+    "part": "b",
+    "text": "Mike filled the tank to the brim. He used all the water to fill some bottles without spilling. The capacity of each bottle was 350 mℓ. What was the least number of such bottles needed to hold all the water?"
+   }
+  ],
+  "answer": "(a) 36; (b) 165",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "36",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "165",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "tank 45 cm by 40 cm with water level",
+  "ocr_fixes": [
+   "Paper 2 Q11 numbered 41",
+   "fraction 3/8 from image and key"
+  ],
+  "checked_against_image": [
+   27,
+   37
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q42",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "3 identical footballs cost as much as 2 identical basketballs. Mr Chai bought 5 such footballs and 3 such basketballs at ＄532. What is the total cost of 1 football and 1 basketball?",
+  "answer": "140",
+  "unit": "＄",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q12 numbered 42",
+   "'3 identicals football' -> '3 identical footballs'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "solved: 5F + 3B with 2B = 3F gives F = 56, B = 84; agrees with key (key's first line reads '1 basketball = 1.5 footballs')",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q43",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Genna bought some shoes at an average price of ＄54. She then bought another 3 pairs of shoes at ＄102 each and the average price became ＄72. How many pairs of shoes did she buy altogether?",
+  "answer": "8",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q13 numbered 43"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q44",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Sandy bought an equal number of muffins and tarts. The muffins were sold at 4 for ＄3 and the tarts were sold at 7 for ＄5. She paid a total of ＄164 for all the muffins and tarts. How many muffins and tarts did she buy altogether?",
+  "answer": "224",
+  "unit": "",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q14 numbered 44"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q45",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Mr Chandran bought a television that cost ＄1320 before a discount of 30%.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the amount of discount given for the television."
+   },
+   {
+    "part": "b",
+    "text": "Mr Chandran paid ＄1722 for a laptop. The total discount for the television and the laptop was ＄642. What was the percentage discount given for the laptop?"
+   }
+  ],
+  "answer": "(a) 396; (b) 12.5",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "396",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "12.5",
+    "unit": "%"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q15 numbered 45"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q46",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "An empty tank was filled water using two taps, Tap A and Tap B. Only Tap A was turned on for the first 2 minutes to add water in. After 2 minutes, both Tap A and Tap B were turned on to fill water into the tank until it was completely filled. The graph below shows the volume of water in the tank over a period of 8 minutes.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the tank was filled with water by the end of the first 2 minutes?"
+   },
+   {
+    "part": "b",
+    "text": "In one minute, how many litres of water flowed out of Tap B?"
+   }
+  ],
+  "answer": "(a) 1/9; (b) 9",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1/9",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "9",
+    "unit": "ℓ"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of water volume (litres) against time (0-8 min)",
+  "ocr_fixes": [
+   "Paper 2 Q16 numbered 46"
+  ],
+  "checked_against_image": [
+   32,
+   33,
+   37
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P5_Rosyth_EOY_Q47",
+  "grade": "P5",
+  "year": "2025",
+  "school": "Rosyth",
+  "exam": "EOY",
+  "source": "(Rosyth) (EOY) (2025)",
+  "source_pdf": "2025-P5-Maths-EOY-Rosyth.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Alan had some magnets and stickers. He gave $\\frac{3}{4}$ of all the items away. $\\frac{1}{4}$ of the items given away were magnets. $\\frac{2}{3}$ of the items left were stickers. The number of magnets given away was 80 more than the magnets left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the total number of items were magnets left?"
+   },
+   {
+    "part": "b",
+    "text": "Find the total number of magnets and stickers that Alan had at first."
+   }
+  ],
+  "answer": "(a) 1/12; (b) 768",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1/12",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "768",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q17 numbered 47",
+   "fractions from image"
+  ],
+  "checked_against_image": [
+   34,
+   37
+  ],
+  "answer_check": "ok (key)",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1780 @@
+[
+  {
+    "id": "2022_P5_MGS_EOY_Q01",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In 6 475 123, which digit is in the hundred thousands place?",
+    "options": {
+      "1": "7",
+      "2": "6",
+      "3": "5",
+      "4": "4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q02",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$54 - 36 \\div 3 \\times 4 =$ ______",
+    "options": {
+      "1": "6",
+      "2": "24",
+      "3": "51",
+      "4": "168"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operators read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q03",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "10.06 km = ______ m",
+    "options": {
+      "1": "106",
+      "2": "1006",
+      "3": "10 006",
+      "4": "10 060"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q04",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round 199 654 to the nearest 1000.",
+    "options": {
+      "1": "190 000",
+      "2": "198 000",
+      "3": "199 000",
+      "4": "200 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'7000' -> '1000' from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q05",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "BC is the base of Triangle ABC. Which of the following is the corresponding height of Triangle ABC?",
+    "options": {
+      "1": "AC",
+      "2": "AE",
+      "3": "DC",
+      "4": "AB"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC with base BC extended, perpendicular AE",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q06",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $\\frac{6}{5} \\times \\frac{1}{3}$.",
+    "options": {
+      "1": "$\\frac{2}{5}$",
+      "2": "$\\frac{3}{4}$",
+      "3": "$\\frac{7}{8}$",
+      "4": "$\\frac{23}{15}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q07",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which one of the following is closest to 1?",
+    "options": {
+      "1": "$\\frac{6}{7}$",
+      "2": "$\\frac{7}{6}$",
+      "3": "$\\frac{8}{9}$",
+      "4": "$\\frac{9}{8}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q08",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "AOC and EOD are straight lines. Find $\\angle y$.",
+    "options": {
+      "1": "96°",
+      "2": "82°",
+      "3": "69°",
+      "4": "56°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "lines AC and ED crossing at O with 42 and 124 degrees and y",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q09",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express 0.053 as a percentage.",
+    "options": {
+      "1": "0.053%",
+      "2": "0.53%",
+      "3": "5.3%",
+      "4": "53%"
+    },
+    "answer_key": "3",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 8",
+      "options read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q10",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Mrs Muthu bought $\\frac{3}{4}$ kg of coconut milk. She used $\\frac{2}{5}$ of the coconut milk. How much coconut milk did she have left?",
+    "options": {
+      "1": "$\\frac{9}{20}$ kg",
+      "2": "$\\frac{7}{20}$ kg",
+      "3": "$\\frac{7}{10}$ kg",
+      "4": "$\\frac{3}{10}$ kg"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q11",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The ratio of the number of necklaces to the number of bracelets is 7 : 2. There are 126 necklaces and bracelets altogether. How many more necklaces than bracelets are there?",
+    "options": {
+      "1": "98",
+      "2": "70",
+      "3": "18",
+      "4": "14"
+    },
+    "answer_key": "2",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 41"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q12",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There are 560 performers at the stadium. $\\frac{1}{4}$ of them are children. $\\frac{1}{5}$ of the adults are women and the rest are men. How many men are there at the stadium?",
+    "options": {
+      "1": "448",
+      "2": "336",
+      "3": "308",
+      "4": "252"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 42",
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q13",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A rectangular glass container is partially filled with 1-cm cubes as shown. What is the capacity of the glass container?",
+    "options": {
+      "1": "275 cm³",
+      "2": "300 cm³",
+      "3": "330 cm³",
+      "4": "396 cm³"
+    },
+    "answer_key": "4",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "glass container with 1-cm cubes along base and one side",
+    "ocr_fixes": [
+      "'j-cm' -> '1-cm'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q14",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Printer A prints at a rate of 50 pages per minute. Printer B prints at a rate of 40 pages per minute. How long will it take both printers to print a total of 1800 pages?",
+    "options": {
+      "1": "12 min",
+      "2": "20 min",
+      "3": "81 min",
+      "4": "180 min"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (4) 780 -> 180 from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q15",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A piece of paper in the shape of an equilateral triangle is folded along the dotted line as shown. Find $\\angle x$.",
+    "options": {
+      "1": "20°",
+      "2": "40°",
+      "3": "140°",
+      "4": "160°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangle folded, 100 degree angle and x",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q16",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "243 × 3000 =",
+    "answer": "729 000",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 416"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q17",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $(33 + 4 \\times 25) - (100 - 30 \\div 6)$.",
+    "answer": "38",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'÷' read from image"
+    ],
+    "checked_against_image": [
+      10,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q18",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Mary poured 7160 mℓ of orange juice equally into 40 glasses. How much juice was there in each glass?",
+    "answer": "179",
+    "unit": "mℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q19",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the area of the triangle.",
+    "answer": "24",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle with sides 6 cm and 8 cm",
+    "ocr_fixes": [
+      "Q number read as 18"
+    ],
+    "checked_against_image": [
+      11,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q20",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the missing value in the ratio below? $\\square : 8 = 28 : 56$",
+    "answer": "4",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 26"
+    ],
+    "checked_against_image": [
+      11,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q21",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the time taken for Jane to swim 50 m recorded on different days. Study the table and answer the following questions.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "On which day did Jane clock the fastest time?"
+      },
+      {
+        "part": "b",
+        "text": "What was the average time taken for Jane to swim 50 m over the 4 days?"
+      }
+    ],
+    "answer": "(a) Day 2; (b) 23 s",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Day 2",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "23",
+        "unit": "s"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table Day 1-4 times 22.5, 21.8, 24.5, 23.2 s",
+    "ocr_fixes": [
+      "times read from image"
+    ],
+    "checked_against_image": [
+      12,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q22",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In Jenny's class, $\\frac{1}{3}$ of the pupils come to school by car, 20% of the pupils take the school bus and $\\frac{1}{6}$ of the pupils walk to school. The rest of the class takes the MRT to school. What percentage of Jenny's class takes the MRT to school?",
+    "answer": "30",
+    "unit": "%",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      13,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q23",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Andy drew a figure in the square grid and shaded some parts. How many more square(s) must be shaded such that $\\frac{3}{5}$ of the figure is shaded?",
+    "answer": "8",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "figure on square grid with some squares shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13,
+      37
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q24",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sammy has a plank of wood measuring 2.1 m. He saws it into 2 pieces. One piece is 25 cm longer than the other piece. What is the length of the shorter piece of wood? Give your answer in cm.",
+    "answer": "92.5",
+    "unit": "cm",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q25",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The volume of cuboid P is 2 times the volume of cuboid Q. Find the volume of cuboid Q.",
+    "answer": "60",
+    "unit": "cm³",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid P 4 by 3 by 10 cm and cube-like cuboid Q",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q26",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There are some books on a shelf. $\\frac{3}{5}$ of the books are fiction while the rest are non-fiction. $\\frac{2}{3}$ of the non-fiction books are in Chinese while the rest are in Malay. There are fewer children's fiction books than adult fiction books. Each statement below is either true, false, or not possible to tell from the information given. For each statement, put a tick in the correct column.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "There are fewer children's fiction books than Malay non-fiction books."
+      },
+      {
+        "part": "b",
+        "text": "The greatest number of books on the shelf are adult fiction books."
+      }
+    ],
+    "answer": "(a) Not possible to tell; (b) True",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Not possible to tell",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "True",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "answer table True / False / Not possible to tell",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      15,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q27",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the diagram, ABCD is a rectangle and AEFD is a square. The ratio of the AE to EB is 3 : 2. What percentage of rectangle ABCD is shaded?",
+    "answer": "40",
+    "unit": "%",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD split into square AEFD and rectangle EBCF",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16,
+      37
+    ],
+    "answer_check": "reviewed: key 40% (EB:AB = 2/5, shaded part = rectangle EBCF); shading is not visible in the scan, so the shaded region is inferred from the key",
+    "confidence": "medium"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q28",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the square grid, the line AB has been drawn for you. Draw a right-angled isosceles triangle ABC, where AB = BC. Label point C.",
+    "answer": "Drawing: C is 1 square to the left of B and 3 squares down from B (B to C is perpendicular to AB, same length; AB goes 3 right and 1 down), then join BC and AC.",
+    "unit": "",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16,
+      38
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q29",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABC is an isosceles triangle. AO is twice the length of OE. AE = 18 cm and BC = 12 cm. Find the area of the unshaded part.",
+    "answer": "72",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "isosceles triangle ABC, AE = 18 cm, BC = 12 cm, shaded triangle OBC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q30",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Kumar made a pattern using three different shapes: stars, triangles and circles. The first 18 shapes in the pattern are shown. There were 46 triangles in the pattern. What was the greatest number of shapes in the pattern?",
+    "answer": "93",
+    "unit": "shapes",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "row of stars, triangles and circles (18 shapes)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q31",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Meiling bought 3500 g of flour. She gave $\\frac{1}{2}$ of it to her sister and used 400 g to bake a cake. How much flour had she left? Give your answer in kg.",
+    "answer": "1.35",
+    "unit": "kg",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      20,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q32",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "For every ＄4 that Jimmy saved, his father gave him another ＄2.50. How much would Jimmy's father have given him when he had a total of ＄157?",
+    "answer": "60",
+    "unit": "＄",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ to ＄"
+    ],
+    "checked_against_image": [
+      20,
+      39
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q33",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The perimeter of a rectangular room is 126 m. The ratio of the length of the room to the breadth of the room is 4 : 3. What is the length of the room?",
+    "answer": "36",
+    "unit": "m",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'4.3' -> '4 : 3'"
+    ],
+    "checked_against_image": [
+      21,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q34",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular tank measuring 30 cm by 20 cm by 25 cm is $\\frac{2}{3}$-filled with water. How many more litres of water is needed to fill the tank to the brim?",
+    "answer": "5",
+    "unit": "ℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      21,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q35",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "DEFG is a parallelogram. $\\angle EDF = 47^\\circ$ and $\\angle DGF = 64^\\circ$. Find $\\angle GDF$.",
+    "answer": "69",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram DEFG with diagonal DF",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q36",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "There are 150 items in a bag. 48% of the items are pens. The rest of the items are erasers, rulers and 48 pencils. The ratio of the number of erasers to the number of rulers is the same as the ratio of the number of pens to the number of pencils. How many rulers are there in the bag?",
+    "answer": "12",
+    "unit": "rulers",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q37",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Danny had a sum of money. He spent ＄315 on a mobile phone and $\\frac{3}{5}$ of the remaining money on a headphone. He then had $\\frac{1}{10}$ of the sum of money left. How much money did Danny have at first?",
+    "answer": "420",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      23,
+      39
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q38",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "On Monday, the number of boys who registered for a contest was three times the number of girls. On Tuesday, another 50 boys registered for the contest while 20 girls withdrew from it. A total of 2454 registrations were confirmed at the end of the two days. How many more boys than girls registered for the contest?",
+    "answer": "1282",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 8"
+    ],
+    "checked_against_image": [
+      24,
+      40
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q39",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "ABCD is a trapezium. ACD is an isosceles triangle where AD = DC. $\\angle ABC = 74^\\circ$ and $\\angle ACB = 86^\\circ$. Find $\\angle ADC$.",
+    "answer": "140",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "trapezium ABCD with diagonal AC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      24,
+      40
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q40",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "ABC is an equilateral triangle. $\\angle ABD = 20^\\circ$ and $\\angle ACD = 41^\\circ$. BOD is a straight line.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle BDC$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle AOD$."
+      }
+    ],
+    "answer": "(a) 39°; (b) 80°",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "39",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "80",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangle ABC with point D and line BOD",
+    "ocr_fixes": [
+      "key (b) OCR '30°' read as 80° from image"
+    ],
+    "checked_against_image": [
+      25,
+      40
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q41",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Figure 1 shows part of the pattern formed when identical rectangular tiles were used to completely cover a rectangular floor measuring 6.75 m by 3.6 m. Figure 2 shows an example of one such tile (15 cm wide). How many rectangular tiles were used altogether?",
+    "answer": "2160",
+    "unit": "tiles",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "floor 6.75 m by 3.6 m partly tiled, and one tile 15 cm wide",
+    "ocr_fixes": [
+      "Q number read as 11",
+      "answer: key 2160 cm² read as tile count (243 000 ÷ 112.5)"
+    ],
+    "checked_against_image": [
+      26,
+      40
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q42",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The table shows the cost of cable car tickets. Weekdays: Adult ＄28, Child ＄20. Weekends & Public Holidays: Adult ＄32, Child ＄24. (Child: 12 years old and below.)",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Mr Tan took a cable car ride with his wife and 2 children last Saturday. His children are 10 years old and 14 years old. How much did Mr Tan pay for the tickets altogether?"
+      },
+      {
+        "part": "b",
+        "text": "＄2520 was collected from the sale of 104 tickets on Tuesday. How many child tickets were sold on that Tuesday?"
+      }
+    ],
+    "answer": "(a) ＄120; (b) 49",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "120",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "49",
+        "unit": "tickets"
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "cable car ticket price table",
+    "ocr_fixes": [
+      "Q number read as 42",
+      "'fast Saturday' -> 'last Saturday'"
+    ],
+    "checked_against_image": [
+      27,
+      40
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q43",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The graph shows the rate at which water is flowing into a tank over 10 minutes.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much water was flowing into the tank per minute?"
+      },
+      {
+        "part": "b",
+        "text": "At the end of 10 minutes, the tank was $\\frac{4}{5}$-filled with water. Find the capacity of the tank."
+      }
+    ],
+    "answer": "(a) 3.6 ℓ; (b) 47.5 ℓ",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "3.6",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "47.5",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of amount of water vs time over 10 min",
+    "ocr_fixes": [
+      "Q number read as 13"
+    ],
+    "checked_against_image": [
+      28,
+      40
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q44",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows the marks obtained by Jane and Susan for 4 subjects. Average Mark: Jane 80.5, Susan 78. Susan: English 90, Mathematics 78, Science 83, Mother Tongue ?. Jane: English 78, Mathematics and Science covered by an ink blot, Mother Tongue 79.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many marks did Susan get for Mother Tongue?"
+      },
+      {
+        "part": "b",
+        "text": "Part of Jane's marks was covered by an ink blot. What was the highest possible mark that she could have gotten for Mathematics?"
+      }
+    ],
+    "answer": "(a) 61; (b) 85",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "61",
+        "unit": "marks"
+      },
+      {
+        "part": "b",
+        "value": "85",
+        "unit": "marks"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "table of Jane and Susan marks with ink blot",
+    "ocr_fixes": [
+      "Q number read as 14",
+      "Jane's covered marks as shown in image"
+    ],
+    "checked_against_image": [
+      29,
+      40
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q45",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows the favourite ice-cream flavours of some students. Cookies and Cream 25%, Chocolate 40%, Vanilla 20%, Strawberry 15%.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Based on the table, draw in the bar to represent the percentage of students who like chocolate."
+      },
+      {
+        "part": "b",
+        "text": "Ms Ong wants to buy 13 tubs of ice-cream for her class. Based on the Children's Day promotion (1 tub: ＄12.50; buy 5 tubs, get 1 tub free; price does not include 7% GST), what is the least amount of money she needs to pay for the ice-cream including GST? Round your answer to the nearest dollar."
+      }
+    ],
+    "answer": "(a) Draw the Chocolate bar 40% high: 1.6 times the height of the Cookies and Cream (25%) bar, just above the third dotted line; (b) ＄147",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "(drawing)",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "147",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table of flavours and bar graph; promotion sign",
+    "ocr_fixes": [
+      "Q number read as 12/15",
+      "table and promotion box merged into question"
+    ],
+    "checked_against_image": [
+      30,
+      31,
+      41
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q46",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Samuel has a collection of toy vehicles. $\\frac{1}{3}$ of them are motorcycles. $\\frac{3}{5}$ of his remaining collection are trucks and the rest are cars. $\\frac{1}{4}$ of the cars are red and the rest are blue.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Samuel has 12 red cars. How many toy trucks does he have?"
+      },
+      {
+        "part": "b",
+        "text": "What fraction of Samuel's collection are blue cars?"
+      },
+      {
+        "part": "c",
+        "text": "Samuel's mother gave him some more motorcycles, such that $\\frac{5}{8}$ of his collection are now motorcycles. How many motorcycles did Samuel's mother give him?"
+      }
+    ],
+    "answer": "(a) 72; (b) 1/5; (c) 140",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "72",
+        "unit": "trucks"
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{1}{5}$",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "140",
+        "unit": "motorcycles"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      32,
+      33,
+      41
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_MGS_EOY_Q47",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Methodist Girls') (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-MGS.pdf",
+    "source_pdf_page": 34,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The solid shown is made up of 1-cm cubes.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Draw the side view in the square grid."
+      },
+      {
+        "part": "b",
+        "text": "Michael placed the solid into an open rectangular box (10 cm by 6 cm by 7 cm). How many more 1-cm cubes must Michael put into the box to fill it up completely?"
+      },
+      {
+        "part": "c",
+        "text": "How many cubes touch the inside of the box when it is completely filled?"
+      }
+    ],
+    "answer": "(a) Side view drawing as in the key: bottom row 4 squares wide, top row 3 squares wide, left aligned; (b) 409; (c) 228",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "(drawing)",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "409",
+        "unit": "cubes"
+      },
+      {
+        "part": "c",
+        "value": "228",
+        "unit": "cubes"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 1-cm cubes with views; open box 10 by 6 by 7 cm",
+    "ocr_fixes": [
+      "Q number read as 16"
+    ],
+    "checked_against_image": [
+      34,
+      35,
+      41
+    ],
+    "answer_check": "ok (reviewed against key; (a) drawing read from the key sketch)",
+    "confidence": "medium",
+    "answer_type": "drawing"
+  }
+]

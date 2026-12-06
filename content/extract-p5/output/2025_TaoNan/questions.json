@@ -1,0 +1,1716 @@
+[
+  {
+    "id": "2025_P5_TaoNan_EOY_Q01",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value of the digit 3 in 30 517?",
+    "options": {
+      "1": "30",
+      "2": "300",
+      "3": "3000",
+      "4": "30 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q02",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number line, what is the mixed number represented by A?",
+    "options": {
+      "1": "$4\\frac{2}{3}$",
+      "2": "$4\\frac{3}{4}$",
+      "3": "$4\\frac{5}{7}$",
+      "4": "$4\\frac{5}{8}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 4 to 5 with arrow A",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q03",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$70 + \\frac{7}{10} + \\frac{7}{100} =$",
+    "options": {
+      "1": "77.07",
+      "2": "70.77",
+      "3": "70.077",
+      "4": "70.707"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression rebuilt from OCR '70 + 75 + 499' (key 70.77)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q04",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A wheel makes 900 turns in 15 minutes. At this rate, how many turns will it make in 60 minutes?",
+    "options": {
+      "1": "60",
+      "2": "3600",
+      "3": "13 500",
+      "4": "54 000"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'6G minutes' -> '60 minutes'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q05",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Mary had ＄200. She spent ＄160. What percentage of her money did she spend?",
+    "options": {
+      "1": "80%",
+      "2": "60%",
+      "3": "40%",
+      "4": "20%"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q06",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is the related height of base BC?",
+    "options": {
+      "1": "AB",
+      "2": "AF",
+      "3": "BD",
+      "4": "BE"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle with base BC and several lines AB, AF, BD, BE",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q07",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure, ABC is a straight line. Find $\\angle k$.",
+    "options": {
+      "1": "52°",
+      "2": "62°",
+      "3": "118°",
+      "4": "128°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "straight line ABC with angle marked k",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q08",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $50 + (40 - 10) \\div 5 \\times 2$",
+    "options": {
+      "1": "62",
+      "2": "53",
+      "3": "32",
+      "4": "8"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+5x2' -> '÷ 5 × 2' (key 62)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q09",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is not a net of a cube?",
+    "options": {
+      "1": "net 1",
+      "2": "net 2",
+      "3": "net 3",
+      "4": "net 4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "four net options",
+    "ocr_fixes": [
+      "options are pictures"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q10",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which pair of lines are parallel?",
+    "options": {
+      "1": "AB and BC",
+      "2": "AB and ED",
+      "3": "BC and CD",
+      "4": "BC and FE"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "polygon with points A-F",
+    "ocr_fixes": [
+      "option 1 inferred as 'AB and BC' (cut off in OCR)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q11",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The bar graph shows the number of children per family in a housing estate.\nFind the total number of children in the housing estate.",
+    "options": {
+      "1": "22",
+      "2": "27",
+      "3": "49",
+      "4": "53"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of number of families by number of children",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q12",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange the following from the lightest to the heaviest.\n4.6 kg, 4 kg 80 g, $4\\frac{2}{3}$ kg",
+    "options": {
+      "1": "$4\\frac{2}{3}$ kg, 4.6 kg, 4 kg 80 g",
+      "2": "4.6 kg, $4\\frac{2}{3}$ kg, 4 kg 80 g",
+      "3": "4 kg 80 g, $4\\frac{2}{3}$ kg, 4.6 kg",
+      "4": "4 kg 80 g, 4.6 kg, $4\\frac{2}{3}$ kg"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box with three masses",
+    "ocr_fixes": [
+      "fractions rebuilt from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q13",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the cost of each apple?\nApples: 5 for ＄3.10",
+    "options": {
+      "1": "65¢",
+      "2": "62¢",
+      "3": "55¢",
+      "4": "52¢"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "sign: APPLES 5 for ＄3.10",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q14",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Ms Lynn had 200 markers. 40% of her markers were blue and 35% of her markers were red. The rest of her markers were green. How many green markers did she have?",
+    "options": {
+      "1": "80",
+      "2": "70",
+      "3": "50",
+      "4": "25"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q15",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table shows the number of books read by 4 children. The number of books read by Olivia and Penny are not shown.\nMabel 10, Naomi 18, Olivia ?, Penny ?\nThe 4 children read 100 books altogether. Olivia read 3 times as many books as Penny.\nHow many books did Olivia read?",
+    "options": {
+      "1": "54",
+      "2": "48",
+      "3": "24",
+      "4": "18"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "table of books read by 4 children",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q16",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of squares. The perimeter of the figure is 160 cm.\nWhat is the area of the figure?",
+    "options": {
+      "1": "16 cm$^2$",
+      "2": "64 cm$^2$",
+      "3": "100 cm$^2$",
+      "4": "1000 cm$^2$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "staircase figure of 10 squares",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q17",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jenny had $\\frac{1}{2}$ as many stickers as Rachel. After Jenny gave $\\frac{1}{3}$ of her stickers to Rachel, Rachel had 140 more stickers than her. How many stickers did Rachel have in the end?",
+    "options": {
+      "1": "160",
+      "2": "168",
+      "3": "196",
+      "4": "245"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q18",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The pie chart shows the number of each type of burger sold by a stall during lunchtime. A total of 60 burgers is sold.\nFind the number of chicken burgers sold.",
+    "options": {
+      "1": "5",
+      "2": "7",
+      "3": "17",
+      "4": "21"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: Chicken, Beef (right angle), Cheese 30%, Fish 1/6",
+    "ocr_fixes": [
+      "option 4 '214' -> 21 (inferred)"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q19",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "long",
+    "question": "(a) Write eight million, one hundred and ten thousand and fifty-five in numerals.\n(b) Round 51 457 to the nearest thousand.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Write eight million, one hundred and ten thousand and fifty-five in numerals."
+      },
+      {
+        "part": "b",
+        "text": "Round 51 457 to the nearest thousand."
+      }
+    ],
+    "answer": "(a) 8 110 055; (b) 51 000",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8 110 055",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "51 000",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Roufd' -> 'Round'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q20",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "long",
+    "question": "(a) Find the value of $\\frac{14}{3} \\times 6$\n(b) Find the value of $\\frac{5}{6} - \\frac{1}{4}$",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of $\\frac{14}{3} \\times 6$"
+      },
+      {
+        "part": "b",
+        "text": "Find the value of $\\frac{5}{6} - \\frac{1}{4}$"
+      }
+    ],
+    "answer": "(a) 28; (b) 7/12",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "28",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "7/12",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image"
+    ],
+    "checked_against_image": [
+      10,
+      29
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q21",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "long",
+    "question": "(a) Find the value of $0.64 \\times 50$\n(b) Express 6.01 kilometres in metres.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of $0.64 \\times 50$"
+      },
+      {
+        "part": "b",
+        "text": "Express 6.01 kilometres in metres."
+      }
+    ],
+    "answer": "(a) 32; (b) 6010",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "32",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "6010",
+        "unit": "m"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q22",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular tank is $\\frac{2}{3}$ full of water as shown. Find the volume of water in the tank.",
+    "answer": "3000",
+    "unit": "cm$^3$",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "tank 15 cm by 10 cm by 30 cm",
+    "ocr_fixes": [
+      "answer unit: key writes 3000 cm³ = 3 ℓ"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q23",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The square grid shows line AB which is one side of a rhombus ABCD. Draw rhombus ABCD and label the vertices clearly. Ensure precision in your drawing.",
+    "answer": "Diagram: rhombus ABCD drawn on the grid (drawing question)",
+    "unit": "",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "drawing",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q24",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the number of fruits sold.\nShop A: apples 4, oranges 11, bananas 6; Shop B: apples 8, oranges 9, bananas 7\nFind the difference in the total number of fruits sold by Shop A and Shop B.",
+    "answer": "3",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'44' -> 11 (key)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q25",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABCD is a parallelogram. Find $\\angle m$.",
+    "answer": "91",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with diagonal AC, angles 16° and 73°",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q26",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jenny wanted to buy 9 doughnuts and 6 cupcakes but she would need ＄2 more than what she had. So she bought 14 cupcakes and some doughnuts. What was the greatest number of doughnuts she could have bought?\nDoughnuts ＄3 each, Cupcakes ＄1 each",
+    "answer": "5",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "prices: doughnuts ＄3 each, cupcakes ＄1 each",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q27",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mdm Wong deposits ＄6000 in a bank for one year. The interest rate is 2.5% per year. What is the total amount she will have in the bank at the end of one year?",
+    "answer": "6150",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q28",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ali bought some flowers. $\\frac{2}{5}$ of them were sunflowers. $\\frac{1}{4}$ of the remainder were orchids. The rest were roses. What fraction of the flowers were roses?",
+    "answer": "9/20",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions 2/5, 1/4 from image"
+    ],
+    "checked_against_image": [
+      13,
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q29",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Each morning, the first bus will leave a bus interchange at 5.45 a.m. A bus will leave the interchange every 15 minutes. The time taken to travel from the interchange to Johan's school is 45 minutes. What is the latest time that Johan has to board the bus at the interchange to reach school by 7.20 a.m.?",
+    "answer": "6.30",
+    "unit": "a.m.",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q30",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "long",
+    "question": "The line graph shows the temperature of water in a kettle from 08 00 to 08 06.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the temperature of water at first?"
+      },
+      {
+        "part": "b",
+        "text": "During which two 1-minute intervals did the temperature of water increase at the same rate?"
+      }
+    ],
+    "answer": "(a) 15; (b) 08 02 to 08 03 and 08 04 to 08 05",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "15",
+        "unit": "°C"
+      },
+      {
+        "part": "b",
+        "value": "08 02 to 08 03 and 08 04 to 08 05",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of water temperature 08 00 - 08 06",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14,
+      30
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q31",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Miss Tan bought 12 boxes of rainbow cookies. Each box had 20 rainbow cookies. She also bought 90 plain cookies. She packed all the cookies equally into 6 packets. How many cookies were there in each packet?",
+    "answer": "55",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 numbered 31"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q32",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABC is an equilateral triangle and AD = CD. Find $\\angle BAD$.",
+    "answer": "26",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangle ABC with point D, angle 112° at D",
+    "ocr_fixes": [
+      "Paper 2 Q2 numbered 32"
+    ],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q33",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tom needs 100 pieces of string, each of length 75 cm, to tie parcels. String is sold in rolls of 25 m each. What is the least number of rolls of string that Tom needs to buy?",
+    "answer": "4",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q3 numbered 33"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q34",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ms Lim bought 9 packs of milk. When calculating the total volume of milk bought, he made a mistake by multiplying the volume of 1 pack of milk by 6 instead of 9 and got 1380 mℓ. What should be the correct total volume of milk bought?",
+    "answer": "2.07",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q4 numbered 34",
+      "'mi' -> 'mℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key; answer in litres)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q35",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph shows the fare a taxi company charges for the first 12 kilometres.\nThe table shows the additional charge for every taxi trip starting from Changi Airport.\nFrom 5 p.m. to before midnight on any day ＄8; all other times ＄6.\nMrs Bala took a taxi from Changi Airport at 7 a.m. She paid ＄22 for her taxi ride. What was the distance she travelled?",
+    "answer": "7",
+    "unit": "km",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of taxi fare against distance (km) and additional charge table",
+    "ocr_fixes": [
+      "Paper 2 Q5 numbered 35"
+    ],
+    "checked_against_image": [
+      18,
+      31
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q36",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The figure shows a cuboid. The area of Face A is 72 cm$^2$ and the area of Face B is 36 cm$^2$. Face C has the same area as Face A.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the height of the cuboid?"
+      },
+      {
+        "part": "b",
+        "text": "What is the volume of the cuboid?"
+      }
+    ],
+    "answer": "(a) 6; (b) 432",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "6",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "432",
+        "unit": "cm$^3$"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with faces A, B, C and height marked",
+    "ocr_fixes": [
+      "Paper 2 Q6 numbered 36"
+    ],
+    "checked_against_image": [
+      19,
+      31
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q37",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "At a fruit stall, there were 8 more honeydews than watermelons. The mass of each watermelon was 6.75 kg. It was 3.5 kg heavier than each honeydew. The total mass of the fruits was 86 kg. How many honeydews were there?",
+    "answer": "14",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q7 numbered 37"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q38",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The price of a laptop before GST was ＄1800.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the price of the laptop after adding 9% GST?"
+      },
+      {
+        "part": "b",
+        "text": "Anna bought the laptop on sale at 20% discount from the Code Shop. As a Code Shop member, she was given a further 5% discount off the discounted price. How much did Anna pay for the laptop after adding 9% GST?"
+      }
+    ],
+    "answer": "(a) 1962; (b) 1491.12",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1962",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1491.12",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q8 numbered 38"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q39",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The pie chart shows how Raju spent his money.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Raju spent ＄42 on food. How much did he spend on transport?"
+      },
+      {
+        "part": "b",
+        "text": "Raju bought 8 identical pens with $\\frac{4}{7}$ of the money spent on stationery. What was the cost of 1 pen?"
+      }
+    ],
+    "answer": "(a) 12.60; (b) 1.50",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "12.60",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1.50",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: Food 1/2, Stationery (right angle), Transport, Toys 10%",
+    "ocr_fixes": [
+      "Paper 2 Q9 numbered 39",
+      "fraction 4/7 from key working"
+    ],
+    "checked_against_image": [
+      22,
+      32
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q40",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "At first, Farah had 91 star stickers and 78 heart stickers. Then, she bought an equal number of boxes of star stickers and heart stickers. Each box of star stickers contained 5 stickers and each box of heart stickers contained 7 stickers. In the end, there were 15 more heart stickers than star stickers. How many boxes of star stickers did she buy?",
+    "answer": "14",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q10 numbered 40"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q41",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Tap A and tap B were turned on to fill two identical empty containers X and Y at different rates. Water flowed out of tap B at a rate that was 3 times as fast as tap A.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Tap A filled container X with some water for 12 minutes. How long did it take tap B to fill container Y with the same amount of water?"
+      },
+      {
+        "part": "b",
+        "text": "In another identical set-up, Janice turned on tap A at first. After the first 10 minutes, she turned on tap B. After the next 5 minutes, containers X and Y were half filled with water. Each statement is true, false or not possible to tell: (1) After another 5 minutes, there was more water in container X than container Y. (2) There were 15 ℓ of water in container X when it was half filled. (3) It took tap B 20 minutes to fill container Y to the brim."
+      }
+    ],
+    "answer": "(a) 4; (b) (1) False; (2) Not possible to tell; (3) False",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "4",
+        "unit": "min"
+      },
+      {
+        "part": "b",
+        "value": "(1) False; (2) Not possible to tell; (3) False",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "taps A and B filling containers X and Y",
+    "ocr_fixes": [
+      "Paper 2 Q11 numbered 41"
+    ],
+    "checked_against_image": [
+      24,
+      32
+    ],
+    "answer_check": "ok (key); part (b) rows read in order",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q42",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 5,
+    "question_type": "long",
+    "question": "A box contained the same number of red, blue and green toy blocks at first. After 44 green blocks, some red blocks and blue blocks were removed, there were 122 blocks left. There were twice as many red blocks as blue blocks left. The number of green blocks left was 18 fewer than the number of red blocks left.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many more green blocks than blue blocks were left?"
+      },
+      {
+        "part": "b",
+        "text": "How many blocks were in the box at first?"
+      }
+    ],
+    "answer": "(a) 10; (b) 246",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "10",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "246",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q12 numbered 42"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q43",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure shows rectangle KLMN and triangle MOL. The area of MNPL is $\\frac{7}{16}$ of the area of MOL and 7 times the area of PKL.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the area of MNPL?"
+      },
+      {
+        "part": "b",
+        "text": "What is the length of PK?"
+      }
+    ],
+    "answer": "(a) 105; (b) 6",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "105",
+        "unit": "cm$^2$"
+      },
+      {
+        "part": "b",
+        "value": "6",
+        "unit": "cm"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle KLMN (24 cm wide) with triangle MOL, MO = 20 cm, point P on NK",
+    "ocr_fixes": [
+      "Paper 2 Q13 numbered 43"
+    ],
+    "checked_against_image": [
+      26,
+      33
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q44",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "QRUT and QRSU are parallelograms. TUS and QUV are straight lines and QT = QU.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle TQU$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle USV$."
+      },
+      {
+        "part": "c",
+        "text": "Circle the words that describe RSVU correctly. RSVU is a (trapezium / parallelogram) because RU (is / is not) parallel to SV and RS (is / is not) parallel to UV."
+      }
+    ],
+    "answer": "(a) 52; (b) 66; (c) trapezium; is; is not",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "52",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "66",
+        "unit": "°"
+      },
+      {
+        "part": "c",
+        "value": "trapezium; is; is not",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two parallelograms QRUT and QRSU with triangle USV, angles 64° and 50°",
+    "ocr_fixes": [
+      "Paper 2 Q14 numbered 44"
+    ],
+    "checked_against_image": [
+      27,
+      33
+    ],
+    "answer_check": "ok (key; is/is not underlines hard to read)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_TaoNan_EOY_Q45",
+    "grade": "P5",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "At first, Siti had 36 more apples than oranges. After selling $\\frac{1}{3}$ of the apples and $\\frac{1}{4}$ of the oranges, she had 92 fruits left.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many fruits did Siti have at first?"
+      },
+      {
+        "part": "b",
+        "text": "Siti earned 40¢ for each apple that she sold and ＄1 for each orange that she sold. Did she earn more from the sale of apples or oranges? How much more?"
+      }
+    ],
+    "answer": "(a) 132; (b) oranges, ＄0.80",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "132",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "oranges, ＄0.80",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q15 numbered 45",
+      "fractions 1/3, 1/4 from image"
+    ],
+    "checked_against_image": [
+      28,
+      34
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1645 @@
+[
+ {
+  "id": "2021_P5_Nanyang_EOY_Q01",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the place value of the digit 3 in 40.035?",
+  "options": {
+   "1": "tens",
+   "2": "ones",
+   "3": "tenths",
+   "4": "hundredths"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q02",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 76 m?",
+  "options": {
+   "1": "760 km",
+   "2": "7.6 km",
+   "3": "0.76 km",
+   "4": "0.076 km"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'76km' -> '7.6 km' and '0.76 km' read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q03",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Terry had 20 red buttons, 12 orange buttons and 32 purple buttons. What is the ratio of the number of red buttons to the number of orange buttons to the number of purple buttons?",
+  "options": {
+   "1": "4 : 3 : 8",
+   "2": "5 : 3 : 8",
+   "3": "5 : 8 : 3",
+   "4": "3 : 5 : 8"
+  },
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "heading line of question cut off in OCR, restored from image",
+   "options garbled, read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q04",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Sarah can type 100 words in 1 minute. At this rate, how many words can she type in 1 hour?",
+  "options": {
+   "1": "600",
+   "2": "1000",
+   "3": "6000",
+   "4": "10 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'4 minute' -> '1 minute'",
+   "option (1) read as '(4) 600' -> '600'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q05",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 5000 participants in a cross country race. 1000 of them were children. What percentage of the participants in the race were children?",
+  "options": {
+   "1": "5%",
+   "2": "20%",
+   "3": "80%",
+   "4": "500%"
+  },
+  "answer_key": "2",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q06",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 840 toy bricks in a box. Jason used 70% of them to build a castle. How many toy bricks did he use to build the castle?",
+  "options": {
+   "1": "120",
+   "2": "252",
+   "3": "588",
+   "4": "1200"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (1) read as '(4) 120' -> '120'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q07",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which line in the square grid is parallel to AB?",
+  "options": {
+   "1": "CD",
+   "2": "EF",
+   "3": "GH",
+   "4": "JK"
+  },
+  "answer_key": "4",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with lines AB, CD, EF, GH, JK",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q08",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the area of triangle ABC?",
+  "options": {
+   "1": "16 cm²",
+   "2": "20 cm²",
+   "3": "24 cm²",
+   "4": "32 cm²"
+  },
+  "answer_key": "1",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC with AD = 8 cm, DC = 2 cm, CB = 4 cm",
+  "ocr_fixes": [
+   "units read as cm² from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q09",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Four triangles A, B, C and D are drawn on the square grid below. Which triangle is an acute-angled triangle?",
+  "options": {
+   "1": "A",
+   "2": "B",
+   "3": "C",
+   "4": "D"
+  },
+  "answer_key": "2",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "four triangles A-D on a square grid",
+  "ocr_fixes": [
+   "option (3) read as 'OC' -> 'C'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q10",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The solid below is formed by unit cubes. How many unit cubes are there?",
+  "options": {
+   "1": "16",
+   "2": "20",
+   "3": "21",
+   "4": "30"
+  },
+  "answer_key": "3",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid made of unit cubes",
+  "ocr_fixes": [
+   "option (4) read as '(A) 30' -> '30'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q11",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following fractions from the largest to the smallest. $\\frac{3}{4}$, $\\frac{3}{11}$, $\\frac{3}{5}$, $\\frac{3}{8}$",
+  "options": {
+   "1": "$\\frac{3}{4}$, $\\frac{3}{11}$, $\\frac{3}{5}$, $\\frac{3}{8}$",
+   "2": "$\\frac{3}{11}$, $\\frac{3}{8}$, $\\frac{3}{5}$, $\\frac{3}{4}$",
+   "3": "$\\frac{3}{4}$, $\\frac{3}{8}$, $\\frac{3}{11}$, $\\frac{3}{5}$",
+   "4": "$\\frac{3}{4}$, $\\frac{3}{5}$, $\\frac{3}{8}$, $\\frac{3}{11}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled in OCR, read from image",
+   "'Largest ... Smallest' labels dropped"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q12",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The product of two numbers is 99. One of the numbers is 9. Find the average of the two numbers.",
+  "options": {
+   "1": "10",
+   "2": "11",
+   "3": "20",
+   "4": "50"
+  },
+  "answer_key": "1",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (2) read as '414' -> '11'"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q13",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "There were 4700 kg of flour in a factory at first. After 3050 kg of flour were sold, all the remaining flour was packed equally into 300 packets. What was the mass of flour in each packet?",
+  "options": {
+   "1": "0.55 kg",
+   "2": "1.65 kg",
+   "3": "5.5 kg",
+   "4": "16.5 kg"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'soid' -> 'sold'"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q14",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Vincent had 50 stickers at first. After giving $\\frac{3}{10}$ of his stickers to George and 7 stickers to David, he had some stickers left. What fraction of the stickers did Vincent have left?",
+  "options": {
+   "1": "$\\frac{14}{25}$",
+   "2": "$\\frac{11}{25}$",
+   "3": "$\\frac{7}{10}$",
+   "4": "$\\frac{4}{5}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q15",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "John had a roll of wire 10.55 m long. He cut 20 pieces of wire of equal length from the roll to give to his sister. He then had 0.35 m of wire left. What was the length of each piece of wire that he gave to his sister?",
+  "options": {
+   "1": "5.1 m",
+   "2": "5.01 m",
+   "3": "0.51 m",
+   "4": "0.501 m"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question lines interleaved in OCR, reordered",
+   "option (1) read as '(4) 5.1m' -> '5.1 m'"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q16",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $45 \\div (18 - 9) \\times 5 + 8$.",
+  "answer": "33",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "operators read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q17",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $7 \\div 8$. Give your answer as a decimal.",
+  "answer": "0.875",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'47. Find' -> '17. Find', '7 = 8' -> '7 \\div 8'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q18",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "What is the missing number in the box? $8 : \\square = 32 : 48$",
+  "answer": "12",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q19",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In the figure below, AHE, BHF and CHG are straight lines. $\\angle DHE = 90°$, $\\angle BHA = 20°$ and $\\angle GHF = 40°$. Find $\\angle CHD$.",
+  "answer": "30",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines through H with angles 20°, 90°, 40°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q20",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "ABC is a triangle and AB = BC. Find $\\angle ABC$.",
+  "answer": "84",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "isosceles triangle ABC with 48° at C",
+  "ocr_fixes": [
+   "'=ABC' -> 'ABC'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q21",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Joash had a total 250 white marbles and black marbles. He lost 43 white marbles. After that, the ratio of the number of white marbles to black marbles he had was 1 : 2. How many white marbles did Joash have in the end?",
+  "answer": "69",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q22",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of $\\frac{3}{4} \\times \\frac{2}{5}$? Express your answer as a fraction in the simplest form.",
+  "answer": "$\\frac{3}{10}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q23",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the volume of the cube shown below?",
+  "answer": "512",
+  "unit": "cm³",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cube with side 8 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q24",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the average cost of the 3 items below.",
+  "answer": "18",
+  "unit": "＄",
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "three toys priced ＄25, ＄18.50, ＄10.50",
+  "ocr_fixes": [
+   "prices read from image"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q25",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The breadth of a rectangle is 4.5 cm. Its length is twice its breadth. What is the area of the rectangle?",
+  "answer": "40.5",
+  "unit": "cm²",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q26",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Krishna sold a total of 346 donuts on Saturday and Sunday. On Saturday, he sold 186 donuts. How many donuts did he sell on Sunday? Round your answer to the nearest hundred.",
+  "answer": "200",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "line order restored"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q27",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The price of a laptop is ＄2000 before GST. What is the price of the laptop after adding 7% GST?",
+  "answer": "2140",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q28",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Nana stacked 8 unit cubes and glued them together to form the solid below. Draw the front view and the side view of the solid on the grids below.",
+  "answer": "Front view: bottom row of 4 squares, with a column of 2 more squares on top of the 2nd square from the left (3 high there). Side view: bottom row of 3 squares, with a column of 2 more squares on top of the middle square (3 high there).",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "isometric solid of 8 cubes with front view and side view dot grids",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok (reviewed); drawing, answer text describes key diagram",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q29",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 4 identical rectangles ABCH, CDEK, KEFJ and JFGH. The length of each rectangle is 27 cm. Find the area of the shaded triangle ABF.",
+  "answer": "486",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle made of 4 identical rectangles with shaded triangle ABF, AB = 27 cm",
+  "ocr_fixes": [
+   "'27cm' read as 27 cm length of each rectangle (AB side)"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed); rectangles 27 by 9, BD=27+9=36, area 1/2x27x36=486; key",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q30",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the marks that Andy scored in his Science, English and Chinese tests. Part of the table is covered by an ink blot. The full marks for each test was 100. The average score for his three tests was 76 marks. Find the highest possible marks that Andy scored in his Science test.",
+  "answer": "75",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Science (covered), English 7_ (partly covered), Chinese 83",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed); 76x3-83=145, English at least 70, so Science 75; key",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q31",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Bottle A contains $8\\frac{1}{2}$ ℓ of lemonade. Bottle B contains $4\\frac{2}{5}$ ℓ of lemonade more than bottle A. How many litres of lemonade are there in bottle A and bottle B altogether?",
+  "answer": "$21\\frac{2}{5}$",
+  "unit": "ℓ",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed numbers read from image"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q32",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A builder used $7\\frac{3}{8}$ kg of cement to build a wall. How much cement did he use to build 4 such walls?",
+  "answer": "$29\\frac{1}{2}$",
+  "unit": "kg",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed number read from image"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q33",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tan bought 5 calculators on Monday. The average cost of these calculators was ＄38. He bought another calculator at ＄50 on Tuesday. Find the average cost of all the calculators he bought on these 2 days.",
+  "answer": "40",
+  "unit": "＄",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q34",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ABC is an equilateral triangle and BCD is an isosceles triangle with BD = CD. AED is a straight line. AED is perpendicular to BEC. $\\angle ACD = \\angle ABD = 90°$. Find $\\angle ADC$.",
+  "answer": "60",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "equilateral triangle ABC with isosceles triangle BCD below, AED vertical",
+  "ocr_fixes": [
+   "interleaved OCR lines reordered"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q35",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Kelly has ＄50 to buy a cake and a fruit basket for her mother. The tables below show the types of cakes and the types of fruit baskets available for sale in a shop. How many possible sets can she choose to buy given that each set consists of a cake and a fruit basket?",
+  "answer": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "two price tables: cakes (30.90, 35.90, 28.90) and fruit baskets (18.80, 28.80, 20.80)",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q36",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Cailing bought 4 oranges and 5 apples for ＄7.70. John paid ＄4.30 for 2 such oranges and 3 such apples. What was the cost of each apple?",
+  "answer": "0.90",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "garbled OCR line restored from image",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q37",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A baker baked 180 muffins. 30% of them were chocolate muffins, 50 of them were blueberry muffins and the rest were strawberry muffins. How many more strawberry muffins than chocolate muffins did he bake?",
+  "answer": "22",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "line order restored"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (reviewed); 76-54=22",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q38",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, ABCD is a rectangle. E is a point on line AB. F and G are points on line DC. The total shaded area of triangles DEF and FBG is 112 cm². AD = 14 cm and GC = 4 cm. Find the area of rectangle ABCD.",
+  "answer": "280",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with shaded triangles DEF and FBG",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q39",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At a party, the ratio of the number of adults to the number of children is 2 : 3. A total of 420 balloons are given to the adults and the children. Each adult gets 4 balloons and each child gets 2 balloons. How many children are there at the party?",
+  "answer": "90",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "line order restored"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok (reviewed); 14u=420, u=30, children 90",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q40",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Five numbers were written on the whiteboard as shown below: 62, 43, 120, 11, 99. (a) Write down the 3 numbers that will give an average of 51. (b) After John wrote a 2-digit number on the same whiteboard, the new average of the six numbers became a multiple of 3. What was the largest possible 2-digit number written by John?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Write down the 3 numbers that will give an average of 51."
+   },
+   {
+    "part": "b",
+    "text": "After John wrote a 2-digit number on the same whiteboard, the new average of the six numbers became a multiple of 3. What was the largest possible 2-digit number written by John?"
+   }
+  ],
+  "answer": "(a) 99, 11, 43 (b) 97",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "99, 11, 43",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "97",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "whiteboard with numbers 62, 43, 120, 11, 99",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q41",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Salleh worked $6\\frac{2}{3}$ h daily from Monday to Friday. He worked $4\\frac{2}{3}$ h on Saturday. He did not work on Sunday. He was paid ＄12 per hour. How many such weeks must he work to be paid a total of ＄4104?",
+  "answer": "9",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed numbers read from image",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok (reviewed); 38h x 12 = 456/week, 4104/456=9",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q42",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A tank measuring 50 cm by 20 cm by 40 cm was $\\frac{1}{4}$ filled with water as shown below. After some water was added into the tank, the water level in the tank increased to $\\frac{3}{5}$ of the height of the tank. How much water was added into the tank? Express your answer in litres.",
+  "answer": "14",
+  "unit": "ℓ",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid tank 50 x 20 x 40 cm with water at the bottom",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q43",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Zhi Ming, John and Raymond had the same amount of money at first. Zhi Ming spent all his money to buy a shirt and 6 pairs of identical socks. John bought 1 such shirt and a pair of trousers and had ＄72 left. The pair of trousers cost ＄8 more than each pair of socks. (a) What was the cost of the pair of trousers? (b) Raymond only bought 1 such shirt. How much money did he have left?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the cost of the pair of trousers?"
+   },
+   {
+    "part": "b",
+    "text": "Raymond only bought 1 such shirt. How much money did he have left?"
+   }
+  ],
+  "answer": "(a) ＄24 (b) ＄96",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "24",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "96",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q44",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In the figure below, ABCD is a rectangle. DEFG is a square and AGF is a right-angled triangle. AGHD, FHC and EDC are straight lines. (a) Find the area of triangle AGF. (b) Find the total area of the shaded parts.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the area of triangle AGF."
+   },
+   {
+    "part": "b",
+    "text": "Find the total area of the shaded parts."
+   }
+  ],
+  "answer": "(a) 150 cm² (b) 512.5 cm²",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "150",
+    "unit": "cm²"
+   },
+   {
+    "part": "b",
+    "value": "512.5",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with square DEFG, triangle AGF and shaded triangle AFC; 35 cm, 15 cm, 40 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok (reviewed); (a) 1/2x20x15=150; (b) triangle AFC 662.5 - 150 = 512.5; key",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q45",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mrs Ho had a total of 345 red beads and blue beads at first. She sold half of the red beads and bought another 30 blue beads. In the end, she had an equal number of red and blue beads. (a) How many red beads did she have at first? (b) How many more red beads than blue beads did she have at first?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many red beads did she have at first?"
+   },
+   {
+    "part": "b",
+    "text": "How many more red beads than blue beads did she have at first?"
+   }
+  ],
+  "answer": "(a) 250 (b) 155",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "250",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "155",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q46",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The table below shows the bicycle rental charges of two bicycle shops, Anyhow Ride and Superbike. For the first hour or part thereof: Anyhow Ride ＄14.40, Superbike ＄12.00. For every additional $\\frac{1}{2}$ hour or part thereof: Anyhow Ride ＄2.20, Superbike ＄2.80. (a) Suzy rented a bicycle for 3.5 hours from Anyhow Ride. Rashid rented a bicycle for 3.5 hours from Superbike. Who paid more for the rental charge, Suzy or Rashid, and how much more? (b) Each statement below is either true, false or not possible to tell from the information given. For each statement, put a tick to indicate your answer. Statements: (i) Ahmad rented a bicycle from Superbike for 2 hours. He paid ＄17.60 for the bicycle rental charge. (ii) Benny wants to rent a bicycle for more than 2 hours. It is cheaper for him to rent it from Anyhow Ride than from Superbike. (iii) Jian Hao rented a bicycle from Anyhow Ride. Timothy rented a bicycle from Superbike. Both of them rented their bicycles from 6.30 a.m. to 7.40 a.m. on Monday. Jian Hao paid ＄1.80 more than Timothy for the bicycle rental charge.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Suzy rented a bicycle for 3.5 hours from Anyhow Ride. Rashid rented a bicycle for 3.5 hours from Superbike. Who paid more for the rental charge, Suzy or Rashid, and how much more?"
+   },
+   {
+    "part": "b",
+    "text": "Each statement below is either true, false or not possible to tell from the information given. For each statement, put a tick to indicate your answer: (i) Ahmad rented a bicycle from Superbike for 2 hours. He paid ＄17.60 for the bicycle rental charge. (ii) Benny wants to rent a bicycle for more than 2 hours. It is cheaper for him to rent it from Anyhow Ride than from Superbike. (iii) Jian Hao rented a bicycle from Anyhow Ride. Timothy rented a bicycle from Superbike. Both of them rented their bicycles from 6.30 a.m. to 7.40 a.m. on Monday. Jian Hao paid ＄1.80 more than Timothy for the bicycle rental charge."
+   }
+  ],
+  "answer": "(a) Rashid, ＄0.60 more (b) True, Not possible to tell, True",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Rashid paid ＄0.60 more",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "(i) True, (ii) Not possible to tell, (iii) True",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Rate"
+  ],
+  "has_figure": true,
+  "figure_note": "rental charges table and a True/False/Not possible to tell table",
+  "ocr_fixes": [
+   "$ -> ＄",
+   "1/2 read from image",
+   "statement table flattened into text"
+  ],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_Nanyang_EOY_Q47",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Tisha uses circles and triangles to form figures that follow a pattern as shown below. (a) The table below shows the number of circles and triangles for the first four figures. Complete the table for Figure 5. (b) Find the number of triangles in Figure 100. (c) Find the total number of circles and triangles in Figure 25.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "The table below shows the number of circles and triangles for the first four figures. Complete the table for Figure 5."
+   },
+   {
+    "part": "b",
+    "text": "Find the number of triangles in Figure 100."
+   },
+   {
+    "part": "c",
+    "text": "Find the total number of circles and triangles in Figure 25."
+   }
+  ],
+  "answer": "(a) 20 circles, 16 triangles, total 36 (b) 301 (c) 176",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "20 circles, 16 triangles, total 36",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "301",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "176",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "pattern figures 1-4 of circles and triangles with table",
+  "ocr_fixes": [
+   "table values read from image"
+  ],
+  "checked_against_image": [
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

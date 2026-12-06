@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "2025_P5_StHilda_EOY_Q01",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round 36 495 to the nearest thousand.",
+    "options": {
+      "1": "35 000",
+      "2": "36 000",
+      "3": "36 500",
+      "4": "37 000"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option 1 '36.000' -> 35 000 (image)"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q02",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $65 \\times 400$.",
+    "options": {
+      "1": "260",
+      "2": "2600",
+      "3": "26 000",
+      "4": "260 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'\\'Find' cleaned"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q03",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $36 \\times (2 + 4) - 30 \\div 6$.",
+    "options": {
+      "1": "31",
+      "2": "35",
+      "3": "186",
+      "4": "211"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operators rebuilt: '36 x (2+ 4)-30 +6' -> 36 × (2 + 4) − 30 ÷ 6 (key 211)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q04",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is equal to $3\\frac{2}{7}$?",
+    "options": {
+      "1": "$\\frac{6}{7}$",
+      "2": "$\\frac{9}{7}$",
+      "3": "$\\frac{23}{7}$",
+      "4": "$\\frac{32}{7}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q05",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which fraction is in its simplest form?",
+    "options": {
+      "1": "$\\frac{3}{6}$",
+      "2": "$\\frac{4}{7}$",
+      "3": "$\\frac{5}{10}$",
+      "4": "$\\frac{3}{12}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options rebuilt from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q06",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express $2\\frac{3}{20}$ as a decimal.",
+    "options": {
+      "1": "2.32",
+      "2": "2.30",
+      "3": "2.23",
+      "4": "2.15"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option 4 '2.18' -> 2.15 (image)",
+      "fraction from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q07",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Tom received ＄200 as a prize. He gave ＄30 to his father. What percentage of the prize money did Tom give to his father?",
+    "options": {
+      "1": "15%",
+      "2": "30%",
+      "3": "70%",
+      "4": "85%"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ -> ＄",
+      "Q number missing, set to 7"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q08",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, PQ and RS are straight lines. Which two angles are equal?",
+    "options": {
+      "1": "$\\angle b$ and $\\angle d$",
+      "2": "$\\angle b$ and $\\angle c$",
+      "3": "$\\angle a$ and $\\angle d$",
+      "4": "$\\angle a$ and $\\angle c$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two crossing straight lines PQ and RS with angles a, b, c, d",
+    "ocr_fixes": [
+      "Q number missing, set to 8"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q09",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure above shows a right-angled triangle (sides 22 cm, 12 cm, 24 cm). Find the area of the triangle.",
+    "options": {
+      "1": "116 cm$^2$",
+      "2": "132 cm$^2$",
+      "3": "264 cm$^2$",
+      "4": "528 cm$^2$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle with sides 22 cm, 12 cm, 24 cm",
+    "ocr_fixes": [
+      "Q number missing, set to 9"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key; legs 12 and 22)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q10",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A solid cuboid of height 10 cm has a square base of side 4 cm. What is the volume?",
+    "options": {
+      "1": "40 cm$^3$",
+      "2": "160 cm$^3$",
+      "3": "320 cm$^3$",
+      "4": "400 cm$^3$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with height 10 cm and base side 4 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q11",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange the following fractions from the greatest to the smallest.\n$\\frac{7}{12}$, $\\frac{5}{6}$, $\\frac{2}{3}$",
+    "options": {
+      "1": "$\\frac{5}{6}$, $\\frac{2}{3}$, $\\frac{7}{12}$",
+      "2": "$\\frac{7}{12}$, $\\frac{2}{3}$, $\\frac{5}{6}$",
+      "3": "$\\frac{2}{3}$, $\\frac{7}{12}$, $\\frac{5}{6}$",
+      "4": "$\\frac{5}{6}$, $\\frac{7}{12}$, $\\frac{2}{3}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image",
+      "options 3 and 4 inferred (cut off in image); key 1 matches solved answer"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q12",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Siti folds 20 identical origami cranes in 10 minutes. At this rate, how many identical origami cranes can Siti fold in 50 minutes?",
+    "options": {
+      "1": "25",
+      "2": "80",
+      "3": "100",
+      "4": "200"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'4100' -> 100"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q13",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the triangle XYZ below, XY = XZ and $\\angle YXZ = 58^\\circ$.\nFind $\\angle XYZ$.",
+    "options": {
+      "1": "122°",
+      "2": "116°",
+      "3": "64°",
+      "4": "61°"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "isosceles triangle XYZ with 58° at X",
+    "ocr_fixes": [
+      "Q number missing, set to 13"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q14",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table shows the number of black pens and green pens in 4 boxes.\nA: 13 black, 17 green, total 30; B: 14, 14, 28; C: 11, 14, 25; D: 10, 16, 26\nWhich box has the most number of pens?",
+    "options": {
+      "1": "A",
+      "2": "B",
+      "3": "C",
+      "4": "D"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of black and green pens in boxes A-D",
+    "ocr_fixes": [
+      "'D 40' -> 10"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q15",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A pole was 200 cm long. Max painted 60 cm of the pole blue. What percentage of the pole was not painted blue?",
+    "options": {
+      "1": "30%",
+      "2": "40%",
+      "3": "60%",
+      "4": "70%"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q16",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "$\\frac{2}{3}$ of a number is 24. What is $\\frac{1}{2}$ of the number?",
+    "options": {
+      "1": "8",
+      "2": "16",
+      "3": "18",
+      "4": "36"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q17",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Joe had 1.02 kg of sugar at first.\nHe used 450 g of it to bake some cookies.\nHe then packed the remaining sugar equally into 3 containers.\nHow many kilograms of sugar were there in each container?",
+    "options": {
+      "1": "0.15 kg",
+      "2": "0.19 kg",
+      "3": "0.49 kg",
+      "4": "0.57 kg"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q18",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Linda had ＄9. She spent ＄6 on 6 pencils and 12 erasers.\nEach pencil cost 3 times as much as each eraser.\nShe used all her remaining money to buy more pencils of the same kind.\nHow many pencils did Linda buy altogether?",
+    "options": {
+      "1": "5",
+      "2": "11",
+      "3": "21",
+      "4": "27"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options from OCR/image: 5, 11, 21, 27"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q19",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "long",
+    "question": "(a) Write forty thousand and twenty in numerals.\n(b) Use all the digits above to form the smallest 4-digit number. (digits 2, 7, 6, 1)",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Write forty thousand and twenty in numerals."
+      },
+      {
+        "part": "b",
+        "text": "Use all the digits above to form the smallest 4-digit number."
+      }
+    ],
+    "answer": "(a) 40 020; (b) 1267",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "40 020",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "1267",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "four digit cards 2, 7, 6, 1",
+    "ocr_fixes": [
+      "digit '4' read as 1 (answer 1267)"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q20",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Mr Lim had 200 cups for sale. He sold 45% of them last week.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many cups were sold?"
+      },
+      {
+        "part": "b",
+        "text": "How many cups were not sold?"
+      }
+    ],
+    "answer": "(a) 90; (b) 110",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "90",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "110",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "text partly lost in OCR; rebuilt from page image and key"
+    ],
+    "checked_against_image": [
+      12,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q21",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "long",
+    "question": "(a) Express $\\frac{9}{8}$ as a decimal.\n(b) Express 1.48 as a mixed number in the simplest form.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Express $\\frac{9}{8}$ as a decimal."
+      },
+      {
+        "part": "b",
+        "text": "Express 1.48 as a mixed number in the simplest form."
+      }
+    ],
+    "answer": "(a) 1.125; (b) 1 12/25",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1.125",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "1 12/25",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 9/8 inferred from key"
+    ],
+    "checked_against_image": [
+      13,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q22",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{18}{12}$ as a mixed number in the simplest form.",
+    "answer": "1 1/2",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction from key"
+    ],
+    "checked_against_image": [
+      13,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q23",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $3.5 \\div 200$. Express your answer as a decimal.",
+    "answer": "0.0175",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+' -> '÷'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q24",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is not drawn to scale.\nFind the volume of water in the tank.",
+    "answer": "480",
+    "unit": "cm$^3$",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "tank 15 cm by 4 cm, 20 cm tall, empty part 12 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q25",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, ABC is a straight line.\nFind $\\angle x$.",
+    "answer": "22",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "straight line ABC with angles 113° and 45°",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q26",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The trapezium below is not drawn to scale. $\\angle RST = 80^\\circ$ and $\\angle STU = 115^\\circ$. Find $\\angle a$.",
+    "answer": "100",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "trapezium RSTU with angles 80° and 115°",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q27",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Julia saves ＄3000 in the bank for one year. The interest rate is 2% per year. How much money will she have in the bank after 1 year?",
+    "answer": "3060",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'4 year' -> '1 year' (key)",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q28",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The chart below shows the bottles of fruit juices sold at a stall for one week.\nA total of 240 bottles of fruit juices were sold for two of the flavours.\nName the two flavours.",
+    "answer": "Orange and Pineapple",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar chart of bottles of juice sold: Orange, Apple, Watermelon, Mango, Pineapple",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q29",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the Art Club, $\\frac{3}{5}$ of the students are girls and the remaining are boys. $\\frac{3}{4}$ of the boys like painting.\nWhat fraction of the students are boys in the Art Club who do not like painting?",
+    "answer": "1/10",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions 3/5 and 3/4 reconstructed from key working"
+    ],
+    "checked_against_image": [
+      17,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q30",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The diagram below, not drawn to scale, is made up of 4 equilateral triangles overlapping one another.\nFind the sum of $\\angle a + \\angle b + \\angle c + \\angle d$.",
+    "answer": "240",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "4 overlapping equilateral triangles with angles a, b, c, d",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q31",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jordan shared some sweets among his friends. He gave $\\frac{1}{4}$ of the sweets to Amy, $\\frac{1}{3}$ of the sweets to Lucy, and kept the remaining 20 sweets for himself. How many sweets did Jordan have at first?",
+    "answer": "48",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 numbered 31"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q32",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jane bought 1.2 kg of cherries. How much did she pay for them?\n＄0.90 for every 100 g",
+    "answer": "10.80",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2 numbered 32"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q33",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, AEB and CED are straight lines. $\\angle DEF$ is a right angle. Find $\\angle x$.",
+    "answer": "75",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "lines AEB and CED with ray EF, right angle DEF",
+    "ocr_fixes": [
+      "Paper 2 Q3 numbered 33"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q34",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of a right-angled triangle XYZ and an isosceles triangle PQZ. PQ = PZ. $\\angle QPZ$ is 130°. Find $\\angle YXZ$.",
+    "answer": "65",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle XYZ joined to isosceles triangle PQZ",
+    "ocr_fixes": [
+      "Paper 2 Q4 numbered 34"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q35",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph shows the number of 4 different brands of air purifiers sold at a shop. The bar for Brand X sold is not drawn.\nThe total number of air purifiers sold was 154.\nDraw the bar that shows the number of Brand X sold.",
+    "answer": "18 (draw the bar for Brand X up to 18)",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of air purifiers sold: Brands W, X, Y, Z",
+    "ocr_fixes": [
+      "Paper 2 Q5 numbered 35"
+    ],
+    "checked_against_image": [
+      22,
+      33
+    ],
+    "answer_check": "ok (key: 18); drawing",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q36",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The table shows the rates for renting a bicycle from a shop.\nFor the first hour or part thereof ＄3\nFor every additional $\\frac{1}{2}$ hour or part thereof ＄2.20\nKaren paid ＄11.80 for renting a bicycle. She rented the bicycle at 1.30 pm. What was the latest possible time she returned the bicycle?",
+    "answer": "4.30",
+    "unit": "pm",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table of bicycle rental rates",
+    "ocr_fixes": [
+      "Paper 2 Q6 numbered 36",
+      "1/2 hour from image"
+    ],
+    "checked_against_image": [
+      23,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q37",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mrs Raju baked some apple pies and banana pies for sale from Monday to Thursday. Figure 1 shows the total number of apple pies and banana pies sold. Figure 2 shows the total number of apple pies and banana pies left unsold.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many apple pies and banana pies did Mrs Raju bake on Wednesday and Thursday?"
+      },
+      {
+        "part": "b",
+        "text": "1 banana pie was sold for every 2 apple pies sold on Monday. How many apple pies were sold on Monday?"
+      }
+    ],
+    "answer": "(a) 132; (b) 16",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "132",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "16",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two bar/line graphs: pies sold (Figure 1) and pies unsold (Figure 2), Mon-Thu",
+    "ocr_fixes": [
+      "Paper 2 Q7 numbered 37"
+    ],
+    "checked_against_image": [
+      24,
+      33
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q38",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The pie chart shows how Ari spends her weekly pocket money of ＄72. AB is a straight line.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Complete the table. Food and Drinks / Transport / Savings (Pocket Money ＄)"
+      },
+      {
+        "part": "b",
+        "text": "How much more money does she spend on food and drinks than transport?"
+      }
+    ],
+    "answer": "(a) 36; 30; 6; (b) 6",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "36; 30; 6",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "6",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: Food and Drinks (half), Transport, Savings; AB straight line",
+    "ocr_fixes": [
+      "Paper 2 Q8 numbered 38"
+    ],
+    "checked_against_image": [
+      25,
+      33
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q39",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Siti had a total of 20 pieces of two-dollar and five-dollar notes. Peter had 13 pieces of two-dollar notes and 10 pieces of five-dollar notes. Peter had ＄12 more than Siti.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the amount of money Peter had?"
+      },
+      {
+        "part": "b",
+        "text": "How many two-dollar notes did Siti have?"
+      }
+    ],
+    "answer": "(a) 76; (b) 12",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "76",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "12",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q9 numbered 39"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q40",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "May's monthly salary is ＄4200. She spends 10% of her monthly salary on transport, 30% of it on food and saves the rest.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much money does she save each month?"
+      },
+      {
+        "part": "b",
+        "text": "How much more money does she spend on food than transport?"
+      }
+    ],
+    "answer": "(a) 2520; (b) 840",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2520",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "840",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q10 numbered 40"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q41",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure below, ABCD is a rectangle and CED is a right-angled triangle with sides measuring 20 cm, 21 cm and 29 cm. The perimeter of the shaded part is 3.06 m. What is the area of the shaded part?",
+    "answer": "3212",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with right-angled triangle CED (20 cm, 21 cm, 29 cm), shaded part",
+    "ocr_fixes": [
+      "Paper 2 Q11 numbered 41",
+      "question text recovered from page image (OCR gap)"
+    ],
+    "checked_against_image": [
+      28,
+      34
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q42",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Ahmad has a piece of paper ABCD in the shape of a parallelogram. He folded it along the line DE as shown below. $\\angle BED = 101^\\circ$ and $\\angle CBE = 120^\\circ$. Find $\\angle p$.",
+    "answer": "38",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "folded parallelogram ABCD along line DE",
+    "ocr_fixes": [
+      "Paper 2 Q12 numbered 42"
+    ],
+    "checked_against_image": [
+      34
+    ],
+    "answer_check": "ok (key); figure not opened",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q43",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Muthu and Siti had the same number of stickers at first. Muthu gave away $\\frac{2}{3}$ of his stickers and Siti gave away $\\frac{5}{12}$ of her stickers. Muthu had 135 fewer stickers left than Siti. What was the total number of stickers Muthu and Siti had at first?",
+    "answer": "1080",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q13 numbered 43",
+      "fractions 2/3 and 5/12 from image"
+    ],
+    "checked_against_image": [
+      30,
+      34
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q44",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "A rectangular tank was $\\frac{3}{4}$ filled with water. A cubical container of sides 12 cm was completely filled with water. Water from the cubical container was poured into the rectangular tank to fill it to the brim without spilling. How many millilitres of water was left in the cubical container in the end?",
+    "answer": "486",
+    "unit": "mℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular tank (12 cm by 18 cm by 23 cm) and cubical container of side 12 cm",
+    "ocr_fixes": [
+      "Paper 2 Q14 numbered 44",
+      "fraction 3/4 and tank size from key"
+    ],
+    "checked_against_image": [
+      31,
+      34
+    ],
+    "answer_check": "ok (key); fraction from key working",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_StHilda_EOY_Q45",
+    "grade": "P5",
+    "year": "2025",
+    "school": "St. Hilda's",
+    "exam": "EOY",
+    "source": "(St. Hilda's) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-StHilda.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Alicia had some money at first.\nShe spent ＄12.60 on 3 notebooks and 6 pencils.\nShe wanted to buy another notebook, but was short of ＄0.80.\nInstead, she bought 1 more pencil and had ＄0.70 left.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the cost of one notebook?"
+      },
+      {
+        "part": "b",
+        "text": "How much money did Alicia have at first?"
+      }
+    ],
+    "answer": "(a) 2.40; (b) 14.20",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2.40",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "14.20",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q15 numbered 45"
+    ],
+    "checked_against_image": [
+      34
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "high"
+  }
+]

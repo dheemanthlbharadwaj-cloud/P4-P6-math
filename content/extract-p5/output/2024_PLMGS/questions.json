@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "2024_P5_PLMGS_EOY_Q01",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 2,
+    "section": "Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is twenty-five thousand and forty in numerals?",
+    "options": {
+      "1": "2540",
+      "2": "25 040",
+      "3": "25 400",
+      "4": "250040"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:25 040",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q02",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 2,
+    "section": "Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is a common multiple of 4 and 6?",
+    "options": {
+      "1": "10",
+      "2": "12",
+      "3": "16",
+      "4": "18"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR '67' read as 6"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:12",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q03",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 2,
+    "section": "Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express 1 1/5 as a decimal.",
+    "options": {
+      "1": "4.1",
+      "2": "1.14",
+      "3": "1.20",
+      "4": "1.25"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question number reads '12'; read as mixed fraction 1 1/5 to match option 1.20 in key"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key 3 (1.20) matches 1 1/5",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q04",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure is divided into 20 equal parts. What percentage of the figure is shaded?",
+    "options": {
+      "1": "25%",
+      "2": "20%",
+      "3": "5%",
+      "4": "4%"
+    },
+    "answer_key": "1",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "figure divided into 20 equal parts with shading",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: key 1 (25%); shaded 5 of 20 confirmed on image",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q05",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A solid cuboid of height 10 cm has a square base of side 2 cm. What is its volume?",
+    "options": {
+      "1": "20 cm³",
+      "2": "40 cm³",
+      "3": "120 cm³",
+      "4": "200 cm³"
+    },
+    "answer_key": "2",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with 10 cm height and 2 cm square base",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:2 x 2 x 10 = 40",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q06",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A printer takes 2 min to print 3 posters. At the same rate, how long will it take to print 27 posters?",
+    "options": {
+      "1": "6 min",
+      "2": "9 min",
+      "3": "16 min",
+      "4": "18 min"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:27/3 x 2 = 18",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q07",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "For triangle ACD below, name the base that is related to height AB.",
+    "options": {
+      "1": "AC",
+      "2": "CD",
+      "3": "DA",
+      "4": "DB"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ACD with height AB dropped to base line extended through C",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:AB perpendicular to line DCB, so base CD",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q08",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure, PQ and RS are straight lines. Which two angles are equal?",
+    "options": {
+      "1": "∠a and ∠c",
+      "2": "∠a and ∠d",
+      "3": "∠b and ∠c",
+      "4": "∠b and ∠d"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "lines PQ and RS crossing with angles a, b, c, d",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:a and c are vertically opposite",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q09",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure below shows 16 squares. What is the least number of squares that must be shaded so that the line XY becomes a line of symmetry?",
+    "options": {
+      "1": "5",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "4 by 4 grid of squares with line XY",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "key 3 from key sheet; not re-derived",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q10",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The graph below shows the number of buns sold by a shop from Monday to Wednesday. The number of buns sold increased by 40 from Monday to Tuesday and decreased by 20 from Tuesday to Wednesday. Which graph shows the number of buns sold from Monday to Wednesday?",
+    "options": {
+      "1": "graph 1",
+      "2": "graph 2",
+      "3": "graph 3",
+      "4": "graph 4"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "four line graphs of buns sold Mon to Wed",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "key 3 from key sheet; graph reasoning: rise then fall",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q11",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A roll of tape is made up of white, grey and black segments. Each segment is 1 cm long. The segments follow a repeated pattern. A piece of tape 60 cm long is cut from the roll. In that piece, how many grey segments are there?",
+    "options": {
+      "1": "12",
+      "2": "15",
+      "3": "20",
+      "4": "24"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "tape of segments in repeated white/grey/black pattern",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "key 4 from key sheet; pattern not re-derived",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q12",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "During a sale, a dress was sold at a discount of 20%. What was the price of the dress after the discount?",
+    "options": {
+      "1": "＄18",
+      "2": "＄54",
+      "3": "＄70",
+      "4": "＄72"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "dress with original price ＄90 and 20% discount",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:90 x 0.8 = 72",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q13",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of 4 identical small rectangles. The length of each small rectangle is 12 cm. What is the area of the figure?",
+    "options": {
+      "1": "144 cm²",
+      "2": "192 cm²",
+      "3": "288 cm²",
+      "4": "576 cm²"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "figure of 4 identical small rectangles, length 12 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "key 3 from key sheet; not re-derived",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q14",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A group of children was asked to choose their favourite canteen stall. 55% of the children chose Korean food and Japanese food. Part of the table is covered by an ink blot. Thai Food 16, Western Food 20. What was the total number of children who chose Korean food and Japanese food?",
+    "options": {
+      "1": "32",
+      "2": "36",
+      "3": "44",
+      "4": "48"
+    },
+    "answer_key": "3",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR of stem ink-blot line reconstructed from the table values"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:16 + 20 = 36 is 45%, total 80, 55% = 44",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q15",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Tanya needs 23 pieces of rope for some outdoor activities. Each piece of rope needs to be 4 m in length. Rope is sold in coils of 8 m each. What is the least number of coils of rope that Tanya needs to buy?",
+    "options": {
+      "1": "12",
+      "2": "14",
+      "3": "9",
+      "4": "8"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "piece length OCR'd as '3 min'; read as 4 m to match key 1 (12 coils)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "23 x 4 = 92 m, 92/8 = 11.5 so 12 coils (key 1); with 3 m pieces the answer would be 9 (option 3)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q16",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 1/4 − 1/6 (OCR: '14 - 476').",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "stem OCR garbled"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: stem OCR garbled, key text unreadable; not solved",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q17",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the missing number in the box. 12 : 16 = 18 : [ ]",
+    "answer": "24",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:12:16 = 3:4, 18:24",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q18",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 10,
+    "section": "Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Aileen painted her room from 9.30 a.m. to 11.15 a.m. How much time did Aileen spend painting her room? Give your answer in h and min.",
+    "answer": "1 h 45 min",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:9.30 to 11.15 = 1 h 45 min",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q19",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+    "answer": "60",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle with base 15 cm and height 8 cm",
+    "ocr_fixes": [
+      "side labels read from key: 8 cm and 15 cm"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: 1/2 x 8 x 15 = 60",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q20",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Measure and write down the size of ∠XYZ.",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle XYZ drawn for measuring",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: needs protractor measurement of figure, not measured",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q21",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Round 15 742 to the nearest thousand. (b) Nicole listed the factors of 45 as 1, 5, 9, 45. She missed out two factors. What were the two missing factors?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Round 15 742 to the nearest thousand."
+      },
+      {
+        "part": "b",
+        "text": "Nicole listed the factors of 45 as 1, 5, 9, 45. What were the two missing factors?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "16000",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "3 and 15",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:(a) 16000; (b) factors of 45 are 1,3,5,9,15,45",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q22",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Find the value of 1/2 x 3/4 (OCR garbled: '2 * 4'). (b) Find the value of 5.24 x 7. Give your answer correct to 1 decimal place.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of the fraction product (read from image not done)."
+      },
+      {
+        "part": "b",
+        "text": "Find the value of 5.24 x 7, correct to 1 decimal place."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "b",
+        "value": "36.7",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "part (a) fraction not legible in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: part (a) numbers garbled in OCR, key shows 1 x 3 over something, part (b) solved 36.68 -> 36.7",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q23",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Lim had 220 dolls for sale. She sold 35% of them last week. How many dolls did she sell last week?",
+    "answer": "77",
+    "unit": "dolls",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:35% of 220 = 77",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q24",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "EFGH is a square piece of paper. Four identical triangles are cut out as shown. The remaining piece of paper has an area of 92 cm². What is the area of the square piece of paper?",
+    "answer": "100",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "square EFGH with four corner triangles, side 2 cm legs",
+    "ocr_fixes": [
+      "answer stated as area; side 10 cm"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: each triangle 2 cm², four = 8, total 100 cm² (side 10 cm)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q25",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(a) Name the smallest angle. (b) Name the two angles that are greater than 90°.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Name the smallest angle."
+      },
+      {
+        "part": "b",
+        "text": "Name the two angles that are greater than 90°."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "d",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "a and c",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with labelled angles a, b, c, d",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "key sheet: (a) d; (b) a and c, figure not reopened",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q26",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Anna has a number of paper clips in three colours: blue, red and green. 3/... of the paper clips are blue. The number of red paper clips is half the number of blue paper clips. What fraction of the paper clips are green? Give your answer in the simplest form.",
+    "answer": "1/6",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "blue fraction not legible in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: key ends with green = 3/18 = 1/6; blue fraction not legible in OCR",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q27",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows how much a company charges for a cleaning job. First 2 hours ＄110; every additional hour ＄30. Teresa paid the company ＄200 for a cleaning job. How many hours of cleaning did she pay for?",
+    "answer": "5",
+    "unit": "h",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved:(200-110)/30 = 3 extra, total 5 h",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q28",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "long",
+    "question": "3 of the books were borrowed in February. Draw and shade the bar that shows the number of books borrowed in April.",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph Jan to April, no scale numbers",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: drawing task, no answer value",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q29",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The average number of books borrowed for the 4 months was 54. How many books were borrowed in January?",
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph Jan to April",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: key partly legible (total 18 units, April 7 units); Jan value not determined",
+    "confidence": "low",
+    "figure_ref": "2024_P5_PLMGS_EOY_Q28"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q30",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In Figure 1, ABCD is a rectangle with a perimeter of 48 cm. Three such rectangles are joined to form rectangle WXYZ in Figure 2. The perimeter of WXYZ is 120 cm. What is the length of AB?",
+    "answer": "18",
+    "unit": "cm",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD and rectangle WXYZ of three joined rectangles",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: L+W = 24; 3L+W = 60; L = 18",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q31",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sarah bought 5 bottles of water and 4 buns for ＄21.20. Agnes bought 1 bottle of water and 1 bun for ＄4.50. How much did 1 bottle of water cost?",
+    "answer": "3.20",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q1 renumbered 31"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:1 bun 1.30, water 3.20",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q32",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Three friends shared the cost of 800 g of cookies in the ratio 1 : 4 : 5. 100 g cost ＄8.25. What was the cost for the smallest share?",
+    "answer": "6.60",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q2 renumbered 32"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:80 g x 8.25/100 = 6.60",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q33",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the price of the chair after adding 9% GST? (Price before GST: ＄370)",
+    "answer": "403.30",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "price before GST label",
+    "ocr_fixes": [
+      "printed Paper 2 Q3 renumbered 33; price read from key 370"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:370 x 1.09 = 403.30",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q34",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The following solid is made up of 8 unit cubes. Draw the top and side views of the solid on the square grid below.",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 8 unit cubes with top, front, side labels",
+    "ocr_fixes": [
+      "printed Paper 2 Q4 renumbered 34"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: drawing task, no answer value",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q35",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 3,
+    "question_type": "short",
+    "question": "ACD is a right-angled triangle. BCE is an equilateral triangle. BEA is an isosceles triangle with AB = BE. B is the mid-point of AC. For each statement, tick True, False or Not possible to tell: (i) AEC is a right-angled triangle. (ii) ∠CAE is the same as ∠DCE. (iii) The area of triangle BEC is greater than the area of triangle ABE.",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles",
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right triangle ACD with equilateral BCE and isosceles BEA",
+    "ocr_fixes": [
+      "printed Paper 2 Q5 renumbered 35"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: tick columns not legible in OCR",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q36",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "short",
+    "question": "The fee for parking a car at a mall: first hour ＄4.50; every additional 30 min or less ＄2.00. (a) Mrs Wu parked from 10.40 a.m. to 12.05 p.m. How much was her parking fee? (b) Mrs Lim paid ＄18.50 and left at 3.15 p.m. What was the earliest time she drove into the carpark?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much was Mrs Wu's parking fee?"
+      },
+      {
+        "part": "b",
+        "text": "What would be the earliest time Mrs Lim drove into the carpark?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "6.50",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "10:45 a.m.",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q6 renumbered 36"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:(a) 4.50+2.00; (b) 18.50-4.50 = 14 = 7 blocks = 3.5 h, plus 1 h = 4.5 h before 3.15 p.m.",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q37",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 4,
+    "question_type": "short",
+    "question": "The bar graph shows the number of stickers that three girls had collected (Pauline, Teresa, May). (a) What was the average number of stickers the 3 girls had collected? (b) Bryan joined and the average of the four children was 26 more than the average of the three girls. How many stickers did Bryan collect?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Average number of stickers of the 3 girls."
+      },
+      {
+        "part": "b",
+        "text": "How many stickers did Bryan collect?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "160",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "264",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of stickers for Pauline, Teresa and May",
+    "ocr_fixes": [
+      "printed Paper 2 Q7 renumbered 37"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: bars 100 + 260 + 120 = 480, avg 160; 4 x 186 - 480 = 264 (bar values from key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q38",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "short",
+    "question": "16 pots of flowers are arranged at an equal distance apart along three sides AB, BC and CD of a rectangular flowerbed. The breadth of the flowerbed is 98 cm. What is the length of BC?",
+    "answer": "539",
+    "unit": "cm",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular flowerbed with pots along AB, BC, CD",
+    "ocr_fixes": [
+      "printed Paper 2 Q8 renumbered 38"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: working 49 x 11 = 539 cm; method not re-derived",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q39",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "short",
+    "question": "A box contained black pens and red pens. The number of black pens was a fraction of the number of red pens. After some black and red pens were sold, 117 pens were left. (a) What fraction of the pens were sold? (b) What was the total number of pens in the box at first?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the pens were sold? Leave in simplest form."
+      },
+      {
+        "part": "b",
+        "text": "What was the total number of pens in the box at first?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "17/30",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "270",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q9 renumbered 39",
+      "fraction statement in the stem garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: 13 units = 117, 1 unit = 9, total 30 units = 270; sold 17/30; OCR of ratio fractions garbled",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q40",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "short",
+    "question": "Mr Goh had an equal number of apples and oranges. He gave 121 apples and 27 oranges to Nicole. He then gave the remaining fruits to Suki. The number of oranges Suki received was thrice the number of apples. (a) How many apples did Suki receive? (b) How many fruits did Mr Goh have at first?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many apples did Suki receive?"
+      },
+      {
+        "part": "b",
+        "text": "How many fruits did Mr Goh have at first?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "47",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "336",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q10 renumbered 40"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:(a) A-27 = 3(A-121) so A = 168, apples to Suki 47; (b) 2 x 168 = 336",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q41",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "short",
+    "question": "Every student in a camp signed up for one activity. 25% signed up for Soccer. The ratio of Basketball to Dance students was 4 : 1. (a) What percentage signed up for Dance? (b) There were 320 students. 15% of Soccer students were girls. How many boys signed up for Soccer?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What percentage of the students signed up for Dance?"
+      },
+      {
+        "part": "b",
+        "text": "How many boys signed up for Soccer?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "15",
+        "unit": "%"
+      },
+      {
+        "part": "b",
+        "value": "68",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q11 renumbered 41"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:75% for Basketball+Dance, Dance 15%; soccer 80, boys 85% x 80 = 68",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q42",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "short",
+    "question": "Andy and Betty each have a rectangular tank (54 cm, 65 cm and 26 cm dimensions). (a) Andy fills his tank completely. What is the volume of water in the tank? Give your answer in ℓ and mℓ. (b) Betty puts as many 3-cm cubes as possible into her empty tank. What is the greatest number of cubes the tank can hold?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Volume of water in Andy's tank."
+      },
+      {
+        "part": "b",
+        "text": "Greatest number of 3-cm cubes in Betty's tank."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "91.26",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "3024",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular tank with dimensions 65 cm, 54 cm and 26 cm",
+    "ocr_fixes": [
+      "printed Paper 2 Q12 renumbered 42"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:65 x 26 x 54 = 91 260 cm³ = 91 ℓ 260 mℓ; 21 x 8 x 18 = 3024",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q43",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "short",
+    "question": "ABCD is a rhombus. AGC is a straight line. Angles 68° and 73° are marked. (a) Find ∠BAC. (b) Find ∠EGA.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠BAC."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠EGA."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "56",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "163",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus ABCD with diagonal AGC, angles 68 and 73",
+    "ocr_fixes": [
+      "printed Paper 2 Q13 renumbered 43"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: (a) 112/2 = 56; (b) 180-56-107 = 17, 180-17 = 163; (b) not re-derived from figure",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q44",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "short",
+    "question": "There were 442 guests at a party. After some of the men and some of the women left, there were an equal number of men and women remaining. (a) How many women left the party? (b) How many guests remained at the party?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many women left the party?"
+      },
+      {
+        "part": "b",
+        "text": "How many guests remained at the party?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "b",
+        "value": "208",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q14 renumbered 44",
+      "fractions of men and women leaving garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: 17 units = 442, 1 unit = 26, remaining 8 units = 208; (a) fraction for women not legible, not determined",
+    "confidence": "low"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q45",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "short",
+    "question": "In the figure, ABCD is a parallelogram and EBF is a straight line. ∠CBE = 154°, ∠BCD = 55° and ∠DBF = 28°. (a) Find ∠CBA. (b) Find ∠BDA. (c) Circle the words that describe triangle ABD: is / is not an isosceles triangle because it has / does not have 2 equal angles.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠CBA."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠BDA."
+      },
+      {
+        "part": "c",
+        "text": "Circle the words that describe triangle ABD correctly."
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "125",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "81",
+        "unit": "°"
+      },
+      {
+        "part": "c",
+        "value": "is not; does not have",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with line EBF",
+    "ocr_fixes": [
+      "printed Paper 2 Q15 renumbered 45"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:(a) 180-55 = 125; (b) key 81; (c) key",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q46",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 34,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "short",
+    "question": "Mavin and Rene used straws to make squares (8 straws each) and triangles (6 straws each). (a) Mavin used the same number of straws for some squares and some triangles, fewer than 50 straws for each shape. What was the greatest number of straws he used for the triangles? (b) How many squares did Mavin make? (c) Rene made 7 more squares than triangles. The total number of straws she used was 462. How many squares did she make?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Greatest number of straws used for triangles."
+      },
+      {
+        "part": "b",
+        "text": "How many squares did Mavin make?"
+      },
+      {
+        "part": "c",
+        "text": "How many squares did Rene make?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "48",
+        "unit": "straws"
+      },
+      {
+        "part": "b",
+        "value": "6",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "36",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "squares and triangles made of straws",
+    "ocr_fixes": [
+      "printed Paper 2 Q16 renumbered 46"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved:(a) 48; (b) 6; (c) 7x8 = 56, 462-56 = 406, 406/14 = 29 triangles, squares 36",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_PLMGS_EOY_Q47",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Paya Lebar Methodist Girls'",
+    "exam": "EOY",
+    "source": "(Paya Lebar Methodist Girls') (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-PLMGS.pdf",
+    "source_pdf_page": 36,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 4,
+    "question_type": "short",
+    "question": "Alice paid 2/5 of the cost of a gift. Ben paid 7/10 of the remaining cost. Chris paid ＄18 more than Ben. Dion paid ＄66 for the remaining cost. (a) What was the total amount Ben, Chris and Dion paid? (b) How much did the gift cost?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Total amount Ben, Chris and Dion paid."
+      },
+      {
+        "part": "b",
+        "text": "How much did the gift cost?"
+      }
+    ],
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "210",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "350",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "printed Paper 2 Q17 renumbered 47",
+      "fractions read from key only"
+    ],
+    "checked_against_image": [],
+    "answer_check": "key: 66+18=84 = 4 units, total 210; 210 / (3/5) = 350; fractions read from key (2/5, 7/10 as OCR allowed)",
+    "confidence": "medium"
+  }
+]

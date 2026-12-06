@@ -1,0 +1,481 @@
+{
+ "2025_P5_MahaBodhi_EOY_Q04": {
+  "bbox": [
+   587,
+   647,
+   1658,
+   925
+  ],
+  "size": [
+   1071,
+   278
+  ],
+  "whited_words": [
+   "|",
+   "|",
+   "|"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   459,
+   1700
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q06": {
+  "bbox": [
+   739,
+   643,
+   1780,
+   1227
+  ],
+  "size": [
+   1041,
+   584
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   508,
+   1869
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q07": {
+  "bbox": [
+   588,
+   1984,
+   1392,
+   2175
+  ],
+  "size": [
+   804,
+   191
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1869,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q08": {
+  "bbox": [
+   578,
+   629,
+   1674,
+   1460
+  ],
+  "size": [
+   1096,
+   831
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   462,
+   2079
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q10": {
+  "bbox": [
+   538,
+   733,
+   1577,
+   1430
+  ],
+  "size": [
+   1039,
+   697
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   503,
+   2012
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q12": {
+  "bbox": [
+   827,
+   610,
+   1503,
+   1176
+  ],
+  "size": [
+   676,
+   566
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   477,
+   1956
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q14": {
+  "bbox": [
+   574,
+   638,
+   2102,
+   2477
+  ],
+  "size": [
+   1528,
+   1839
+  ],
+  "whited_words": [
+   "Which",
+   "of",
+   "the",
+   "following",
+   "bar",
+   "graphs",
+   "shows",
+   "the",
+   "mass",
+   "of",
+   "recyclables",
+   "collected?",
+   "(2)",
+   "(4)"
+  ],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   530,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q15": {
+  "bbox": [
+   750,
+   688,
+   1366,
+   1339
+  ],
+  "size": [
+   616,
+   651
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   469,
+   1969
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q17": {
+  "bbox": [
+   893,
+   1129,
+   1597,
+   1795
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q18": {
+  "bbox": [
+   460,
+   525,
+   2135,
+   2712
+  ],
+  "page": 12,
+  "manual": true,
+  "whited": [
+   [
+    460,
+    1395,
+    2135,
+    1540
+   ],
+   [
+    540,
+    2690,
+    1530,
+    2712
+   ]
+  ]
+ },
+ "2025_P5_MahaBodhi_EOY_Q22": {
+  "bbox": [
+   674,
+   651,
+   1505,
+   1222
+  ],
+  "size": [
+   831,
+   571
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   470,
+   1735
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q23": {
+  "bbox": [
+   530,
+   1930,
+   1190,
+   2270
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q24": {
+  "bbox": [
+   502,
+   779,
+   1176,
+   1166
+  ],
+  "size": [
+   674,
+   387
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   481,
+   1491
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q25": {
+  "bbox": [
+   585,
+   1638,
+   1345,
+   2440
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q26": {
+  "bbox": [
+   349,
+   697,
+   2143,
+   1544
+  ],
+  "size": [
+   1794,
+   847
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   471,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q28": {
+  "bbox": [
+   505,
+   1605,
+   1270,
+   2265
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q29": {
+  "bbox": [
+   692,
+   596,
+   1782,
+   938
+  ],
+  "page": 19,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q30": {
+  "bbox": [
+   1215,
+   670,
+   2030,
+   1435
+  ],
+  "page": 20,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q33": {
+  "bbox": [
+   540,
+   745,
+   1425,
+   1225
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q34": {
+  "bbox": [
+   470,
+   775,
+   2180,
+   1930
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q35": {
+  "bbox": [
+   583,
+   658,
+   1955,
+   1583
+  ],
+  "size": [
+   1372,
+   925
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   503,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q37": {
+  "bbox": [
+   834,
+   701,
+   1713,
+   1669
+  ],
+  "size": [
+   879,
+   968
+  ],
+  "whited_words": [],
+  "ink_regions": 7,
+  "column_x": null,
+  "picture_options": false,
+  "page": 27,
+  "band": [
+   438,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P5_MahaBodhi_EOY_Q38": {
+  "bbox": [
+   620,
+   618,
+   2035,
+   1545
+  ],
+  "page": 29,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q40": {
+  "bbox": [
+   490,
+   645,
+   2180,
+   1325
+  ],
+  "page": 31,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q41": {
+  "bbox": [
+   860,
+   755,
+   1660,
+   1180
+  ],
+  "page": 32,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q43": {
+  "bbox": [
+   830,
+   955,
+   1495,
+   1625
+  ],
+  "page": 34,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P5_MahaBodhi_EOY_Q44": {
+  "bbox": [
+   462,
+   528,
+   2200,
+   1422
+  ],
+  "page": 35,
+  "manual": true,
+  "whited": [
+   [
+    480,
+    912,
+    1140,
+    978
+   ]
+  ]
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "2023_P5_MarisStella_EOY_Q04": {
+  "bbox": [
+   1177,
+   558,
+   1355,
+   847
+  ],
+  "size": [
+   178,
+   289
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   442,
+   1003
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_MarisStella_EOY_Q06": {
+  "bbox": [
+   462,
+   1659,
+   1570,
+   1969
+  ],
+  "size": [
+   1108,
+   310
+  ],
+  "whited_words": [
+   "2.0"
+  ],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   1555,
+   2421
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q07": {
+  "bbox": [
+   1565,
+   2503,
+   1784,
+   2938
+  ],
+  "size": [
+   219,
+   435
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   2421,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q09": {
+  "bbox": [
+   468,
+   1053,
+   1911,
+   1600
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q11": {
+  "bbox": [
+   481,
+   483,
+   1489,
+   1085
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q15": {
+  "bbox": [
+   770,
+   1190,
+   1290,
+   1640
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q23": {
+  "bbox": [
+   588,
+   613,
+   1355,
+   1009
+  ],
+  "size": [
+   767,
+   396
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2006,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   436,
+   1813
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q25": {
+  "bbox": [
+   681,
+   579,
+   1212,
+   850
+  ],
+  "size": [
+   531,
+   271
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2017,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   346,
+   1636
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q26": {
+  "bbox": [
+   384,
+   1720,
+   1467,
+   1913
+  ],
+  "size": [
+   1083,
+   193
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2017,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1636,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q27": {
+  "bbox": [
+   350,
+   530,
+   1795,
+   1860
+  ],
+  "size": [
+   1445,
+   1330
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1995,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   392,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q28": {
+  "bbox": [
+   180,
+   575,
+   1880,
+   1495
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q29": {
+  "bbox": [
+   372,
+   615,
+   2030,
+   1499
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q30": {
+  "bbox": [
+   465,
+   585,
+   1297,
+   1296
+  ],
+  "size": [
+   832,
+   711
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2031,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   375,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q31": {
+  "bbox": [
+   421,
+   619,
+   1211,
+   1053
+  ],
+  "size": [
+   790,
+   434
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": 2058,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   536,
+   1482
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q32": {
+  "bbox": [
+   425,
+   1685,
+   1599,
+   2453
+  ],
+  "size": [
+   1174,
+   768
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2058,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   1482,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q33": {
+  "bbox": [
+   408,
+   540,
+   1544,
+   1023
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q34": {
+  "bbox": [
+   330,
+   1855,
+   1940,
+   3028
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q35": {
+  "bbox": [
+   350,
+   428,
+   1714,
+   1266
+  ],
+  "size": [
+   1364,
+   838
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2004,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   307,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q41": {
+  "bbox": [
+   260,
+   597,
+   1806,
+   1583
+  ],
+  "page": 29,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q43": {
+  "bbox": [
+   438,
+   555,
+   1228,
+   1389
+  ],
+  "page": 31,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_MarisStella_EOY_Q44": {
+  "bbox": [
+   510,
+   410,
+   1943,
+   897
+  ],
+  "size": [
+   1433,
+   487
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": 2034,
+  "picture_options": false,
+  "page": 32,
+  "band": [
+   297,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_MarisStella_EOY_Q47": {
+  "bbox": [
+   421,
+   575,
+   1464,
+   1798
+  ],
+  "size": [
+   1043,
+   1223
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2070,
+  "picture_options": false,
+  "page": 35,
+  "band": [
+   294,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

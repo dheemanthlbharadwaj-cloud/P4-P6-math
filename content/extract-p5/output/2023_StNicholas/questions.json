@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "2023_P5_StNicholas_EOY_Q01",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In which one of the following numbers does the digit 5 have a value of 50 000?",
+    "options": {
+      "1": "1243 506",
+      "2": "3705 291",
+      "3": "4658 120",
+      "4": "6582 437"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option digits as printed (OCR)"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q02",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which one of the following fractions is smaller than $\\frac{3}{4}$?",
+    "options": {
+      "1": "$\\frac{?}{}$",
+      "2": "$\\frac{?}{}$",
+      "3": "$\\frac{?}{}$",
+      "4": "$\\frac{?}{}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction options not legible in OCR"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "unsure: option fractions not legible in OCR; key 1 only",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q03",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the missing number in the box?",
+    "options": {
+      "1": "0.8",
+      "2": "1.8",
+      "3": "18",
+      "4": "180"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'16 + ... = 17.8' equation garbled in OCR"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "unsure: equation text garbled in OCR; key 3 only",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q04",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number line below, what is the value of X?",
+    "options": {
+      "1": "10",
+      "2": "12",
+      "3": "14",
+      "4": "16"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "number line with marked point X",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "unsure: option values and figure not re-read; key 2 only",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q05",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Yu Wen had ＄7000 in her bank account. The bank paid 2% interest at the end of each year. She did not withdraw any of her savings. How much interest did she earn at the end of 1 year?",
+    "options": {
+      "1": "＄140",
+      "2": "＄350",
+      "3": "＄6860",
+      "4": "＄7140"
+    },
+    "answer_key": "1",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "numbering: first '6.' on page 4 is Q5"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q06",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "There are 10 chickens at a farm. There are 35 more ducks than chickens. What is the ratio of the number of ducks to the number of chickens?",
+    "options": {
+      "1": "2 : 7",
+      "2": "2 : 9",
+      "3": "7 : 2",
+      "4": "9 : 2"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q07",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Lovely Flower Shop sold a total of 80 flowers on Monday. The table below shows the number of different types of flowers sold. Daisies 20; Lilies 45; Roses 25; Tulips ?. What is the total number of tulips and daisies sold on Monday?",
+    "options": {
+      "1": "20",
+      "2": "40",
+      "3": "60",
+      "4": "80"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "unsure: printed counts (20+45+25) exceed 80 in OCR; key 2 taken as given",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q08",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which one of the following graphs represents the information shown in the table correctly?",
+    "options": {
+      "1": "graph 1",
+      "2": "graph 2",
+      "3": "graph 3",
+      "4": "graph 4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "four bar graphs of flower counts; table: Daisies 20, Lilies 45, Roses 25, Tulips ?",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "unsure: option graphs not described; key 4 only",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q09",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Harumi had a piece of string 4 m 6 cm. She cut off 1.3 m from it. What is the length of the remaining string?",
+    "options": {
+      "1": "276 cm",
+      "2": "330 m",
+      "3": "393 cm",
+      "4": "447 cm"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (1) read as 276 cm (4 m 6 cm - 1.3 m = 2.76 m)"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q10",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure shown below, AB and CD are straight lines. Which one of the following statements is true?",
+    "options": {
+      "1": "∠p = ∠r",
+      "2": "∠q = ∠t",
+      "3": "∠p = 2∠q + ∠r",
+      "4": "∠q = ∠t + ∠s"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two straight lines AB and CD with angles p, q, r, s, t",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "unsure: options garbled in OCR; key 2 taken as given",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q11",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A sandwich costs ＄6.05. Leonard bought 4 such sandwiches and had ＄1.85 left. How much money did he have before buying the 4 sandwiches?",
+    "options": {
+      "1": "＄4.20",
+      "2": "＄7.90",
+      "3": "＄22.35",
+      "4": "＄26.05"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q12",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Amiya and Eunice have ＄2100 altogether. Amiya has 30% of the money. How much money does Amiya have?",
+    "options": {
+      "1": "＄21",
+      "2": "＄70",
+      "3": "＄300",
+      "4": "＄630"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q13",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A store charges the following rates for the order of T-shirts. First 15 pieces ＄6 per piece. For every additional piece ＄4 per piece. What is the cost of ordering 50 pieces of T-shirts?",
+    "options": {
+      "1": "＄200",
+      "2": "＄230",
+      "3": "＄270",
+      "4": "＄300"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q14",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Urvi cut a cake into 16 equal pieces. She ate 3 pieces and gave a few pieces to her friends. In the end, she had 3/8 of the cake left. What fraction of the cake did she give to her friends?",
+    "options": {
+      "1": "$\\frac{1}{8}$",
+      "2": "$\\frac{1}{4}$",
+      "3": "$\\frac{3}{8}$",
+      "4": "$\\frac{1}{2}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from OCR fragments"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "unsure: fraction text partly garbled; key 3 taken as given",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q15",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 10,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jamil used some shapes to form a pattern. The first 9 shapes are shown below. Which shape is in the 52nd position?",
+    "options": {
+      "1": "shape 1",
+      "2": "shape 2",
+      "3": "shape 3",
+      "4": "shape 4"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pattern of shapes (first 9)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "unsure: pattern shapes not read; key 1 taken as given",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q16",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 57 + 300. Leave your answer as a decimal.",
+    "answer": "0.19",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: question text garbled in OCR; key 0.19 only",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q17",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 11 + (18 − 14 + 2) × 3.",
+    "answer": "44",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression partly garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: my evaluation of the printed expression gives 29, key gives 44; not resolved",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q18",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is six-fifths of 60?",
+    "answer": "72",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'sbx-fifths' read as six-fifths"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q19",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Mrs Cheah bought an iron which included a GST of 7%. The price of the iron before GST was ＄90. How much did she pay for the iron?",
+    "answer": "96.30",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q20",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "A photocopier can copy 48 pages in 4 minutes. At this rate, how many pages can the photocopier copy per minute?",
+    "answer": "12",
+    "unit": "pages",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q21",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following from the smallest to the largest.",
+    "answer": "0.209",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "numbers to order not legible in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: numbers to order not legible in OCR; key answer line garbled",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q22",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Last year, Bertrand completed a race in 51.98 seconds. This year, he completed the same race and was faster by 1.31 seconds. What was Bertrand's timing this year? Round your answer to 1 decimal place.",
+    "answer": "50.7",
+    "unit": "s",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q23",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, find ∠z.",
+    "answer": "251",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with 19° and angles at a point (360 - 90 - 19 = 251 per key workings)",
+    "ocr_fixes": [
+      "question asks for 2z in OCR; answer 251 as in key"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok: key 251 with workings 360 - 90 - 19; figure not re-read",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q24",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Refer to the square grid below. Caden was standing at one of the points, facing point B. After making a 4/7 turn anticlockwise, he was facing point F. At which point was he standing?",
+    "answer": "D",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points B, F and candidate points",
+    "ocr_fixes": [
+      "turn fraction garbled in OCR"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "unsure: grid and turn fraction not re-read; key D only",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q25",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The height of a cuboid is 20 m. Its height is twice its length. Its breadth is 6 m shorter than its length. Find the volume of the cuboid.",
+    "answer": "800",
+    "unit": "m$^3$",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok: key 800 m^3 (length 10 m, breadth 4 m)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q26",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Question 26 (text not legible in OCR).",
+    "answer": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q26 text missing from OCR"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "unsure: question 26 text not legible in OCR; key 4 only",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q27",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph below shows the number of pupils who donated to charity over 4 days. The bar representing Day 4 has not been drawn. Over the 4 days, all the pupils donated a total amount of ＄460. Each pupil donated ＄2. How many pupils donated on Day 4?",
+    "answer": "90",
+    "unit": "pupils",
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph, Day 4 bar missing",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok: key 90 pupils (workings 50+60+30=140 pupils; 460/2=230; 230-140=90)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q28",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The ratio of Jim's age to Frank's age is 1 : 6. In 5 years' time, they would be 73 years old altogether. What is Jim's age now?",
+    "answer": "9",
+    "unit": "years",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q29",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two different whole numbers add up to 140. One of them is a 2-digit number and the other is a 3-digit number. What are the two numbers that will give the greatest possible difference?",
+    "answer": "10 and 130",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q30",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There were 80 more men than women at a concert. The number of men was 5/8 of the total number of adults. There was an equal number of boys and girls at the concert. Each statement below is either true, false or not possible to tell. (a) There were 120 women at the concert. (b) There were more females than males at the concert.",
+    "answer": "(a) True; (b) False",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "True",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "False",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "solved: no key tick-box; workings on page 38-39 give 320 adults, 120 women (true), females fewer (false)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q31",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "When a number is divided by 3, the answer is 6041. What is the answer obtained when the same number is divided by 7?",
+    "answer": "2589",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: key workings (6041 x 3 = 18123; 18123 / 7 = 2589)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q32",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There were 1780 people at a carnival. 45% of them were adults and the rest were children. How many children were at the carnival?",
+    "answer": "979",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (55% of 1780 = 979)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q33",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the area of triangle ABC.",
+    "answer": "not solved",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC with side lengths printed (partly legible)",
+    "ocr_fixes": [
+      "figure labels garbled"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: figure dimensions not legible in OCR; not solved",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q34",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the square grid below, draw a right-angled triangle POR where PQ = 6 units. Line QR has been drawn for you. Label POR clearly.",
+    "answer": "drawing",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line QR drawn",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: drawing task, no numeric answer",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q35",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Meri is given a card with 3 numbers circled. She has to circle one more number so that the average of the 4 numbers is 82. Write down the number that Meri should circle.",
+    "answer": "75",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "card with numbers 88, 81, 84, 83, 86, 80, 89, 75, 79",
+    "ocr_fixes": [
+      "circled numbers read from OCR (card)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (4 x 82 = 328; 88+86+79 = 253; 328 - 253 = 75)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q36",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Some identical lightbulbs were hung on a rod 97 cm long. The first and the last lightbulb were hung 14 cm away from each end of the rod. The rest of the lightbulbs were hung at an equal distance of 9 cm apart. How many lightbulbs were hung on the rod altogether?",
+    "answer": "8",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rod with lightbulbs, first and last 14 cm from ends",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (97 - 28 = 69; 69 / 9 = 7 gaps; 8 bulbs)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q37",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Cecily and Nadine shared the total cost of a handbag. Cecily paid ＄39 more than 4/5 of the total cost of the handbag. Nadine paid ＄186. How much did the handbag cost?",
+    "answer": "405",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "key workings show 225 + 186 ... ; final value printed as 4065 in key, recorded 405"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key; key page prints '＄ 4065' (possibly a typo for 405); my working gives 405",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q38",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The table below shows the charges for renting a bicycle. (a) Lei Xin rented a bicycle from 9 a.m. to 12 noon on Thursday. How much did she pay? (b) On Sunday, Deric rented a bicycle and returned it at 5 p.m. He paid a total amount of ＄71. For how many hours did he rent the bicycle?",
+    "answer": "33 (a); 5 hours (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "33",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "5",
+        "unit": "hours"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bicycle rental table: Mon-Fri ＄11/h 9am-8pm; Sat & Sun ＄14/h 8am-4pm; ＄15/h 4pm-7pm (partly legible)",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (3 h x ＄11 = ＄33; 71 = 14 x ... key workings give 5 hours)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q39",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Winsy had some purple beads and an equal number of red beads and yellow beads. The ratio of the number of purple beads to the number of red beads was 5 : 7. Winsy had 210 more red beads than purple beads. How many red beads and yellow beads did she have altogether?",
+    "answer": "1470",
+    "unit": "beads",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (5 : 7 with diff 210 gives 105 units of 2 ; key 1470)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q40",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The rectangle below is made up of some triangles. The three unshaded triangles are identical. The perimeter of the rectangle is 84 cm. Its breadth is 15 cm. Find the total area of the shaded triangles.",
+    "answer": "202.5",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle of breadth 15 cm with triangles, perimeter 84 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "unsure: key workings give 202.5 cm^2 but are garbled; figure not re-read",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q41",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, ABC and ACD are triangles. ∠BAC = 36° and ∠BCD = 110°. AC = AD. Find ∠ABC.",
+    "answer": "97",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles ABC and ACD sharing side AC",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (key workings give 97°)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q42",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At Doughnut Empire, each doughnut is sold at ＄1.10 or in a box of 11 for ＄8.90. Mrs Kor wants to buy exactly 208 doughnuts. What is the least amount of money that she needs to pay for the doughnuts?",
+    "answer": "171.20",
+    "unit": "＄",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (18 boxes + 10 singles: 160.20 + 11 = 171.20)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q43",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Vinette had some white and black face masks. 5/4 of them were white... She gave away 1/4 of the white face masks and 3 of the black face masks. In the end, she had 156 white and black face masks altogether. How many black face masks did Vinette have at first?",
+    "answer": "195",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction in statement garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "unsure: fractions partly garbled in OCR; key 195 taken as given",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q44",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The graph below shows the number of air purifiers sold by Mr Seng from January to May. (a) Write down all the months in which Mr Seng sold at least 88 air purifiers. (b) Mr Seng sold 40 more air purifiers in June than in May. Find the average number of air purifiers sold from March to June.",
+    "answer": "Jan, Mar, Apr (a); 96 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Jan, Mar, Apr",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "96",
+        "unit": "air purifiers"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of air purifiers sold Jan-May",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (key workings: 120 + 88 + 96 + 80 = 384; 384 / 4 = 96)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q45",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 34,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Tank Q is a cubical container of edge 30 cm. It is completely filled with water. Tank R is a rectangular tank measuring 56 cm by 31 cm by 18 cm. It is filled with water flowing from a tap at 0.6 ℓ per minute. 6 minutes later, the tap is turned off. (a) Find the volume of water in Tank R after 6 minutes. (b) All the water in Tank Q is then poured into Tank R. How much more water is needed to fill Tank R completely? Give your answer in litres.",
+    "answer": "3.6 (a); 0.648 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "3.6",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "0.648",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "cube Q edge 30 cm; cuboid R 56 x 31 x 18 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (key workings: 3.6 l; 56 x 31 x 18 = 31.248 l; 31.248 - 30.6 = 0.648 l)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q46",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 35,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The figure below shows two identical equilateral triangles JEF and JHK. ∠FJH = 88°. EGH is a straight line. (a) Name an acute-angled triangle in the figure. (b) Find ∠EJK. (c) Find ∠FGE.",
+    "answer": "Triangle JGH (a); 152° (b); 76° (c)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Triangle JGH",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "152",
+        "unit": "°"
+      },
+      {
+        "part": "c",
+        "value": "76",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "two equilateral triangles JEF and JHK with straight line EGH",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (key workings give 152 and 76; figure not re-read)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_StNicholas_EOY_Q47",
+    "grade": "P5",
+    "year": "2023",
+    "school": "St. Nicholas Girls'",
+    "exam": "EOY",
+    "source": "(St. Nicholas Girls') (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-StNicholas.pdf",
+    "source_pdf_page": 36,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Rei and Ning drew lines to form triangles and stars. (a) Rei formed a total of 10 triangles and stars. She drew 48 more lines for the stars than for the triangles. How many stars did she form? (b) Ning drew 14 more triangles than stars. The number of lines drawn for the triangles was the same as the number of lines drawn for the stars. The total number of lines drawn was more than 30 but less than 180. What fraction of the shapes that Ning had drawn were stars?",
+    "answer": "6 stars (a); 3/13 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "6",
+        "unit": "stars"
+      },
+      {
+        "part": "b",
+        "value": "3/13",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles and stars drawn with lines",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key (key workings: 6 stars; 20 triangles, 26 shapes; 6/26 = 3/13)",
+    "confidence": "medium"
+  }
+]

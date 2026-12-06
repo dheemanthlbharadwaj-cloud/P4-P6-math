@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "2025_P5_ACSJ_EOY_Q01",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$40\\,000 + 7000 + 200 + 8 =$ ______",
+    "options": {
+      "1": "47 280",
+      "2": "47 208",
+      "3": "47 028",
+      "4": "40 728"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q02",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is the same as 30 kg 70 g?",
+    "options": {
+      "1": "3070 g",
+      "2": "3700 g",
+      "3": "30 070 g",
+      "4": "30 700 g"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'30070g' read as 300709"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q03",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the missing number in the box?\n$\\frac{9}{12} = \\frac{3}{\\square}$",
+    "options": {
+      "1": "9",
+      "2": "6",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "equation read from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q04",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is thirty-eight thousand and forty in numerals?",
+    "options": {
+      "1": "3840",
+      "2": "38 040",
+      "3": "38 400",
+      "4": "380 040"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q05",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number line, what is the mixed number represented by A?",
+    "options": {
+      "1": "$1\\frac{1}{4}$",
+      "2": "$1\\frac{3}{4}$",
+      "3": "$2\\frac{1}{4}$",
+      "4": "$2\\frac{3}{4}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 1 1/2 to 2 1/2 with arrow A",
+    "ocr_fixes": [
+      "option 4 not seen, assumed 2 3/4"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q06",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which decimal is greater than 0.07 but smaller than 0.13?",
+    "options": {
+      "1": "0.1",
+      "2": "0.8",
+      "3": "0.01",
+      "4": "0.18"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'0.4' -> 0.8 per image; option 1 '0.1'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q07",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round 7.856 to 2 decimal places.",
+    "options": {
+      "1": "7.80",
+      "2": "7.85",
+      "3": "7.86",
+      "4": "7.90"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q08",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure is made up of 20 equal squares. What percentage of the figure is shaded?",
+    "options": {
+      "1": "5%",
+      "2": "8%",
+      "3": "20%",
+      "4": "40%"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "grid of 20 squares, 8 shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q09",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The table below shows the mass of 5 children.\nAnn 28 kg; Brian 70 kg; Dawn 28 kg; Gopal 56 kg; Kelly 42 kg.\nWhich of the following bar graphs represents the information shown in the table above?",
+    "options": {
+      "1": "bar graph 1",
+      "2": "bar graph 2",
+      "3": "bar graph 3",
+      "4": "bar graph 4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "table and four bar graphs",
+    "ocr_fixes": [
+      "options are graphs 1-4"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q10",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the square grid, which of the following lines, when drawn, is parallel to AB?",
+    "options": {
+      "1": "CD",
+      "2": "CE",
+      "3": "CF",
+      "4": "CG"
+    },
+    "answer_key": "4",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A, B, C, D, E, F, G",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q11",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Express $2\\frac{1}{50}$ as a decimal.",
+    "options": {
+      "1": "2.1",
+      "2": "2.2",
+      "3": "2.02",
+      "4": "2.15"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q12",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the value of $40 - (5 + 13) \\div 2 \\times 3$?",
+    "options": {
+      "1": "13",
+      "2": "33",
+      "3": "37",
+      "4": "72"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'6 + 13' -> 5 + 13 per image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "solved:13 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q13",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, AD = CD = 10 cm, BD = 24 cm and BC = 26 cm. Find the area of triangle ABC.",
+    "options": {
+      "1": "120 cm$^2$",
+      "2": "130 cm$^2$",
+      "3": "170 cm$^2$",
+      "4": "180 cm$^2$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC with D on AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "solved:170 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q14",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The pie chart shows the types of stationery sold. The number of pens sold is the same as the total number of pencils and erasers sold. What fraction of the stationery sold are pens?",
+    "options": {
+      "1": "$\\frac{3}{8}$",
+      "2": "$\\frac{1}{3}$",
+      "3": "$\\frac{3}{11}$",
+      "4": "$\\frac{1}{4}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: rulers (right angle), erasers, pencils, pens 60",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q15",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure, ABCD is a square. Find $\\angle p$.",
+    "options": {
+      "1": "20°",
+      "2": "25°",
+      "3": "30°",
+      "4": "38°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABCD with lines and angle p",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q16",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Xing had $\\frac{1}{2}$ as much money as Yen. Yen had $\\frac{3}{4}$ as much money as Zain. Zain had ＄25 more than Xing. Find the sum of money the three of them had.",
+    "options": {
+      "1": "＄70",
+      "2": "＄85",
+      "3": "＄100",
+      "4": "＄115"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions inferred, check solves to key 85"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "solved:85 ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q17",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the bicycle rental charges at a park.\nFirst hour: ＄3.50; Every additional 30 min or part thereof: ＄1.00.\nJosh collected his bicycle at 1:30 pm. After cycling, he returned his bicycle and paid ＄10.50. At what time could he have returned his bicycle?",
+    "options": {
+      "1": "5:00 pm",
+      "2": "5:30 pm",
+      "3": "5:45 pm",
+      "4": "6:15 pm"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rental charges table",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "solved:5:45 pm ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q18",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Dots are placed at an equal distance from each other along 5 sides of shape W. The number of dots on each side is the same and each corner has a dot on it. When there are 20 dots on shape W, there are 5 dots on each side. When there are 65 dots on shape W, how many dots are there on each side?",
+    "options": {
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pentagon shape W with dots",
+    "ocr_fixes": [
+      "text partly garbled, reconstructed"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "solved:14 ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q19",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Answer both parts.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of $290 \\times 42$."
+      },
+      {
+        "part": "b",
+        "text": "Find the value of $3800 \\div 20$."
+      }
+    ],
+    "answer": "a) 12180; b) 190",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "12180",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "190",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q20",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Answer both parts.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of $\\frac{2}{5} + \\frac{1}{4}$"
+      },
+      {
+        "part": "b",
+        "text": "The figure is made up of 4 identical squares. What fraction of the figure is shaded?"
+      }
+    ],
+    "answer": "a) $\\frac{13}{20}$; b) $\\frac{5}{16}$",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{13}{20}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{5}{16}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "figure of identical squares with shaded parts",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q21",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Answer both parts.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the value of $6.48 + 7.94$."
+      },
+      {
+        "part": "b",
+        "text": "Convert 5 kg 5 g to kilograms."
+      }
+    ],
+    "answer": "a) 14.42; b) 5.005",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "14.42",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "5.005",
+        "unit": "kg"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q22",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A class started selling a container full of juice at 07 00 at a school's carnival. The container was empty at 12 00. The line graph shows the volume of juice that was left in the container at the end of each hour. At what time was the container $\\frac{1}{4}$ filled with juice?",
+    "answer": "11 00",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of juice volume against time 07 00 to 12 00",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q23",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 9 unit cubes. Draw the front view of the figure in the given square grid below.",
+    "answer": "Drawing of the front view on the grid",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 9 unit cubes with top, front and side views",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (drawing in key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q24",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the square grid, AB and BC are straight lines. Draw and label a trapezium ABCD where AB is parallel to DC and DC is twice as long as AB.",
+    "answer": "Drawing of trapezium ABCD with D chosen so that DC is parallel to AB and twice its length",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line segments AB and BC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (drawing in key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q25",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular piece of paper is folded as shown below. Find $\\angle h$.",
+    "answer": "245",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular paper folded, angle h",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (key; working garbled)",
+    "confidence": "low"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q26",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Tan baked 80 cupcakes. 44 of the cupcakes were blueberry cupcakes. The remaining cupcakes were chocolate cupcakes. What percentage of the cupcakes she baked were chocolate cupcakes?",
+    "answer": "45",
+    "unit": "%",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q27",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Susan bought some hairclips. She gave away 12 of them. Jason gave her the same number of hairclips as the number of hairclips she had left. She put all the hairclips into 8 boxes. Each box contained 14 hairclips. How many hairclips did Susan buy?",
+    "answer": "68",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q28",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ali cut out three identical right-angled triangles. He joined them to form the figure PQRS shown below. RS = 12 cm and QR = 10 cm. The perimeter of the figure is 36 cm. Find the area of the figure PQRS.",
+    "answer": "72",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "figure PQRS made of three right-angled triangles",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q29",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A shop had a number of bags for sale. After selling 27 of them in the morning and $\\frac{5}{9}$ of the remainder in the afternoon, it was left with $\\frac{1}{3}$ of the bags it had at first. How many bags were sold altogether?",
+    "answer": "72",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions inferred from key working (5/9 and 1/3)"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q30",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jasmin and Valerie had the same length of ribbon at first. Jasmin bought another 90 cm of ribbon and Valerie used 24 cm of ribbon. In the end, Jasmin had 5 times as much ribbon as Valerie. What was the length of ribbon Jasmin had in the end?",
+    "answer": "142.5",
+    "unit": "cm",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q31",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The perimeter of a rectangular file is 48.8 cm. Its length is 3 times as long as its breadth. What is the length of the file?",
+    "answer": "18.3",
+    "unit": "cm",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q32",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A coffeeshop uses 7 packets of coffee powder in a day. Each packet contains $3\\frac{3}{4}$ kg of coffee powder. The coffee powder costs ＄52.40 per kilogram. How much does the coffeeshop spend on coffee powder in a day?",
+    "answer": "1375.50",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number 3 3/4 from key (7 x 3.75 = 26.25)"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q33",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "160 students took part in a competition. Each student must obtain at least a certain score in the first round to qualify for the second round. The table below shows the number of students for each score.\nScore 0: 13; 1: 15; 2: 20; 3: 29; 4: 45; 5 or more: 38.\n30% of the students did not qualify for the second round. From the table, what is the lowest score of a student who qualified for the second round?",
+    "answer": "3",
+    "unit": "points",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "score table",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q34",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A machine can print 378 pieces of paper in 9 minutes. At this rate, how long will the machine take to print 1470 pieces of paper?",
+    "answer": "35",
+    "unit": "min",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q35",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Lin wanted to pack 80 pencils and 96 erasers into as many bags as possible with no remainder. The number of pencils in each bag was the same. The total number of pencils and erasers in each bag was the same. How many pencils were there in each bag?",
+    "answer": "5",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q36",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "ABD is an equilateral triangle. ABC is an isosceles triangle where BA = BC and $\\angle CBD = 72^\\circ$. Find $\\angle ACB$.",
+    "answer": "24",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangle ABD and isosceles triangle ABC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q37",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The pie chart shows the number of four types of pastries in a shop. There was an equal number of egg tarts and apple pies. There were 28 more tuna pies than egg tarts. There were 250 pastries altogether.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the total number of tuna pies, egg tarts and apple pies?"
+      },
+      {
+        "part": "b",
+        "text": "How many apple pies were there?"
+      }
+    ],
+    "answer": "a) 145; b) 39",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "145",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "39",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: apple pies, tuna pies, curry puffs 42%, egg tarts",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q38",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A rectangular tank measuring 45 cm by 24 cm by 27 cm was $\\frac{1}{3}$ filled with water at first.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much more water was needed to fill the rectangular tank completely?"
+      },
+      {
+        "part": "b",
+        "text": "Dillon turned on a tap and let water flow into the tank at a rate of 1.35 ℓ per minute. After 15 minutes, he turned off the tap. How much water had overflowed? Express your answer in litres."
+      }
+    ],
+    "answer": "a) 19440; b) 0.81",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "19440",
+        "unit": "cm$^3$"
+      },
+      {
+        "part": "b",
+        "value": "0.81",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular tank 45 cm by 24 cm by 27 cm",
+    "ocr_fixes": [
+      "fraction 1/3 inferred from key (19440 = 2/3 of 29160)"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q39",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows the prices of toy planes sold at a shop during a sale.\nFirst 4 toy planes or fewer: ＄12 each; Every additional toy plane: ＄9.50 each.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Mrs Tam bought 7 toy planes. How much did she pay for all the toy planes?"
+      },
+      {
+        "part": "b",
+        "text": "Mrs Lee paid ＄124 for some toy planes. How many toy planes did she buy?"
+      }
+    ],
+    "answer": "a) 76.50; b) 12",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "76.50",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "12",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "price table",
+    "ocr_fixes": [
+      "table transcribed"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q40",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "ABCD is a parallelogram. DG is a straight line. $\\angle ABC = 65^\\circ$, $\\angle CAD = 50^\\circ$ and $\\angle CFG = 140^\\circ$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find $\\angle BAC$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle CDF$."
+      }
+    ],
+    "answer": "a) 65; b) 25",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "65",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "25",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with diagonal AC and line DG",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q41",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A file and 3 identical pens cost ＄29.20. 2 such files and 8 such pens cost ＄76.20. What was the cost of 1 such pen?",
+    "answer": "8.90",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$29,20' -> ＄29.20"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q42",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The bar graph shows the different flavours of ice cream sold by a shop. The table shows the prices of the ice cream flavours: Chocolate ＄3.50; Pistachio ＄4.20; Strawberry ＄2.50; Vanilla ＄3.80 per cup.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the ice cream sold was vanilla?"
+      },
+      {
+        "part": "b",
+        "text": "Which ice cream flavour did the shop earn the most money from the sale of this ice cream flavour? What was the amount of money earned?"
+      }
+    ],
+    "answer": "a) $\\frac{8}{53}$; b) Pistachio, ＄151.20",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{8}{53}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "Pistachio, ＄151.20",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of ice cream cups sold and price table",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q43",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Ken and Helen went shopping with a total amount of ＄345. Ken spent twice as much money as Helen. The amount Helen had left was ＄26 more than what she had spent. She had twice as much money left as Ken.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much money did Ken spend?"
+      },
+      {
+        "part": "b",
+        "text": "How much money did Helen have at first?"
+      }
+    ],
+    "answer": "a) 136; b) 162",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "136",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "162",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok (key; (b) 162 as printed)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q44",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Peter was reading a book. On the first day, he read $\\frac{1}{4}$ of the total number of pages of the book. On the second day, he read another 50 pages. After that, the number of pages he had read was twice the number of pages he had not read. How many pages were there in the book?",
+    "answer": "120",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "first-day fraction 1/4 inferred from key, solves to 120"
+    ],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "solved:120 ok",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P5_ACSJ_EOY_Q45",
+    "grade": "P5",
+    "year": "2025",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2025)",
+    "source_pdf": "2025-P5-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Figure A is a square formed using 2 identical tiles. Figure B is a rectangle formed by rearranging the tiles. The area of Figure A is 81 m$^2$. Figure C shows a rectangular path formed by using the tile pattern of Figure B. The path is continuous and completely covered. It has an area of 2106 m$^2$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the length of Figure B?"
+      },
+      {
+        "part": "b",
+        "text": "What is the perimeter of the path?"
+      }
+    ],
+    "answer": "a) 13.5; b) 714",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "13.5",
+        "unit": "m"
+      },
+      {
+        "part": "b",
+        "value": "714",
+        "unit": "m"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures A, B and C of tiles",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      32
+    ],
+    "answer_check": "ok (key)",
+    "confidence": "medium"
+  }
+]

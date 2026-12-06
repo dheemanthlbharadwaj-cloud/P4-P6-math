@@ -1,0 +1,486 @@
+{
+ "2023_P5_StNicholas_EOY_Q04": {
+  "bbox": [
+   524,
+   1830,
+   1998,
+   2993
+  ],
+  "size": [
+   1474,
+   1163
+  ],
+  "whited_words": [
+   "(2)",
+   "=",
+   "(3)",
+   "4)",
+   "="
+  ],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1658,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q08": {
+  "bbox": [
+   310,
+   545,
+   1328,
+   3044
+  ],
+  "size": [
+   1018,
+   2499
+  ],
+  "whited_words": [
+   "(1)",
+   "(2)",
+   "(3)",
+   "(4)"
+  ],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   280,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_StNicholas_EOY_Q10": {
+  "bbox": [
+   535,
+   1923,
+   1655,
+   2993
+  ],
+  "size": [
+   1120,
+   1070
+  ],
+  "whited_words": [
+   "Zq=",
+   "Zt"
+  ],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1630,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_StNicholas_EOY_Q15": {
+  "bbox": [
+   428,
+   596,
+   2305,
+   3289
+  ],
+  "size": [
+   1877,
+   2693
+  ],
+  "whited_words": [],
+  "ink_regions": 19,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   278,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_StNicholas_EOY_Q23": {
+  "bbox": [
+   485,
+   416,
+   944,
+   911
+  ],
+  "size": [
+   459,
+   495
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1974,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   292,
+   1422
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_StNicholas_EOY_Q24": {
+  "bbox": [
+   612,
+   1787,
+   1976,
+   3251
+  ],
+  "size": [
+   1364,
+   1464
+  ],
+  "whited_words": [
+   "Ans",
+   ":"
+  ],
+  "ink_regions": 2,
+  "column_x": 1974,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1422,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_StNicholas_EOY_Q27": {
+  "bbox": [
+   275,
+   658,
+   1874,
+   1391
+  ],
+  "size": [
+   1599,
+   733
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1978,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   299,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q33": {
+  "bbox": [
+   365,
+   439,
+   1160,
+   1090
+  ],
+  "size": [
+   795,
+   651
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2078,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   271,
+   1611
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q34": {
+  "bbox": [
+   504,
+   1888,
+   1713,
+   2816
+  ],
+  "size": [
+   1209,
+   928
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2078,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   1611,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q35": {
+  "bbox": [
+   894,
+   669,
+   1500,
+   1241
+  ],
+  "size": [
+   606,
+   572
+  ],
+  "whited_words": [],
+  "ink_regions": 7,
+  "column_x": 2057,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   313,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q36": {
+  "bbox": [
+   178,
+   1130,
+   2023,
+   1741
+  ],
+  "size": [
+   1845,
+   611
+  ],
+  "whited_words": [],
+  "ink_regions": 8,
+  "column_x": 2037,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   657,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q38": {
+  "bbox": [
+   345,
+   483,
+   1978,
+   1039
+  ],
+  "size": [
+   1633,
+   556
+  ],
+  "whited_words": [
+   "_",
+   "_",
+   "Days",
+   "Time",
+   "Charge",
+   "Mon",
+   "to",
+   "9am.",
+   "to",
+   "8",
+   "p.m.",
+   "8",
+   "a.m.",
+   "to4",
+   "p.m.",
+   "Sat",
+   "and",
+   "49.m.",
+   "to"
+  ],
+  "ink_regions": 8,
+  "column_x": 2067,
+  "picture_options": false,
+  "page": 27,
+  "band": [
+   289,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q40": {
+  "bbox": [
+   553,
+   632,
+   1568,
+   1111
+  ],
+  "size": [
+   1015,
+   479
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2051,
+  "picture_options": false,
+  "page": 29,
+  "band": [
+   279,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q41": {
+  "bbox": [
+   395,
+   614,
+   1328,
+   1761
+  ],
+  "size": [
+   933,
+   1147
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2051,
+  "picture_options": false,
+  "page": 30,
+  "band": [
+   322,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q44": {
+  "bbox": [
+   221,
+   500,
+   1892,
+   1612
+  ],
+  "size": [
+   1671,
+   1112
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 2045,
+  "picture_options": false,
+  "page": 33,
+  "band": [
+   259,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q45": {
+  "bbox": [
+   292,
+   1225,
+   1942,
+   3065
+  ],
+  "size": [
+   1650,
+   1840
+  ],
+  "whited_words": [
+   "Ans:",
+   "(a)",
+   "[1]"
+  ],
+  "ink_regions": 4,
+  "column_x": 2013,
+  "picture_options": false,
+  "page": 34,
+  "band": [
+   264,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q46": {
+  "bbox": [
+   294,
+   471,
+   1974,
+   1677
+  ],
+  "size": [
+   1680,
+   1206
+  ],
+  "whited_words": [
+   "(b)",
+   "Find",
+   "<EJK.",
+   "(c)",
+   "Find",
+   "ZFGE.",
+   "(a)"
+  ],
+  "ink_regions": 2,
+  "column_x": 2024,
+  "picture_options": false,
+  "page": 35,
+  "band": [
+   250,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_StNicholas_EOY_Q47": {
+  "bbox": [
+   947,
+   456,
+   1425,
+   3333
+  ],
+  "size": [
+   478,
+   2877
+  ],
+  "whited_words": [
+   "tangles",
+   "and",
+   "stars.",
+   "She",
+   "triangles.",
+   "How",
+   "many",
+   "stars",
+   "did",
+   "she",
+   "triangles",
+   "than",
+   "stars.",
+   "The",
+   "number",
+   "same",
+   "as",
+   "the",
+   "number",
+   "of",
+   "lines",
+   "drawn",
+   "was",
+   "more",
+   "than",
+   "30",
+   "shapes",
+   "that",
+   "Ning",
+   "had",
+   "drawn",
+   "Ans",
+   ":",
+   "(a",
+   "*End",
+   "of",
+   "Paper*",
+   "(b"
+  ],
+  "ink_regions": 3,
+  "column_x": 2040,
+  "picture_options": false,
+  "page": 36,
+  "band": [
+   314,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

@@ -1,0 +1,1591 @@
+[
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q01",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "30 000 + 4000 + 500 + 6 = ______.",
+    "options": {
+      "1": "34 560",
+      "2": "34 506",
+      "3": "34 056",
+      "4": "30 456"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q02",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the missing number in the number pattern below? 91, 73, 55, ?, 19",
+    "options": {
+      "1": "18",
+      "2": "36",
+      "3": "37",
+      "4": "47"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Pattern term mapped to '?'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q03",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What fraction of the hearts are shaded?",
+    "options": {
+      "1": "$\\frac{4}{9}$",
+      "2": "$\\frac{5}{9}$",
+      "3": "$\\frac{1}{2}$",
+      "4": "$\\frac{4}{5}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle with 9 hearts, 4 of them striped (shaded)",
+    "ocr_fixes": [
+      "OCR options 'O OF OD / 9S G8 FG' replaced by fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q04",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $\\frac{2}{3} + \\frac{1}{4}$.",
+    "options": {
+      "1": "$\\frac{1}{4}$",
+      "2": "$\\frac{3}{7}$",
+      "3": "$\\frac{5}{12}$",
+      "4": "$\\frac{11}{12}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Symbol-garbled OCR replaced by fractions read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q05",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $\\frac{3}{5} \\times \\frac{1}{2}$.",
+    "options": {
+      "1": "$\\frac{3}{100}$",
+      "2": "$\\frac{3}{10}$",
+      "3": "$\\frac{30}{10}$",
+      "4": "$\\frac{10}{3}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR garble replaced by fractions read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q06",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express $2\\frac{1}{20}$ as a decimal.",
+    "options": {
+      "1": "2.1",
+      "2": "2.5",
+      "3": "2.05",
+      "4": "2.12"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Mixed number read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q07",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round 3.785 to 2 decimal places.",
+    "options": {
+      "1": "3.70",
+      "2": "3.78",
+      "3": "3.79",
+      "4": "3.80"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q08",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A machine takes 3 min to print 4 posters. At the same rate, how long will it take to print 24 posters?",
+    "options": {
+      "1": "6 min",
+      "2": "8 min",
+      "3": "12 min",
+      "4": "18 min"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q09",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In a basket, there are 5 pears, 20 apples and 10 mangoes. What is the ratio of the number of pears to the total number of apples and mangoes in the basket?",
+    "options": {
+      "1": "1 : 2",
+      "2": "1 : 4",
+      "3": "1 : 5",
+      "4": "1 : 6"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'mangnes' -> 'mangoes'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q10",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+    "options": {
+      "1": "192 cm$^2$",
+      "2": "160 cm$^2$",
+      "3": "120 cm$^2$",
+      "4": "96 cm$^2$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle, legs 16 cm and 12 cm, hypotenuse 20 cm (drawn as base)",
+    "ocr_fixes": [
+      "'crm' -> 'cm'",
+      "Side label '42cm' read as 12 cm from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q11",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 11,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the square grid, which of the following lines, when drawn, is parallel to RS?",
+    "options": {
+      "1": "AX",
+      "2": "BX",
+      "3": "AR",
+      "4": "CR"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A, B, C, D, R, S, X; RS runs 4 squares across and 1 down",
+    "ocr_fixes": [
+      "Option read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q12",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "At first, Ali was facing east. He then turned 135° anti-clockwise. What direction did Ali face in the end?",
+    "options": {
+      "1": "North-East",
+      "2": "North-West",
+      "3": "South-East",
+      "4": "South-West"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "compass rose with N arrow",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q13",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "There are 240 adults and 60 children at a concert. What percentage of the people at the concert are children?",
+    "options": {
+      "1": "20%",
+      "2": "25%",
+      "3": "60%",
+      "4": "80%"
+    },
+    "answer_key": "1",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q14",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 14,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure shows a rectangular glass box partly filled with unit cubes. How many additional cubes are needed to fill the glass box completely?",
+    "options": {
+      "1": "14",
+      "2": "19",
+      "3": "77",
+      "4": "96"
+    },
+    "answer_key": "3",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "glass box partly filled with unit cubes (3D)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "unsure: key 3 taken from answer key; cube count not re-verified from figure",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q15",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 15,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Amy has twice as many ＄20 notes as ＄50 notes in a box. The total value of the money in the box is ＄6300. How many ＄20 notes are there in the box?",
+    "options": {
+      "1": "140",
+      "2": "180",
+      "3": "210",
+      "4": "315"
+    },
+    "answer_key": "1",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Currency sign '＄' written as fullwidth ＄ in record text"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q16",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Round 67 483 to the nearest hundred.",
+    "answer": "67500",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q17",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 400 × 17.",
+    "answer": "6800",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR '18' label corrected to 17 (printed Q17)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q18",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the value of 40 − (3 + 13) + 4 × 2?",
+    "answer": "32",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "OCR '18' label on Q17 block corrected; 'Whatis' -> 'What is'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q19",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Write down all the common multiples of 6 and 8 that are smaller than 70.",
+    "answer": "24 and 48",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q20",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{2}{9} \\times 4$.",
+    "answer": "$\\frac{8}{9}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Question text garbled in OCR; read from image"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q21",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mdm Siti had 1.03 ℓ of oil at first. She used 650 mℓ of it. How many litres of oil was left?",
+    "answer": "0.38",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'1.03 £' -> '1.03 ℓ'",
+      "'650 mf' -> '650 mℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q22",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ribbon A is 9 cm. The length of Ribbon B is 5 cm longer than Ribbon A. Find the ratio of the length of Ribbon B to the length of Ribbon A.",
+    "answer": "14 : 9",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Garbled opening '~=The length of Ribbon Ats 9 cm' -> 'Ribbon A is 9 cm.'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q23",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, ABCD is a rectangle. ∠BYX = 56°. Find ∠BXY.",
+    "answer": "34",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with point X on AB and Y on BC, line XY; 56° at Y",
+    "ocr_fixes": [
+      "'Z BYX' -> '∠BYX'",
+      "'Z XY' -> '∠BXY'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q24",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure shows squares A, B and C. Name the square(s) with a line of symmetry.",
+    "answer": "A",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "squares A, B, C each with diagonals and midlines",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "unsure: key says A; my reading of the figure suggests B (and possibly C) has symmetry, A looks asymmetric",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q25",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The sum of 4 numbers is 680. One of the numbers is 65. What is the average of the other 3 numbers?",
+    "answer": "205",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q26",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A store rewards customers with 6 points for every ＄50 spent. Mrs Tan spent ＄240 at the store. What is the total number of points Mrs Tan receives from the store?",
+    "answer": "24",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'fram' -> 'from'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q27",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There are 600 people at a concert. 45% of the people are children, 30% of the people are women and the rest are men. How many men are there?",
+    "answer": "150",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q28",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the number of cups of bubble tea each person bought at a Charity Fair. Number of cups of bubble tea each person bought: 1, 2, 3, 4. Number of people: 40, 20, 15, 5. How much money was collected if each cup of bubble tea was sold at ＄6 per cup?",
+    "answer": "870",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "table: cups 1,2,3,4 vs number of people 40,20,15,5",
+    "ocr_fixes": [
+      "OCR '45' for people in column 3 read as 15 from image and key working (3 x 15)"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q29",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\frac{5}{8}$ of students in a class wear spectacles. $\\frac{3}{5}$ of those who wear spectacles are girls. 15 girls wear spectacles. More than half of the students are girls. What is the smallest possible number of girls who do not wear spectacles?",
+    "answer": "6",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'giris' -> 'girls'",
+      "'spectacies' -> 'spectacles'"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q30",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, ABCD is a rectangle. CE is twice of ED. The area of the shaded parts is 120 cm$^2$. Find the area of triangle DEF.",
+    "answer": "12",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD 18 cm by 12 cm; E on DC, G on AB, lines AE, DG, GC; triangle DEF",
+    "ocr_fixes": [
+      "'Find the area of triangle DEF' text checked against image"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q31",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Use all the digits 3, 5, 9, 0 to form the number closest to 5000.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Use all the digits 3, 5, 9, 0 to form the smallest 4-digit odd number."
+      },
+      {
+        "part": "b",
+        "text": "Use all the digits 3, 5, 9, 0 to form the number closest to 5000."
+      }
+    ],
+    "answer": "3059 and 5039",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "3059",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "5039",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Question stem merged from the two parts' OCR",
+      "'te 5000' -> 'to 5000'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q32",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Lena bought 1.4 kg of tomatoes. How much did she pay? (80¢ per 100 g)",
+    "answer": "11.20",
+    "unit": "＄",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'80 ¢ per 100g' -> '80¢ per 100 g'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q33",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, BCDE is a rhombus. AB is a straight line. ∠AED = 128°. Find ∠BCD.",
+    "answer": "52",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus BCDE, E on straight line AB, 128° at E",
+    "ocr_fixes": [
+      "'Z AED' -> '∠AED'"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q34",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Min Yi had twice as many books as James. She gave 73 books to James. After that, Min Yi had 154 books more than James. How many books did Min Yi have at first?",
+    "answer": "600",
+    "unit": "books",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q35",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ahmad has two sticks, A and B. The length of A is 12 cm longer than the length of B. $\\frac{1}{3}$ of A and $\\frac{1}{6}$ of B are painted black. What is the total length of sticks A and B?",
+    "answer": "108",
+    "unit": "cm",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "two sticks A and B; 12 cm marked between their ends; shaded parts",
+    "ocr_fixes": [
+      "'Anmad' -> 'Ahmad'",
+      "garbled fraction line read from image as 1/3 and 1/6"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q36",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The table shows the rate of charges for each overdue book borrowed from a library. For the first 5 days 30¢ per day. After the 5th day 60¢ per day. Li Wei borrowed a book from the library which was overdue when he returned it. He paid a total of ＄6.30 for the overdue book. How many days was it overdue?",
+    "answer": "13",
+    "unit": "days",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'fram' -> 'from'",
+      "'retumed' -> 'returned'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q37",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The ratio of Ali's age to his father's age is 1 : 4 now. In 5 years' time, their total age will be 70. How old is Ali now?",
+    "answer": "12",
+    "unit": "years",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q38",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mr Tan paid ＄151.20 for an equal number of pens and highlighters. Each pen cost ＄1.20. Each highlighter cost ＄1.80 more than a pen. How many pens did he buy?",
+    "answer": "36",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q39",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the diagram, UVW is a triangle. VYX and UZ are straight lines. UY = YZ, VZ = ZW and WX is twice of XU. What is the area of the shaded part WXYZ?",
+    "answer": "520",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle UVW, height UZ 48 cm, base VW 52 cm; Y midpoint of UZ; X on UW with UX:XW = 1:2",
+    "ocr_fixes": [
+      "'48 om' -> '48 cm'",
+      "'VYX' read as straight line VYX"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q40",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "short",
+    "question": "The square grid shows the side PQ of square PQRS and side AB of rectangle ABCD. (a) Complete square PQRS by drawing 3 more lines. [1] (b) The perimeter of rectangle ABCD is three times the perimeter of square PQRS. Complete rectangle ABCD by drawing 3 more lines. [2]",
+    "answer": "drawing",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with side PQ of square and side AB of rectangle to complete",
+    "ocr_fixes": [
+      "'PORS' -> 'PQRS'"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "unsure: drawing task, no numeric answer; not marked against a key",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q41",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure, ABCD is a rectangular piece of paper. It is folded as shown below. ∠HJE = 67° and ∠FEG = 46°. (a) Find ∠y. (b) Find ∠z.",
+    "answer": "not solved",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "not solved",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "not solved",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "folded rectangle ABCD with points F, G, H, E, J; angles y, z, 67°, 46°",
+    "ocr_fixes": [
+      "'Zy' -> '∠y'",
+      "'ZFEG' -> '∠FEG'"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "unsure: fold geometry not worked out from the figure",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q42",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The graphs show the total number of cards machines A and B printed from the start. Both machines started printing at the same time. Both machines did not change their rates of printing throughout. (a) How many more cards did machine A print than machine B in 10 minutes? (b) How long will it take for both machines to print 2760 cards together?",
+    "answer": "70 cards (a); 120 minutes (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "70",
+        "unit": "cards"
+      },
+      {
+        "part": "b",
+        "value": "120",
+        "unit": "minutes"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two line graphs of total cards printed vs time; A reaches 150 at 10 min (15 per min), B 240 at 30 min (8 per min)",
+    "ocr_fixes": [
+      "'190 minutes' -> '10 minutes' (image)",
+      "'276D' -> '2760'"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q43",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Joyce received a weekly allowance of ＄50 from her mother. At the end of the week, she saved up the amount that she did not spend. The bar graph below shows her weekly savings. (a) In which week did she spend the most? (b) Find her average weekly spending.",
+    "answer": "not solved",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "not solved",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "not solved",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of weekly savings, weeks 1 to 5, savings axis 0 to 30",
+    "ocr_fixes": [
+      "bar heights could not be read reliably from the image"
+    ],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "unsure: bar heights not readable at this resolution; answers not worked out",
+    "confidence": "low"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q44",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Yi Xin received the same number of coins from her mother every day for 60 days. Each coin was either a 10¢ or a 50¢ coin. Yi Xin gave her younger sister two 50¢ coins every 5 days. The total number of coins Yi Xin had left after 60 days was 216 and the total value of these coins was ＄96. (a) How many coins did Yi Xin receive from her mother each day? (b) How many of the coins Yi Xin had left after 60 days were 50¢ coins?",
+    "answer": "4 coins a day (a); 186 coins (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "4",
+        "unit": "coins per day"
+      },
+      {
+        "part": "b",
+        "value": "186",
+        "unit": "coins"
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'eft' -> 'left'",
+      "'wetc' -> 'were'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q45",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "There were 100 red beads, 40 green beads and 70 blue beads in a box. (a) Dinah wanted to use some beads to make a bracelet. If $\\frac{1}{2}$ of the beads in the bracelet were red, $\\frac{1}{4}$ of the remainder were green and 12 beads were blue, how many beads would she need to make the bracelet? (b) Using the original number of beads in the box, if Dinah wanted to make bracelets of a different pattern using 15 red beads, 5 green beads and 12 blue beads for each bracelet, how many of such bracelets can she make at most?",
+    "answer": "32 beads (a); 5 bracelets (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "32",
+        "unit": "beads"
+      },
+      {
+        "part": "b",
+        "value": "5",
+        "unit": "bracelets"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'pattem' -> 'pattern'",
+      "'beads' fraction line read from image"
+    ],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q46",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "At ABC Bakery, doughnuts are sold at ＄1.50 each. It is having the following promotion now. SPECIAL OFFER: For every 6 doughnuts, get 5% discount. For every 10 doughnuts, get 8% discount plus 1 FREE doughnut. (a) Mrs Chan bought 6 doughnuts. How much did she pay? (b) Mr Lim wanted to get 35 doughnuts. What was the least amount that he needed to pay for them?",
+    "answer": "8.55 (a); 44.40 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8.55",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "44.40",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "promotion wording as printed (OCR)"
+    ],
+    "checked_against_image": [
+      32
+    ],
+    "answer_check": "solved: no key; part (b) by grouping 3 sets of 10 (33 doughnuts) plus 2 at full price; other groupings cost more",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_RedSwastika_EOY_Q47",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Red Swastika",
+    "exam": "EOY",
+    "source": "(Red Swastika) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-RedSwastika.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "A container measuring 25 cm by 20 cm by 48 cm was $\\frac{1}{3}$-filled with water at first. After Daniel poured some water into the container, the height of the water in the container became 20 cm as shown below. (a) How much water did Daniel pour into the container? (b) Daniel used several identical bottles to fill the container with water to the brim. The capacity of each bottle was 0.5 ℓ. How many of such identical bottles is needed to fill the container with water to the brim?",
+    "answer": "2 (a); 28 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "28",
+        "unit": "bottles"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid container 25 by 20 by 48 cm; water height 20 cm after pouring",
+    "ocr_fixes": [
+      "'¢-filled' -> '$\\frac{1}{3}$-filled'",
+      "'0.5 £' -> '0.5 ℓ'"
+    ],
+    "checked_against_image": [
+      33
+    ],
+    "answer_check": "solved: no key",
+    "confidence": "high"
+  }
+]

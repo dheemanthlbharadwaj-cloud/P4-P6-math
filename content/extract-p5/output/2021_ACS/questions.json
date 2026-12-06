@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "2021_P5_ACS_EOY_Q01",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of 450 000 $\\div$ 5000.",
+    "options": {
+      "1": "9",
+      "2": "90",
+      "3": "900",
+      "4": "9000"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+' read for ÷"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q02",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round 24 595 to the nearest thousand.",
+    "options": {
+      "1": "24 000",
+      "2": "24 500",
+      "3": "24 600",
+      "4": "25 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q03",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is the same as 2.04 km?",
+    "options": {
+      "1": "2 km 4 m",
+      "2": "2 km 40 m",
+      "3": "2 km 400 m",
+      "4": "2 km 4000 m"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q04",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is the same as 8 $\\div$ 5?",
+    "options": {
+      "1": "$1 \\times \\frac{3}{5}$",
+      "2": "$\\frac{1}{8} \\times \\frac{1}{5}$",
+      "3": "$5 \\times \\frac{1}{8}$",
+      "4": "$\\frac{8}{1} \\times \\frac{1}{5}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction options re-read from page image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q05",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following fractions is greater than $\\frac{1}{2}$?",
+    "options": {
+      "1": "$\\frac{5}{11}$",
+      "2": "$\\frac{9}{17}$",
+      "3": "$\\frac{10}{21}$",
+      "4": "$\\frac{12}{24}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing in OCR (read as 1)",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q06",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Arrange the following numbers in order from the smallest to the largest.\n4.103  4.013  4.13  4.031",
+    "options": {
+      "1": "4.13, 4.103, 4.031, 4.013",
+      "2": "4.031, 4.013, 4.13, 4.103",
+      "3": "4.013, 4.13, 4.031, 4.103",
+      "4": "4.013, 4.031, 4.103, 4.13"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option 2 read from page image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q07",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The figure below consists of 4 straight lines. All the 5 marked angles have different values.\nWhich of the following is true?",
+    "options": {
+      "1": "$\\angle p + \\angle q + \\angle u = 180^\\circ$",
+      "2": "$\\angle p + \\angle r + \\angle s = 180^\\circ$",
+      "3": "$\\angle p + \\angle r = \\angle q + \\angle s$",
+      "4": "$\\angle p + \\angle q = \\angle r + \\angle s$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "two triangles meeting at a point, angles p, q, r, s, u marked",
+    "ocr_fixes": [
+      "options re-read from page image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q08",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the area of triangle ABC as shown in the figure below.",
+    "options": {
+      "1": "24 cm²",
+      "2": "32 cm²",
+      "3": "48 cm²",
+      "4": "64 cm²"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC, AB 16 cm with height 4 cm from C, AC 8 cm, CB 12 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q09",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "There are 12 apples and 48 oranges in a box. What percentage of the fruits are oranges?",
+    "options": {
+      "1": "20%",
+      "2": "25%",
+      "3": "75%",
+      "4": "80%"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'{2)' -> '(2)'",
+      "'ina' -> 'in a'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q10",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The graph below shows the amount of money saved by 4 boys in October.\nFind the average amount of money saved by the 4 boys in October.",
+    "options": {
+      "1": "＄36",
+      "2": "＄48",
+      "3": "＄51",
+      "4": "＄64"
+    },
+    "answer_key": "3",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of money saved by Ali 48, Ben 64, Chandra 56, Derrick 36",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q11",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A tailor can make 42 similar shirts in 8 days. At this rate, how many shirts can he make in 20 days?",
+    "options": {
+      "1": "100",
+      "2": "105",
+      "3": "120",
+      "4": "126"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 41",
+      "option numbers '4)' etc. normalised"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q12",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, ABCD is a rectangle with a perimeter of 24 cm. The length of the rectangle is 3 times its breadth. Find the area of rectangle ABCD.",
+    "options": {
+      "1": "27 cm²",
+      "2": "72 cm²",
+      "3": "108 cm²",
+      "4": "192 cm²"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD labelled Perimeter = 24 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q13",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Alice and Carl shared the total cost of a present. Alice paid ＄18 more than $\\frac{3}{8}$ of the total cost of the present. Carl paid ＄42. How much was the cost of the present?",
+    "options": {
+      "1": "＄64",
+      "2": "＄80",
+      "3": "＄96",
+      "4": "＄120"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Cari' -> 'Carl'",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q14",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Ahmad planted 10 seedlings in a row on one side of the road at equal distances apart as shown below. The distance between the 1st seedling and the 10th seedling is 18.54 m. What is the distance between the 3rd seedling and the 7th seedling?",
+    "options": {
+      "1": "6.18 m",
+      "2": "7.416 m",
+      "3": "8.24 m",
+      "4": "10.4 m"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "row of 10 seedlings with 18.54 m span and ? between 3rd and 7th",
+    "ocr_fixes": [
+      "options re-read from page image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q15",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Adrian was standing at a point facing his home at first.\nHe then took the following steps.\nStep 1: He turned to face West.\nStep 2: He turned 135° anticlockwise.\nStep 3: He turned 90° clockwise.\nWhere was Adrian facing in the end?",
+    "options": {
+      "1": "Bank",
+      "2": "Market",
+      "3": "Bus Stop",
+      "4": "Shopping Mall"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "compass diagram with Adrian at centre and eight places around, N arrow",
+    "ocr_fixes": [
+      "Q number read as 45",
+      "'tumed' -> 'turned'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q16",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 81 + 12 $\\div$ 3 $\\times$ (20 − 6).",
+    "answer": "137",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operators re-read from page image"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q17",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Express $2\\frac{6}{7}$ as a decimal. Give your answer correct to 2 decimal places.",
+    "answer": "2.86",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number re-read from page image"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q18",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Use a protractor to measure and write down the size of ∠g in the figure.",
+    "answer": "112",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle g between two rays",
+    "ocr_fixes": [
+      "Q number read as 48"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok (key 112°; coordinates on the page give about 112.6°)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q19",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Amy has some beads. The ratio of the number of red beads to the number of blue beads is 3 : 7. She has 18 red beads. How many blue beads does Amy have?",
+    "answer": "42",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q20",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "A rectangular tank, 20 cm by 10 cm by 15 cm, is filled with water to a height of 8 cm. Find the amount of water in the tank. Give your answer in litres.",
+    "answer": "1.6",
+    "unit": "ℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid tank with water 8 cm deep, 20 by 10 by 15 cm",
+    "ocr_fixes": [
+      "'cn' -> 'cm'",
+      "key OCR '1.68' read as 1.6 ℓ"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q21",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "long",
+    "question": "The following grid shows the positions of letters H, J, M and R. Study the grid carefully and answer questions 21(a) and 21(b).\nIn the square grid,\n(a) point J is east of point ______.\n(b) point M is ______ of point R.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "point J is east of point ______."
+      },
+      {
+        "part": "b",
+        "text": "point M is ______ of point R."
+      }
+    ],
+    "answer": "H; North-West",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "H",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "North-West",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "4 by 4 grid with M, R, H, J and a north arrow",
+    "ocr_fixes": [
+      "'letters, H' -> 'letters H'"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "reviewed: key says (b) North-East, correct is North-West because M is in column 2 row 1 and R in column 4 row 3, so M is above (north) and to the left (west) of R; (a) H agrees with key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q22",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Joshua bought a mobile phone for ＄800. He had to pay 7% GST on ＄800. How much was the GST?",
+    "answer": "56",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q23",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "At a bookshop, pens are sold in packs of three and rulers are sold in packs of four. The cost of a pack of pens is the same as the cost of a pack of rulers. Miss Koh paid ＄30 for 20 such rulers. What was the cost of a pack of pens?",
+    "answer": "6",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Ata' -> 'At a'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q24",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure shows a rectangular glass box filled with some unit cubes. How many more unit cubes are needed to fill the box completely?",
+    "answer": "41",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "glass box partly filled with unit cubes",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok (reviewed): box read as 6 long x 3 wide x 3 high = 54 cubes, 13 already inside, key 9x6-13 = 41; the 13 includes hidden cubes behind the staircase so not independently re-counted",
+    "confidence": "medium"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q25",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The rental rates for a pair of skates are shown in the table below.\nTime | Charge\nFirst 2 hours | ＄5\nSubsequent $\\frac{1}{2}$ hour or part thereof | ＄1.20\nHui Wen rented a pair of skates from 9.30 a.m. to 12.45 p.m. How much did she pay?",
+    "answer": "8.60",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rental rate table",
+    "ocr_fixes": [
+      "table rebuilt as text",
+      "'5 hour' -> '$\\frac{1}{2}$ hour'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q26",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, AOB is a straight line and ∠DOE is a right angle. ∠AOC = 34° and ∠BOE = 42°. Find ∠COD.",
+    "answer": "98",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "lines OC, OD, OE from O on straight line AOB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q27",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "James had $\\frac{3}{4}$ ℓ of apple juice. He gave $\\frac{1}{2}$ of the apple juice to his sister and drank $\\frac{2}{3}$ of the remaining apple juice. How many litres of apple juice did he drink? Give your answer as a fraction in litres.",
+    "answer": "$\\frac{1}{4}$",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed): key working 3/4 -> 6/8, halved = 3/8 left; 2/3 x 3/8 = 1/4 l (key bottom line cut off in scan)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q28",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jack had ＄20 more than Tim. After Jack gave ＄32 to Tim, Tim had 3 times as much money as Jack. How much money did Jack have at first?",
+    "answer": "54",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q29",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Wang bought some curry puffs and mini tarts for her children. 3 curry puffs cost twice as much as 7 mini tarts. She paid a total of ＄19.50 for 3 curry puffs and 16 mini tarts. What is the cost of 1 mini tart?",
+    "answer": "0.65",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'tart’?' -> 'tart?'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q30",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Chia sold 3 types of muffins in his bakery. He sold blueberry, chocolate and vanilla muffins. The line graph below shows the average number of the 3 types of muffins he sold over 5 days.\nEach statement below is either true, false or not possible to tell from the information given above. For each statement, put one tick (✓) in the correct column.\nStatement | True | False | Not possible to tell\nThe greatest decrease in the average number of muffins sold is from Wednesday to Thursday.\nMr Chia sold the least number of muffins on Thursday.\nMr Chia sold more chocolate muffins on Monday than on Tuesday.",
+    "answer": "False; True; Not possible to tell",
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of average muffins sold Mon-Fri and tick table",
+    "ocr_fixes": [
+      "'decease' -> 'decrease'"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q31",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jolene and Karen take 20 minutes to type a total of 2380 words. Karen can type 65 words per minute. How many words can Jolene type in one minute?",
+    "answer": "54",
+    "unit": "words",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "PDF holds Paper 1 then Paper 2; Paper 2 Q1 numbered 31"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q32",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Tan bought a wallet, a dress and a pair of shorts for ＄158. The wallet cost ＄24.05 more than the dress. The pair of shorts cost ＄15.60 less than the dress. Find the cost of the pair of shorts.",
+    "answer": "34.25",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q33",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sebastian had 54 candies and 42 lollipops. He packed them into goodie bags with no remainder. Each goodie bag had candies and lollipops. He packed the same number of candies into each goodie bag. The number of lollipops in each goodie bag was the same. What was the greatest possible number of goodie bags he can pack?",
+    "answer": "6",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q3"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q34",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Charles and Dylan bought a total of 304 ice-cream sticks to build a model. Charles used $\\frac{3}{5}$ of his ice-cream sticks and Dylan used $\\frac{1}{3}$ of his ice-cream sticks. In the end, they had the same number of ice-cream sticks left. How many ice-cream sticks did Charles buy at first?",
+    "answer": "190",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q4",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q35",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the results obtained by Wei Ming during his examination. Part of the marks is covered by ink blots.\nClass | Score\nEnglish | 75\nMathematics | 89\nChinese | 6■\nScience | ■\nThe average marks for the 4 subjects is 72. What is the largest possible mark for Wei Ming's Science?",
+    "answer": "64",
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "score table with Chinese 6? and Science covered by ink blot",
+    "ocr_fixes": [
+      "Paper 2 Q5",
+      "table rebuilt as text"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok (reviewed): total 72x4=288; 288-75-89=124 for Chinese+Science; Chinese is 6_ so at least 60, so Science at most 64; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q36",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mr Chen had 120 markers. 35% of his markers were blue and rest were green. How many more green markers than blue markers did Mr Chen have?",
+    "answer": "36",
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q6"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q37",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A rectangular container measuring 30 cm by 20 cm by 25 cm was fully filled with water. Peter poured water from the container into bottles without spilling. The capacity of each bottle was 0.8 litres. How much water was left in the container after Peter had completely filled up as many bottles as possible?",
+    "answer": "600",
+    "unit": "mℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid container 30 by 20 by 25 cm and a bottle",
+    "ocr_fixes": [
+      "Paper 2 Q7"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok (key 600, no unit printed; 600 cm³ = 600 mℓ)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q38",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The bar graph below shows the number of old textbooks donated by five Primary 5 classes to a children's home.\n(a) What fraction of the old textbooks was donated by class 5E? Give your answer in the simplest form.\n(b) There are 38 pupils in class 5C. Each pupil in class 5C donated either 3 or 5 old textbooks. How many pupils donated 3 textbooks?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the old textbooks was donated by class 5E? Give your answer in the simplest form."
+      },
+      {
+        "part": "b",
+        "text": "There are 38 pupils in class 5C. Each pupil in class 5C donated either 3 or 5 old textbooks. How many pupils donated 3 textbooks?"
+      }
+    ],
+    "answer": "$\\frac{3}{16}$; 25",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{3}{16}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "25",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of old textbooks donated by five classes",
+    "ocr_fixes": [
+      "Paper 2 Q8"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q39",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, PQ, PRS and QTR are straight lines. TR = RS. Find ∠QTS.",
+    "answer": "152",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with lines PQ, PRS, QTR, point T",
+    "ocr_fixes": [
+      "Paper 2 Q9"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q40",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a party, there were twice as many children as adults. Of the children, there were 3 times as many girls as boys.\n(a) What was the ratio of the number of adults to the number of girls to the number of boys?\n(b) Each adult ate 2 pieces of chicken wings and each child ate 5 pieces of chicken wings. All the adults and children ate a total of 216 pieces of chicken wings. How many children were at the party?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the ratio of the number of adults to the number of girls to the number of boys?"
+      },
+      {
+        "part": "b",
+        "text": "Each adult ate 2 pieces of chicken wings and each child ate 5 pieces of chicken wings. All the adults and children ate a total of 216 pieces of chicken wings. How many children were at the party?"
+      }
+    ],
+    "answer": "2 : 3 : 1; 36",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2 : 3 : 1",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "36",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q10"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q41",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure below, PQR and STU are equilateral triangles. VQTW is a straight line. ∠PQV = 94° and ∠UTW = 63°.\n(a) Find ∠QXT.\n(b) Find ∠XYR.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠QXT."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠XYR."
+      }
+    ],
+    "answer": "97 °; 23 °",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "97",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "23",
+        "unit": "°"
+      }
+    ],
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping equilateral triangles with straight line VQTW",
+    "ocr_fixes": [
+      "Paper 2 Q11",
+      "'(bo)' -> '(b)'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q42",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A school had 860 concert tickets for sale from Monday to Sunday. The graph below shows the number of tickets that were left unsold at the end of each day from Monday to Saturday.\n(a) On which day did the school sell the most number of tickets?\n(b) On Sunday, the school held a special promotion to sell all the remaining tickets. For every 5 tickets bought, the 6th ticket was given free. Each ticket was sold for ＄15. What was the least amount of money the school collected from selling all the remaining tickets on Sunday?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "On which day did the school sell the most number of tickets?"
+      },
+      {
+        "part": "b",
+        "text": "On Sunday, the school held a special promotion to sell all the remaining tickets. For every 5 tickets bought, the 6th ticket was given free. Each ticket was sold for ＄15. What was the least amount of money the school collected from selling all the remaining tickets on Sunday?"
+      }
+    ],
+    "answer": "Friday; 1755 ＄",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Friday",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "1755",
+        "unit": "＄"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of tickets unsold Mon-Sat",
+    "ocr_fixes": [
+      "Paper 2 Q12",
+      "'(bo)' -> '(b)'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q43",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Winnie had some money. She wanted to buy two types of bottles, large and small, for the lemonade she made. She paid ＄24.50 for 3 large bottles and 5 small bottles. With the remaining money, she could not buy another large bottle as she was short of ＄0.90. She then bought another small bottle and had ＄1.40 left.\n(a) How much more did each large bottle cost than each small bottle?\n(b) How much money did Winnie have at first?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much more did each large bottle cost than each small bottle?"
+      },
+      {
+        "part": "b",
+        "text": "How much money did Winnie have at first?"
+      }
+    ],
+    "answer": "2.30 ＄; 28.10 ＄",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2.30",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "28.10",
+        "unit": "＄"
+      }
+    ],
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "picture of large and small bottles",
+    "ocr_fixes": [
+      "Paper 2 Q13"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q44",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure below, ADC and ABF are 2 overlapping identical right-angled triangles. CDE and EF are straight lines. BC = 8 cm and CD = 10 cm. The area of triangle ABG is 34 cm². Find the total area of the shaded parts in the figure.",
+    "answer": "212",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping right-angled triangles with shaded parts",
+    "ocr_fixes": [
+      "Paper 2 Q14"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q45",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Jamie has some 50¢ coins and Kumar has some ＄1 coins. Jamie has 12 more coins than Kumar. The total amount of money Kumar has is ＄15 more than the total amount of money Jamie has. How many coins does Kumar have?",
+    "answer": "42",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q15"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q46",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Mrs Li baked a total of 320 strawberry tarts and peach tarts. $\\frac{2}{5}$ of them were peach tarts. She gave away 42 peach tarts and $\\frac{3}{4}$ of the strawberry tarts to her neighbours.\n(a) How many strawberry tarts did Mrs Li give to her neighbours?\n(b) She then gave some of the remaining strawberry tarts and peach tarts to her brother. In the end, $\\frac{3}{8}$ of the tarts Mrs Li had baked was left. How many tarts did she give to her brother?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many strawberry tarts did Mrs Li give to her neighbours?"
+      },
+      {
+        "part": "b",
+        "text": "She then gave some of the remaining strawberry tarts and peach tarts to her brother. In the end, $\\frac{3}{8}$ of the tarts Mrs Li had baked was left. How many tarts did she give to her brother?"
+      }
+    ],
+    "answer": "144; 14",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "144",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "14",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q16",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_ACS_EOY_Q47",
+    "grade": "P5",
+    "year": "2021",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-ACS.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Dots and matchsticks are used to form figures that follow a pattern as shown below.\n(a) Fill in the table for Figure 4.\nFigure Number | Number of dots | Number of matchsticks\n1 | 1 | 4\n2 | 4 | 12\n3 | 9 | 24\n4 | ______ | ______\n(b) How many dots will there be in Figure 12?\n(c) Another figure in the pattern has 220 matchsticks. What is the figure number?",
+    "answer": "16, 40; 144; 10",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "16, 40",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "144",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "10",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1-3 of dots in squares made of matchsticks, with table",
+    "ocr_fixes": [
+      "Paper 2 Q17",
+      "table row 1 re-read from page image"
+    ],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

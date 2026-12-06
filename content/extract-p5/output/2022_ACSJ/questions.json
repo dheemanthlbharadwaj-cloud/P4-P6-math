@@ -1,0 +1,1735 @@
+[
+ {
+  "id": "2022_P5_ACSJ_EOY_Q01",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of $28 \\times 7000$.",
+  "options": {
+   "1": "196",
+   "2": "1960",
+   "3": "19 600",
+   "4": "196 000"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'x' -> times"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q02",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of $300 + 100 \\div 5 - 12 \\times 5$.",
+  "options": {
+   "1": "20",
+   "2": "260",
+   "3": "340",
+   "4": "1540"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "operators garbled in OCR, reconstructed from options and key (260)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q03",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express $3\\frac{5}{8}$ as a decimal.",
+  "options": {
+   "1": "3.58",
+   "2": "3.85",
+   "3": "3.125",
+   "4": "3.625"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled in OCR"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q04",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which digit in 23.479 is in the tenths place?",
+  "options": {
+   "1": "7",
+   "2": "2",
+   "3": "9",
+   "4": "4"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q05",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Part of a scale is shown below. What is the most likely value of the reading at A?",
+  "options": {
+   "1": "3.6",
+   "2": "3.4",
+   "3": "3.06",
+   "4": "3.04"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "scale 2.9 to 3.2 with arrow A between 3.0 and 3.1",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q06",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express 8.07 ℓ in litres and millilitres.",
+  "options": {
+   "1": "8 ℓ 7 mℓ",
+   "2": "8 ℓ 70 mℓ",
+   "3": "80 ℓ 7 mℓ",
+   "4": "80 ℓ 70 mℓ"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q07",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Shaun had 11 kg of rice. He had 6 times as much rice as Pete. How much rice did Pete have at first?",
+  "options": {
+   "1": "$\\frac{6}{11}$ kg",
+   "2": "$\\frac{5}{11}$ kg",
+   "3": "$1\\frac{5}{6}$ kg",
+   "4": "$2\\frac{1}{5}$ kg"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q08",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The table below shows the number of goals scored by the soccer teams. How many goals did all the teams score altogether?",
+  "options": {
+   "1": "10",
+   "2": "20",
+   "3": "40",
+   "4": "44"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table: goals 0-4 vs number of teams 4,3,5,5,3",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q09",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure below shows a trapezium. Which one of the following is correct?",
+  "options": {
+   "1": "$\\angle a = \\angle c$",
+   "2": "$\\angle b = \\angle c$",
+   "3": "$\\angle c + \\angle d = 180^\\circ$",
+   "4": "$\\angle a + \\angle d = 180^\\circ$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium with angles a, b, c, d",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q10",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 96 vehicles in the carpark. 72 were cars and the rest were motorcycles. What was the ratio of the number of cars to the number of motorcycles?",
+  "options": {
+   "1": "1 : 3",
+   "2": "1 : 4",
+   "3": "3 : 1",
+   "4": "3 : 4"
+  },
+  "answer_key": "3",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (3) '3:14' -> '3 : 1'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q11",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below is made up of a rectangle and a square. $\\frac{2}{9}$ of the square is shaded and $\\frac{1}{6}$ of the rectangle is shaded. What fraction of the figure is shaded?",
+  "options": {
+   "1": "$\\frac{4}{21}$",
+   "2": "$\\frac{2}{21}$",
+   "3": "$\\frac{2}{19}$",
+   "4": "$\\frac{7}{18}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "square overlapping rectangle, overlap shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q12",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The solid figure below is made up of unit cubes. How many more unit cubes need to be added to the solid figure to form a big cube of edge 3 units long?",
+  "options": {
+   "1": "12",
+   "2": "13",
+   "3": "14",
+   "4": "15"
+  },
+  "answer_key": "4",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "staircase of unit cubes",
+  "ocr_fixes": [
+   "Q number read as 42"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q13",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, not drawn to scale, ABC is a right-angled triangle and ABD is an isosceles triangle. $\\angle CBD = 30^\\circ$ and $\\angle ACB = 40^\\circ$. Find $\\angle CAD$.",
+  "options": {
+   "1": "20°",
+   "2": "30°",
+   "3": "40°",
+   "4": "50°"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangles ABC and ABD sharing AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q14",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The total mass of 3 similar pens and 5 similar pencils is 0.175 kg. Each pen weighs 5 g heavier than each pencil. Find the mass of one such pen.",
+  "options": {
+   "1": "0.015 kg",
+   "2": "0.02 kg",
+   "3": "0.025 kg",
+   "4": "0.032 kg"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q15",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Machine A can print 80 sheets of paper in 40 seconds. Machine B can print 30 sheets of paper in 20 seconds. Jake started both machines at the same time. How many sheets of paper can both machines print altogether in 6 minutes?",
+  "options": {
+   "1": "140",
+   "2": "660",
+   "3": "1260",
+   "4": "2100"
+  },
+  "answer_key": "3",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 18"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q16",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Round 13 954 to the nearest hundred.",
+  "answer": "14 000",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q17",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "How many tenths are there in $7\\frac{3}{5}$?",
+  "answer": "76",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q18",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the area of the triangle below.",
+  "answer": "20",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle with base 7 cm + 3 cm, height 4 cm, slant side 8 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q19",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In the figure, BCDE is a parallelogram. Find $\\angle t$.",
+  "answer": "38",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram BCDE with angle t",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q20",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "What is 2% of 80?",
+  "answer": "1.6",
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'807' -> '80?'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q21",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A container with 20 identical marbles has a mass of 1.4 kg. The mass of the same container with 120 identical marbles is 1.8 kg. Find the mass of one marble. Leave your answer in kilograms.",
+  "answer": "0.004",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q22",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Siah had some shirts and he sold all his shirts by Friday. The table shows the number of shirts sold by him from Monday to Friday. The bar for Friday was not drawn. Mr Siah sold $\\frac{3}{5}$ of the shirts from Monday to Thursday. How many shirts did he sell on Friday?",
+  "answer": "48",
+  "unit": "shirts",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph Mon-Thu (8, 24, 12, 28), Fri bar missing",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q23",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A piece of paper in the shape of a trapezium is folded as shown below. Find $\\angle p$.",
+  "answer": "40",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "folded trapezium paper with angle p",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q24",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "XYZ Bank offered an interest rate of 3% per year. Andrea set up a new account with XYZ Bank and deposited ＄5200. How much money would Andrea have in the bank at the end of 1 year?",
+  "answer": "5356",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ to ＄",
+   "key typed as $6356 in OCR, image shows $5356"
+  ],
+  "checked_against_image": [
+   14,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q25",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Books were arranged in shelves. There were 12 books in each shelf except for 3 shelves which were empty. John rearranged the books so that all the shelves had 10 books each. How many shelves had books at first?",
+  "answer": "15",
+  "unit": "shelves",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q26",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Two numbers add up to 3909. One of them is a 3-digit number and the other number is a 4-digit number. What is the smallest possible difference between the two numbers?",
+  "answer": "1911",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "comma -> full stop; 'what' capitalised"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q27",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Matthew donated $\\frac{3}{10}$ of his salary to charity and gave $\\frac{1}{5}$ of his salary to his parents. He spent $\\frac{1}{6}$ of his remaining salary and saved the rest. What fraction of his salary did he save? Give your answer in the simplest form.",
+  "answer": "$\\frac{5}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   16,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q28",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of three squares. Find its perimeter.",
+  "answer": "70",
+  "unit": "cm",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "three squares side by side with sides 12 cm, 8 cm, 3 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q29",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 3 triangles ABC, BCE and ECD. ACD is a straight line. $\\angle BEC = 36^\\circ$, $\\angle ACE = 138^\\circ$ and $\\angle DCB = 119^\\circ$. Find $\\angle EBC$.",
+  "answer": "67",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "three triangles ABC, BCE, ECD with ACD straight",
+  "ocr_fixes": [
+   "'zBEC' -> angle BEC"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q30",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the postage rates for mailing parcels to Malaysia. First 4 kg: ＄3 per kg. Per additional step of 500 g or part thereof: ＄2. Dhamiri paid ＄18 to send a parcel to his friend in Malaysia. What was the smallest possible mass of the parcel sent by Dhamiri? Give your answer in grams.",
+  "answer": "5001",
+  "unit": "g",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "postage rates table",
+  "ocr_fixes": [
+   "table row text read loosely from OCR"
+  ],
+  "checked_against_image": [
+   17,
+   35
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q31",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mandy had twice as many books as Rose. She gave 73 books to Rose. After that, Mandy had 154 books more than Rose. How many books did Mandy have at first?",
+  "answer": "600",
+  "unit": "books",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q32",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The height of a young plant was 48 cm. It grew an average of 0.12 m every month. What was the height of the young plant after 1 year? Give your answer in metres.",
+  "answer": "1.92",
+  "unit": "m",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q33",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the fare rates of a taxi service. First 1 km or less: ＄4.20. Every 500 m thereafter or less up to 10 km: ＄0.50. Every 500 m thereafter or less after 10 km: ＄0.30. Zaiyn boarded a taxi from Newton to Seletar. The total distance travelled was 14 km. How much was Zaiyn's taxi fare?",
+  "answer": "15.60",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Every 600 m' -> 'Every 500 m' read from image"
+  ],
+  "checked_against_image": [
+   22,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q34",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Daisy had some red and blue buttons. $\\frac{3}{4}$ of her buttons were blue and the rest were red. She then bought 90 red buttons. In the end, $\\frac{1}{3}$ of all her buttons were blue. How many buttons did Daisy have at first?",
+  "answer": "72",
+  "unit": "buttons",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q35",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the length of four ribbons. Ribbon A: 11.3 cm, Ribbon B: 6.5 cm, Ribbon C: ?, Ribbon D: ?. The average length of the 4 ribbons is 9.6 cm. Write down one possible set of lengths for Ribbon C and Ribbon D.",
+  "answer": "Any two lengths that add up to 20.6 cm (e.g. C = 10 cm, D = 10.6 cm)",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "C",
+    "value": "10",
+    "unit": "cm"
+   },
+   {
+    "part": "D",
+    "value": "10.6",
+    "unit": "cm"
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "table of ribbon lengths A to D",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (open answer: C + D = 20.6)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q36",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Mable had 35 red beads and 185 yellow beads. She gave away 20 yellow beads. What percentage of the remaining beads were red?",
+  "answer": "17.5",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q37",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, rectangle ABCD is made up of 3 rectangles. The area of each rectangle is stated in each rectangle. Find the perimeter of rectangle ABCD.",
+  "answer": "34",
+  "unit": "cm",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD split into 3 rectangles of 24 cm², 12 cm², 24 cm², top side 4 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24,
+   36
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q38",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Square A and Rectangle B overlap each other as shown in the figure below. The length of the Square A is 18 cm. The area of Rectangle B is 3 times the area of Square A.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the area of Rectangle B?"
+   },
+   {
+    "part": "b",
+    "text": "The ratio of the shaded area to the unshaded area of Square A is 1 : 8. What is the unshaded area of Rectangle B?"
+   }
+  ],
+  "answer": "(a) 972 cm²; (b) 936 cm²",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "972",
+    "unit": "cm²"
+   },
+   {
+    "part": "b",
+    "value": "936",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "square A overlapping rectangle B",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q39",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Books in a class library are grouped according to the following four subjects: English, Maths, Science and Mother Tongue. The bar graph below shows the number of books of each subject in the class library.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of books in the class library was of the English? Give your answer in the simplest form."
+   },
+   {
+    "part": "b",
+    "text": "There were 35 students in the class. Every student in the class took 3 or 4 books home to read over the school holidays. No book was left in the classroom. How many students took 4 books home?"
+   }
+  ],
+  "answer": "(a) 5/12; (b) 15",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{5}{12}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "15",
+    "unit": "students"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of books by subject (total 120)",
+  "ocr_fixes": [
+   "'of the English' as printed"
+  ],
+  "checked_against_image": [
+   26,
+   36
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q40",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the square grid below, two sides of a parallelogram ABCD had been drawn. (a) Complete the drawing of parallelogram ABCD. (b) BC also forms one side of a triangle CBE in which CB = BE and all angles in triangle CBE are acute angles. Complete the drawing of triangle CBE within the square grid. (c) What is the ratio of the area of triangle CBE to the area of parallelogram ABCD? Give your answer in the simplest form.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the drawing of parallelogram ABCD."
+   },
+   {
+    "part": "b",
+    "text": "BC also forms one side of a triangle CBE in which CB = BE and all angles in triangle CBE are acute angles. Complete the drawing of triangle CBE within the square grid."
+   },
+   {
+    "part": "c",
+    "text": "What is the ratio of the area of triangle CBE to the area of parallelogram ABCD? Give your answer in the simplest form."
+   }
+  ],
+  "answer": "(a) D is 4 squares right and 2 down from A (D = C - AB; AB goes 2 right, 2 up; BC goes 4 right, 2 down). (b) E is 4 squares right and 2 up from B (BE = BC in length, all angles acute). (c) 2 : 3",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Drawing: D 4 right and 2 down from A, completing the parallelogram",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Drawing: E 4 right and 2 up from B, joined to B and C",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "2 : 3",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with sides AB and BC drawn",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27,
+   36
+  ],
+  "answer_check": "reviewed: parallelogram area 12 sq units; triangle with E=B+(4,-2) has area 8 so 2:3 (key). Note E=B+(2,4) (which falls on D) would give 1:2, but key and intended figure use 2:3",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q41",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In July, Raees, Leon and James saved a total of ＄1200. In August, Raees doubled his savings, Leon decreased his savings by ＄160 and James increased his savings by ＄110. Their savings were the same in August. What was Raees' savings in August?",
+  "answer": "460",
+  "unit": "＄",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 41; $ to ＄"
+  ],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q42",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A rectangular tank measuring 40 cm long, 25 cm wide and 20 cm high was $\\frac{3}{5}$-filled with water. The water was then poured without spilling into a smaller container with a square base of side 15 cm and a height of 28 cm to the brim. (a) How much water was in the rectangular tank at first? (b) How much water is left in the rectangular tank? Give your answer in litres.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much water was in the rectangular tank at first?"
+   },
+   {
+    "part": "b",
+    "text": "How much water is left in the rectangular tank? Give your answer in litres."
+   }
+  ],
+  "answer": "(a) 12 000 cm³; (b) 5.7 ℓ",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12000",
+    "unit": "cm³"
+   },
+   {
+    "part": "b",
+    "value": "5.7",
+    "unit": "ℓ"
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangular tank 40 by 25 by 20 cm and a 15 by 15 by 28 cm container",
+  "ocr_fixes": [
+   "'3 5 6 lled' -> '3/5 filled'"
+  ],
+  "checked_against_image": [
+   29,
+   37
+  ],
+  "answer_check": "ok (reviewed): (a) 12000 cm3; (b) 12000-6300=5700 ml=5.7 l",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q43",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The graph below shows the number of magazines sold each month by a new publishing company from January to June.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the total number of magazines sold from January to June was sold in June? Give your answer in the simplest form."
+   },
+   {
+    "part": "b",
+    "text": "Each magazine was sold at ＄9.50. What was the average amount the company collected from selling the magazines from January to June?"
+   }
+  ],
+  "answer": "(a) 1/4; (b) ＄5320",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{1}{4}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "5320",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of magazines sold Jan-Jun",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   30,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q44",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Trapezium PQRS is made up of 3 triangles PQS, QST and RST. $\\angle PSQ = 31^\\circ$, $\\angle PQS = 36^\\circ$, $\\angle QST = 20^\\circ$ and $\\angle STR = 96^\\circ$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle SQT$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle SRT$."
+   }
+  ],
+  "answer": "(a) 76°; (b) 68°",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "76",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "68",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles",
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "trapezium PQRS with point T on QR and diagonals",
+  "ocr_fixes": [
+   "PSQ 37 -> 31 read from image"
+  ],
+  "checked_against_image": [
+   31,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q45",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A packet of sugar weighs 1.6 kg. A packet of rice weighs 1.8 kg more than a packet of sugar. A shopkeeper has 24 more packets of sugar than rice. How many packets of sugar does he have if the total mass of sugar and rice is 278.4 kg?",
+  "answer": "72",
+  "unit": "packets",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   32,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q46",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Mrs Koh had a piece of ribbon. She used $\\frac{2}{5}$ of it to tie 2 small boxes and 2 large boxes. The length of ribbon needed to tie one large box was 3 times the length of ribbon needed to tie one small box. Mrs Koh used $\\frac{5}{6}$ of the remaining ribbon to decorate some presents.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the ribbon did Mrs Koh use to tie one small box?"
+   },
+   {
+    "part": "b",
+    "text": "The length of ribbon used for decorating the presents was 7.65 m longer than the length of ribbon used to tie one small box. What was the length of ribbon Mrs Koh have at first?"
+   }
+  ],
+  "answer": "(a) 1/20; (b) 17 m",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{1}{20}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "17",
+    "unit": "m"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image",
+   "'2 larges boxes' as printed"
+  ],
+  "checked_against_image": [
+   33,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_ACSJ_EOY_Q47",
+  "grade": "P5",
+  "year": "2022",
+  "school": "ACS (Junior)",
+  "exam": "EOY",
+  "source": "(ACS (Junior)) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-ACSJ.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Some white and grey identical 6-sided shapes known as hexagons were used to form figures that follow a pattern. The first 4 figures are shown.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Fill in the table for Figures 5 and 6."
+   },
+   {
+    "part": "b",
+    "text": "What is the total number of grey and white hexagons for figure 100?"
+   },
+   {
+    "part": "c",
+    "text": "A figure in the pattern has 321 white hexagons. What fraction of the hexagons in this figure are grey?"
+   }
+  ],
+  "answer": "(a) Figure 5: 26 white, Figure 6: 31 white; (b) 601; (c) 64/385",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "26, 31",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "601",
+    "unit": "hexagons"
+   },
+   {
+    "part": "c",
+    "value": "$\\frac{64}{385}$",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "hexagon figures 1-4 and table of grey and white counts",
+  "ocr_fixes": [
+   "key (b) OCR '604' read as 601 from image"
+  ],
+  "checked_against_image": [
+   34,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]
