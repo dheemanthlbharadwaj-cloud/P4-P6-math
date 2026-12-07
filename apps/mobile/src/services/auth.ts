@@ -27,7 +27,13 @@ export const signInGoogleIdToken = async (idToken: string) =>
 /** Android: native Google account picker (web client id as audience). Resolves null when the person cancelled. */
 export async function signInGoogleNative(): Promise<User | null> {
   const token = await googleNativeIdToken(extra.auth.googleWebClientId);
-  return token ? signInGoogleIdToken(token) : null;
+  if (!token) return null;
+  try { return await signInGoogleIdToken(token); } catch (e) {
+    // A Google token Firebase refuses is not a wrong password: say so (usually the web client id isn't safelisted).
+    const c = (e as { code?: string })?.code ?? "";
+    if (c.includes("invalid-credential") || c.includes("invalid-idp-response")) throw Object.assign(new Error(String(e)), { code: "google/firebase-rejected" });
+    throw e;
+  }
 }
 
 export const googleClientIds = () => extra.auth; // native apps: EXPO_PUBLIC_GOOGLE_*_CLIENT_ID (see backend/README.md)
@@ -72,6 +78,11 @@ export const currentUser = () => firebaseAuth().currentUser;
 
 export function friendlyAuthError(e: unknown): string {
   const code = (e as { code?: string })?.code ?? "";
+  // Google on Android: "10" = DEVELOPER_ERROR (app's package + signing SHA-1 not matched to the OAuth client),
+  // google/... codes come from googleNative.android.ts. Checked before the email-password mapping below.
+  if (code === "10" || code === "DEVELOPER_ERROR") return "Google sign-in isn't set up for this app version (code 10). Please use email for now.";
+  if (code === "google/no-picker") return "Google sign-in closed before showing your accounts (code no-picker). Please use email for now.";
+  if (code === "google/firebase-rejected") return "Google accepted you, but our sign-in server refused the Google token (code invalid-audience). Please use email for now.";
   if (code.includes("invalid-credential") || code.includes("wrong-password") || code.includes("user-not-found")) return "Wrong email or password.";
   if (code.includes("email-already-in-use")) return "That email already has an account. Try logging in.";
   if (code.includes("weak-password")) return "Password needs at least 6 characters.";
@@ -83,5 +94,5 @@ export function friendlyAuthError(e: unknown): string {
   if (code.includes("popup-blocked")) return "Your browser blocked the sign-in window. Allow pop-ups and try again.";
   if (code.includes("operation-not-allowed")) return "This sign-in method isn't switched on yet.";
   if (code.includes("account-exists-with-different-credential")) return "That email already uses another sign-in method. Use that one.";
-  return "Something went wrong. Please try again.";
+  return code ? `Something went wrong (code ${code}). Please try again.` : "Something went wrong. Please try again.";
 }

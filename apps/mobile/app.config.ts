@@ -56,8 +56,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   android: {
     package: BUNDLE_ID,
     // Raise for every APK. The app `version` (= runtimeVersion) stays while no native code changes, so earlier APKs of the
-    // same version keep taking over-the-air updates. 2 = 0.3.0 with the Topics picker, format hints, re-cut figures; 3 = P3-P6 grades (7 Dec 2026).
-    versionCode: 3,
+    // same version keep taking over-the-air updates. 2 = 0.3.0 with the Topics picker, format hints, re-cut figures; 3 = P3-P6 grades (7 Dec 2026); 4 = Google sign-in error codes shown.
+    versionCode: 4,
     adaptiveIcon: { foregroundImage: "./assets/ui/adaptive-icon.png", backgroundColor: "#12aecf" },
     // Children's app (Google Play Families policy): only internet + vibration; nothing the app doesn't use.
     blockedPermissions: [

@@ -15,8 +15,14 @@ export async function googleNativeIdToken(webClientId: string): Promise<string |
   ensure(webClientId);
   try {
     await GoogleSignin.hasPlayServices({ showPlayServicesUpdateDialog: true });
+    const started = Date.now();
     const res = await GoogleSignin.signIn();
-    if (res.type !== "success") return null;
+    // A "cancel" within a moment means the account picker never showed (a person can't cancel that fast):
+    // report it instead of silently doing nothing.
+    if (res.type !== "success") {
+      if (Date.now() - started < 700) throw Object.assign(new Error("picker closed immediately"), { code: "google/no-picker" });
+      return null;
+    }
     const token = res.data.idToken;
     if (!token) throw Object.assign(new Error("Google returned no id token"), { code: "google/no-id-token" });
     return token;
