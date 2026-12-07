@@ -34,8 +34,37 @@ export function sha256(s: string): string {
   return crypto.createHash("sha256").update(s).digest("hex");
 }
 
+/** Width cap of a shipped figure (phones show them ~360-430 dp wide, 2-3x density). Never upscaled, aspect kept. */
+export const FIGURE_MAX_WIDTH = 1000;
+/** Grey levels of a line-art figure. 16 levels = at most 8/255 off the original (the old lossy q75 was up to ~37 off). */
+export const GREY_LEVELS = 16;
+
+/** True when the picture has real colour (more than 0.2% of pixels with channel spread > 24); else it is grey scan/line art. */
+export function hasRealColour(rgb: Buffer): boolean {
+  let n = 0;
+  for (let p = 0; p < rgb.length; p += 3) {
+    const hi = Math.max(rgb[p], rgb[p + 1], rgb[p + 2]);
+    const lo = Math.min(rgb[p], rgb[p + 1], rgb[p + 2]);
+    if (hi - lo > 24) n++;
+  }
+  return n > (rgb.length / 3) * 0.002;
+}
+
+/**
+ * Figure encoder (build step only; the editor / Cloudinary originals are never touched).
+ *  - width capped at FIGURE_MAX_WIDTH, EXIF-rotated, transparency flattened onto white
+ *  - grey picture (no real colour): 8-bit grey, snapped to GREY_LEVELS levels, lossless WebP (flat areas + few levels compress
+ *    far better than lossy q75 of a noisy scan, and the result is closer to the source than lossy was)
+ *  - colour picture: lossy WebP q75 as before
+ */
 export async function toWebp(input: string | Buffer): Promise<Buffer> {
-  return sharp(input).rotate().resize({ width: 1000, withoutEnlargement: true }).webp({ quality: 75 }).toBuffer();
+  const base = sharp(input).rotate().resize({ width: FIGURE_MAX_WIDTH, withoutEnlargement: true }).flatten({ background: "#ffffff" });
+  const { data, info } = await base.clone().toColourspace("srgb").removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  if (hasRealColour(data)) return base.webp({ quality: 75 }).toBuffer();
+  const grey = await base.clone().grayscale().raw().toBuffer();
+  const top = GREY_LEVELS - 1;
+  for (let i = 0; i < grey.length; i++) grey[i] = Math.round((Math.round((grey[i] / 255) * top) * 255) / top);
+  return sharp(grey, { raw: { width: info.width, height: info.height, channels: 1 } }).webp({ lossless: true, effort: 6 }).toBuffer();
 }
 
 export async function writeOutputs(a: WriteArgs): Promise<{ version: string; dir: string; figureCount: number }> {
