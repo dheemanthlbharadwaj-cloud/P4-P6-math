@@ -69,7 +69,7 @@ environment can do and the live status of every service. Flags: `--verify` (test
 ### Released 6 Dec 2026 (owner: "update it to the webapp", chose "new address + redirect")
 Backend deployed (admin callables + P3-P6 multi-grade), web app with the P3 | P4 | P5 | P6 grade toggle live at
 catapult-mathletes.web.app, old catapult-math-athletes.web.app is a 301 redirect (path and query kept). Not done from the
-list below: step 3 (first admin) and step 4 (teacher/student live check). No OTA to phones yet ([eas skip]).
+list below: step 3 (first admin) and step 4 (teacher/student live check). No OTA to phones yet ([eas skip]). APK 0.3.0 build 3 (P3-P6, optimized P3-P5 figures, 204 MB, release key SHA-256 4D:FB…22:2A verified) built 7 Dec 2026 on owner request and sent as a file.
 ### (history) Pending release: backend admin callables (waiting for the Netlify reset, 7 Nov 2026)
 Built, reviewed and checked (23 Oct 2026); NOT live. The backend deploy was refused on 22 Oct ("Account credit usage
 exceeded") and the new backend callables are held back until then.
