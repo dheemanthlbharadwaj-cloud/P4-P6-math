@@ -85,7 +85,10 @@ export function createFigureStore(index: FigureIndex, hash: string, io: FigureIO
     async ensureAll() {
       // Sorted by pack then offset: the pack is read front to back.
       const ids = Object.keys(index).sort((a, b) => index[a][0] - index[b][0] || index[a][1] - index[b][1]);
+      let checked = 0;
       for (const id of ids) {
+        // (peek is a synchronous file check: breathe now and then so the UI thread is never held for long)
+        if (++checked % 40 === 0) await new Promise<void>((r) => setTimeout(r, 0));
         if (peek(id)) continue;
         try { await ensure(id); } catch { /* retried when the figure is actually shown */ }
       }

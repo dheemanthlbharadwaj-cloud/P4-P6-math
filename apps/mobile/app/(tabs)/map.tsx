@@ -18,6 +18,7 @@ import { useFriends } from "../../src/store/friends";
 import { usePlayer, computeMeters } from "../../src/store/player";
 import { isTopicUnlocked } from "../../src/logic/unlock";
 import { colors, fonts } from "../../src/theme/colors";
+import { useOpenAll } from "../../src/dev/devTools";
 import { useLayout } from "../../src/theme/layout";
 
 /** Narrowest map page on big screens (the maps are drawn for phone widths). */
@@ -41,6 +42,7 @@ function MapScreen() {
   const perView = wide ? Math.max(1, Math.min(4, Math.floor(areaWidth / MAP_MIN_WIDTH))) : 1;
   const width = areaWidth / perView;
   const grade = useProfile((s) => s.grade);
+  const openAll = useOpenAll();
   const topics = useMemo(() => getTopics(grade), [grade]);
   const progress = useProgress((s) => s.grades[grade]);
   const friends = useFriends((s) => s.friends);
@@ -142,7 +144,7 @@ function MapScreen() {
         onMomentumScrollEnd={onEnd}
         windowSize={perView === 1 ? 3 : 2}
         initialNumToRender={perView}
-        extraData={width}
+        extraData={`${width}${openAll}`}
         renderItem={({ item }) => (
           // Side by side, a line between the maps keeps neighbouring topics apart.
           <View style={{ width, borderRightWidth: perView > 1 ? DIVIDER : 0, borderColor: colors.border }}>
@@ -151,8 +153,9 @@ function MapScreen() {
               width={width - (perView > 1 ? DIVIDER : 0)}
               height={pageHeight}
               grade={grade}
-              unlocked={isTopicUnlocked(progress, item.id)}
+              unlocked={isTopicUnlocked(progress, item.id, openAll)}
               progress={progress}
+              openAll={openAll}
               friends={friends}
               friendSpots={friendSpots}
               onNodePress={start}
@@ -170,6 +173,7 @@ function MapScreen() {
         topics={topics}
         grade={grade}
         progress={progress}
+        openAll={openAll}
         index={index}
         perView={perView}
       />

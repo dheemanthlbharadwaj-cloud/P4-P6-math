@@ -28,7 +28,13 @@ export const signInGoogleIdToken = async (idToken: string) =>
 export async function signInGoogleNative(): Promise<User | null> {
   const token = await googleNativeIdToken(extra.auth.googleWebClientId);
   if (!token) return null;
-  try { return await signInGoogleIdToken(token); } catch (e) {
+  try {
+    // (Firebase can wait for ever on a bad connection: give up after 30 s so the login screen is never stuck)
+    return await Promise.race([
+      signInGoogleIdToken(token),
+      new Promise<never>((_, rej) => setTimeout(() => rej(Object.assign(new Error("firebase timed out"), { code: "google/timeout" })), 30_000)),
+    ]);
+  } catch (e) {
     // A Google token Firebase refuses is not a wrong password: say so (usually the web client id isn't safelisted).
     const c = (e as { code?: string })?.code ?? "";
     if (c.includes("invalid-credential") || c.includes("invalid-idp-response")) throw Object.assign(new Error(String(e)), { code: "google/firebase-rejected" });
@@ -89,7 +95,8 @@ export function friendlyAuthError(e: unknown): string {
   if (code.includes("invalid-email")) return "That email does not look right.";
   if (code.includes("network")) return "No internet connection.";
   if (code.includes("popup-closed-by-user") || code.includes("cancelled-popup-request") || code.includes("ERR_REQUEST_CANCELED")) return "Sign-in was cancelled.";
-  if (code === "google/in-progress") return "Google sign-in is already open. Please finish it or wait a moment.";
+  if (code === "google/in-progress") return "Google sign-in is already open. Please finish it, or close the app and open it again, or use email.";
+  if (code === "google/timeout") return "Google sign-in took too long. Please try again, or use email.";
   if (code === "google/play-services") return "Google Play services are missing or out of date on this phone. Update them, or use email instead.";
   if (code.includes("popup-blocked")) return "Your browser blocked the sign-in window. Allow pop-ups and try again.";
   if (code.includes("operation-not-allowed")) return "This sign-in method isn't switched on yet.";

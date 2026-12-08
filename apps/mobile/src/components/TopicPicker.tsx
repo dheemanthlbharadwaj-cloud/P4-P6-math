@@ -11,10 +11,10 @@ import { colors, font, fonts, radius, space } from "../theme/colors";
 import { ProgressBar } from "./ui";
 
 export function TopicPicker({
-  visible, onClose, onPick, topics, grade, progress, index, perView,
+  visible, onClose, onPick, topics, grade, progress, openAll = false, index, perView,
 }: {
   visible: boolean; onClose: () => void; onPick: (i: number) => void;
-  topics: TopicMap[]; grade: Grade; progress: GradeProgress | undefined; index: number; perView: number;
+  topics: TopicMap[]; grade: Grade; progress: GradeProgress | undefined; openAll?: boolean; index: number; perView: number;
 }) {
   const { width } = useWindowDimensions();
   const drawerWidth = Math.min(340, Math.round(width * 0.88));
@@ -32,7 +32,7 @@ export function TopicPicker({
             {topics.map((t, i) => {
               const sum = topicSummary(progress, t.subtopics.map((s) => s.id), (id, lv) => getLevelIds(grade, id, lv));
               const current = isTopicInView(i, index, perView);
-              const open = isTopicUnlocked(progress, t.id);
+              const open = isTopicUnlocked(progress, t.id, openAll);
               const hint = open ? `${sum.done} of ${sum.total} levels` : "Locked";
               return (
                 <Pressable

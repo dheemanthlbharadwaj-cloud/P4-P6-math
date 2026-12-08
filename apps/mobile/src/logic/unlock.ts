@@ -27,13 +27,13 @@ export function isLevelComplete(p: GradeProgress | undefined, subtopicId: string
  * Level 1 is always open. On a map, Level N+1 of every subtopic opens only once Level N of ALL the map's subtopics is
  * completed (the map is one row of Level 1 buttons, then Level 2, then Level 3).
  */
-export function isLevelUnlocked(p: GradeProgress | undefined, topicSubtopicIds: string[], level: LevelNo, idsOf?: LevelIdsOf): boolean {
-  if (level === 1) return true;
+export function isLevelUnlocked(p: GradeProgress | undefined, topicSubtopicIds: string[], level: LevelNo, idsOf?: LevelIdsOf, openAll = false): boolean {
+  if (openAll || level === 1) return true; // openAll = Dev Tools "Open all levels" (a gate override, progress is never edited)
   return topicSubtopicIds.every((id) => isLevelComplete(p, id, (level - 1) as LevelNo, idsOf));
 }
 
-export function isTopicUnlocked(p: GradeProgress | undefined, topicId: string): boolean {
-  return !!p?.unlockedTopics.includes(topicId);
+export function isTopicUnlocked(p: GradeProgress | undefined, topicId: string, openAll = false): boolean {
+  return openAll || !!p?.unlockedTopics.includes(topicId);
 }
 
 export function nextLevel(level: LevelNo): LevelNo | null {
@@ -91,13 +91,13 @@ export function unlockTopic(p: GradeProgress, topicId: string): GradeProgress {
  * Level 3), skipping finished levels. Null when nothing is left or the next one is still locked.
  */
 export function nextMapLevel(
-  p: GradeProgress | undefined, topicSubtopicIds: string[], subtopicId: string, level: LevelNo, idsOf?: LevelIdsOf,
+  p: GradeProgress | undefined, topicSubtopicIds: string[], subtopicId: string, level: LevelNo, idsOf?: LevelIdsOf, openAll = false,
 ): { subtopicId: string; level: LevelNo } | null {
   const order = ([1, 2, 3] as LevelNo[]).flatMap((l) => topicSubtopicIds.map((id) => ({ subtopicId: id, level: l })));
   const at = order.findIndex((n) => n.subtopicId === subtopicId && n.level === level);
   for (const n of order.slice(at + 1)) {
     if (isLevelComplete(p, n.subtopicId, n.level, idsOf)) continue;
-    return isLevelUnlocked(p, topicSubtopicIds, n.level, idsOf) ? n : null;
+    return isLevelUnlocked(p, topicSubtopicIds, n.level, idsOf, openAll) ? n : null;
   }
   return null;
 }

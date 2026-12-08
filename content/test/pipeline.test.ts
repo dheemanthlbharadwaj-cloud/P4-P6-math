@@ -80,7 +80,10 @@ describe("prepare/audit/build on synthetic docs", () => {
     const curriculum: Curriculum = JSON.parse(fs.readFileSync(path.join(dir, "P6", "curriculum.json"), "utf8"));
     expect(bundle.version).toBe(res.version);
     expect(curriculum.version).toBe(res.version);
-    expect(fs.readFileSync(path.join(dir, "index.ts"), "utf8")).toContain("contentFor");
+    const registry = fs.readFileSync(path.join(dir, "index.ts"), "utf8");
+    expect(registry).toContain("contentFor");
+    // lazy: a grade's JSON is required inside its loader function, never at module level
+    expect(registry).toMatch(/P6: \(\) => \{[\s\S]*require\("\.\/P6\/questions\.json"\)/);
     // same input → same version
     const res2 = await writeOutputs({ grade: "P6", questions: kept.map((c) => c.q), curriculum: { grade: "P6", topics: cur.topics }, figures: [], contentRoot: dir });
     expect(res2.version).toBe(res.version);

@@ -37,8 +37,8 @@ function resolve(src: Source, ids: readonly string[]): Question[] {
 }
 
 /** A level's playable ids (retired ones removed, never empty) and how many slots it had in the bundle. */
-export function levelIdsFrom(src: Source, main: readonly string[]): { ids: string[]; total: number } {
-  return { ids: activeLevelIds(main, retiredIds(src.patches)), total: main.length };
+export function levelIdsFrom(src: Source, main: readonly string[], retired: Set<string> = retiredIds(src.patches)): { ids: string[]; total: number } {
+  return { ids: activeLevelIds(main, retired), total: main.length };
 }
 
 export function levelQuestionsFrom(src: Source, subtopic: SubtopicNode | undefined, level: LevelNo): Question[] {

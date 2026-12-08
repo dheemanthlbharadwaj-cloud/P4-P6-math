@@ -21,7 +21,7 @@ import { useProgress } from "../src/store/progress";
 import { resetAllStores } from "../src/store/reset";
 import { useHydrated } from "../src/hooks/useHydrated";
 import { colors } from "../src/theme/colors";
-import { prefetchAllFigures } from "../src/content";
+import { prefetchGradeFigures } from "../src/content";
 import { lockPortrait } from "../src/hooks/useQuestionOrientation";
 import { DevToolsButton } from "../src/dev/DevToolsPanel";
 
@@ -46,10 +46,16 @@ export default function RootLayout() {
   // Portrait everywhere; question screens unlock themselves (useQuestionOrientation).
   useEffect(() => { void lockPortrait(); }, []);
   // Unpack the question figures in the background once the first screen is up (offline, one-time per build).
+  // Only the active grade, and a few seconds after the map is up so it never competes with the first screens.
+  const gradeNow = useProfile((s) => s.grade);
   useEffect(() => {
-    const task = InteractionManager.runAfterInteractions(() => { void prefetchAllFigures().catch(() => {}); });
-    return () => task.cancel();
-  }, []);
+    if (!hydrated) return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const task = InteractionManager.runAfterInteractions(() => {
+      timer = setTimeout(() => { void prefetchGradeFigures(gradeNow).catch(() => {}); }, 3000);
+    });
+    return () => { task.cancel(); if (timer) clearTimeout(timer); };
+  }, [hydrated, gradeNow]);
 
   // A different account on this device starts clean; same account keeps local progress.
   useEffect(() => {

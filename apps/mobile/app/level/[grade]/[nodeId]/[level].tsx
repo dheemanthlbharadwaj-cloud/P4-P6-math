@@ -15,6 +15,7 @@ import { useLeaveConfirm } from "../../../../src/components/LeaveConfirm";
 import { Stat } from "../../../../src/components/TopBar";
 import { getContentVersion, getLevelIds, getLevelQuestions, getSubtopic } from "../../../../src/content";
 import { advance, canRetry, correctIds, currentId, isDone, progressFraction, recordAnswer, skip, startSession, toAnswers, triedWrong, type SessionState } from "../../../../src/logic/levelSession";
+import { useOpenAll } from "../../../../src/dev/devTools";
 import { isLevelComplete, levelStarCount, nextMapLevel } from "../../../../src/logic/unlock";
 import { computeMeters, usePlayer } from "../../../../src/store/player";
 import { useProgress } from "../../../../src/store/progress";
@@ -149,8 +150,9 @@ export default function LevelScreen() {
   const goMap = () => { if (router.canGoBack()) router.back(); else router.replace("/(tabs)/map"); };
 
   // The next button up the map (same rule as the map: Level N+1 only once every Level N on the map is done).
+  const openAll = useOpenAll();
   const mapProgress = useProgress((s) => s.grades[grade]);
-  const nextNode = info ? nextMapLevel(mapProgress, [...info.topic.subtopics].sort((a, b) => a.order - b.order).map((s) => s.id), subtopicId, level, (sid, lv) => getLevelIds(grade, sid, lv).ids) : null;
+  const nextNode = info ? nextMapLevel(mapProgress, [...info.topic.subtopics].sort((a, b) => a.order - b.order).map((s) => s.id), subtopicId, level, (sid, lv) => getLevelIds(grade, sid, lv).ids, openAll) : null;
   const startNext = () => {
     if (!nextNode) return;
     router.replace({ pathname: "/level/[grade]/[nodeId]/[level]", params: { grade, nodeId: nextNode.subtopicId, level: String(nextNode.level) } });

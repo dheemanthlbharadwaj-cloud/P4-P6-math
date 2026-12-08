@@ -75,6 +75,7 @@ function DevToolsSheet({ onClose }: { onClose: () => void }) {
   const unlocked = useProgress((s) => s.grades[grade]?.unlockedTopics.length ?? 0);
   const flagged = useWrong((s) => Object.keys(s.byGrade[grade] ?? {}).length);
   const adOutcome = useDev((s) => s.adOutcome);
+  const openAll = useDev((s) => s.openAllLevels);
   const [note, setNote] = useState<string | null>(null);
   const topics = getTopics(grade);
   const done = (msg: string) => setNote(msg);
@@ -156,6 +157,7 @@ function DevToolsSheet({ onClose }: { onClose: () => void }) {
         <Section title="Access">
           <Btn label="Unlock all maps" onPress={unlockAll} />
           <Btn label="Lock maps again" onPress={lockToLearnt} />
+          <Btn label={openAll ? "Open all levels: ON" : "Open all levels: OFF"} tone={openAll ? "on" : "plain"} onPress={() => { useDev.getState().setOpenAllLevels(!openAll); done(openAll ? "Normal locks restored" : "Every map and level is open (nothing marked done)"); }} />
           <Btn label={player.subscribed ? "Subscription: ON" : "Subscription: OFF"} tone={player.subscribed ? "on" : "plain"} onPress={() => { usePlayer.getState().setSubscribed(!player.subscribed); done(player.subscribed ? "Subscription off" : "Subscribed (unlimited hearts)"); }} />
           <Btn label="Own all shop items" onPress={() => { useCosmetics.getState().grantOwned(STORE_ITEMS.map((i) => i.id)); done("All colours and hats owned"); }} />
           <Btn label="Stars → 500" onPress={() => { useProfile.getState().set({ starBalance: 500 }); done("Star balance 500"); }} />

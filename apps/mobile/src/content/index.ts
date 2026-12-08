@@ -71,7 +71,8 @@ export function getRetiredIds(grade: Grade): Set<string> {
  */
 export function getLevelIds(grade: Grade, subtopicId: string, level: LevelNo): { ids: string[]; total: number } {
   const found = getSubtopic(grade, subtopicId);
-  return found ? levelIdsFrom(source(grade), found.subtopic.main[level]) : { ids: [], total: 0 };
+  // (the retired set is cached per patches object: the map asks for every level on each render)
+  return found ? levelIdsFrom(source(grade), found.subtopic.main[level], getRetiredIds(grade)) : { ids: [], total: 0 };
 }
 
 /** The main-path questions for a level, patched, without retired ones (may be fewer than 5). */
@@ -123,7 +124,11 @@ export async function ensureFigure(grade: Grade, figureKey: string | undefined):
   return contentFor(grade).figureStore?.ensure(figureKey);
 }
 
-/** Background: extract every figure of every grade so later questions show instantly. Cheap after the first run. */
-export async function prefetchAllFigures(): Promise<void> {
-  for (const g of availableGrades) await contentFor(g).figureStore?.ensureAll();
+/**
+ * Background: extract every figure of ONE grade (the active one) so its questions show instantly. Cheap after the first
+ * run. Other grades are not loaded here: their figures are extracted on demand, or when the student switches to them.
+ */
+export async function prefetchGradeFigures(grade: Grade): Promise<void> {
+  if (!hasContent(grade)) return;
+  await contentFor(grade).figureStore?.ensureAll();
 }

@@ -32,6 +32,8 @@ export interface TopicMapPageProps {
   grade: Grade;
   unlocked: boolean;
   progress: GradeProgress | undefined;
+  /** Dev Tools "Open all levels": every level button is open (progress itself is unchanged). */
+  openAll?: boolean;
   friends: PublicProfile[];
   /** friend uid → topic id → levelKey of the furthest level that friend completed on that map */
   friendSpots: Record<string, Record<string, string>>;
@@ -101,7 +103,7 @@ function buildRoute(path: [number, number, 0 | 1][], width: number, height: numb
   return { at, length };
 }
 
-export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked, progress, friends, friendSpots, onNodePress, onLockPress }: TopicMapPageProps) {
+export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked, progress, openAll = false, friends, friendSpots, onNodePress, onLockPress }: TopicMapPageProps) {
   const ref = useRef<ScrollView>(null);
   const subs = useMemo(() => [...topic.subtopics].sort((a, b) => a.order - b.order), [topic]);
   // Bottom → top: every subtopic's Level 1, then every Level 2, then every Level 3.
@@ -115,36 +117,42 @@ export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked
   const route = useMemo(() => buildRoute(theme.route.path, width, height), [theme, width, height]);
   // Measured spots (even rows, wider gaps between the level groups); other node counts fall back to the route.
   const spots = theme.route.spots;
-  const pos = spots && spots.length === n
+  const pos = useMemo(() => (spots && spots.length === n
     ? spots.map(([x, y]) => ({ x: x * width, y: y * height - NODE / 2 }))
-    : evenSpots(n).map((t) => { const p = route.at(t); return { x: p.x, y: p.y - NODE / 2 }; });
+    : evenSpots(n).map((t) => { const p = route.at(t); return { x: p.x, y: p.y - NODE / 2 }; })), [spots, n, width, height, route]);
   // Live question edits: a retired question is no longer needed for a level (its star slot shows filled). Subscribing
   // re-renders the page when a patch arrives.
-  useQuestionPatches((st) => st.grades);
-  const idsOf = (subtopicId: string, level: LevelNo) => getLevelIds(grade, subtopicId, level).ids;
-  const state = nodes.map(({ s, level }) => {
-    const cur = getLevelIds(grade, s.id, level);
-    return {
-      done: isLevelComplete(progress, s.id, level, idsOf),
-      open: isLevelUnlocked(progress, subIds, level, idsOf),
-      stars: levelStarCount(progress, s.id, level, 5, { ids: cur.ids, slots: cur.total }),
-    };
-  });
+  const patchState = useQuestionPatches((st) => st.grades);
+  // (memoised: every level's ids are looked up several times per render, so only recompute when progress, edits or the gate change)
+  const state = useMemo(() => {
+    const idsOf = (subtopicId: string, level: LevelNo) => getLevelIds(grade, subtopicId, level).ids;
+    return nodes.map(({ s, level }) => {
+      const cur = getLevelIds(grade, s.id, level);
+      return {
+        done: isLevelComplete(progress, s.id, level, idsOf),
+        open: isLevelUnlocked(progress, subIds, level, idsOf, openAll),
+        stars: levelStarCount(progress, s.id, level, 5, { ids: cur.ids, slots: cur.total }),
+      };
+    });
+  }, [nodes, subIds, progress, patchState, grade, openAll]);
   // The student's cat stands on the furthest level they have completed (the first button before any is done).
   const lastDone = state.reduce((acc, x, i) => (x.done ? i : acc), -1);
   const currentIdx = n ? Math.max(0, lastDone) : -1;
 
   // Trail dots between consecutive buttons.
-  const dots: { x: number; y: number; k: string }[] = [];
-  for (let i = 0; i < n - 1; i++) {
-    const p = pos[i], q = pos[i + 1];
-    const d = Math.hypot(q.x - p.x, q.y - p.y);
-    const steps = Math.max(2, Math.round(d / 22));
-    for (let k = 1; k < steps; k++) {
-      const x = p.x + ((q.x - p.x) * k) / steps, y = p.y + ((q.y - p.y) * k) / steps;
-      if (Math.hypot(x - p.x, y - p.y) > NODE * 0.7 && Math.hypot(x - q.x, y - q.y) > NODE * 0.7) dots.push({ x, y, k: `${i}-${k}` });
+  const dots = useMemo(() => {
+    const out: { x: number; y: number; k: string }[] = [];
+    for (let i = 0; i < n - 1; i++) {
+      const p = pos[i], q = pos[i + 1];
+      const d = Math.hypot(q.x - p.x, q.y - p.y);
+      const steps = Math.max(2, Math.round(d / 22));
+      for (let k = 1; k < steps; k++) {
+        const x = p.x + ((q.x - p.x) * k) / steps, y = p.y + ((q.y - p.y) * k) / steps;
+        if (Math.hypot(x - p.x, y - p.y) > NODE * 0.7 && Math.hypot(x - q.x, y - q.y) > NODE * 0.7) out.push({ x, y, k: `${i}-${k}` });
+      }
     }
-  }
+    return out;
+  }, [pos, n]);
 
   // Name labels: try right, left, above, below each button; take the first spot that stays on screen and overlaps no
   // other label or button (else the least-overlapping one). Friends' cats are placed the same way afterwards.
