@@ -46,7 +46,7 @@ describe("level session", () => {
   it("only MCQs can be retried", () => {
     expect(canRetry("mcq", false)).toBe(true);
     expect(canRetry("mcq", true)).toBe(false);
-    expect(canRetry("open", false)).toBe(false);
+    expect(canRetry("open", false)).toBe(true);
   });
   it("skip sends the question to the end of this attempt; unanswered questions aren't sent", () => {
     let s = skip(startSession(["a", "b"]));

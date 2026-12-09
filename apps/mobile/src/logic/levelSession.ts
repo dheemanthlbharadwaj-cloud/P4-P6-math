@@ -41,8 +41,8 @@ export function recordAnswer(s: SessionState, responses: string[], isCorrect: bo
 /** MCQ options already tried wrong on the current question. */
 export const triedWrong = (s: SessionState): string[] => (s.queue[0] === undefined ? [] : s.wrongPicks[s.queue[0]] ?? []);
 
-/** After a wrong answer: may the student try this question again? Only MCQs (typed questions get one try). */
-export const canRetry = (questionType: string, lastCorrect: boolean) => questionType === "mcq" && !lastCorrect;
+/** After a wrong answer: may the student try this question again? Every type (owner, 9 Dec 2026: typed questions too). */
+export const canRetry = (_questionType: string, lastCorrect: boolean) => !lastCorrect;
 
 /** Move on from the current (answered) question: it leaves the queue whether it was right or wrong. */
 export function advance(s: SessionState): SessionState {
