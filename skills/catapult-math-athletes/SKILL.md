@@ -414,3 +414,13 @@ before `npm run build`. Recrops that overwrote earlier ones (`git status` shows 
     - Referral stars skip `totalStars`.
     - A question edited so it can't be auto-marked stays in its level.
     - The extra reads per call noted in the 11 Dec backend audit.
+- **Beta pass 2 (11 Dec 2026, owner): the first 3 topics (Numbers to 10 Million, Four Operations of Whole Numbers, Decimals; sheet rows 1-36).**
+  - **How it was run:** `content/scripts/export-beta.mts` exported the levels as the app shows them now. Sonnet agents solved every question and checked figures and papers. I verified each change, ran a browser display check of all 180 questions (no errors, all figures load), and filled Levels!M:O in the beta sheet.
+  - **Editor changes:**
+    - Fixed: 2024_Rosyth_P2_Q17 (paper wording), 2024_ACSJ_P2_Q12 (part (c) answer 509) and 2023_SCGS_P1A_Q11 (option 4 was printed like option 2).
+    - Excluded: 2026_SN_P2_14 and 2024_MGS_P2_Q14 (each lacks the figure one part needs).
+    - Undo manifest: `content/reports/p6-beta-fix-undo-1796988700841.json`.
+  - **Swaps:** 17 off-topic or repeated questions were swapped for verified on-topic spares, in the bundle (curriculum.json main/pool, source-info selected) and in the editor (`selected`, `selected_rank`). Undo manifest: `content/reports/p6-swap-undo-*.json`. Some spares are tagged LV2 but sit in an LV1/LV3 level, so a rebuild may move them; check after the next `sync && build`.
+  - **Not real issues (the app marks them right):** "13,000", "27 %" and "589.0". Part prompts that look "missing" from a stem are shown separately as the parts.
+  - **Still open:** the "to review" items noted in the sheet.
+  - **Backend:** not deployed. The swapped-in questions only count for stars after the post-beta backend deploy.

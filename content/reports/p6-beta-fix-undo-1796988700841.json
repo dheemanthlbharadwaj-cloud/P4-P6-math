@@ -1,0 +1,79 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2024_Rosyth_P2_Q17",
+   "old": {
+    "question": "Eunice packed big books of thickness 9 cm and small books of thickness 5 cm into shelves. Shelf W had the greatest number of big books leaving 3 cm; Shelf X had the greatest number of small books and had 11 more small books than big books in W. (a) Find length of Shelf X. (b) 36 books total were packed end-to-end in Shelves Y and Z. How many big books were packed in Y and Z?",
+    "question_parts": [
+     {
+      "part": "a",
+      "text": "(a) Eunice packed big books of thickness 9 cm and small books of thickness 5 cm into shelves. Shelf W had the greatest number of big books leaving 3 cm; Shelf X had the greatest number of small books and had 11 more small books than big books in W. Find length of Shelf X."
+     },
+     {
+      "text": "(b) 36 books total were packed end-to-end in Shelves Y and Z. How many big books were packed in Y and Z?",
+      "part": "b"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:18:53.044Z"
+   }
+  },
+  {
+   "id": "2024_ACSJ_P2_Q12",
+   "old": {
+    "question": "Ray uses lines and dots to form figures following a pattern. Complete Figure 5, find the figure number with 108 dots, and find the total number of dots and lines in Figure 72.",
+    "answer_parts": [
+     {
+      "symbol": "18 dots and 22 lines",
+      "fraction": null,
+      "value": null,
+      "part": "a",
+      "unit": null
+     },
+     {
+      "value": null,
+      "symbol": "35",
+      "fraction": null,
+      "part": "b",
+      "unit": null
+     }
+    ],
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  },
+  {
+   "id": "2026_SN_P2_14",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_MGS_P2_Q14",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_SCGS_P1A_Q11",
+   "old": {
+    "options": {
+     "1": "(100 ÷ 2 + 7.8) kg",
+     "2": "(100 - 7.8 ÷ 2) kg",
+     "3": "$(100 + \\frac{7.8}{2})$ kg",
+     "4": "$(\\frac{100 - 7.8}{2})$ kg"
+    },
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  }
+ ]
+}
