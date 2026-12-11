@@ -107,6 +107,9 @@ const good = (over: object = {}) => ({
 });
 
 describe("validateLevelResult", () => {
+  it("accepts every grade's subtopic ids (P3 too)", () => {
+    for (const g of ["P3", "P4", "P5", "P6"]) expect(validateLevelResult(good({ grade: g, subtopicId: `${g.toLowerCase()}-whole-numbers` })).ok).toBe(true);
+  });
   it("passes the answers through for server-side marking", () => {
     const v = validateLevelResult(good());
     expect(v.ok && v.answers.map((a) => a.questionId)).toEqual(["q1", "q2", "q3", "q4", "q5"]);

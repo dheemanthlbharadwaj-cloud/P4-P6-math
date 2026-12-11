@@ -117,10 +117,24 @@ def main():
         figure_map.update(fmap)
         no_url += [(k if grade == GRADE else f"{grade}:{k}") for k in miss]
         reg = os.path.join(gdir, "index.web.ts")
+        if os.path.exists(reg):  # a committed copy (P6) is put back afterwards instead of being deleted
+            kept = open(reg, encoding="utf8").read()
+            atexit.register(lambda r=reg, k=kept: open(r, "w", encoding="utf8").write(k))
         with open(reg, "w") as f:
             f.write(REGISTRY_TS.replace("__PREFIX__", "" if grade == GRADE else f"{grade}:"))
         web_registries.append(reg)
         atexit.register(lambda r=reg: os.path.exists(r) and os.remove(r))  # also on an early exit
+    # Question bundles are NOT built into the app's JS on the web (they were ~8 MB of the 10 MB entry file): a temporary
+    # assets/content/index.web.ts takes them from globalThis.__P6_CONTENT__(grade), which the page fills from
+    # content-<grade>-<hash>.json (the student's grade before start-up, the others in the background).
+    idx_src = open(os.path.join(CONTENT, "index.ts"), encoding="utf8").read()
+    idx_web = re.sub(r'require\("\./(P[3-6])/(questions|curriculum)\.json"\)', lambda m: f'(globalThis as unknown as {{ __P6_CONTENT__: (g: string) => Record<string, unknown> }}).__P6_CONTENT__("{m.group(1)}").{"bundle" if m.group(2) == "questions" else "curriculum"}', idx_src)
+    if idx_web.count(".__P6_CONTENT__(\"") != 2 * len(GRADES):
+        sys.exit("assets/content/index.ts: could not find every grade's questions/curriculum require")
+    idx_reg = os.path.join(CONTENT, "index.web.ts")
+    open(idx_reg, "w", encoding="utf8").write("// TEMPORARY web-preview registry written by scripts/web-preview.py (deleted after export).\n" + idx_web)
+    web_registries.append(idx_reg)
+    atexit.register(lambda r=idx_reg: os.path.exists(r) and os.remove(r))
     try:
         shutil.rmtree(EXPORT, ignore_errors=True)
         run(f"EXPO_PUBLIC_DEV_TOOLS=1 npx expo export --platform web --clear --output-dir {EXPORT}", APP)  # test build: Dev Tools on; --clear so config (Firebase keys, emulators) changes always apply
@@ -153,11 +167,21 @@ def main():
     fm_name = f"figures-{hashlib.sha1(fm.encode()).hexdigest()[:10]}.json"
     open(os.path.join(OUT, fm_name), "w", encoding="utf8").write(fm)
 
+    # per-grade content files (questions + curriculum), content-hashed so they can be cached for ever
+    content_files = {}
+    for grade in GRADES:
+        body = json.dumps({"bundle": json.load(open(os.path.join(CONTENT, grade, "questions.json"), encoding="utf8")),
+                           "curriculum": json.load(open(os.path.join(CONTENT, grade, "curriculum.json"), encoding="utf8"))},
+                          separators=(",", ":"), ensure_ascii=False)
+        name = f"content-{grade}-{hashlib.sha1(body.encode()).hexdigest()[:10]}.json"
+        open(os.path.join(OUT, name), "w", encoding="utf8").write(body)
+        content_files[grade] = name
+
     stamp = hashlib.sha1(open(os.path.join(OUT, entry), "rb").read()).hexdigest()[:8]
     base_js = '(function () { var b = location.href.split("#")[0].split("?")[0]; return b.slice(0, b.lastIndexOf("/") + 1); })()' if base == "." else json.dumps(base)
     page = (PAGE.replace("__ENTRY__", entry).replace("__STAMP__", stamp).replace("__BASEJS__", base_js)
             .replace("__RELATIVE__", "true" if base == "." else "false")
-            .replace("__FIGMAP__", fm_name))
+            .replace("__FIGMAP__", fm_name).replace("__CONTENTFILES__", json.dumps(content_files)))
     open(os.path.join(OUT, "index.html"), "w").write(page)
     files = [os.path.relpath(p, OUT) for p in glob.glob(os.path.join(OUT, "**", "*"), recursive=True) if os.path.isfile(p)]
     print(json.dumps({"out": OUT, "base": base, "files": len(files), "figures": len(figure_map), "withoutUrl": no_url,
@@ -271,9 +295,35 @@ if (typeof globalThis === "undefined") window.globalThis = window; // older Safa
       fill.style.width = "100%";
     });
   }
-  loadPacks()
-    .catch(function () { /* no map: the app starts anyway and asks for figures one by one */ })
-    .then(startApp);
+  // ---- questions ---------------------------------------------------------------------------------------------------
+  // The app asks for a grade's questions synchronously (__P6_CONTENT__). The student's grade (saved profile, else P6) is
+  // downloaded before the app starts; the other grades follow in the background. A grade asked for before its download
+  // finished is fetched synchronously (rare: only a grade switch in the first seconds).
+  var CF = __CONTENTFILES__, content = {};
+  function activeGrade() {
+    try { var g = JSON.parse(localStorage.getItem("p6.profile") || "{}").state.grade; if (CF[g]) return g; } catch (e) {}
+    return CF.P6 ? "P6" : Object.keys(CF)[0];
+  }
+  function fetchGrade(g) {
+    return retry(function () { return fetch(BASE + CF[g]).then(ok).then(function (r) { return r.json(); }); }, 3)
+      .then(function (c) { if (!content[g]) content[g] = c; return content[g]; });
+  }
+  G.__P6_CONTENT__ = function (g) {
+    if (content[g]) return content[g];
+    var x = new XMLHttpRequest();
+    x.open("GET", BASE + CF[g], false);
+    x.send();
+    if (x.status !== 200) throw new Error("questions for " + g + " could not load (HTTP " + x.status + ")");
+    return (content[g] = JSON.parse(x.responseText));
+  };
+  var first = activeGrade();
+  Promise.all([
+    loadPacks().catch(function () { /* no map: the app starts anyway and asks for figures one by one */ }),
+    fetchGrade(first).catch(function () { /* fetched synchronously when the app asks */ }),
+  ]).then(function () {
+    startApp();
+    setTimeout(function () { Object.keys(CF).forEach(function (g) { if (g !== first) fetchGrade(g).catch(function () {}); }); }, 4000);
+  });
 })();
 </script>
 """

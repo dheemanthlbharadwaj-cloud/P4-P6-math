@@ -10,7 +10,7 @@ export type Fail = { ok: false; code: "invalid-argument" | "failed-precondition"
 export type Ok<T = object> = { ok: true } & T;
 const fail = (code: Fail["code"], message: string): Fail => ({ ok: false, code, message });
 
-const SUBTOPIC_RE = /^p[4-6]-[a-z0-9-]{3,120}$/;
+const SUBTOPIC_RE = /^p[3-6]-[a-z0-9-]{3,120}$/;
 const ATTEMPT_RE = /^[A-Za-z0-9_-]{8,64}$/;
 export const MAX_ANSWERS_PER_ATTEMPT = 10; // a level has 5 questions, each answered at most once per attempt
 const MAX_RESPONSES = 10; // MCQ: 1; open questions: one per part

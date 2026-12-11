@@ -395,3 +395,22 @@ before `npm run build`. Recrops that overwrote earlier ones (`git status` shows 
 - **P6 "Comparing and Ordering Numbers" LV1 (owner, 9 Dec 2026):** the grid-area question 2021_Nanyang_P1A_Q07 was replaced by 2021_NanChiau_P1A_Q01 (five million, one hundred and twenty thousand in numerals). Editor: the area question was retagged to Triangles/Squares/Rectangles › Area and Perimeter of Composite Figures and un-picked, and the new question was picked (`selected_rank` 1). Undo: `content/reports/p6-retag-undo-*.json`. Bundle: curriculum.json and source-info.json were edited by hand (same content version), so the next `sync && build` gives the same result. The backend was redeployed so the new question counts.
 - **Retry for typed questions (owner, 9 Dec 2026):** after a wrong answer in a map level, typed (open) questions now also get "Try again" or "Skip", the same as MCQs (`canRetry` in `logic/levelSession.ts`). Each wrong try costs 1 heart, the right answer is never shown, and a right answer on a retry still earns the star. Mini games and the key question keep their old rule. App only: the server marks the final response, so the backend doesn't change. This replaces "Typed questions get one try" in the Stars and Wrong answers rows above.
 - **Backend deploys are on hold until the owner finishes beta testing (9 Dec 2026).** Content changes go to the web app (bundle) only. Remind the owner to deploy the backend once all beta issues are fixed: content edits after 9 Dec 2026 need a `deploy-netlify.mjs` run before they count on the server.
+- **Optimisation and bug pass (11 Dec 2026, owner request).**
+  - **Web start-up:** questions are no longer built into the JS. `web-preview.py` writes a temporary `assets/content/index.web.ts` that reads `globalThis.__P6_CONTENT__(grade)`, and puts each grade in its own `content-<grade>-<hash>.json`, long-cached by `deploy-hosting.ts`. The page downloads the student's grade (from `p6.profile` in localStorage, else P6) before start-up and the other grades 4 s later; a grade asked for sooner is fetched synchronously. The entry JS went from 10.2 MB to 3.1 MB. `web-preview.py` now restores the tracked P6 `figures/index.web.ts` instead of deleting it. Phones are unchanged.
+  - **App fixes:**
+    - Sign-out keeps `lastUid`, so a different account signing in next starts clean; it used to inherit the previous student's progress and offline queue.
+    - The rewarded-ad 20 s timeout now only covers loading.
+    - Every API call times out after 30 s, so a hung request no longer blocks syncing.
+    - The leaderboard ignores a slower reply from a tab already left.
+    - A grade switch during a patch refresh refreshes again for the new grade.
+    - A result queued during a flush is sent right after it.
+  - **Shared:** "1.5." (a full stop after a decimal) is accepted like "5.".
+  - **Backend, in code only, NOT deployed (owner: no backend deploys until beta testing ends):**
+    - P3 subtopic ids were rejected by `SUBTOPIC_RE` (`p[4-6]`), so every P3 level result failed and P3 worksheets could not be made. Both regexes are now `p[3-6]`.
+    - Mini-game `questionsDone` now counts only distinct real question ids.
+    - **Deploy these with the post-beta backend deploy.**
+  - **Open, not changed:**
+    - "simplest form" fraction answers accept unreduced fractions (owner decision: marking is forgiving).
+    - Referral stars skip `totalStars`.
+    - A question edited so it can't be auto-marked stays in its level.
+    - The extra reads per call noted in the 11 Dec backend audit.

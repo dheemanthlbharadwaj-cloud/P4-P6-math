@@ -5,6 +5,8 @@ import { persistStorage, STORE_PREFIX } from "./storage";
 
 export interface ProfileState {
   uid: string | null;
+  /** the signed-in account before the last sign-out (not guests): a different account signing in next starts clean */
+  lastUid?: string | null;
   email: string | null;
   onboarded: boolean;
   grade: Grade;
@@ -26,7 +28,7 @@ export { defaultPsleDate } from "../logic/psle";
 import { defaultPsleDate } from "../logic/psle";
 
 const initial = () => ({
-  uid: null, email: null, onboarded: false, grade: "P6" as Grade, fullName: "", school: "", topicsLearnt: [] as string[],
+  uid: null, lastUid: null, email: null, onboarded: false, grade: "P6" as Grade, fullName: "", school: "", topicsLearnt: [] as string[],
   psleDate: defaultPsleDate(), catName: "", friendCode: "", starBalance: 0, monthlyStars: 0, serverSynced: false,
 });
 

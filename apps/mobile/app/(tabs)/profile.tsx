@@ -121,7 +121,7 @@ export default function ProfileTab() {
   const logout = async () => {
     stopCloudSync();
     if (profile.uid === "guest") profile.set({ uid: null });
-    else { try { await signOut(); } catch { /* ignore */ } profile.set({ uid: null }); }
+    else { try { await signOut(); } catch { /* ignore */ } profile.set({ uid: null, lastUid: profile.uid }); }
     router.replace("/(onboarding)/login");
   };
 

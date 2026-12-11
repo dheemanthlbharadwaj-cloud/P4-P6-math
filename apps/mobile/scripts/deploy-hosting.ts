@@ -68,6 +68,7 @@ async function main() {
         { glob: "/js/**", headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
         { glob: "/assets/**", headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
         { glob: "/figures-*", headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
+        { glob: "/content-*", headers: { "Cache-Control": "public, max-age=31536000, immutable" } }, // per-grade questions (content-hashed)
       ],
     },
   });

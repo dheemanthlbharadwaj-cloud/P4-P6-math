@@ -18,6 +18,7 @@ export const PATCHES_TTL_MS = 10 * 60_000;
 let at = 0; // last successful (or attempted-and-answered) refresh
 let atUid: string | null = null;
 let inFlight: Promise<void> | null = null;
+let inFlightGrade: string | null = null;
 
 /** Prefetch changed figures into expo-image's disk cache (fire and forget; retried at the next refresh). */
 function prefetchFigures(grade: Grade) {
@@ -45,12 +46,14 @@ async function run(grade: Grade) {
  * at most one every 10 minutes. Resolves when done; never throws.
  */
 export function refreshQuestionPatches(force = false): Promise<void> {
-  if (inFlight) return inFlight;
+  // A grade switch while another grade's refresh runs: run again for the new grade once that one ends.
+  if (inFlight) return inFlightGrade === useProfile.getState().grade ? inFlight : inFlight.then(() => refreshQuestionPatches(true));
   const uid = currentUser()?.uid ?? null;
   if (!uid) return Promise.resolve(); // signed-in users only
   const grade = useProfile.getState().grade;
   if (!hasContent(grade)) return Promise.resolve();
   if (!force && uid === atUid && Date.now() - at < PATCHES_TTL_MS) return Promise.resolve();
+  inFlightGrade = grade;
   inFlight = (async () => {
     try {
       await run(grade);

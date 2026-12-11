@@ -5,11 +5,13 @@ import { getLevelQuestions } from "../content";
 import { api, ApiError } from "./api";
 
 let flushing = false;
+let again = false; // a result queued while a flush runs is sent right after it, not on the next 60 s tick
 
 /** Replay queued level results and mini-game rounds in order. Stops at the first transient failure (offline). Idempotent server-side. */
 export async function flushOfflineQueue(): Promise<number> {
-  if (flushing) return 0;
+  if (flushing) { again = true; return 0; }
   flushing = true;
+  again = false;
   let sent = 0;
   try {
     for (const item of [...useOfflineQueue.getState().items]) {
@@ -42,5 +44,6 @@ export async function flushOfflineQueue(): Promise<number> {
   } finally {
     flushing = false;
   }
+  if (again && useOfflineQueue.getState().items.length) sent += await flushOfflineQueue();
   return sent;
 }

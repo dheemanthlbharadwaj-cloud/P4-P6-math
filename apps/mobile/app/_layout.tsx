@@ -61,8 +61,9 @@ export default function RootLayout() {
   useEffect(() => {
     if (!hydrated || !user) return;
     const p = useProfile.getState();
-    if (p.uid && p.uid !== user.uid) resetAllStores();
-    useProfile.getState().set({ uid: user.uid, email: user.email });
+    const prev = p.uid ?? p.lastUid; // lastUid: who signed out last (so a different account doesn't inherit their data)
+    if (prev && prev !== user.uid) resetAllStores();
+    useProfile.getState().set({ uid: user.uid, email: user.email, lastUid: null });
   }, [hydrated, user]);
 
   // New device / reinstall: after sign-in, look the account up on the server BEFORE showing onboarding, so an

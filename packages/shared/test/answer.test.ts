@@ -6,6 +6,10 @@ const num = (value: number, extra: Partial<Extract<AnswerSpec, { kind: "number" 
 const frac = (n: number, d: number, whole?: number): AnswerSpec => ({ kind: "fraction", num: n, den: d, whole });
 
 describe("normalizeInput", () => {
+  it("drops a full stop typed after a whole number or a decimal", () => {
+    expect(normalizeInput("5.")).toBe("5");
+    expect(normalizeInput("1.5.")).toBe("1.5");
+  });
   it("trims and lowercases", () => expect(normalizeInput("  ABC  ")).toBe("abc"));
   it("removes commas in numbers", () => expect(normalizeInput("1,234,567")).toBe("1234567"));
   it("unifies unicode minus", () => expect(normalizeInput("−5")).toBe("-5"));

@@ -98,7 +98,7 @@ export function validateCreateTask(d: unknown, now: number): Fail | Ok<{ req: Ta
   }
   if (x.inApp !== undefined && typeof x.inApp !== "boolean") return fail("invalid-argument", "bad inApp");
   if (x.kind === "worksheet") {
-    if (typeof x.subtopicId !== "string" || !/^p[4-6]-[a-z0-9-]{3,120}$/.test(x.subtopicId)) return fail("invalid-argument", "a worksheet needs a subtopicId");
+    if (typeof x.subtopicId !== "string" || !/^p[3-6]-[a-z0-9-]{3,120}$/.test(x.subtopicId)) return fail("invalid-argument", "a worksheet needs a subtopicId");
     if (x.level !== 1 && x.level !== 2 && x.level !== 3) return fail("invalid-argument", "a worksheet needs level 1, 2 or 3");
     req.subtopicId = x.subtopicId; req.level = x.level;
     req.inApp = false; // worksheets are paper

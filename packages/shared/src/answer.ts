@@ -48,7 +48,7 @@ export function normalizeInput(raw: string): string {
   }
   s = s.replace(/^([+-])\s+(?=[\d.])/, "$1");
   s = s.replace(/\s*\/\s*/g, "/").replace(/\s*:\s*/g, ":");
-  s = s.replace(/^(\d+)\.$/, "$1");
+  s = s.replace(/^(\d+(?:\.\d+)?)\.$/, "$1"); // "5." and "1.5." (a full stop typed after the number)
   return s.trim();
 }
 

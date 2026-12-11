@@ -1,6 +1,6 @@
 // Leaderboard: the race track (you + friends, spaced by this month's stars), then the ranking for Friends / School /
 // Global, then Quests (lifetime stars unlock special cat looks).
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Image, RefreshControl, ScrollView, Text, View } from "react-native";
 import { useIsFocused, useRouter } from "expo-router";
 import type { GetLeaderboardResponse, LeaderboardEntry, LeaderboardScope } from "@p6/shared";
@@ -58,9 +58,12 @@ export default function LeaderboardTab() {
   const look = useCosmetics((s) => `${s.colorId}|${s.hatId}`);
   const friendCount = useFriends((s) => s.friends.length);
 
+  const loadSeq = useRef(0);
   const load = useCallback(async () => {
+    const seq = ++loadSeq.current; // a quick tab change: only the latest request may fill the table
     setLoading(true); setError(null);
     const [board, friends] = await Promise.all([loadBoard(scope), scope === "friends" ? null : loadBoard("friends")]);
+    if (seq !== loadSeq.current) return;
     setData(board);
     setTrack(scope === "friends" ? board : friends);
     if (!board) setError("Can't load the leaderboard. Check your internet connection.");

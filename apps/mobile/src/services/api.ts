@@ -26,17 +26,27 @@ async function call<Req, Res>(name: CallableName, data: Req): Promise<Res> {
   if (!user) throw new ApiError("not-signed-in", "Not signed in");
   if (!extra.backendUrl) throw new ApiError("unavailable", "Backend not configured");
   let res: Response;
+  // A request that never answers (captive portal, dead connection) is given up after 30 s, so the sync and patch
+  // guards that wait for it are released and the next attempt can run.
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), 30_000);
+  let body: { result?: Res; error?: { status?: string; message?: string } } | null;
   try {
-    const token = await user.getIdToken();
-    res = await fetch(`${extra.backendUrl}/api/${name}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ data }),
-    });
-  } catch (e) {
-    throw new ApiError("unavailable", (e as Error)?.message ?? "Network error");
+    try {
+      const token = await user.getIdToken();
+      res = await fetch(`${extra.backendUrl}/api/${name}`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ data }),
+        signal: abort.signal,
+      });
+    } catch (e) {
+      throw new ApiError("unavailable", abort.signal.aborted ? "Request timed out" : (e as Error)?.message ?? "Network error");
+    }
+    body = (await res.json().catch(() => null)) as typeof body;
+  } finally {
+    clearTimeout(timer);
   }
-  const body = (await res.json().catch(() => null)) as { result?: Res; error?: { status?: string; message?: string } } | null;
   if (res.ok && body && "result" in body) return body.result as Res;
   throw new ApiError(body?.error?.status ?? (res.status >= 500 ? "unavailable" : "unknown"), body?.error?.message ?? `HTTP ${res.status}`);
 }

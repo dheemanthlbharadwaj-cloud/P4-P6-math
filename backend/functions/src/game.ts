@@ -157,13 +157,15 @@ export const submitMinigameResult = onCall(async (req): Promise<MinigameResultRe
     const content = CONTENT[result.grade];
     const marked = result.answers.map((a) => ({ questionId: a.questionId, correct: isCorrect(content, a.questionId, a.responses, edits?.answers) }));
     const stars = minigameStars(marked, before);
+    // questions done = distinct real questions of this grade (made-up ids don't count toward quests or the board)
+    const done = new Set(result.answers.map((a) => a.questionId).filter((id) => !!content?.answers[id])).size;
     tx.set(roundRef, { mode: result.mode, grade: result.grade, stars, answers: result.answers.length, createdAt: FieldValue.serverTimestamp() });
     // classroom analytics (map questions only): one merge write for the whole round
     const qpatch = buildQstatsPatch(result.grade, deltasFromAnswers(marked, (id) => mapQuestionSet(content).has(id)), qstatsOps(when));
     if (qpatch) tx.set(qstats, qpatch, { merge: true });
     for (const r of refs) tx.set(r, { at: FieldValue.serverTimestamp() }, { merge: true });
     tx.set(walletRef, { starBalance: balance + stars, totalStars: total + stars, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
-    const inc = { uid, stars: FieldValue.increment(stars), questionsDone: FieldValue.increment(result.answers.length), updatedAt: FieldValue.serverTimestamp() };
+    const inc = { uid, stars: FieldValue.increment(stars), questionsDone: FieldValue.increment(done), updatedAt: FieldValue.serverTimestamp() };
     tx.set(monthRef, inc, { merge: true });
     tx.set(dayRef, inc, { merge: true });
     if (stars > 0) {

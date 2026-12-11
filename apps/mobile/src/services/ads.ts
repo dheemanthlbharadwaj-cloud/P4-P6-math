@@ -64,15 +64,18 @@ export async function showRewardedAd(): Promise<AdResult> {
   return new Promise<AdResult>((resolve) => {
     let earned = false;
     let settled = false;
+    let loadTimer: ReturnType<typeof setTimeout> | undefined;
     const done = (r: AdResult) => {
       if (settled) return;
       settled = true;
+      if (loadTimer) clearTimeout(loadTimer);
       unsubs.forEach((u) => u());
       resolve(r);
     };
     const ad = m.RewardedAd.createForAdRequest(unitId(m), { requestNonPersonalizedAdsOnly: true });
     const unsubs = [
       ad.addAdEventListener(m.RewardedAdEventType.LOADED, () => {
+        if (loadTimer) clearTimeout(loadTimer); // the 20 s limit is for loading only, not for watching the ad
         ad.show().catch(() => done({ rewarded: false, reason: "load-failed" }));
       }),
       ad.addAdEventListener(m.RewardedAdEventType.EARNED_REWARD, () => {
@@ -82,6 +85,6 @@ export async function showRewardedAd(): Promise<AdResult> {
       ad.addAdEventListener(m.AdEventType.ERROR, () => done({ rewarded: false, reason: "load-failed" })),
     ];
     ad.load();
-    setTimeout(() => done({ rewarded: false, reason: "load-failed" }), 20_000);
+    loadTimer = setTimeout(() => done({ rewarded: false, reason: "load-failed" }), 20_000);
   });
 }
