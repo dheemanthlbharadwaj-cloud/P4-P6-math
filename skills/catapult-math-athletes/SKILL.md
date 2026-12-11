@@ -424,3 +424,19 @@ before `npm run build`. Recrops that overwrote earlier ones (`git status` shows 
   - **Not real issues (the app marks them right):** "13,000", "27 %" and "589.0". Part prompts that look "missing" from a stem are shown separately as the parts.
   - **Still open:** the "to review" items noted in the sheet.
   - **Backend:** not deployed. The swapped-in questions only count for stars after the post-beta backend deploy.
+  - **Second round, the same day (owner: use my sheet format, and resolve the "to review" items yourself):**
+    - **Sheet format (owner's):** Status = "No issues" or "Fixed N issue(s)". "What was difficult?" = a short phrase in a student's voice, or "-" (Summary!G). Rows the owner typed are not overwritten.
+    - **Editor wording fixes** (undo manifest `p6-beta-fix-undo-1796989523754.json`):
+      - 2021_CATHOLIC_P2_Q17: "follow a pattern"; 450/274 confirmed by the answer key.
+      - 2025_AiTong_P2_Q16 (a): who had the most money = Candy. The old answer had to be typed exactly as "Least: Mabel; Most: Candy".
+      - 2023_Nanyang_P2_Q13 (a): asks for the amount, 116.
+      - 2026_CH_P2_15 (a): asks for the number of tiles, 16.
+    - **7 more swaps:**
+      - HP_P1_24 → AIT_P2_Q1
+      - SCGS_P1A_Q15 → Nanyang_P1A_Q15
+      - Methodist_Girls_P1A_Q06 → "St Nicholas_P2_Q1"
+      - MGS_P1_Q17 → SCGS_P1_Q25
+      - RG_P1_19 → Temasek_P1_Q16
+      - SN_P2_14 → ROS_P2_Q13 (Decimals Comparing, Ordering, Rounding and Patterns LV3)
+      - MGS_P2_Q14 → PEIHWA_P2_Q07 (same level)
+    - **Kept:** the NanHua line graph (2023_NanHua_P2_Q17), whose key is right when the graph is read by grid units.
