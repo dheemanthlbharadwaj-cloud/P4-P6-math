@@ -1211,7 +1211,7 @@
        "2026_ACS_P1B_Q29",
        "2025_HenryPark_P1_Q27",
        "2025_RafflesGirls_P1_Q26",
-       "2024_ACSJ_P1_Q24",
+       "2024_TaoNan_P1_Q28",
        "2024_SCGS_P2_Q12"
       ],
       "3": [
@@ -1246,7 +1246,6 @@
       "2023_Temasek_P2_Q15",
       "2024_Raffles_P1A_Q15",
       "2024_TaoNan_P1_Q27",
-      "2024_TaoNan_P1_Q28",
       "2025_St_Nicholas_P1A_Q05",
       "2026_MGS_P1_22",
       "2026_Raffles_Girls_P1A_Q18",
@@ -1553,7 +1552,7 @@
        "2026_AT_P1_26",
        "2025_AiTong_P1_Q23",
        "2022_St_Nicholas_P2_Q10",
-       "2025_Nanyang_P1_Q16",
+       "2023_SCGS_P2_Q2",
        "2025_Rosyth_P2_Q9"
       ],
       "3": [
@@ -1594,7 +1593,6 @@
       "2023_Nanyang_P1A_Q12",
       "2023_Nanyang_P1_Q26",
       "2023_RedSwastika_P1_Q19",
-      "2023_SCGS_P2_Q2",
       "2023_St Nicholas_P2_Q7",
       "2023_TAO_P2_Q5",
       "2023_Temasek_P1_Q28",
@@ -1625,23 +1623,23 @@
      "main": {
       "1": [
        "2025_ACS_Junior_P1A_Q03",
-       "2024_Nan_Hua_P1A_Q05",
+       "2024_Nanyang_P1A_Q11",
        "2023_SCGS_P1A_Q05",
        "2022_Nan_Chiau_P1A_Q03",
        "2026_ACS_Junior_P1A_Q06"
       ],
       "2": [
        "2023_ACSJ_P1_Q21",
-       "2023_MGS_P1_Q27",
-       "2023_Nanyang_P2_Q03",
+       "2022_MGS_P1_Q18",
+       "2024_PeiChun_P1_Q18",
        "2022_St_Nicholas_P1_Q17",
        "2021_RAFFLES_P1_Q18"
       ],
       "3": [
        "2026_TN_P2_10",
        "2023_ACSJ_P1_Q29",
-       "2026_ACS_P1B_Q19",
-       "2026_AT_P1_20",
+       "2024_PeiChun_P2_Q14",
+       "2022_Nan_Hua_P1_Q22",
        "2021_NANHUA_P2_Q11"
       ]
      },
@@ -1653,9 +1651,7 @@
       "2021_Tao_Nan_P1A_Q15",
       "2022_Catholic_P1_Q19",
       "2022_Henry_Park_P1A_Q03",
-      "2022_MGS_P1_Q18",
       "2022_Nan_Chiau_P1_Q29",
-      "2022_Nan_Hua_P1_Q22",
       "2022_Tao_Nan_P1A_Q03",
       "2023_ACSJ_P1A_Q03",
       "2023_Ai_Tong_P1A_Q05",
@@ -1664,9 +1660,6 @@
       "2023_SCGS_P1A_Q03",
       "2023_St Nicholas_P1_Q17",
       "2023_Temasek_P1_Q19",
-      "2024_Nanyang_P1A_Q11",
-      "2024_PeiChun_P1_Q18",
-      "2024_PeiChun_P2_Q14",
       "2024_Rosyth_P2_Q2",
       "2024_SCGS_P1A_Q03",
       "2025_Ai_Tong_P1A_Q07",
@@ -1695,9 +1688,9 @@
       ],
       "2": [
        "2025_ACSJ_P1_Q17",
-       "2023_RedSwastika_P1_Q18",
+       "2023_Nanyang_P1_Q16",
        "2025_RedSwastika_P2_Q5",
-       "2021_NANHUA_P1_Q17",
+       "2022_Nanyang_P1_Q26",
        "2024_ACSJ_P1_Q17"
       ],
       "3": [
@@ -1705,7 +1698,7 @@
        "2025_HenryPark_P2_Q6",
        "2025_MGS_P2_Q10",
        "2025_RafflesGirls_P2_Q5",
-       "2025_StNicholas_P2_Q13"
+       "2022_Rosyth_P2_Q7"
       ]
      },
      "pool": [
@@ -1725,15 +1718,12 @@
       "2022_Henry_P2_Q6",
       "2022_Nan_Chiau_P1_Q17",
       "2022_Nan_Chiau_P2_Q15",
-      "2022_Nanyang_P1_Q26",
       "2022_Nanyang_P2_Q8",
       "2022_Rosyth_P2_Q14",
-      "2022_Rosyth_P2_Q7",
       "2023_ACSJ_P1A_Q15",
       "2023_AIT_P2_Q17",
       "2023_MGS_P1_Q29",
       "2023_MarisStella_P2_Q03",
-      "2023_Nanyang_P1_Q16",
       "2023_Pei_Chun_P1A_Q15",
       "2023_St_Nicholas_P1A_Q12",
       "2023_Temasek_P2_Q04",

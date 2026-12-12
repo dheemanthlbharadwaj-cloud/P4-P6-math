@@ -440,3 +440,25 @@ before `npm run build`. Recrops that overwrote earlier ones (`git status` shows 
       - SN_P2_14 → ROS_P2_Q13 (Decimals Comparing, Ordering, Rounding and Patterns LV3)
       - MGS_P2_Q14 → PEIHWA_P2_Q07 (same level)
     - **Kept:** the NanHua line graph (2023_NanHua_P2_Q17), whose key is right when the graph is read by grid units.
+- **Beta pass 3 (12 Dec 2026, owner): Triangles/Squares/Rectangles and Fractions (sheet rows 37-66).** Same process as pass 2.
+  - **Editor changes** (undo `p6-beta-fix-undo-1797054972683.json`):
+    - 10 fixes:
+      - 2024_Tao_Nan_P1A_Q08: key 2.
+      - 2022_MGS_P2_Q7 (a): Week 3, matching the school key.
+      - 2026_TN_P2_10: fraction 15/28 and graph values.
+      - 2025_RafflesGirls_P2_Q5: 1/2, as on the paper.
+      - 2026_CH_P1_Q26_26: PQRST.
+      - 2026_ACS_P1B_Q28: says the shaded part is a square.
+      - 2025_RafflesGirls_P2_Q9: T/W instead of A/B.
+      - 2026_NH_P2_15: defines U.
+      - 2024_Henry_Park_P1A_Q11: intro sentence restored.
+      - 2025_RedSwastika_P2_Q5: stem text cleaned.
+    - 1 exclusion: 2023_ACSJ_P1_Q29 (graph unreadable, key conflicts).
+  - **Figure:** 2024_Rosyth_P2_Q9 showed another question's figure. It was re-cropped from the paper (page 26) with `apply-recrops.ts`. The bundle webp and `figureSources` were updated (undo `p6-recrop-rosyth-undo.json`).
+  - **Swaps:** 10, with editor `selected` updated.
+  - **Left as "Needs fix" (no checked spare):**
+    - 2023_Ai_Tong_P1A_Q15 (an angle question).
+    - "Finding the Length of Squares" LV1 (all questions are grid parallel/perpendicular lines: a tagging problem).
+    - Fractions add/sub LV3 (too easy, conversions).
+    - 2024_SCGS_P2_Q5 (our reading gives 30 cm², the school key 22.5; kept as the key).
+  - **Wrong stored answers flagged in spares (pool) but not fixed yet:** 2025_TaoNan_P2_Q1, 2024_Raffles_P2_Q10, 2024_TaoNan_P2_Q4, 2024_Rosyth_P2_Q2, 2026_MGS_P2_11, 2021_Nan_Hua_P1A_Q13.
