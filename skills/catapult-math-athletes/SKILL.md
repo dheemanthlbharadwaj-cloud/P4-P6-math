@@ -462,3 +462,10 @@ before `npm run build`. Recrops that overwrote earlier ones (`git status` shows 
     - Fractions add/sub LV3 (too easy, conversions).
     - 2024_SCGS_P2_Q5 (our reading gives 30 cm², the school key 22.5; kept as the key).
   - **Wrong stored answers flagged in spares (pool) but not fixed yet:** 2025_TaoNan_P2_Q1, 2024_Raffles_P2_Q10, 2024_TaoNan_P2_Q4, 2024_Rosyth_P2_Q2, 2026_MGS_P2_11, 2021_Nan_Hua_P1A_Q13.
+- **Beta pass 4 (13-14 Dec 2026, owner): Ratio and Rate, and Percentage (sheet rows 67-99).** Same process. The agents hit the weekly limit once and were resumed after the reset.
+  - **Editor changes** (undo `p6-beta-fix-undo-1797178520202.json`):
+    - Fixed 2024_PeiChun_P2_Q11 (a): 45%. The gridlines are 4 apart, so Day 2 leaves 44.
+    - Excluded 2024_Henry_Park_P2_Q7: the Oct-Dec points sit between gridlines, and the paper has no key.
+    - Excluded 2026_AT_P1_29: South Korea's share can't be worked out; the original paper is the same.
+  - **11 swaps** of off-topic or repeated questions, each solved and marking-checked (undo `p6-swap-undo-1797178544099.json`).
+  - **Left as is:** Percentage Conversions LV3 still has 3 discount/GST questions (no checked LV3 spare).
