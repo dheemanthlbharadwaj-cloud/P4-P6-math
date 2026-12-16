@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node backend/scripts/setup-project.mjs:*)",
+      "Bash(node backend/scripts/deploy-rules.mjs:*)",
+      "Bash(node backend/scripts/deploy-netlify.mjs:*)",
+      "Bash(node backend/scripts/editor-reports.mjs:*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/setup.sh\" --quick",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

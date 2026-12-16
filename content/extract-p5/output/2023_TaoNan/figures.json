@@ -1,0 +1,484 @@
+{
+ "2023_P5_TaoNan_EOY_Q04": {
+  "bbox": [
+   1250,
+   530,
+   2000,
+   800
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_TaoNan_EOY_Q06": {
+  "bbox": [
+   676,
+   2112,
+   1546,
+   2398
+  ],
+  "size": [
+   870,
+   286
+  ],
+  "whited_words": [],
+  "ink_regions": 11,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1977,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q07": {
+  "bbox": [
+   774,
+   616,
+   1739,
+   1266
+  ],
+  "size": [
+   965,
+   650
+  ],
+  "whited_words": [
+   "c"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   378,
+   1464
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q09": {
+  "bbox": [
+   706,
+   626,
+   1861,
+   3167
+  ],
+  "size": [
+   1155,
+   2541
+  ],
+  "whited_words": [
+   "July"
+  ],
+  "ink_regions": 10,
+  "column_x": 1958,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   343,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q14": {
+  "bbox": [
+   800,
+   1145,
+   1290,
+   1440
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_TaoNan_EOY_Q15": {
+  "bbox": [
+   530,
+   2100,
+   2000,
+   2625
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": [
+   [
+    530,
+    2080,
+    1000,
+    2110
+   ]
+  ]
+ },
+ "2023_P5_TaoNan_EOY_Q20": {
+  "bbox": [
+   530,
+   1624,
+   2159,
+   2607
+  ],
+  "size": [
+   1629,
+   983
+  ],
+  "whited_words": [
+   "20",
+   ";"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 11,
+  "band": [
+   1471,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q22": {
+  "bbox": [
+   473,
+   1439,
+   997,
+   1870
+  ],
+  "size": [
+   524,
+   431
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1341,
+   2202
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q23": {
+  "bbox": [
+   555,
+   2383,
+   1174,
+   2788
+  ],
+  "size": [
+   619,
+   405
+  ],
+  "whited_words": [
+   "SPECIAL",
+   "OFFER",
+   "=;"
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   2202,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q24": {
+  "bbox": [
+   594,
+   429,
+   1702,
+   1151
+  ],
+  "size": [
+   1108,
+   722
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   337,
+   1726
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q25": {
+  "bbox": [
+   850,
+   1926,
+   1879,
+   2875
+  ],
+  "size": [
+   1029,
+   949
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   1726,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q26": {
+  "bbox": [
+   480,
+   464,
+   2097,
+   2059
+  ],
+  "size": [
+   1617,
+   1595
+  ],
+  "whited_words": [
+   "Front"
+  ],
+  "ink_regions": 8,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   371,
+   2191
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q27": {
+  "bbox": [
+   515,
+   2281,
+   1247,
+   2712
+  ],
+  "size": [
+   732,
+   431
+  ],
+  "whited_words": [
+   "(",
+   "|"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   2191,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q28": {
+  "bbox": [
+   510,
+   505,
+   2142,
+   731
+  ],
+  "size": [
+   1632,
+   226
+  ],
+  "whited_words": [
+   "ist"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   331,
+   1270
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_TaoNan_EOY_Q31": {
+  "bbox": [
+   623,
+   771,
+   2152,
+   2044
+  ],
+  "size": [
+   1529,
+   1273
+  ],
+  "whited_words": [
+   "Ans:",
+   "Za,"
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   667,
+   2151
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q37": {
+  "bbox": [
+   1094,
+   2022,
+   1417,
+   2340
+  ],
+  "size": [
+   323,
+   318
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   1785,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q38": {
+  "bbox": [
+   872,
+   543,
+   1520,
+   878
+  ],
+  "size": [
+   648,
+   335
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   314,
+   1892
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q40": {
+  "bbox": [
+   722,
+   488,
+   1598,
+   1287
+  ],
+  "size": [
+   876,
+   799
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   374,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q42": {
+  "bbox": [
+   835,
+   1635,
+   1335,
+   1955
+  ],
+  "size": [
+   500,
+   320
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   1541,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q44": {
+  "bbox": [
+   904,
+   360,
+   1625,
+   794
+  ],
+  "size": [
+   721,
+   434
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   0,
+   3508
+  ],
+  "band_from": "none"
+ },
+ "2023_P5_TaoNan_EOY_Q45": {
+  "bbox": [
+   992,
+   592,
+   1693,
+   1201
+  ],
+  "size": [
+   701,
+   609
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 26,
+  "band": [
+   385,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_TaoNan_EOY_Q46": {
+  "bbox": [
+   500,
+   430,
+   2160,
+   1612
+  ],
+  "page": 27,
+  "manual": true,
+  "whited": [],
+  "stacked": [
+   [
+    500,
+    430,
+    2160,
+    780
+   ],
+   [
+    500,
+    925,
+    1830,
+    1612
+   ]
+  ]
+ }
+}

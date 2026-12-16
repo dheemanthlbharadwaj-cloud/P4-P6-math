@@ -1,0 +1,300 @@
+{
+ "2023_P5_AiTong_EOY_Q08": {
+  "error": " in <module>\n    if cnt.max() > best[0]:\n       ~~~~~~~^^\n  File \"/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py\", line 41, in _amax\n    return umr_maximum(a, axis, None, out, keepdims, initial, where)\nValueError: zero-size array to reduction operation maximum which has no identity\n",
+  "page": 5,
+  "band": [
+   316,
+   1693
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_AiTong_EOY_Q09": {
+  "error": " in <module>\n    if cnt.max() > best[0]:\n       ~~~~~~~^^\n  File \"/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py\", line 41, in _amax\n    return umr_maximum(a, axis, None, out, keepdims, initial, where)\nValueError: zero-size array to reduction operation maximum which has no identity\n",
+  "page": 5,
+  "band": [
+   1693,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_AiTong_EOY_Q10": {
+  "bbox": [
+   665,
+   427,
+   1685,
+   1037
+  ],
+  "size": [
+   1020,
+   610
+  ],
+  "whited_words": [
+   "Bem",
+   "3cm"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   318,
+   1943
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_AiTong_EOY_Q13": {
+  "bbox": [
+   600,
+   1560,
+   1240,
+   1925
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q15": {
+  "bbox": [
+   820,
+   1600,
+   1530,
+   2080
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q21": {
+  "bbox": [
+   583,
+   856,
+   1438,
+   1437
+  ],
+  "size": [
+   855,
+   581
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 11,
+  "band": [
+   660,
+   1933
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_AiTong_EOY_Q22": {
+  "bbox": [
+   390,
+   2100,
+   1800,
+   2490
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q23": {
+  "bbox": [
+   320,
+   1630,
+   2150,
+   2310
+  ],
+  "page": 12,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q24": {
+  "bbox": [
+   1516,
+   497,
+   1974,
+   964
+  ],
+  "size": [
+   458,
+   467
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   304,
+   1684
+  ],
+  "band_from": "index"
+ },
+ "2023_P5_AiTong_EOY_Q25": {
+  "bbox": [
+   480,
+   1880,
+   1600,
+   2500
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q27": {
+  "bbox": [
+   500,
+   1730,
+   1910,
+   2050
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q29": {
+  "bbox": [
+   600,
+   1855,
+   1720,
+   2250
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q30": {
+  "bbox": [
+   640,
+   745,
+   1460,
+   1220
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q32": {
+  "bbox": [
+   540,
+   1555,
+   1030,
+   2055
+  ],
+  "page": 19,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q36": {
+  "bbox": [
+   580,
+   770,
+   1830,
+   1285
+  ],
+  "page": 21,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q39": {
+  "bbox": [
+   560,
+   430,
+   1830,
+   1530
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q40": {
+  "bbox": [
+   430,
+   440,
+   2050,
+   725
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q41": {
+  "bbox": [
+   590,
+   350,
+   1450,
+   960
+  ],
+  "page": 25,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q42": {
+  "bbox": [
+   496,
+   564,
+   2169,
+   1598
+  ],
+  "size": [
+   1673,
+   1034
+  ],
+  "whited_words": [
+   "60"
+  ],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 26,
+  "band": [
+   296,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P5_AiTong_EOY_Q43": {
+  "bbox": [
+   640,
+   465,
+   1480,
+   1080
+  ],
+  "page": 27,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q45": {
+  "bbox": [
+   500,
+   350,
+   1980,
+   840
+  ],
+  "page": 29,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q46": {
+  "bbox": [
+   450,
+   650,
+   2010,
+   1215
+  ],
+  "page": 30,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P5_AiTong_EOY_Q47": {
+  "bbox": [
+   450,
+   345,
+   2095,
+   1050
+  ],
+  "page": 31,
+  "manual": true,
+  "whited": []
+ }
+}

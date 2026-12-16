@@ -1,0 +1,374 @@
+--- /tmp/claude-0/live/app.v6.js	2026-11-30 08:49:32.516130853 +0000
++++ app.v7.js	2026-11-30 08:55:07.213569238 +0000
+@@ -33,11 +33,45 @@
+ const adminAuth = getAuth(adminApp);
+ window.__db = db;
+ 
++/* ---------- question bank switch: P6 (collection "questions") | P3 (collection "questions_p3") ----------
++   The choice is remembered in localStorage ("editor_bank"; ?bank=P3 / ?bank=P6 in the URL also works) and switching reloads the
++   page, so listeners, lists and caches always belong to exactly one bank. P3 docs have no chapter/subtopic/selected/excluded:
++   their topic is topic_primary (11 fixed P3 topics), and access_key = topic_primary|difficulty. */
++const P3_TOPICS = ["Whole Numbers", "Addition and Subtraction", "Multiplication and Division", "Money", "Length, Mass and Volume", "Time",
++  "Fractions", "Area and Perimeter", "Angles", "Perpendicular and Parallel Lines", "Bar Graphs"];
++const P3_YEARS = ["2021", "2022", "2023", "2024", "2025"];
++let GRADE = "P6";
++try {
++  const fromUrl = new URLSearchParams(location.search).get("bank");
++  if (fromUrl === "P3" || fromUrl === "P6") { GRADE = fromUrl; try { localStorage.setItem("editor_bank", fromUrl); } catch (_) {} }
++  else if (localStorage.getItem("editor_bank") === "P3") GRADE = "P3";
++} catch (_) {}
++const IS_P3 = GRADE === "P3";
++const COL = IS_P3 ? "questions_p3" : "questions";
++const topicOf = q => IS_P3 ? (q.topic_primary || "") : (q.chapter || "");
++const syncScope = id => IS_P3 ? "p3:" + id : id;   // delta-sync marker scope: P3 markers never collide with the P6 ones
++document.querySelectorAll("#bankSwitch button").forEach(b => {
++  b.classList.toggle("on", b.dataset.bank === GRADE);
++  b.onclick = () => {
++    if (b.dataset.bank === GRADE) return;
++    if (dirty && !confirm("You have unsaved changes. Switch bank anyway?")) return;
++    let stored = false;
++    try { localStorage.setItem("editor_bank", b.dataset.bank); stored = true; } catch (_) {}
++    if (stored) location.reload(); else location.search = "?bank=" + b.dataset.bank;
++  };
++});
++if (IS_P3) {
++  document.title = "P3 Maths Question Bank Editor";
++  const h1 = document.querySelector("#topbar h1"); if (h1) h1.textContent = "P3 Maths Question Bank";
++}
++
+ const USER_DOMAIN = "users.primary-math-sg.web.app";
+ const LEVELS = ["LV1", "LV2", "LV3"];
+ const userEmail = u => `${u.toLowerCase()}@${USER_DOMAIN}`;
+-const accessKey = q => `${q.chapter || ""}|${q.difficulty || ""}`;
++const accessKey = q => IS_P3 ? `${q.topic_primary || ""}|${q.difficulty || ""}` : `${q.chapter || ""}|${q.difficulty || ""}`;
+ let STRUCT = { chapters: [], removed_reasons: [] };   // meta/structure: chapters -> subtopics
++// P3: the 11 fixed topics stand in for meta/structure (never read for P3), no subtopics
++if (IS_P3) STRUCT = { chapters: P3_TOPICS.map((name, i) => ({ no: i + 1, name, subtopics: [] })), removed_reasons: [] };
+ const chapterNames = () => STRUCT.chapters.map(c => c.name);
+ const subtopicsOf = ch => (STRUCT.chapters.find(c => c.name === ch) || { subtopics: ch === "Removed" ? STRUCT.removed_reasons : [] }).subtopics;
+ 
+@@ -122,7 +156,7 @@
+   document.getElementById("presence").textContent = isM
+     ? `Signed in as ${myName} (master)`
+     : `Signed in as ${myName} · ${myScope.topics.join(", ")} · ${myScope.levels.join(", ")}`;
+-  document.getElementById("accessBtn").style.display = isM ? "" : "none";
++  document.getElementById("accessBtn").style.display = isM && !IS_P3 ? "" : "none";   // volunteer access is managed on the P6 bank (their keys are shared by both banks)
+   document.getElementById("exportJsonBtn").style.display = isM ? "" : "none";
+   document.getElementById("exportZipBtn").style.display = isM ? "" : "none";
+   if (!isM) {
+@@ -130,6 +164,7 @@
+     const df = document.getElementById("diffFilter");
+     Array.from(df.options).forEach(o => { if (o.value && !myScope.levels.includes(o.value)) o.remove(); });
+   }
++  if (IS_P3) setupP3Filters();
+   startListening();
+ }
+ 
+@@ -147,7 +182,29 @@
+   d._loadedOnce = true;
+ }
+ 
+-function startListening() {
++// P3 sidebar: its own topics and years, no subtopics / 5-5-5 picks / student reports
++function setupP3Filters() {
++  const sel = document.getElementById("topicFilter");
++  P3_TOPICS.forEach((c, i) => { const o = document.createElement("option"); o.value = c; o.textContent = `${i + 1}. ${c}`; sel.appendChild(o); });
++  window.__oldTopics = P3_TOPICS.slice();   // the topic tag chips offer the P3 topics
++  window.__allTopics = P3_TOPICS.slice();
++  document.getElementById("yearFilter").innerHTML = '<option value="">All years</option>' + P3_YEARS.map(y => `<option value="${y}">${y}</option>`).join("");
++  document.getElementById("subtopicFilter").parentElement.style.display = "none";
++  document.getElementById("selFilter").parentElement.style.display = "none";
++  const rep = document.querySelector('#verifyFilter option[value="reports"]'); if (rep) rep.remove();
++}
++// P3 papers are the printed sections ("Section A", "Booklet B", ...): the list comes from the loaded questions
++function refreshPaperOptions() {
++  const sel = document.getElementById("paperFilter"), cur = sel.value;
++  const papers = Array.from(new Set(allQuestions.map(q => q.paper).filter(Boolean))).sort();
++  const want = ["", ...papers].join("\u0001");
++  if (sel.dataset.p3 === want) return;
++  sel.dataset.p3 = want;
++  sel.innerHTML = '<option value="">All papers</option>' + papers.map(p => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
++  sel.value = papers.includes(cur) ? cur : "";
++}
++
++function loadP6Meta() {
+   getDoc(doc(db, "meta", "topics")).then(snap => { window.__oldTopics = (snap.data() && snap.data().topics) || []; });
+   getDoc(doc(db, "meta", "structure")).then(snap => {
+     STRUCT = snap.data() || STRUCT;
+@@ -160,7 +217,10 @@
+     fillSubtopicFilter();
+     renderList();
+   });
++}
+ 
++function startListening() {
++  if (!IS_P3) loadP6Meta();   // P3 never reads meta/topics or meta/structure
+   const onErr = err => showToast("Sync error: " + err.message);
+   const handle = snap => {
+     snap.docChanges().forEach(applyChange);
+@@ -173,11 +233,11 @@
+   //  - marker present and < 7 days old and the local cache has docs: render the cache, then listen ONLY to docs edited after the marker
+   //  - otherwise: full load (as before), then set the marker and switch to the delta listeners
+   const uid = auth.currentUser.uid;
+-  const qcol = collection(db, "questions");
++  const qcol = collection(db, COL);
+   const scopes = myRole === "master"
+-    ? [{ id: "all", build: (...c) => query(qcol, ...c), owns: () => true }]
++    ? [{ id: syncScope("all"), build: (...c) => query(qcol, ...c), owns: () => true }]
+     // one listener per topic|level pair: security rules only allow reading questions in scope
+-    : myKeys.map(k => ({ id: k, build: (...c) => query(qcol, where("access_key", "==", k), ...c), owns: d => d.access_key === k }));
++    : myKeys.map(k => ({ id: syncScope(k), build: (...c) => query(qcol, where("access_key", "==", k), ...c), owns: d => d.access_key === k }));
+   scopes.forEach(sc => loadScope(sc, uid, handle, onErr));
+ }
+ 
+@@ -245,6 +305,7 @@
+ });
+ 
+ function renderList() {
++  if (IS_P3) refreshPaperOptions();
+   const search = document.getElementById("searchBox").value.trim().toLowerCase();
+   const topic = document.getElementById("topicFilter").value;
+   const year = document.getElementById("yearFilter").value;
+@@ -256,7 +317,7 @@
+   let list = allQuestions.slice().sort((a, b) => a.id.localeCompare(b.id));
+   const subtopic = document.getElementById("subtopicFilter").value;
+   const selF = document.getElementById("selFilter").value;
+-  if (topic) list = list.filter(q => q.chapter === topic);
++  if (topic) list = list.filter(q => topicOf(q) === topic);
+   else list = list.filter(q => !q.excluded);            // removed questions only show when "Removed" is chosen
+   if (subtopic) list = list.filter(q => q.subtopic === subtopic);
+   if (selF === "selected") list = list.filter(q => q.selected);
+@@ -272,12 +333,14 @@
+   if (verify === "reports") list = list.filter(q => __reportsByQ.has(q.id));
+   if (search) {
+     list = list.filter(q => {
+-      const hay = [q.id, q.question, q.source, q.chapter, q.subtopic, q.topic_primary, JSON.stringify(q.question_parts || [])].join(" ").toLowerCase();
++      const hay = [q.id, q.question, q.source, q.chapter, q.subtopic, q.topic_primary, JSON.stringify(q.question_parts || [])].concat(IS_P3 ? [q.school || "", q.paper || ""] : []).join(" ").toLowerCase();
+       return hay.includes(search);
+     });
+   }
+ 
+-  document.getElementById("countLbl").textContent = `${list.length} of ${allQuestions.filter(q => !q.excluded).length} questions · ${list.filter(q => q.selected).length} selected`;
++  document.getElementById("countLbl").textContent = IS_P3
++    ? `P3 · ${list.length} of ${allQuestions.length} questions`
++    : `${list.length} of ${allQuestions.filter(q => !q.excluded).length} questions · ${list.filter(q => q.selected).length} selected`;
+ 
+   // group topic-wise by default (unless a search is active, where flat relevance order reads better)
+   const box = document.getElementById("qlist");
+@@ -288,12 +351,18 @@
+     div.className = "qitem" + (q.id === currentId ? " active" : "");
+     const diffCls = (q.difficulty || "").toLowerCase();
+     div.innerHTML = `<div class="qid">${q.id} <span class="badge ${diffCls}">${q.difficulty || "?"}</span>${q.verified ? '<span class="badge verified">✓ verified</span>' : ""}${q.has_error || (q.error_log || "").trim() ? '<span class="badge err">⚠ error</span>' : ""}${q.selected ? '<span class="badge sel">★ selected</span>' : ""}${__reportBadge(q)}</div>
+-      <div class="qmeta">${escapeHtml(q.subtopic || "")} · ${q.year || ""} · ${q.paper || ""} (${q.calculator_allowed ? "Calc" : "No Calc"}) · ${q.source || ""}</div>
++      <div class="qmeta">${IS_P3
++        ? `${escapeHtml(q.grade || "P3")} · ${escapeHtml(q.school || "")} · ${q.year || ""} ${escapeHtml(q.exam || "")} · ${escapeHtml(q.paper || q.section || "")}${q.question_no ? " · Q" + q.question_no : ""}${q.marks ? " · " + q.marks + "m" : ""}`
++        : `${escapeHtml(q.subtopic || "")} · ${q.year || ""} · ${q.paper || ""} (${q.calculator_allowed ? "Calc" : "No Calc"}) · ${q.source || ""}`}</div>
+       <div class="qsnip">${escapeHtml((q.question || (q.question_parts||[]).map(p=>p.text).join(" ") || "").slice(0,80))}</div>`;
+     div.onclick = () => openQuestion(q.id);
+     container.appendChild(div);
+   }
+ 
++  if (!list.length && IS_P3 && myRole === "volunteer") {
++    box.innerHTML = '<div class="helptxt" style="padding:16px">No P3 questions in your access. P3 is open to volunteers only when the admin has given them P3 topics; use the P6 | P3 switch at the top to go back to P6.</div>';
++    return;
++  }
+   if (search) {
+     list.forEach(q => renderItem(q, box));
+     return;
+@@ -303,9 +372,9 @@
+   const chOrder = [...chapterNames(), "Removed"];
+   const byCh = new Map();
+   list.forEach(q => {
+-    const c = q.chapter || "Unassigned";
++    const c = topicOf(q) || "Unassigned";
+     if (!byCh.has(c)) byCh.set(c, new Map());
+-    const m = byCh.get(c), st = q.subtopic || "Unassigned";
++    const m = byCh.get(c), st = IS_P3 ? "" : (q.subtopic || "Unassigned");
+     if (!m.has(st)) m.set(st, []);
+     m.get(st).push(q);
+   });
+@@ -321,10 +390,12 @@
+     Array.from(m.keys()).sort((a, b) => ordIdx(subs, a) - ordIdx(subs, b)).forEach(st => {
+       const qs = m.get(st).sort((a, b) =>
+         (b.selected ? 1 : 0) - (a.selected ? 1 : 0) || lvN(a) - lvN(b) || (a.selected_rank || 99) - (b.selected_rank || 99) || a.id.localeCompare(b.id));
+-      const sh = document.createElement("div");
+-      sh.className = "sub-header";
+-      sh.innerHTML = `${escapeHtml(st)} <span class="topic-count">${qs.filter(q => q.selected).length}★ / ${qs.length}</span>`;
+-      box.appendChild(sh);
++      if (!IS_P3) {   // P3 has no subtopics: questions sit straight under their topic
++        const sh = document.createElement("div");
++        sh.className = "sub-header";
++        sh.innerHTML = `${escapeHtml(st)} <span class="topic-count">${qs.filter(q => q.selected).length}★ / ${qs.length}</span>`;
++        box.appendChild(sh);
++      }
+       qs.forEach(q => renderItem(q, box));
+     });
+   });
+@@ -425,26 +496,26 @@
+         <div>
+           <label>Topic (chapter)</label>
+           <select id="f_chapter" ${myRole !== "master" ? "disabled" : ""}>
+-            ${[...chapterNames(), "Removed"].map(c => `<option value="${escapeHtml(c)}" ${q.chapter===c?"selected":""}>${escapeHtml(c)}</option>`).join("")}
++            ${[...chapterNames(), ...(IS_P3 ? [] : ["Removed"])].map(c => `<option value="${escapeHtml(c)}" ${topicOf(q)===c?"selected":""}>${escapeHtml(c)}</option>`).join("")}
+           </select>
+         </div>
+-        <div>
++        <div ${IS_P3 ? 'style="display:none"' : ""}>
+           <label>Subtopic</label>
+           <select id="f_subtopic">${subtopicsOf(q.chapter).map(st => `<option value="${escapeHtml(st)}" ${q.subtopic===st?"selected":""}>${escapeHtml(st)}</option>`).join("")}</select>
+         </div>
+       </div>
+-      <div class="verify-toggle sel-toggle ${q.selected ? "on" : ""}" id="selToggle" ${myRole !== "master" ? 'style="pointer-events:none;opacity:.7"' : ""}>
++      <div class="verify-toggle sel-toggle ${q.selected ? "on" : ""}" id="selToggle" ${IS_P3 ? 'style="display:none"' : (myRole !== "master" ? 'style="pointer-events:none;opacity:.7"' : "")}>
+         <input type="checkbox" id="f_selected" ${q.selected ? "checked" : ""} ${myRole !== "master" ? "disabled" : ""}>
+         <span class="vlabel">${q.selected ? "★ Selected (in the 5-5-5 set)" : "Not selected"}</span>
+         <span class="vmeta">${myRole === "master" ? "click to toggle" : "set by admin"}</span>
+       </div>
+-      <label>Old topic tags</label>
++      <label>${IS_P3 ? "Topic tags (every skill the question needs; the main topic is kept in)" : "Old topic tags"}</label>
+       <div class="chiprow" id="topicChips">
+         ${(window.__oldTopics || []).map(t => `<span class="chip ${((q.topics||[]).includes(t))?"on":""}" data-t="${escapeHtml(t)}">${escapeHtml(t)}</span>`).join("")}
+       </div>
+ 
+       <label style="margin-top:16px">Source <span class="srclink" id="viewSourceBtn">↗ View source page</span></label>
+-      <div class="sourcemeta">${escapeHtml(q.source||"")} — ${escapeHtml(q.paper||"")} (${q.calculator_allowed ? "Calculator Allowed" : "No Calculator"}) — ${escapeHtml(q.source_pdf||"")} (PDF page ${q.source_pdf_page||"?"})</div>
++      <div class="sourcemeta">${IS_P3 ? `${escapeHtml(q.grade||"P3")} · ${escapeHtml(q.school||"")} ${escapeHtml(q.exam||"")} ${q.year||""} — ${escapeHtml(q.paper||q.section||"")}${q.question_no ? " Q" + q.question_no : ""}${q.marks ? " (" + q.marks + " marks)" : ""} — ` : `${escapeHtml(q.source||"")} — ${escapeHtml(q.paper||"")} (${q.calculator_allowed ? "Calculator Allowed" : "No Calculator"}) — `}${escapeHtml(q.source_pdf||"")} (PDF page ${q.source_pdf_page||"?"})</div>
+ 
+       <div class="verify-toggle ${q.verified ? "on" : ""}" id="verifyToggle">
+         <input type="checkbox" id="f_verified" ${q.verified ? "checked" : ""}>
+@@ -505,6 +576,7 @@
+   // chapter / subtopic / selected
+   const chSel = document.getElementById("f_chapter"), stSel = document.getElementById("f_subtopic");
+   chSel.addEventListener("change", () => {
++    if (IS_P3) { q.topic_primary = chSel.value; markDirty(); return; }
+     q.chapter = chSel.value;
+     stSel.innerHTML = subtopicsOf(q.chapter).map(st => `<option value="${escapeHtml(st)}">${escapeHtml(st)}</option>`).join("");
+     q.subtopic = stSel.value; markDirty();
+@@ -669,7 +741,7 @@
+   const q = currentDraft;
+   const area = document.getElementById("optionsArea");
+   q.options = q.options || { "1": "", "2": "", "3": "", "4": "" };
+-  if (q.answer_key == null) q.answer_key = 1;
++  if (q.answer_key == null) q.answer_key = IS_P3 ? "1" : 1;
+   area.innerHTML = "";
+   ["1", "2", "3", "4"].forEach(k => {
+     const row = document.createElement("div");
+@@ -690,7 +762,7 @@
+     ta.addEventListener("input", () => { q.options[k] = ta.value; markDirty(); renderLatexPreview(prev, ta.value); });
+     ta.addEventListener("blur", () => { ta.value = autoLatex(ta.value); q.options[k] = ta.value; renderLatexPreview(prev, ta.value); });
+     row.querySelector('input[type="radio"]').addEventListener("change", () => {
+-      q.answer_key = parseInt(k);
++      q.answer_key = IS_P3 ? k : parseInt(k);   // P3 stores the key as a string, like the imported docs
+       q.answer_symbol = q.options[k] || null;
+       markDirty();
+     });
+@@ -836,12 +908,13 @@
+   q.difficulty = document.getElementById("f_diff").value;
+   q.question_type = document.getElementById("f_type").value;
+   q.year = parseInt(document.getElementById("f_year").value) || q.year;
++  if (IS_P3) q.year = String(q.year);   // P3 docs keep year as a string
+   q.question = autoLatex(document.getElementById("f_question").value);
+ 
+   if (q.question_type === "mcq") {
+     // MCQ: persist options + answer_key, and clear the free-response-only fields
+     q.options = q.options || {};
+-    q.answer_key = q.answer_key != null ? parseInt(q.answer_key) : null;
++    q.answer_key = q.answer_key != null ? (IS_P3 ? String(q.answer_key) : parseInt(q.answer_key)) : null;
+     q.answer_symbol = (q.options && q.answer_key != null) ? (q.options[String(q.answer_key)] || null) : null;
+     q.question_parts = null;
+     q.answer_parts = null;
+@@ -849,7 +922,7 @@
+     q.unit = null;
+   } else {
+     const rawAns = document.getElementById("f_answer").value;
+-    q.answer = rawAns === "" ? null : (isNaN(rawAns) ? rawAns : Number(rawAns));
++    q.answer = rawAns === "" ? null : (IS_P3 ? rawAns : (isNaN(rawAns) ? rawAns : Number(rawAns)));   // P3 answers stay strings ("0.50", "975")
+     q.answer_symbol = autoLatex(document.getElementById("f_answer_symbol").value) || null;
+     q.unit = document.getElementById("f_unit").value || null;
+     // not an MCQ: no options/answer_key
+@@ -859,9 +932,19 @@
+ 
+   q.last_edited_by = myName;
+   q.last_edited_at = serverTimestamp();
+-  q.chapter = document.getElementById("f_chapter").value;
+-  q.subtopic = document.getElementById("f_subtopic").value;
+-  q.excluded = q.chapter === "Removed";
++  if (IS_P3) {
++    // P3: topic_primary is the topic; keep topics / topic_primaries / multitopic and access_key in step with it
++    q.topic_primary = document.getElementById("f_chapter").value;
++    let tags = (Array.isArray(q.topics) ? q.topics : []).filter(t => P3_TOPICS.includes(t));
++    const was = (qById.get(q.id) || {}).topic_primary;
++    if (tags.length === 1 && tags[0] === was && was !== q.topic_primary) tags = [];   // a single-topic question moves topic: the old tag goes with it
++    if (!tags.includes(q.topic_primary)) tags.unshift(q.topic_primary);
++    q.topics = tags; q.topic_primaries = tags.slice(); q.multitopic = tags.length > 1;
++  } else {
++    q.chapter = document.getElementById("f_chapter").value;
++    q.subtopic = document.getElementById("f_subtopic").value;
++    q.excluded = q.chapter === "Removed";
++  }
+   q.access_key = accessKey(q);
+   delete q._gate;
+   if (myRole === "volunteer" && !myKeys.includes(q.access_key)) {
+@@ -880,7 +963,7 @@
+   if (errLog) q.error_log = errLog.value.trim() || null;
+ 
+   const { _loadedOnce, ...toSave } = q;
+-  setDoc(doc(db, "questions", q.id), toSave, { merge: false }).then(() => {
++  setDoc(doc(db, COL, q.id), toSave, { merge: false }).then(() => {
+     dirty = false;
+     const s = document.getElementById("saveStatus");
+     if (s) { s.textContent = "Saved"; s.className = "status-saved"; }
+@@ -897,7 +980,7 @@
+ /* ---------- export ---------- */
+ document.getElementById("exportJsonBtn").onclick = () => {
+   const data = allQuestions.map(({ _loadedOnce, _gate, access_key, ...rest }) => rest);
+-  downloadBlob(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }), "p6_maths_questions.json");
++  downloadBlob(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }), IS_P3 ? "p3_maths_questions.json" : "p6_maths_questions.json");
+ };
+ 
+ document.getElementById("exportZipBtn").onclick = async () => {
+@@ -920,7 +1003,7 @@
+   }
+   showToast(`Zipping ${n} images…`);
+   const blob = await zip.generateAsync({ type: "blob" });
+-  downloadBlob(blob, "p6_maths_export.zip");
++  downloadBlob(blob, IS_P3 ? "p3_maths_export.zip" : "p6_maths_export.zip");
+   showToast("Export ready");
+ };
+ 
+@@ -1193,4 +1276,4 @@
+ var __renderEditorBase = renderEditor;
+ renderEditor = function () { __renderEditorBase.apply(this, arguments); __renderReportsBox(); };
+ var __startListeningBase = startListening;
+-startListening = function () { __startListeningBase.apply(this, arguments); __listenReports(); };
++startListening = function () { __startListeningBase.apply(this, arguments); if (!IS_P3) __listenReports(); };   // student reports exist for P6 only
+--- /tmp/claude-0/live/index.html	2026-11-30 08:49:30.488130733 +0000
++++ index.html	2026-11-30 08:51:52.024841680 +0000
+@@ -23,6 +23,10 @@
+ #topbar h1{font-size:15px;font-weight:600;margin:0;flex:0 0 auto}
+ #topbar .spacer{flex:1}
+ #presence{font-size:12px;color:var(--muted)}
++.bankswitch{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden}
++.bankswitch button{background:var(--panel2);border:0;color:var(--muted);padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer}
++.bankswitch button+button{border-left:1px solid var(--border)}
++.bankswitch button.on{background:var(--accent);color:#fff;cursor:default}
+ .btn{background:var(--panel2);border:1px solid var(--border);color:var(--text);padding:7px 12px;border-radius:8px;font-size:13px;cursor:pointer;transition:.15s}
+ .btn:hover{border-color:var(--accent)}
+ .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+@@ -162,6 +166,7 @@
+ <div id="app">
+   <div id="topbar">
+     <h1>P6 Maths Question Bank</h1>
++    <div class="bankswitch" id="bankSwitch" title="Question bank: P6 (questions) or P3 (questions_p3)"><button type="button" data-bank="P6">P6</button><button type="button" data-bank="P3">P3</button></div>
+     <div class="spacer"></div>
+     <div id="presence"></div>
+     <button class="btn" id="accessBtn" style="display:none">Access dashboard</button>
+@@ -279,7 +284,7 @@
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+ <script>pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";</script>
+ <script>
+-  import("./app.v6.js").catch(e => {
++  import("./app.v7.js").catch(e => {
+     document.getElementById("loginerr").textContent = "Failed to load app: " + e.message;
+     console.error(e);
+   });

@@ -1,0 +1,1368 @@
+[
+ {
+  "id": "2025_P4_ACSP_EOY_Q01",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Fifty-eight thousand and thirty-nine in numerals is ______.",
+  "options": {
+   "1": "58 390",
+   "2": "58 309",
+   "3": "58 039",
+   "4": "50 839"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q02",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which number when rounded to the nearest hundred becomes 72 000?",
+  "options": {
+   "1": "71 839",
+   "2": "71 952",
+   "3": "72 050",
+   "4": "72 499"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (1) '77 839' -> '71 839'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q03",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express $6\\frac{7}{20}$ as a decimal.",
+  "options": {
+   "1": "6.07",
+   "2": "6.35",
+   "3": "6.70",
+   "4": "6.72"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed number read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q04",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In which of the following does the digit 5 stand for 5 tenths?",
+  "options": {
+   "1": "27.53",
+   "2": "35.84",
+   "3": "49.25",
+   "4": "56.82"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'4,' read as 4."
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q05",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$\\frac{7}{12} + \\frac{1}{3} =$ ______",
+  "options": {
+   "1": "$\\frac{2}{3}$",
+   "2": "$\\frac{7}{36}$",
+   "3": "$\\frac{11}{12}$",
+   "4": "$\\frac{8}{15}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression and options read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q06",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is the missing number in the box?\n$8\\frac{4}{9} = \\frac{\\square}{9}$",
+  "options": {
+   "1": "32",
+   "2": "41",
+   "3": "72",
+   "4": "76"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q07",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Noah had 6544 stamps. After giving away 408 stamps, he rearranged the remaining stamps equally into 8 albums. How many stamps were there in each album?",
+  "options": {
+   "1": "440",
+   "2": "767",
+   "3": "818",
+   "4": "869"
+  },
+  "answer_key": "2",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q08",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a common factor of 18 and 24?",
+  "options": {
+   "1": "12",
+   "2": "9",
+   "3": "6",
+   "4": "4"
+  },
+  "answer_key": "3",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'247' -> '24?'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q09",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the marks scored by 4 students in a Mathematics Quiz. Part of the table is covered by an ink spill.\nWhich students scored a total of 9 marks more than Dave?\nDave: Section A 11, Section B 11, Total 22. Cindy: 19, 19. Mary: 16, 19. Jonas: 14, 17. Zac: 15, 18.",
+  "options": {
+   "1": "Cindy",
+   "2": "Mary",
+   "3": "Jonas",
+   "4": "Zac"
+  },
+  "answer_key": "3",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table of quiz marks with the Total column covered by an ink spill",
+  "ocr_fixes": [
+   "numbered 8 on the page, renumbered 9",
+   "'8 marks' -> '9 marks' (read from image)",
+   "'5 students' -> '4 students'; table values read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (22 + 9 = 31 = Jonas 14 + 17)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q10",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shown is made up of two identical rectangles and a square.\nFind the perimeter of the figure.",
+  "options": {
+   "1": "38 cm",
+   "2": "44 cm",
+   "3": "60 cm",
+   "4": "66 cm"
+  },
+  "answer_key": 3,
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "figure of two identical rectangles and a square with lengths marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): rectangles are 11 by 8; square is 3 by 3; outline: 19 + 11 + 8 + 3 + 3 + 8 + 8 = 60 cm; key 3",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q11",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Tan has fewer than 60 lollipops. She can pack them into bags of 3 or 8 without any lollipops left over. How many lollipops does Mrs Tan have?",
+  "options": {
+   "1": "18",
+   "2": "27",
+   "3": "32",
+   "4": "48"
+  },
+  "answer_key": "4",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'44.' -> '11.'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q12",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The perimeter of the garden is 42 m. The breadth of the garden is 6 m.\nWhat is the length of the garden?",
+  "options": {
+   "1": "7 m",
+   "2": "15 m",
+   "3": "18 m",
+   "4": "30 m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangular garden, breadth 6 m, perimeter 42 m",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (42 / 2 - 6 = 15)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q13",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the letters is a symmetrical figure?",
+  "options": {
+   "1": "(letter 1)",
+   "2": "(letter 2)",
+   "3": "(letter 3)",
+   "4": "(letter 4)"
+  },
+  "answer_key": 4,
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four letters (options are pictures)",
+  "ocr_fixes": [
+   "'letter Is' -> 'letters is'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): T has a vertical line of symmetry; F, N, S do not; key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q14",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The diagram below shows 2 identical squares, Square A and B. The area of Square A is 81 cm$^2$. The length of Rectangle C is twice the breadth. What is the length of the Rectangle C?",
+  "options": {
+   "1": "9 cm",
+   "2": "18 cm",
+   "3": "27 cm",
+   "4": "36 cm"
+  },
+  "answer_key": 2,
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "two identical squares A and B and a rectangle C",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): side of each square = 9 cm, breadth of C = 9, so length of C = 18 cm; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q15",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which figure is not a net of a prism?",
+  "options": {
+   "1": "(net 1)",
+   "2": "(net 2)",
+   "3": "(net 3)",
+   "4": "(net 4)"
+  },
+  "answer_key": 2,
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "four nets (options are pictures)",
+  "ocr_fixes": [
+   "'45.' -> '15.'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): net 2 has triangles joined to the sides of the end rectangles of the strip, so it does not fold into a prism; nets 1, 3, 4 do; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q16",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of the digit '7' in 42 753?",
+  "answer": "700",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q17",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n34 456, 34 756, ______, 35 356, 35 656",
+  "answer": "35 056",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'47.' -> '17.'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q18",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange these numbers from the smallest to the greatest.\n0.607, 0.706, 0.067",
+  "answer": "0.067, 0.607, 0.706",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'48.' -> '18.'",
+   "numbers read from image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q19",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the product of 658 and 39.",
+  "answer": "25 662",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q20",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A number is 2900 when rounded off to the nearest ten.\nWhat is the smallest possible number?",
+  "answer": "2895",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Anumber' -> 'A number'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q21",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What fraction of the triangles shown are grey in colour?",
+  "answer": "$\\frac{5}{12}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "12 triangles, 5 grey",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 5 of the 12 triangles are grey",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q22",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the graph below carefully and answer questions 22 and 23.\nThe line graph shows the number of cookies sold over a period of 5 days.\nHow many cookies were sold in all?",
+  "answer": "440",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of cookies sold Monday to Friday",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "unsure (reviewed): key says 440. Marker readings on the scan are Mon 60, Tue 92, Wed 72, Thu 116, Fri 96 (gridlines every 4), which add to 436 and would tie Tue to Wed with Thu to Fri at a 20 drop; the Friday point also shows a faint ghost marker at 100 (60+92+72+116+100 = 440, and then Tue to Wed is the unique biggest drop), so the key is kept. Scan is blurred",
+  "confidence": "medium"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q23",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph shows the number of cookies sold over a period of 5 days.\nDuring which 1-day period was the decrease in the number of cookies sold the greatest?",
+  "answer": "Tuesday to Wednesday",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph (shared with Q22)",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "unsure (reviewed): key Tuesday to Wednesday (drop 92 to 72 = 20). On the scan Thursday to Friday also reads 20 (116 to 96) unless Friday is 100 (faint ghost marker), see Q22; key kept",
+  "confidence": "medium",
+  "figure_ref": "2025_P4_ACSP_EOY_Q22"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q24",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a rectangle. Find $\\angle y$.",
+  "answer": "42",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with a 48 degree angle and angle y",
+  "ocr_fixes": [
+   "'zy' -> '$\\angle y$'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (90 - 48)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q25",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Name the smallest angle.",
+  "answer": "$\\angle a$",
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "several angles a, b, c, ... at a point",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): measured a about 62 deg, b 84, d 98, c 116; smallest is a",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q26",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mary poured $\\frac{1}{3}$ ℓ of juice from a jug for Peter and $\\frac{1}{9}$ ℓ of juice for Tom. There was $\\frac{7}{9}$ ℓ of juice left in the jug. How much juice was in the jug at first? Express your answer as a mixed number in its simplest form.",
+  "answer": "$1\\frac{2}{9}$",
+  "unit": "ℓ",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q27",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the remainder when 2894 is divided by 8?",
+  "answer": "6",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q28",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "184 people bought ice cream in a funfair. The pie chart shows the different flavours of ice cream they choose. Half of the people chose either Strawberry or Raspberry flavours. How many people choose Vanilla flavours?",
+  "answer": "74",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart: Strawberry, Raspberry, Chocolate 18, Vanilla",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (92 - 18 = 74)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q29",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write 39 thousandths as a decimal.",
+  "answer": "0.039",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q30",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Measure and write down the size of $\\angle m$.",
+  "answer": "45",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angle m to be measured",
+  "ocr_fixes": [
+   "'3G.' -> '30.'",
+   "'Zim' -> '$\\angle m$'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): measured 44 deg, key 45",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q31",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The dotted line is the line of symmetry.\nShade 2 more squares so that the figure is symmetrical along the dotted line.",
+  "answer": "(drawing) the 8 x 8 grid is mirrored in the dashed diagonal (bottom-left to top-right); shade the 2 missing squares: the 4th and 5th squares down from the top in the 7th column from the left (0-based (column, row) = (6,3) and (6,4))",
+  "unit": "",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "8 by 8 grid with a diagonal dotted line of symmetry",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): mirror check of every shaded square gives exactly those 2 missing squares",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q32",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below shows extra faces of a cube. Cross out any 2 faces that do not belong.",
+  "answer": "(drawing) cross out 2 of the 8 squares so the remaining 6 form a cube net. The key crosses out the bottom-left and bottom-right squares. Other valid pairs: both top corners, or top-left with bottom-right, or top-right with bottom-left (not an end square plus its neighbour)",
+  "unit": "",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "net of a cube with extra faces",
+  "ocr_fixes": [
+   "'cubs' -> 'cube' guessed; printed text unclear"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): all 28 pairs checked by folding: 4 valid pairs, key is one of them",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q33",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the perimeter of the figure below.",
+  "answer": "50",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectilinear figure with 18 cm, 13 cm, 4 cm, 2 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): horizontal 15 + 13 + 2 + 4 = 34, vertical 2 + 2 + 4 + 8 = 16, total 50 cm; key agrees",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q34",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 21,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Study the table below carefully and answer questions 34 and 35.\nThe table below shows the number of muffins sold by Mrs Tan from Monday to Thursday.\nMonday 20, Tuesday 38, Wednesday 4, Thursday ?\nThe total number of muffins sold on Monday and Tuesday was twice the number of muffins sold on Thursday. How many muffins were sold on Thursday?",
+  "answer": "29",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table of muffins sold Monday to Thursday",
+  "ocr_fixes": [
+   "table read from OCR; Wednesday value 4 from key working in Q35"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): (20 + 38) / 2 = 29",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q35",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 21,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the number of muffins sold by Mrs Tan from Monday to Thursday (Monday 20, Tuesday 38, Wednesday 4, Thursday ?).\nThe cost of one muffin is ＄1.85. How much money was collected on Wednesday?",
+  "answer": "7.40",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of muffins sold (shared with Q34)",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 4 x 1.85 = 7.40",
+  "confidence": "high",
+  "figure_ref": "2025_P4_ACSP_EOY_Q34"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q36",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The difference between two numbers is 27 and their sum is 203. What is the smaller number?",
+  "answer": "88",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q37",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Amanda bought 624 balloons for her party. $\\frac{5}{8}$ of the balloons were blue and the rest were pink. How many more blue balloons than pink balloons were there?",
+  "answer": "156",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q38",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The field was built on a rectangular plot of land. The plot of land measured 75 m by 36 m. The width of the footpath is 2 m. What was the area of the footpath?",
+  "answer": "428",
+  "unit": "m$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "plot of land with a field and a footpath around it",
+  "ocr_fixes": [
+   "'measured by 75 m by 36 m' -> 'measured 75 m by 36 m'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): 75 x 36 - 71 x 32 = 2700 - 2272 = 428",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q39",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 24,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The total number of red, yellow and green balls in a box is 2574. $\\frac{4}{9}$ of the balls are red. There are 68 more yellow balls than green balls. How many green balls are there in the box?",
+  "answer": "681",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image (4/9)"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok (yellow + green = 5/9 of 2574 = 1430; (1430 - 68) / 2 = 681)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q40",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 25,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Aini had 6 ten-dollar notes and 3 five-dollar notes. She spent ＄18.65 on food, ＄6.35 on a notebook and saved the rest of the money. What fraction of her money did she save? Give your answer in the simplest form.",
+  "answer": "$\\frac{2}{3}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (75 - 25 = 50; 50/75)",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q41",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 26,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A bookshop sold any 3 items for ＄5. To celebrate SG60, the bookshop gave away 1 free item for every 3 items bought.\n(a) Anne shopped at the bookshop and left with a total of 72 items in her bag. How many free items did she get?\n(b) Bala had ＄145, how many items will he bring home in total?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Anne shopped at the bookshop and left with a total of 72 items in her bag. How many free items did she get?"
+   },
+   {
+    "part": "b",
+    "text": "Bala had ＄145, how many items will he bring home in total?"
+   }
+  ],
+  "answer": "18; 116",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "18",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "116",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Abookshop' -> 'A bookshop'",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q42",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 27,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A pen and a highlighter cost ＄4.20. 3 pens and 5 highlighters cost ＄17.40. Find the cost of a highlighter.",
+  "answer": "2.40",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Apen' -> 'A pen'",
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2025_P4_ACSP_EOY_Q43",
+  "grade": "P4",
+  "year": "2025",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2025)",
+  "source_pdf": "2025-P4-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 28,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is made up of a rectangular piece of paper measuring 36 cm by 17 cm. A square with a side of 6 cm is cut out from one corner of the rectangle. Another square with a side of 3 cm is cut out from a different corner. Find the area of the remaining paper.",
+  "answer": "567",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 36 cm by 17 cm with two corner squares cut out",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (612 - 36 - 9 = 567)",
+  "confidence": "high"
+ }
+]

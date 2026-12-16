@@ -1,0 +1,1778 @@
+[
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q01",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "$7\\,000\\,000 + 800\\,000 + 50\\,000 + 9000 + 4 =$ ______",
+  "options": {
+   "1": "785 904",
+   "2": "785 940",
+   "3": "7 859 004",
+   "4": "7 859 040"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'9.000' -> '9000'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q02",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following has the same value as $22 \\div 6$?",
+  "options": {
+   "1": "$1\\frac{1}{3}$",
+   "2": "$2\\frac{1}{3}$",
+   "3": "$3\\frac{1}{3}$",
+   "4": "$3\\frac{2}{3}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options re-read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q03",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the distance between City A and City B?",
+  "options": {
+   "1": "5 km 300 m",
+   "2": "5 km 600 m",
+   "3": "6 km 300 m",
+   "4": "6 km 600 m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line 0 km to 6 km with City A and City B marked",
+  "ocr_fixes": [
+   "'&km600m' -> '5 km 600 m'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q04",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of $1.28 \\times 1000$.",
+  "options": {
+   "1": "128",
+   "2": "1280",
+   "3": "12 800",
+   "4": "128 000"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q05",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Mary had 1.5 kg of flour. She used 550 g of the flour. What was the amount of flour left?",
+  "options": {
+   "1": "0.95 kg",
+   "2": "1.05 kg",
+   "3": "1.15 kg",
+   "4": "2.05 kg"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (3) '1.48' -> '1.15' (image)"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q06",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, not drawn to scale, ABC is a triangle inside a rectangle. Given that AB = 6 cm and BC = 16 cm, what is the area of triangle ABC?",
+  "options": {
+   "1": "42 cm$^2$",
+   "2": "48 cm$^2$",
+   "3": "84 cm$^2$",
+   "4": "96 cm$^2$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 14 cm high with triangle ABC, AB = 6 cm on the bottom",
+  "ocr_fixes": [
+   "'BC = 16 cm' read as 16 cm label on slanted side per image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q07",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The cuboid has a square face which is shaded as shown. Find the volume of the cuboid.",
+  "options": {
+   "1": "120 cm$^3$",
+   "2": "240 cm$^3$",
+   "3": "480 cm$^3$",
+   "4": "720 cm$^3$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 20 cm long with square end face 6 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q08",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, ABCD is a rectangle. $\\angle BEF = 94^\\circ$ and $\\angle DFE = 46^\\circ$. Find $\\angle AEB$.",
+  "options": {
+   "1": "40°",
+   "2": "42°",
+   "3": "43°",
+   "4": "44°"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with E on AD, F on CD",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q09",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 40 students at a picnic. 16 of them were boys. What was the ratio of the number of boys to the total number of students?",
+  "options": {
+   "1": "2 : 3",
+   "2": "2 : 5",
+   "3": "3 : 2",
+   "4": "5 : 2"
+  },
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q10",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Linda had ＄130. She spent 60% of the money and saved the rest. How much did she save?",
+  "options": {
+   "1": "＄90",
+   "2": "＄78",
+   "3": "＄70",
+   "4": "＄52"
+  },
+  "answer_key": "4",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q11",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure is made up of a square and a triangle. Find the area of the figure.",
+  "options": {
+   "1": "36 cm$^2$",
+   "2": "60 cm$^2$",
+   "3": "66 cm$^2$",
+   "4": "84 cm$^2$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square (side 6 cm) with right triangle (base 8 cm, slant 10 cm)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q12",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, not drawn to scale, ABCD is a parallelogram, $\\angle BAE = 50^\\circ$ and $\\angle DCE = 116^\\circ$. Find $\\angle AEC$.",
+  "options": {
+   "1": "64°",
+   "2": "66°",
+   "3": "114°",
+   "4": "130°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram ABCD with E on BC, 50° and 116° marked",
+  "ocr_fixes": [
+   "'AEC' read from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q13",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "80 students stand in a queue to collect cleaning tools at a Beach Cleanup Activity. There are at least 3 girls between every 2 boys. What is the largest number of boys in the queue?",
+  "options": {
+   "1": "32",
+   "2": "20",
+   "3": "17",
+   "4": "16"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q14",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Sam used a special setting in his computer to control his gaming time as shown in the table below.\nAt most, how much time did he use to play 10 games?",
+  "options": {
+   "1": "1 h 15 min",
+   "2": "1 h 25 min",
+   "3": "1 h 55 min",
+   "4": "2 h 25 min"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table: first 3 games 15 minutes per game; every additional game 10 minutes",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q15",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure is made up of identical squares.\nWhat is the least number of shaded squares that should not be shaded so that the figure has a line of symmetry?",
+  "options": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "5 by 5 grid of squares with some shaded",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q16",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $24 - (9 + 6) \\div 3 \\times 2$.",
+  "answer": "14",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'24-(9+6)+3 x2' -> '\\div'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q17",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $18\\,000 \\div 500$.",
+  "answer": "36",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'+' -> '\\div'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q18",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "By joining the dots on the grid with straight lines, complete the drawing of a cuboid.",
+  "answer": "Cuboid 3 wide, 4 high, 3 deep. Counting dots from the left (column 0) and from the top (row 0): given edges (col4,row0)-(col1,row3)-(col1,row7)-(col4,row7). Draw the front face as the rectangle (col1,row3),(col4,row3),(col4,row7),(col1,row7); the back top edge (col4,row0)-(col7,row0); the right back edge (col7,row0)-(col7,row4); depth edges (col4,row3)-(col7,row0) and (col4,row7)-(col7,row4). Hidden edges (col1,row7)-(col4,row4), (col4,row4)-(col7,row4) and (col4,row0)-(col4,row4) are dashed.",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "dot grid with part of a cuboid drawn",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "reviewed: drawing, completed from the given edges (depth edge 3 right, 3 up); the key is a picture",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q19",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "A lorry used 8 ℓ of diesel to travel 32 km. At this rate, how many kilometres can the lorry travel on 1 ℓ of diesel?",
+  "answer": "4",
+  "unit": "km",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'82' -> '8 ℓ'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q20",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "By joining the dots on the grid below, draw a straight line AC such that AC is perpendicular to AB and AC is as long as AB.",
+  "answer": "Join A to the dot 4 squares to the left of A and 4 squares up (AB goes 4 right and 4 up, so AC goes 4 left and 4 up); then AC is perpendicular to AB and equal in length.",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "dot grid with line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "reviewed: AB=(4,4); perpendicular of the same length from A: (-4,4) up-left is on the grid (the down-right choice runs off the grid)",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q21",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{9}{14} \\times \\frac{2}{3}$ as a fraction in its simplest form.",
+  "answer": "$\\frac{3}{7}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q22",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Answer the following.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the value of $13.7 \\times 9$."
+   },
+   {
+    "part": "b",
+    "text": "Find the value of $24.8 \\div 400$."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "123.3",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "0.062",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'24.8 + 400' -> '\\div'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q23",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mrs Li prepared 12 ℓ of fruit juice to serve her guests at a party. After the party, she had 1 ℓ 150 mℓ of the fruit juice left. What was the amount of fruit juice that had been served during the party?",
+  "answer": "10.85",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'122'->'12 ℓ'"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q24",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A wooden solid measuring 15 cm by 6 cm by 8 cm is shown below. What is the most number of 1-cm wooden cubes that can be cut out from the solid?",
+  "answer": "720",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 15 cm by 6 cm by 8 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q25",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Raja collected 3 stamps on his first day of the stamp collection challenge. Each day, he collected 5 more stamps than the day before. He collected 43 stamps on the last day of the stamp collection challenge.\nDay 1: 3, Day 2: 8, ..., Last Day: 43",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many stamps did he collect on the 5th day of the stamp collection challenge?"
+   },
+   {
+    "part": "b",
+    "text": "How many days were given for him to complete the challenge?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "23",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "9",
+    "unit": "days"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'3 more' read as '5 more' per image"
+  ],
+  "checked_against_image": [
+   14,
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q26",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the square grid below, AB is a straight line that forms one side of a rectangle ABCD. (a) Complete the drawing of rectangle ABCD such that AB is twice BC. (b) Measure the length of AB to the nearest centimetre.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the drawing of rectangle ABCD such that AB is twice BC."
+   },
+   {
+    "part": "b",
+    "text": "Measure the length of AB to the nearest centimetre."
+   }
+  ],
+  "answer": "(a) Rectangle with BC = 4 squares (half of AB = 8 squares): C and D are 4 squares to the right of B and A. (b) 4 cm",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Drawing: rectangle 8 squares by 4 squares",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "4",
+    "unit": "cm"
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with vertical line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "reviewed: AB = 8 grid squares measured about 4 cm on the page (matches key)",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q27",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A bag contained a total of 240 red, blue and green beads. The ratio of the number of red beads to the number of blue beads to the total number of beads was 1 : 3 : 10. How many green beads were there in the bag?",
+  "answer": "144",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15,
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q28",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Lily had a monthly allowance of ＄720. She saved $\\frac{1}{4}$ of the allowance and spent $\\frac{2}{3}$ of the allowance on food. She spent the remainder equally on transport and her hobby. How much did she spend on transport?",
+  "answer": "30",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q29",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A rectangular tank measuring 50 cm by 20 cm by 24 cm and a cubical tank of sides 30 cm were shown below. Both tanks were empty.\nFor both tanks to be $\\frac{2}{3}$ filled with water, how many litres of water would be needed in total?",
+  "answer": "34",
+  "unit": "ℓ",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid tank 50 by 20 by 24 cm and cube tank 30 cm",
+  "ocr_fixes": [
+   "'filled' wording restored from image: '2/3 filled' (OCR had lost it)"
+  ],
+  "checked_against_image": [
+   16,
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q30",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Peter was given 2 clocks. One of them was 10 minutes slower and the other was 10 minutes faster. He was only told that both clocks did not tell the correct time. Based on the information above, each statement below is either true, false or not possible to tell. For each statement, put a tick in the correct column. (a) At a certain time, Peter saw 12 50 on one clock and 13 15 on the other clock. (b) After observing a pattern, Peter was still able to tell the correct time using the 2 clocks.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "At a certain time, Peter saw 12 50 on one clock and 13 15 on the other clock."
+   },
+   {
+    "part": "b",
+    "text": "After observing a pattern, Peter was still able to tell the correct time using the 2 clocks."
+   }
+  ],
+  "answer": "(a) False (b) False",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "False",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "False",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table with the two statements and True / False / Not possible to tell columns",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16,
+   33
+  ],
+  "answer_check": "reviewed: (a) the clocks always differ by 20 min, but 12 50 and 13 15 differ by 25 -> false. (b) key says False (he was only told both clocks are wrong, so he cannot know which is fast); a reading of True is arguable if he knew the 10-min offsets",
+  "confidence": "medium"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q31",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "long",
+  "question": "What is the average of 8, 12, 29 and 36?",
+  "answer": "21.25",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q32",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The figure is made up of 2 triangles such that AD = 15 cm, CD = 13 cm and BC = 12 cm. Find the area of the shaded triangle ABC.",
+  "answer": "78",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "right-angled shape ABCD with shaded triangle ABC",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q33",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "long",
+  "question": "In the figure below, AB and CD are straight lines. Find $\\angle m$.",
+  "answer": "27",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "two crossing lines with 103° and 76° marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   19,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q34",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "long",
+  "question": "On the grid below, some figures were drawn using straight lines. (a) Name a parallelogram. (b) Name a trapezium.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "______ is a parallelogram."
+   },
+   {
+    "part": "b",
+    "text": "______ is a trapezium."
+   }
+  ],
+  "answer": "(a) PRSU (b) PUSQ",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "PRSU",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "PUSQ",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium"
+  ],
+  "has_figure": true,
+  "figure_note": "dot grid with figures using points P, Q, R, S, T, U",
+  "ocr_fixes": [
+   "key letters taken from key page; figure not independently verified"
+  ],
+  "checked_against_image": [
+   19,
+   33
+  ],
+  "answer_check": "ok (reviewed): PU parallel RS and PR parallel US; PQ parallel US with PU not parallel SQ; other valid answers exist (e.g. PUTQ is also a parallelogram)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q35",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "long",
+  "question": "The table shows the rates for renting a bicycle from a shop.\nAli rented a bicycle from 10 15 to 14 30. How much did he have to pay?",
+  "answer": "27",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "table: first 2 hours ＄12; after the second hour ＄5 per hour or part thereof",
+  "ocr_fixes": [
+   "key page text for Q5 garbled: '12+(5x2)+5 = 27'; solved: 4 h 15 min -> 12 + 3 x 5 = 27"
+  ],
+  "checked_against_image": [
+   20,
+   33
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q36",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The total cost of a bag and 3 files was ＄65. The cost of the bag was twice the cost of each file. What was the cost of the bag?",
+  "answer": "26",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q37",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "May prepared 270 red, yellow and blue balloons for a party. $\\frac{5}{9}$ of the balloons were red, $\\frac{2}{5}$ of the remainder were yellow and the rest were blue. How many balloons were blue?",
+  "answer": "72",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions restored from image"
+  ],
+  "checked_against_image": [
+   21,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q38",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A straight pathway was covered with identical tiles in a pattern. The length of each tile was 45 cm. The pattern with the starting and ending of the pathway was shown below. The whole pathway required 5000 such tiles.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the length of each tile in metres?"
+   },
+   {
+    "part": "b",
+    "text": "What was the length of the pathway in kilometres?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "0.45",
+    "unit": "m"
+   },
+   {
+    "part": "b",
+    "value": "2.25",
+    "unit": "km"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "strip of tiles in a staircase pattern with first tile 45 cm and 5000th tile marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q39",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At a factory, one machine took 2 minutes while another machine took 3 minutes to make 6 bottles. Both machines started and stopped making bottles at the same time.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many more bottle(s) was/were made by the faster machine than the slower machine per minute?"
+   },
+   {
+    "part": "b",
+    "text": "How many bottles were made in 10 minutes by both machines?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "50",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q40",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The table and the bar graph were used to record the number of computers sold for 4 months. However, the reading for the 2nd month was missing in the table and the bar was missing for the 4th month in the bar graph. (a) Complete the record by entering the number of computers sold for the 2nd month in the table and drawing the bar for the 4th month. (b) The average number of computers sold from the 1st month to the 5th month was 19. How many computers were sold in the 5th month?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the record by entering the number of computers sold for the 2nd month in the table and drawing the bar for the 4th month."
+   },
+   {
+    "part": "b",
+    "text": "The average number of computers sold from the 1st month to the 5th month was 19. How many computers were sold in the 5th month?"
+   }
+  ],
+  "answer": "(a) 2nd month 8; draw the 4th month bar up to 18 (b) 25",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "8 (2nd month); bar of height 18 for the 4th month",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "25",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table (24, ?, 20, 18) and bar graph with 4th bar missing",
+  "ocr_fixes": [
+   "answer (a) from key arithmetic 24+8+20+18=70 and the 2nd bar in the graph"
+  ],
+  "checked_against_image": [
+   23,
+   33
+  ],
+  "answer_check": "ok (reviewed): bar of 2nd month at 8; 5x19=95, 95-(24+8+20+18)=25",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q41",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, ABC is an equilateral triangle, BCD is a straight line, AD = AE, $\\angle DAE = 36^\\circ$ and $\\angle CDA = 32^\\circ$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle CDE$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle CAD$."
+   }
+  ],
+  "answer": "None",
+  "unit": "°",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "104",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "28",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "equilateral triangle ABC, point D on BC extended, E to the right, AD = AE",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q42",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Tom bought 2 pairs of shoes. Before discount, the price of the first pair of shoes was ＄245 and the price for the second pair of shoes was ＄150. The first pair is at 40% discount and the second pair at 55% discount.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the discount for the first pair of shoes?"
+   },
+   {
+    "part": "b",
+    "text": "What was the price of the second pair of shoes after the discount?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "98",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "67.50",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "sale sign: first pair at 40% discount, second pair at 55% discount",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q43",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The table shows the prices of cupcakes that are sold at a shop: 1 pack of 3 cupcakes ＄4.90; 1 cupcake ＄1.85.\nMrs Tan has ＄29 to buy cupcakes at this shop. What is the most number of cupcakes she can buy?",
+  "answer": "17",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "price table for a pack of 3 cupcakes and a single cupcake",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q44",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The average of four 3-digit numbers is 348. The first 2 numbers are 255 and 160.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the average of the 3rd and 4th numbers?"
+   },
+   {
+    "part": "b",
+    "text": "What is the largest difference between the 3rd and the 4th number?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "488.5",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "777",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "superscripts 3rd/4th restored"
+  ],
+  "checked_against_image": [
+   27,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q45",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A rectangle is made up of 3 triangles, A, B and C as shown. The ratio of the area of triangle A to the area of triangle C is 5 : 12.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the ratio of the area of triangle A to the area of triangle B to the area of triangle C?"
+   },
+   {
+    "part": "b",
+    "text": "The area of triangle A is 80 cm². Find the area of the rectangle."
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "5 : 7 : 12",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "384",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle divided into triangles A, B and C",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   28,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q46",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Two boys used the same number of ice cream sticks to make toy cars. Han used $\\frac{2}{7}$ of his ice cream sticks while Jay used $\\frac{3}{4}$ of his ice cream sticks. They had a total of 8120 ice cream sticks at first. How many ice cream sticks did each boy use?",
+  "answer": "1680",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   29,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P5_RedSwastika_EOY_Q47",
+  "grade": "P5",
+  "year": "2022",
+  "school": "Red Swastika",
+  "exam": "EOY",
+  "source": "(Red Swastika) (EOY) (2022)",
+  "source_pdf": "2022-P5-Maths-EOY-RedSwastika.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "A box contained blue beads and red beads. At first, there were 5 times as many blue beads as red beads. After 28 blue beads and 28 red beads were removed, the difference in the number of blue beads and red beads left in the box was 260.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many blue beads were there in the box at first?"
+   },
+   {
+    "part": "b",
+    "text": "What was the total number of beads left in the box?"
+   }
+  ],
+  "answer": "None",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "325",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "334",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   30,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,365 @@
+{
+ "2025_P4_ACSP_EOY_Q09": {
+  "bbox": [
+   490,
+   870,
+   1935,
+   1575
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_ACSP_EOY_Q10": {
+  "bbox": [
+   719,
+   772,
+   1753,
+   1263
+  ],
+  "size": [
+   1034,
+   491
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   495,
+   1949
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q12": {
+  "bbox": [
+   666,
+   714,
+   1514,
+   1115
+  ],
+  "size": [
+   848,
+   401
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   505,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_ACSP_EOY_Q13": {
+  "bbox": [
+   808,
+   816,
+   950,
+   1771
+  ],
+  "size": [
+   142,
+   955
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   514,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_ACSP_EOY_Q14": {
+  "bbox": [
+   781,
+   830,
+   1523,
+   1363
+  ],
+  "size": [
+   742,
+   533
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   506,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_ACSP_EOY_Q15": {
+  "bbox": [
+   650,
+   673,
+   1686,
+   2692
+  ],
+  "size": [
+   1036,
+   2019
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   522,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_ACSP_EOY_Q21": {
+  "bbox": [
+   601,
+   2158,
+   1172,
+   2604
+  ],
+  "size": [
+   571,
+   446
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   2035,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q22": {
+  "bbox": [
+   430,
+   720,
+   1960,
+   1690
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_ACSP_EOY_Q24": {
+  "bbox": [
+   727,
+   606,
+   1206,
+   1347
+  ],
+  "size": [
+   479,
+   741
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   537,
+   1612
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q25": {
+  "bbox": [
+   809,
+   1784,
+   1486,
+   2394
+  ],
+  "size": [
+   677,
+   610
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1612,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q28": {
+  "bbox": [
+   922,
+   807,
+   1633,
+   1542
+  ],
+  "size": [
+   711,
+   735
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   507,
+   2083
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q30": {
+  "bbox": [
+   791,
+   752,
+   1764,
+   1327
+  ],
+  "size": [
+   973,
+   575
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   505,
+   1857
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q31": {
+  "bbox": [
+   896,
+   2055,
+   1662,
+   2785
+  ],
+  "size": [
+   766,
+   730
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   1857,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q32": {
+  "bbox": [
+   1090,
+   736,
+   1398,
+   1111
+  ],
+  "size": [
+   308,
+   375
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 19,
+  "band": [
+   499,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q33": {
+  "bbox": [
+   512,
+   724,
+   2080,
+   1725
+  ],
+  "size": [
+   1568,
+   1001
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   523,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q34": {
+  "bbox": [
+   510,
+   795,
+   1860,
+   1000
+  ],
+  "page": 21,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_ACSP_EOY_Q38": {
+  "bbox": [
+   670,
+   879,
+   1773,
+   1460
+  ],
+  "size": [
+   1103,
+   581
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   528,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_ACSP_EOY_Q43": {
+  "bbox": [
+   573,
+   933,
+   1882,
+   1666
+  ],
+  "size": [
+   1309,
+   733
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 28,
+  "band": [
+   485,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

@@ -1,0 +1,1596 @@
+[
+ {
+  "id": "2021_P5_SCGS_EOY_Q01",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What does the digit 8 in 876 543 stand for?",
+  "options": {
+   "1": "8 millions",
+   "2": "8 hundred thousands",
+   "3": "8 ten thousands",
+   "4": "8 thousands"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q02",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is equal to $4\\frac{7}{8}$?",
+  "options": {
+   "1": "$\\frac{28}{8}$",
+   "2": "$\\frac{36}{8}$",
+   "3": "$\\frac{39}{8}$",
+   "4": "$\\frac{60}{8}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled in OCR, read from image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q03",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the scale below, find the value of A.",
+  "options": {
+   "1": "8.2",
+   "2": "8.4",
+   "3": "8.02",
+   "4": "8.04"
+  },
+  "answer_key": "4",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "scale 7.7 to 8.0 with point A beyond 8.0",
+  "ocr_fixes": [
+   "'Inthe' -> 'In the'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q04",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Round 5 794 643 to the nearest thousand.",
+  "options": {
+   "1": "5 790 000",
+   "2": "5 794 000",
+   "3": "5 795 000",
+   "4": "5 800 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question number missing in OCR"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q05",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is likely to be the total mass of 2 apples?",
+  "options": {
+   "1": "2 g",
+   "2": "20 g",
+   "3": "200 g",
+   "4": "2000 g"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question number missing in OCR"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q06",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which one of the following fractions is nearest to $\\frac{3}{4}$?",
+  "options": {
+   "1": "$\\frac{1}{2}$",
+   "2": "$\\frac{5}{6}$",
+   "3": "$\\frac{5}{8}$",
+   "4": "$\\frac{7}{12}$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q07",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "$92\\,750 \\div 1000 = \\_\\_\\_\\_\\_\\_$",
+  "options": {
+   "1": "9275",
+   "2": "927.5",
+   "3": "92.75",
+   "4": "9.275"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'92750 = 1000' -> '92 750 \\div 1000'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q08",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express 85% as a decimal.",
+  "options": {
+   "1": "85",
+   "2": "8.5",
+   "3": "0.85",
+   "4": "0.085"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "question number missing in OCR"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q09",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "PQ and RS are straight lines. Which of the following is true?",
+  "options": {
+   "1": "$\\angle b = \\angle e$",
+   "2": "$\\angle a = \\angle c$",
+   "3": "$\\angle b + \\angle c + \\angle d = 180°$",
+   "4": "$\\angle a + \\angle c = 180°$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines PQ and RS crossing with a ray to U; angles a, b, c, d, e",
+  "ocr_fixes": [
+   "options garbled, read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q10",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 8070 g?",
+  "options": {
+   "1": "8.07 kg",
+   "2": "8.7 kg",
+   "3": "80.07 kg",
+   "4": "80.7 kg"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q11",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mr Wong bought 5 kg of noodles. He used $\\frac{1}{5}$ of it to cook Mee Goreng and $\\frac{1}{5}$ kg to cook Mee Soto. How much noodles did Mr Wong have left?",
+  "options": {
+   "1": "$4\\frac{3}{5}$ kg",
+   "2": "$3\\frac{1}{5}$ kg",
+   "3": "3 kg",
+   "4": "$3\\frac{4}{5}$ kg"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q12",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Chandra baked 45 cupcakes. 27 were almond cupcakes and the rest were chocolate cupcakes. What is the ratio of the number of almond cupcakes to chocolate cupcakes?",
+  "options": {
+   "1": "2 : 3",
+   "2": "3 : 2",
+   "3": "3 : 5",
+   "4": "5 : 3"
+  },
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q13",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "1000 people who attended a concert. 600 were adults and 100 were boys. What percentage of the audience were girls?",
+  "options": {
+   "1": "10%",
+   "2": "20%",
+   "3": "30%",
+   "4": "40%"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "wording kept as printed"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q14",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Janice is half the age of her father. Her father is 48 years old now. What is the ratio of Janice's age to her father's age in 8 years' time?",
+  "options": {
+   "1": "1 : 2",
+   "2": "3 : 2",
+   "3": "3 : 7",
+   "4": "4 : 7"
+  },
+  "answer_key": "4",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q15",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, AB = BC and BCD is a straight line. Find $\\angle ACD$.",
+  "options": {
+   "1": "57°",
+   "2": "114°",
+   "3": "123°",
+   "4": "130°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC with AB = BC, angle 66° at B, D beyond C",
+  "ocr_fixes": [
+   "'<ACD' -> '∠ACD'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q16",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In an online game, 30 gems cost ＄15. Find the cost of each gem.",
+  "answer": "0.50",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q17",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "How much water is in the container?",
+  "answer": "2.4",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "container with a litre scale to 3 ℓ filled to between 2 and 3 ℓ",
+  "ocr_fixes": [
+   "question number read as 47"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q18",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $6 + 24 \\div (11 - 8) \\times 2$.",
+  "answer": "22",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'24 + (11' -> '24 \\div (11'"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q19",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Arrange these numbers from the largest to the smallest. 0.081, 0.801, 0.81",
+  "answer": "0.81, 0.801, 0.081",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q20",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Convert $\\frac{7}{8}$ into a decimal.",
+  "answer": "0.875",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q21",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "How many more cubes are needed to fill up the tank below?",
+  "answer": "13",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "tank partly filled with unit cubes",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok (reviewed); key 13 (3x3x3 tank, 14 cubes inside, 27-14=13)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q22",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Devi spent 30% of her salary and saves $\\frac{7}{10}$ of the remainder. What percentage of her salary did she save?",
+  "answer": "49",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q23",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "5 boys shared 3 ℓ of orange juice equally. How much of orange juice will each boy receive?",
+  "answer": "0.6",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'£' -> 'ℓ'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q24",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the triangle MOQ, (a) name the base and height of the triangle MOQ. (b) find the area of triangle MOQ.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "name the base and height of the triangle MOQ."
+   },
+   {
+    "part": "b",
+    "text": "find the area of triangle MOQ."
+   }
+  ],
+  "answer": "(a) Base MQ, height OP (b) 12 cm²",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Base: MQ; Height: OP",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "12",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle MOQ with MQ = 6 cm, OP = 4 cm, QP = 2 cm, NQ = 3 cm, MO = 10 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q25",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "There are 5 tennis players. Each player will have one match against each of the other 4 players. How many different matches are there to be arranged?",
+  "answer": "10",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q26",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "How many 4 cm by 4 cm squares can be cut out from a rectangular piece of paper measuring 39 cm by 52 cm?",
+  "answer": "117",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle with a few 4 cm squares sketched at one corner",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q27",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The mass of a honeydew is 6 times as heavy as the mass of a mango. A lemon is $\\frac{1}{2}$ the mass of the mango. The mass of the honeydew is 1100 g heavier than the mass of the lemon. What is the total mass of the 3 fruits?",
+  "answer": "1500",
+  "unit": "g",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q28",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A machine operated from 6.15 a.m. to 9.45 p.m. How long was its operating time? Give your answer in hours and minutes.",
+  "answer": "15 h 30 min",
+  "answer_parts": [
+   {
+    "part": "h",
+    "value": "15",
+    "unit": "h"
+   },
+   {
+    "part": "min",
+    "value": "30",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Amachine' -> 'A machine'"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q29",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Draw the top and side view of the solid below.",
+  "answer": "Top view: 6 squares in 3 rows: top row 1 square at the right; middle row 3 squares (left to right); bottom row 2 squares under the middle and right ones. Side view: bottom row of 3 squares with 1 more square on top of the right-hand square (L-shape of 4 squares).",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "isometric solid of unit cubes with top, front and side arrows, and two grids",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed); drawing, text describes key diagram",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q30",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Wen bought some stickers for his students. If he gives each of his students 5 stickers, he will have 1 sticker left. If he gives each of them 2 stickers, he will have 97 left. How many students does Mr Wen have?",
+  "answer": "32",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'97 left' read as '97 left' (key: 3n = 96)"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (key 32)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q31",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The price of a laptop was ＄1690. Mdm Kaur bought the laptop and had to pay an additional 7% GST. Find the GST amount she has to pay.",
+  "answer": "118.30",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q32",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The diagram below is not drawn to scale. Given that RST and QSP are straight lines and QRS is an isosceles triangle, find $\\angle a$.",
+  "answer": "50",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle QRS with reflex angle 280° at R, lines RST and QSP crossing at S",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q33",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Yue Ling weighs 52 kg. Aralyn weighs 12 kg lighter than Yue Ling. Prisha weighs 6 kg heavier than Aralyn. What is the ratio of Yue Ling's mass to Aralyn's mass to Prisha's mass? (Give your answer in the simplest form.)",
+  "answer": "26 : 20 : 23",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q34",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The numbers 1 to 200 were written on a piece of paper which was torn. Which row is number 188 in? Rows: A: 1, 8, 15 ...; B: 2, 9, 16 ...; C: 3, 10, 17 ...; D: 4, 11, 18 ...; E: 5, 12, 19 ...; F: 6, 13, 20 ...; G: 7, 14 ...",
+  "answer": "F",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "number grid with rows A to G (torn paper)",
+  "ocr_fixes": [
+   "table of rows reproduced in the question text"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok (reviewed); 188 = 7x26 + 6, remainder 6 is row F; key F",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q35",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mr Tan decorated a noticeboard using squares. The squares were placed at the same distance apart. The distance between the second and the sixth square was 74 cm. The length of each square was 10 cm. What is the distance between the first and tenth square?",
+  "answer": "154",
+  "unit": "cm",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "noticeboard with a row of 10 small squares, 74 cm marked from the 2nd to the 6th",
+  "ocr_fixes": [
+   "handwritten insertion 'The length of' merged into the sentence"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q36",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Lucas collected 60 cards more than Mary. When Lucas gave 70 cards to Mary, Mary had thrice the number of cards Lucas had. How many cards did Lucas have at first?",
+  "answer": "110",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q37",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The figure below, not drawn to scale, is made up of identical small squares and big squares. The length of the small and big squares are 10 cm and 20 cm respectively. Find the area of the shaded parts.",
+  "answer": "400",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "two big squares and two small squares with shaded triangles and a rhombus",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok (reviewed); total 2x400+2x100=1000, unshaded 1/2x20x60=600, shaded 400; key",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q38",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Donuts are sold at 80¢ each or in a box of 12 for ＄8.80. What is the least amount of money needed to buy 100 donuts?",
+  "answer": "73.60",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q39",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Siti has the same number of 50-cent coins and 20-cent coins. The total value of the coins is ＄8.40. How many coins does she have altogether?",
+  "answer": "24",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q40",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A room can hold either 45 adults or 75 children. If there are already 25 children and 8 adults in the room, how many more adults can the room hold?",
+  "answer": "22",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q41",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Peter spent $\\frac{7}{12}$ of his savings and an additional ＄6 on durians. He then spent $\\frac{1}{4}$ of his remaining money and an additional ＄2 on mangosteens. If he had ＄16 left, how much did he spend on durians?",
+  "answer": "48",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image",
+   "$ -> ＄",
+   "question number OCR'd as 11 with stray '7 ;'"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q42",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The diagram below is not drawn to scale. A rectangular piece of paper is folded to form the diagram below. (a) Find $\\angle a$. (b) Find $\\angle b$.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find $\\angle a$."
+   },
+   {
+    "part": "b",
+    "text": "Find $\\angle b$."
+   }
+  ],
+  "answer": "(a) 35° (b) 55°",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "35",
+    "unit": "°"
+   },
+   {
+    "part": "b",
+    "value": "55",
+    "unit": "°"
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ACFG folded along BD, 110° at B, angles a and b",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q43",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Miss Koh baked 250 more strawberry cookies than chocolate cookies. She sold 70% of the strawberry cookies and 20% of the chocolate cookies. In the end, she had the same number of strawberry cookies and chocolate cookies left. Find the number of chocolate cookies she baked at first.",
+  "answer": "150",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'sirawberry' -> 'strawberry'"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q44",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The tank below, measuring 21 cm by 20 cm by 40 cm, is $\\frac{3}{4}$ filled with water at first. All the water is poured into empty identical bottles to the brim. Each bottle has a capacity of 700 mℓ. (a) How much water was there in the tank at first? (b) How many such bottles are completely filled with water?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much water was there in the tank at first?"
+   },
+   {
+    "part": "b",
+    "text": "How many such bottles are completely filled with water?"
+   }
+  ],
+  "answer": "(a) 12600 mℓ (b) 18",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12600",
+    "unit": "mℓ"
+   },
+   {
+    "part": "b",
+    "value": "18",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid tank 21 cm by 20 cm by 40 cm and bottles",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q45",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In a fruit store, 28% of the fruits were apples and the rest were oranges and pears. The number of oranges is 3 times the number of pears. There were 324 oranges. (a) What percentage of the fruits were pears? (b) How many apples were there?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What percentage of the fruits were pears?"
+   },
+   {
+    "part": "b",
+    "text": "How many apples were there?"
+   }
+  ],
+  "answer": "(a) 18% (b) 168",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "18",
+    "unit": "%"
+   },
+   {
+    "part": "b",
+    "value": "168",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q46",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure shown below is made up of a rectangle and a square. The area of the square is $\\frac{3}{5}$ of the area of the rectangle. The unshaded part of the square is $\\frac{2}{5}$ of the area of the unshaded part of the rectangle. Given that the shaded area is 45 cm², what is the area of the figure?",
+  "answer": "171",
+  "unit": "cm²",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "overlapping square and rectangle with the overlap shaded",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok (reviewed); overlap 45 = 5/3 of a unit k, rectangle 5k=135, square 3k=81, figure 135+81-45=171; key",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_SCGS_EOY_Q47",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Singapore Chinese Girls'",
+  "exam": "EOY",
+  "source": "(Singapore Chinese Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-SCGS.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "During a trivia quiz, points were awarded for questions answered as shown below. Correct: 5 points. Wrong: - 2 points. Missed: - 1 points. The ratio of the questions answered correctly to questions answered wrongly to questions that were missed out was 9 : 2 : 1. If Janice was awarded 360 points, how many questions are there in all?",
+  "answer": "108",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "",
+  "ocr_fixes": [
+   "table flattened into text"
+  ],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

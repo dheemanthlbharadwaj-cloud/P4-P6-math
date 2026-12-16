@@ -1,0 +1,191 @@
+{
+ "2021_P4_StNicholas_EOY_Q10": {
+  "bbox": [
+   998,
+   1917,
+   1555,
+   2707
+  ],
+  "size": [
+   557,
+   790
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1651,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P4_StNicholas_EOY_Q11": {
+  "bbox": [
+   533,
+   635,
+   2030,
+   1835
+  ],
+  "size": [
+   1497,
+   1200
+  ],
+  "whited_words": [
+   "facing"
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   352,
+   2417
+  ],
+  "band_from": "index"
+ },
+ "2021_P4_StNicholas_EOY_Q13": {
+  "bbox": [
+   260,
+   555,
+   2060,
+   1740
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_StNicholas_EOY_Q17": {
+  "bbox": [
+   264,
+   575,
+   1690,
+   870
+  ],
+  "size": [
+   1426,
+   295
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1919,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   323,
+   1276
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_StNicholas_EOY_Q19": {
+  "bbox": [
+   190,
+   2210,
+   800,
+   2790
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_StNicholas_EOY_Q23": {
+  "bbox": [
+   463,
+   575,
+   1346,
+   1434
+  ],
+  "size": [
+   883,
+   859
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1901,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   387,
+   1676
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_StNicholas_EOY_Q24": {
+  "bbox": [
+   420,
+   2005,
+   1337,
+   2720
+  ],
+  "size": [
+   917,
+   715
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1901,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1676,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_StNicholas_EOY_Q25": {
+  "bbox": [
+   154,
+   678,
+   1838,
+   1988
+  ],
+  "size": [
+   1684,
+   1310
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": 1975,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   332,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_StNicholas_EOY_Q28": {
+  "bbox": [
+   123,
+   535,
+   1914,
+   937
+  ],
+  "size": [
+   1791,
+   402
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1899,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   319,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_StNicholas_EOY_Q30": {
+  "bbox": [
+   430,
+   650,
+   1250,
+   1320
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ }
+}

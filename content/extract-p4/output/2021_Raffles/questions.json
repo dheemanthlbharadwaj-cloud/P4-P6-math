@@ -1,0 +1,1553 @@
+[
+ {
+  "id": "2021_P4_Raffles_EOY_Q01",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In which of the following numbers does the digit 3 stand for 300?",
+  "options": {
+   "1": "3945",
+   "2": "4539",
+   "3": "5394",
+   "4": "9453"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q02",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is a multiple of 6?",
+  "options": {
+   "1": "30",
+   "2": "28",
+   "3": "3",
+   "4": "16"
+  },
+  "answer_key": "1",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (3) read as '3)'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q03",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the length of the square shown?",
+  "options": {
+   "1": "6 cm",
+   "2": "9 cm",
+   "3": "18 cm",
+   "4": "144 cm"
+  },
+  "answer_key": "1",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square with area 36 cm² and side marked ?",
+  "ocr_fixes": [
+   "Q number missing/'3. _'",
+   "'6em' -> '6 cm'",
+   "'99cm' -> '9 cm'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q04",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "2 h 16 min = ______",
+  "options": {
+   "1": "18 min",
+   "2": "76 min",
+   "3": "136 min",
+   "4": "216 min"
+  },
+  "answer_key": "3",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 'A.'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q05",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The graph shows the number of students in the 5 classes, 4A to 4E.\nHow many students are there in 4A and 4D?",
+  "options": {
+   "1": "34",
+   "2": "38",
+   "3": "62",
+   "4": "72"
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "horizontal bar graph of 5 classes 4A-4E (4A 38, 4B 40, 4C 36, 4D 34, 4E 36)",
+  "ocr_fixes": [
+   "Q number read as '5,'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q06",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What fraction of the shapes in the box are [pie-chart shape]?",
+  "options": {
+   "1": "$\\frac{7}{12}$",
+   "2": "$\\frac{7}{5}$",
+   "3": "$\\frac{5}{12}$",
+   "4": "$\\frac{5}{7}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "box of 12 shapes: 7 three-quarter-circle shapes and 5 star shapes",
+  "ocr_fixes": [
+   "question symbol described in brackets; fractions read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q07",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following mixed numbers is represented by the letter X in the number line shown?",
+  "options": {
+   "1": "$2\\frac{2}{5}$",
+   "2": "$2\\frac{3}{5}$",
+   "3": "$3\\frac{2}{5}$",
+   "4": "$3\\frac{3}{5}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 1 to 3 with arrow X",
+  "ocr_fixes": [
+   "options read from image"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q08",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following decimals is represented by the letter A in the number line?",
+  "options": {
+   "1": "2.031",
+   "2": "2.036",
+   "3": "2.044",
+   "4": "2.046"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line 2.03 to 2.04 with arrow A",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q09",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following letters has perpendicular lines?",
+  "options": {
+   "1": "N",
+   "2": "A",
+   "3": "Z",
+   "4": "H"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "letters N, A, Z, H as options",
+  "ocr_fixes": [
+   "Q number missing"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q10",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following decimals from the greatest to the smallest.\n9.3 , 0.93 , 9.03 , 0.39",
+  "options": {
+   "1": "9.03 , 9.3 , 0.93 , 0.39",
+   "2": "9.3 , 9.03 , 0.93 , 0.39",
+   "3": "9.03 , 0.93 , 0.39 , 9.3",
+   "4": "0.39 , 0.93 , 9.3 , 9.03"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "decimal points restored from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q11",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following fractions from the smallest to the greatest.\n$\\frac{3}{4}$ , $\\frac{2}{3}$ , $\\frac{7}{12}$",
+  "options": {
+   "1": "$\\frac{3}{4}$ , $\\frac{2}{3}$ , $\\frac{7}{12}$",
+   "2": "$\\frac{2}{3}$ , $\\frac{3}{4}$ , $\\frac{7}{12}$",
+   "3": "$\\frac{2}{3}$ , $\\frac{7}{12}$ , $\\frac{3}{4}$",
+   "4": "$\\frac{7}{12}$ , $\\frac{2}{3}$ , $\\frac{3}{4}$"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled in OCR, read from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q12",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shows a rectangle with a perimeter of 72 cm. The breadth of the rectangle is 8 cm.\nWhat is the length of the rectangle?",
+  "options": {
+   "1": "9 cm",
+   "2": "16 cm",
+   "3": "28 cm",
+   "4": "56 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle with breadth 8 cm and length ?",
+  "ocr_fixes": [
+   "'8em' -> '8 cm'"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q13",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The mass of 5 identical bottles of juice is 10.15 kg. What is the mass of 3 such bottles of juice?",
+  "options": {
+   "1": "2.03",
+   "2": "2.3",
+   "3": "6.09",
+   "4": "6.9"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'juice’?' -> 'juice?'",
+   "unit kg missing in options as printed"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q14",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A rectangular piece of paper was folded as shown. Find the value of $\\angle x$.",
+  "options": {
+   "1": "14°",
+   "2": "28°",
+   "3": "31°",
+   "4": "45°"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "folded rectangle with 62° angle and ∠x",
+  "ocr_fixes": [
+   "'2x' -> '∠x'",
+   "62° read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q15",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the price of tickets for a museum tour. Deepa sold twice as many children tickets as adult tickets and collected ＄1200. How many children tickets did Deepa sell?",
+  "options": {
+   "1": "240",
+   "2": "300",
+   "3": "400",
+   "4": "480"
+  },
+  "answer_key": "4",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations",
+   "Money"
+  ],
+  "has_figure": true,
+  "figure_note": "price table: Child ＄1, Adult ＄3",
+  "ocr_fixes": [
+   "table restored: Child ＄1, Adult ＄3"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q16",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following numbers from the smallest to the greatest.\n3526 , 3265 , 3652",
+  "answer": "3265, 3526, 3652",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q17",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $4\\frac{3}{8}$ as an improper fraction.",
+  "answer": "$\\frac{35}{8}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'43' -> '4 3/8'"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q18",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What number is 100 less than 9945?",
+  "answer": "9845",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q19",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Measure and write down the size of $\\angle y$.",
+  "answer": "138",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "two lines meeting at a point with angle y marked",
+  "ocr_fixes": [
+   "'Zy' -> '∠y'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q20",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$\\frac{3}{4} - \\frac{1}{2} =$",
+  "answer": "$\\frac{1}{4}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q20 text missing from OCR; read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q21",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "PQRS is a square. Find $\\angle z$.",
+  "answer": "35",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square PQRS with a line from S making 55° and angle z",
+  "ocr_fixes": [
+   "'2z' -> '∠z'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q22",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "10.51 − 8.07 =",
+  "answer": "2.44",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q23",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, name the two angles that are smaller than 90°.",
+  "answer": "$\\angle$c and $\\angle$e",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "pentagon with interior angles a, b, c, d, e marked",
+  "ocr_fixes": [
+   "key order: c and e"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q24",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Express 0.6 as a fraction.",
+  "answer": "$\\frac{3}{5}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q25",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Draw $\\angle$ABC = 65° using the given line. Mark and label the angle.",
+  "answer": "(drawing) from B, a ray making 65 degrees with BC (protractor centred on B, base line along BC), through a point at 65 degrees; mark the angle with an arc and label it angle ABC = 65",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "line BC with B and C labelled",
+  "ocr_fixes": [
+   "'ZABC' -> '∠ABC'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): key shows ray BA drawn at 65 degrees to BC with the arc marked",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q26",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The sum of two numbers is 1050 when rounded to the nearest ten. The first number is 496. What is the smallest possible value of the other number?",
+  "answer": "549",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q27",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Each shape represents a number. Study the question carefully and find the missing answer.\n[sun] ÷ 5 = 2.9\n5 × [heart] = 10\n[sun] × [heart] = ?",
+  "answer": "29",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "three equations with sun and heart symbols",
+  "ocr_fixes": [
+   "shapes described in brackets"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q28",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Tom watched a movie at 11.20 a.m. The movie ended at 1.35 p.m. How long was the movie?",
+  "answer": "2 h 15 min",
+  "answer_parts": [
+   {
+    "part": "",
+    "value": "2 h 15",
+    "unit": "min"
+   }
+  ],
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q29",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, ABCD is a square and EFGC is a rectangle. $\\angle$ECB = 38°. Find $\\angle$BCG.",
+  "answer": "52",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD and tilted rectangle EFGC sharing corner C, 38° marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q30",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure is made up of rectangle X and square Y. The total area of the figure is 360 cm². The area of square Y is 81 cm². Find the length of rectangle X.",
+  "answer": "31",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle X joined to square Y, length of X marked ?",
+  "ocr_fixes": [
+   "'360 cm' -> '360 cm²'",
+   "'81 cm' -> '81 cm²'"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q31",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure shows the different places in the neighbourhood. The playground is East of the café and North of the market. Shade the rectangle that represents the location of the playground.",
+  "answer": "(shade) the rectangle east of the Cafe and north of the Market",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "grid map with Cinema, Cafe, Hair Salon, Market, Dental clinic and north arrow",
+  "ocr_fixes": [
+   "'café' accent restored"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q32",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the symmetric figure with the dotted line as a line of symmetry.",
+  "answer": "(drawing) mirror image of the half figure in the dotted vertical line. Taking the top vertex on the line as the start, the right half goes 3 squares right and 2 down, straight down 2 to 4 down, back 2 left and 1 down to (1 right, 5 down), 1 right and 1 down to (2 right, 6 down), then 2 left and 2 down to the line at 8 down. The left half is the same shape reflected, each point the same number of squares left of the line at the same height.",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "half figure on a grid with a dotted vertical line of symmetry",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed): key shows the completed symmetric figure; the printed half is to the right of the line, the key completes the other side",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q33",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The graph below shows the number of mobile phones sold. Given that a total of 5450 mobile phones were sold from September to December, how many mobile phones were sold in December?",
+  "answer": "950",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph Sept 1650, Oct 1800, Nov 1050, Dec blank",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q34",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The total mass of a durian, a watermelon and a papaya is 12.4 kg. The watermelon is 3.5 kg heavier than the papaya. The durian is 1.5 kg heavier than the watermelon. What is the mass of the papaya?",
+  "answer": "1.3",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q35",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "How many 3-digit numbers can be formed using the digits 2, 5 and 8?",
+  "answer": "6",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as '35 .'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q36",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Marie had a total of 20 ten-cent coins and twenty-cent coins. The total amount of money she had was ＄3.40. How many twenty-cent coins did Marie have?",
+  "answer": "14",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Section C header page read as 'answers' by OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q37",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A baker baked 150 cookies each of different flavours daily. The bar graph shows the number of cookies left at the end of Saturday.\n(a) Which flavour of cookies was the least popular?\n(b) How many cheese and strawberry cookies did he sell altogether on Saturday?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Which flavour of cookies was the least popular?"
+   },
+   {
+    "part": "b",
+    "text": "How many cheese and strawberry cookies did he sell altogether on Saturday?"
+   }
+  ],
+  "answer": "(a) Blueberry (b) 208",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Blueberry",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "208",
+    "unit": "cookies"
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of cookies left: Chocolate 44, Cheese 30, Mocha 20, Strawberry 62, Blueberry 76",
+  "ocr_fixes": [
+   "'Abaker' -> 'A baker'"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q38",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Study the pattern below carefully and answer the questions.\n(a) How many grey triangles are there in pattern number 4?\n(b) Which pattern number will give a total number of 32 triangles?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many grey triangles are there in pattern number 4?"
+   },
+   {
+    "part": "b",
+    "text": "Which pattern number will give a total number of 32 triangles?"
+   }
+  ],
+  "answer": "(a) 12 (b) 8",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "8",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "four triangle patterns and a table of white, grey and total triangles",
+  "ocr_fixes": [
+   "table restored: 1,1,3,4 / 2,2,6,8 / 3,3,9,12 / 4,4,a),..."
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q39",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure shows the timings for the movie “My Best Friends” at a cinema.\n(a) Rachel arrived at the cinema at 10.55 a.m. How long must she wait for the next show at 12.30 p.m.? Give your answer in hours and minutes.\n(b) Each show lasted 1 h 45 min. Samuel watched the last show of the day. What time did the show end?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Rachel arrived at the cinema at 10.55 a.m. How long must she wait for the next show at 12.30 p.m.? Give your answer in hours and minutes."
+   },
+   {
+    "part": "b",
+    "text": "Each show lasted 1 h 45 min. Samuel watched the last show of the day. What time did the show end?"
+   }
+  ],
+  "answer": "(a) 1 h 35 min (b) 1.15 a.m.",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1 h 35",
+    "unit": "min"
+   },
+   {
+    "part": "b",
+    "value": "1.15 a.m.",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": true,
+  "figure_note": "list of show timings 10.30 a.m., 12.30 p.m., 7.00 p.m., 11.30 p.m.",
+  "ocr_fixes": [
+   "'10.55 am' -> '10.55 a.m.'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q40",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "1 ring and 1 bracelet cost ＄180.80. 1 such ring and 3 such bracelets cost ＄289.\n(a) How much do 2 such bracelets cost?\n(b) How much more does the ring cost than the bracelet?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much do 2 such bracelets cost?"
+   },
+   {
+    "part": "b",
+    "text": "How much more does the ring cost than the bracelet?"
+   }
+  ],
+  "answer": "(a) ＄108.20 (b) ＄72.60",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "108.20",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "72.60",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "pictures of a ring and a bracelet",
+  "ocr_fixes": [
+   "'$289.' -> '＄289.'"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q41",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There were some flowers in a flower shop. $\\frac{1}{4}$ of the flowers were lilies, $\\frac{2}{5}$ of the flowers were sunflowers and the rest were daisies. There were 224 more daisies than lilies. How many sunflowers were there?",
+  "answer": "896",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled, read from image"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q42",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 24,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "John folded a rectangular piece of paper to form the shape as shown below.\n(a) What is the length of the rectangular piece of paper before it was folded?\n(b) What is the area of the rectangular piece of paper before it was folded?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the length of the rectangular piece of paper before it was folded?"
+   },
+   {
+    "part": "b",
+    "text": "What is the area of the rectangular piece of paper before it was folded?"
+   }
+  ],
+  "answer": "(a) 25 cm (b) 100 cm²",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "25",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "100",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "folded paper shape with 15 cm, 6 cm and 4 cm marked",
+  "ocr_fixes": [
+   "'65cm' -> '6 cm'",
+   "'15cm' -> '15 cm'"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q43",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 25,
+  "section": "C",
+  "question_no": 43,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Mr Wong bought 15 boxes of chocolate milk and strawberry milk altogether. There were 24 packets of milk in each box. He sold $\\frac{4}{7}$ of chocolate milk and 48 packets of strawberry milk. The number of packets of chocolate milk left was 3 times the number of packets of strawberry milk left.\n(a) How many packets of milk did Mr Wong buy altogether?\n(b) How many packets of strawberry milk did he buy at first?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many packets of milk did Mr Wong buy altogether?"
+   },
+   {
+    "part": "b",
+    "text": "How many packets of strawberry milk did he buy at first?"
+   }
+  ],
+  "answer": "(a) 360 (b) 87",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "360",
+    "unit": "packets"
+   },
+   {
+    "part": "b",
+    "value": "87",
+    "unit": "packets"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction 4/7 read from image",
+   "'43.' number line position"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P4_Raffles_EOY_Q44",
+  "grade": "P4",
+  "year": "2021",
+  "school": "Raffles Girls'",
+  "exam": "EOY",
+  "source": "(Raffles Girls') (EOY) (2021)",
+  "source_pdf": "2021-P4-Maths-EOY-Raffles.pdf",
+  "source_pdf_page": 26,
+  "section": "C",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "A gift shop sold pens and correction tapes in packs at the prices shown below.\nPens: A packet of 2 pens for ＄5. Correction tapes: A packet of 3 correction tapes for ＄7.\n(a) Siti bought 5 packs of pens and 6 packs of correction tapes. How much money did she spend altogether?\n(b) The shop sold a total of 288 pens and correction tapes. The number of pens sold was 3 times the number of correction tapes sold. How much money was collected from the sale of the correction tapes?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Siti bought 5 packs of pens and 6 packs of correction tapes. How much money did she spend altogether?"
+   },
+   {
+    "part": "b",
+    "text": "The shop sold a total of 288 pens and correction tapes. The number of pens sold was 3 times the number of correction tapes sold. How much money was collected from the sale of the correction tapes?"
+   }
+  ],
+  "answer": "(a) ＄67 (b) ＄168",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "67",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "168",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money"
+  ],
+  "has_figure": true,
+  "figure_note": "price pictures of pens (2 for ＄5) and correction tapes (3 for ＄7)",
+  "ocr_fixes": [
+   "'Agjift' -> 'A gift'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

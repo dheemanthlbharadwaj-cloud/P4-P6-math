@@ -1,0 +1,436 @@
+{
+ "2022_P4_PLMGS_EOY_Q02": {
+  "bbox": [
+   967,
+   1314,
+   1538,
+   1826
+  ],
+  "size": [
+   571,
+   512
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1190,
+   2459
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q04": {
+  "bbox": [
+   850,
+   505,
+   1674,
+   1193
+  ],
+  "size": [
+   824,
+   688
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   367,
+   1702
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q07": {
+  "bbox": [
+   557,
+   602,
+   1877,
+   1050
+  ],
+  "size": [
+   1320,
+   448
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   430,
+   1818
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q09": {
+  "bbox": [
+   190,
+   660,
+   2110,
+   1470
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_PLMGS_EOY_Q12": {
+  "bbox": [
+   765,
+   501,
+   1711,
+   1056
+  ],
+  "size": [
+   946,
+   555
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   390,
+   1433
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q13": {
+  "bbox": [
+   326,
+   1661,
+   2057,
+   2593
+  ],
+  "size": [
+   1731,
+   932
+  ],
+  "whited_words": [
+   "6",
+   "hours",
+   "7",
+   "hours",
+   "8",
+   "hours",
+   "9",
+   "hours",
+   "10",
+   "hours"
+  ],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1433,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q14": {
+  "bbox": [
+   996,
+   717,
+   1414,
+   827
+  ],
+  "size": [
+   418,
+   110
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   539,
+   1236
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q16": {
+  "bbox": [
+   360,
+   1850,
+   2070,
+   2430
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": [
+   [
+    1830,
+    2330,
+    2075,
+    2430
+   ]
+  ]
+ },
+ "2022_P4_PLMGS_EOY_Q19": {
+  "bbox": [
+   495,
+   1783,
+   1805,
+   2115
+  ],
+  "size": [
+   1310,
+   332
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1953,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   1696,
+   2425
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q21": {
+  "bbox": [
+   500,
+   500,
+   1640,
+   1225
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_PLMGS_EOY_Q28": {
+  "bbox": [
+   292,
+   468,
+   1942,
+   1099
+  ],
+  "size": [
+   1650,
+   631
+  ],
+  "whited_words": [
+   ":"
+  ],
+  "ink_regions": 10,
+  "column_x": 2012,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   289,
+   2201
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q29": {
+  "bbox": [
+   523,
+   2296,
+   1921,
+   2892
+  ],
+  "size": [
+   1398,
+   596
+  ],
+  "whited_words": [
+   "ZADE."
+  ],
+  "ink_regions": 2,
+  "column_x": 2012,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   2201,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q30": {
+  "bbox": [
+   350,
+   413,
+   1861,
+   1443
+  ],
+  "size": [
+   1511,
+   1030
+  ],
+  "whited_words": [
+   "(a)",
+   "In"
+  ],
+  "ink_regions": 3,
+  "column_x": 1927,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   290,
+   2538
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q33": {
+  "bbox": [
+   288,
+   1496,
+   1960,
+   2280
+  ],
+  "size": [
+   1672,
+   784
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 2021,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   1225,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q34": {
+  "bbox": [
+   442,
+   557,
+   1309,
+   1404
+  ],
+  "size": [
+   867,
+   847
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1980,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   306,
+   1728
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q35": {
+  "bbox": [
+   547,
+   1930,
+   1766,
+   2923
+  ],
+  "size": [
+   1219,
+   993
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1980,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   1728,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q36": {
+  "bbox": [
+   375,
+   934,
+   1866,
+   1511
+  ],
+  "size": [
+   1491,
+   577
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2008,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   396,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q40": {
+  "bbox": [
+   429,
+   353,
+   1774,
+   1057
+  ],
+  "size": [
+   1345,
+   704
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1965,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   255,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q41": {
+  "bbox": [
+   807,
+   495,
+   1546,
+   1034
+  ],
+  "size": [
+   739,
+   539
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1951,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   250,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_PLMGS_EOY_Q42": {
+  "bbox": [
+   393,
+   483,
+   1968,
+   1798
+  ],
+  "size": [
+   1575,
+   1315
+  ],
+  "whited_words": [
+   "[1]"
+  ],
+  "ink_regions": 6,
+  "column_x": 1988,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   251,
+   3508
+  ],
+  "band_from": "index"
+ }
+}

@@ -1,0 +1,1565 @@
+[
+  {
+    "id": "2022_P4_PeiChun_EOY_Q01",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a multiple of 6?",
+    "options": {
+      "1": "30",
+      "2": "22",
+      "3": "3",
+      "4": "16"
+    },
+    "answer_key": "1",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q02",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following are the numbers arranged from the smallest to the greatest?",
+    "options": {
+      "1": "3078 , 3708 , 3780",
+      "2": "3780 , 3078 , 3708",
+      "3": "3078 , 3780 , 3708",
+      "4": "3780 , 3708 , 3078"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q03",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 3,
+    "section": "Booklet A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not an equivalent fraction of $\\frac{1}{5}$ ?",
+    "options": {
+      "1": "$\\frac{2}{10}$",
+      "2": "$\\frac{3}{15}$",
+      "3": "$\\frac{5}{20}$",
+      "4": "$\\frac{6}{30}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 1/5 and option fractions restored from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q04",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are [dark square]?",
+    "options": {
+      "1": "$\\frac{5}{7}$",
+      "2": "$\\frac{5}{12}$",
+      "3": "$\\frac{7}{12}$",
+      "4": "$\\frac{7}{5}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 12 shapes (5 dark squares, 7 triangles)",
+    "ocr_fixes": [
+      "fraction options restored from image",
+      "dark square symbol in the question shown as [dark square]"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q05",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following decimals is the greatest?",
+    "options": {
+      "1": "0.638",
+      "2": "0.628",
+      "3": "0.098",
+      "4": "0.247"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q06",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 4,
+    "section": "Booklet A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure, which angle is a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with angles a, b, c, d marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q07",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, one of the lines is parallel to DE.\nWhich line is parallel to DE?",
+    "options": {
+      "1": "AB",
+      "2": "AC",
+      "3": "CF",
+      "4": "EF"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with lines AB, AC, BC, CD, CF, DE, EF",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q08",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 5,
+    "section": "Booklet A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A movie lasted for 2 h 55 min. It ended at 8.05 p.m.\nAt what time did the movie start?",
+    "options": {
+      "1": "5.10 p.m.",
+      "2": "5.50 p.m.",
+      "3": "6.50 p.m.",
+      "4": "11.00 p.m."
+    },
+    "answer_key": "1",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'tirhe' -> 'time'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q09",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below shows 1 object A, 5 object B and 1 object C on the balance scales.\nThe mass of object A is 360 g. What is the mass of object C?",
+    "options": {
+      "1": "60 g",
+      "2": "120 g",
+      "3": "180 g",
+      "4": "240 g"
+    },
+    "answer_key": "4",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "two balance scales with objects A, B and C",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q10",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 6,
+    "section": "Booklet A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The bar graph below shows the number of customers who visited the supermarket on different days of the week.\nHow many customers visited the supermarket from Friday to Sunday?",
+    "options": {
+      "1": "900",
+      "2": "950",
+      "3": "1650",
+      "4": "2850"
+    },
+    "answer_key": "4",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of customers, Wednesday to Sunday",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q11",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Siva mixed 0.8 ℓ of orange syrup with 1.6 ℓ of water. He then poured the orange mixture equally into 8 similar cups. How much orange mixture did each cup contain?",
+    "options": {
+      "1": "0.1 ℓ",
+      "2": "0.2 ℓ",
+      "3": "0.3 ℓ",
+      "4": "2.4 ℓ"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'2' read for ℓ"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q12",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 7,
+    "section": "Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jack turned 135° anti-clockwise and faced the shopping mall.\nWhere was he facing at first?",
+    "options": {
+      "1": "Park",
+      "2": "Library",
+      "3": "Market",
+      "4": "Cinema"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "compass-style diagram of 8 places around Jack",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q13",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of 8 identical rectangles. The length of one side of the figure is 24 cm.\nWhat is the area of 1 rectangle?",
+    "options": {
+      "1": "36 cm²",
+      "2": "48 cm²",
+      "3": "72 cm²",
+      "4": "128 cm²"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square made of 8 identical rectangles, side 24 cm",
+    "ocr_fixes": [
+      "'cm?' -> 'cm²'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q14",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 8,
+    "section": "Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Bala had some money. He wanted to buy 5 toys cars but was short of ＄1.50.\nIn the end, he bought 2 such toy cars and had ＄12 left.\nHow much money did a toy car cost?",
+    "options": {
+      "1": "＄2.10",
+      "2": "＄2.70",
+      "3": "＄4",
+      "4": "＄4.50"
+    },
+    "answer_key": "4",
+    "topic_primary": "Money",
+    "topics": [
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'foy' -> 'toy'",
+      "'$' -> '＄'",
+      "'in the end' capitalised"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q15",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 9,
+    "section": "Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Sharleen used 4 different shapes to form a pattern.\nThe first 16 shapes were shown below.\nWhat shape was in the 51st position?",
+    "options": {
+      "1": "circle",
+      "2": "star",
+      "3": "triangle",
+      "4": "square"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "row of 16 shapes (circle, square, triangle, triangle, star, star repeating)",
+    "ocr_fixes": [
+      "options are pictures: circle, star, triangle, square"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q16",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "12 308 = 10 000 + 2000 + ? + 8\nWhat is the missing number?",
+    "answer": "300",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'?' placed in a blank"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q17",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 84 620 to the nearest hundred.",
+    "answer": "84 600",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q18",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the product of 2490 and 7.",
+    "answer": "17 430",
+    "unit": "",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q19",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 11,
+    "section": "Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{8}{9}$ + $\\frac{1}{3}$ ?\nExpress your answer as a mixed number.",
+    "answer": "$1\\frac{2}{9}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions restored from image"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q20",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following fractions from the smallest to the greatest.\n$\\frac{5}{8}$ , $\\frac{3}{4}$ , $\\frac{1}{2}$",
+    "answer": "$\\frac{1}{2}$ , $\\frac{5}{8}$ , $\\frac{3}{4}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions restored from image"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q21",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write 4 thousandths as a decimal.",
+    "answer": "0.004",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q22",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express 0.3 as a fraction.",
+    "answer": "$\\frac{3}{10}$",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q23",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 12,
+    "section": "Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 12.51 to the nearest whole number.",
+    "answer": "13",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q24",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, name the smallest angle.",
+    "answer": "$\\angle y$",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "four angles w, x, y, z formed by 3 lines meeting at a point",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q25",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There is some water in the beakers shown below.\nHow much more water is needed to make 2 ℓ?\nLeave your answer in litres and millilitres.",
+    "answer": "1 ℓ 300 mℓ",
+    "unit": "ℓ and mℓ",
+    "answer_parts": [
+      {
+        "part": "ℓ",
+        "value": "1",
+        "unit": "ℓ"
+      },
+      {
+        "part": "mℓ",
+        "value": "300",
+        "unit": "mℓ"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "two beakers with scales marked to 1 ℓ",
+    "ocr_fixes": [
+      "'ml' -> 'mℓ'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q26",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 13,
+    "section": "Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The area of a square is 64 cm². What is the perimeter of the square?",
+    "answer": "32",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square labelled Area 64 cm²",
+    "ocr_fixes": [
+      "'cm2' -> 'cm²'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q27",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the grid given below, draw a line that is perpendicular to AB through the point S.",
+    "answer": "(drawing) Line through S perpendicular to AB: with A at (3,5) and B at (5,1) (columns from left, rows from top), the line passes through S(8,5) and the midpoint of AB at (4,3), i.e. 4 squares left and 2 up from S (equivalently 2 right and 1 down steps: (10,6)); it meets AB at a right angle.",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with line AB and point S",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "reviewed: key shows the line from S meeting AB at a right angle; AB has slope 2 right/4 up so perpendicular is 4 across/2 up",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q28",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 14,
+    "section": "Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, PQRS is a rectangle. ∠RST = 52° and ∠PSU = 68°.\nFind ∠y.",
+    "answer": "30",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle PQRS with lines ST and SU from S",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q29",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 15,
+    "section": "Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of pupils in a school who wear spectacles.\nA blob of ink covered the table showing the number of Primary 4 pupils who wear spectacles. There were 30 more Primary 6 pupils who wear spectacles than Primary 4 pupils who wear spectacles.\nDraw the bar graph below for the number of Primary 4 pupils who wear spectacles.",
+    "answer": "25 (bar of height 25 for Primary 4)",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table (Primary 3: 65, Primary 5: 90, Primary 6: 55) and bar graph with the Primary 4 bar missing",
+    "ocr_fixes": [
+      "table values read from image"
+    ],
+    "checked_against_image": [
+      15,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q30",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sally had $\\frac{2}{5}$ kg of sugar. She used $\\frac{3}{10}$ kg to bake a cake.\nHow much sugar had she left?",
+    "answer": "$\\frac{1}{10}$",
+    "unit": "kg",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions restored from image"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q31",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 16,
+    "section": "Booklet B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 2 different rectangles.\nWhat is the perimeter of the figure?",
+    "answer": "82",
+    "unit": "m",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping-offset rectangles with sides 5 m, 3 m, 17 m, 25 m, 8 m",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q32",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Complete the symmetric figure using 4 lines with PQ as the line of symmetry.",
+    "answer": "(drawing) Mirror image about the diagonal PQ (grid 8x8; columns from left, rows from top; PQ joins (0,8) and (8,0)): given polyline (2,6)-(3,7)-(3,6)-(7,4)-(6,2); draw the 4 lines (2,6)-(1,5), (1,5)-(2,5), (2,5)-(4,1), (4,1)-(6,2).",
+    "unit": "",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with dashed line of symmetry PQ and half a figure",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "reviewed: reflection (c,r)->(8-r,8-c); matches shape in key",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q33",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jacob had some money. He spent $\\frac{1}{4}$ of his money on a book and $\\frac{1}{8}$ of it on a pencil case. He spent ＄0.70 more on the book than the pencil case.\nHow much money did Jacob have at first?",
+    "answer": "5.60",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions restored from image",
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q34",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 17,
+    "section": "Booklet B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ken has 357 stamps and Yi Heng has 553 stamps. How many stamps must Yi Heng give to Ken so that both of them will have the same number of stamps in the end?",
+    "answer": "98",
+    "unit": "",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q35",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 18,
+    "section": "Booklet B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In Mr Wong's shop, there were 1000 laptops for sale from August to December.\nThe line graph below shows the number of laptops left in his shop at the end of each month.\nEach of the statements is either true, false or not possible to tell from the information given. For each statement, put a tick (✓) to indicate your answer.\n(1) Mr Wong sold the same number of laptops in November and December.\n(2) Mr Wong sold the greatest number of laptops in September.",
+    "answer": "(1) False; (2) False",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "1",
+        "value": "False",
+        "unit": ""
+      },
+      {
+        "part": "2",
+        "value": "False",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of laptops left, Aug to Dec, and a True/False/Not possible to tell table",
+    "ocr_fixes": [
+      "statements numbered (1) and (2) by me"
+    ],
+    "checked_against_image": [
+      18,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q36",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 19,
+    "section": "Booklet B",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Thomas had 10 identical boxes of cards. There were 25 cards in each box.\n(a) How many cards did Thomas have?\n(b) He then packed the cards into as many packets of 9 as he could. He had some cards left unpacked. How many cards were left unpacked?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many cards did Thomas have?"
+      },
+      {
+        "part": "b",
+        "text": "He then packed the cards into as many packets of 9 as he could. He had some cards left unpacked. How many cards were left unpacked?"
+      }
+    ],
+    "answer": "250; 7",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "250",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "7",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19,
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q37",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 20,
+    "section": "Booklet B",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Kaijie, Mandy and Ian had ＄190.30 altogether. Kaijie had ＄2.50 more than Mandy. Ian had twice as much money as Mandy. How much money did Mandy have?",
+    "answer": "46.95",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'lan' -> 'Ian'",
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q38",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 21,
+    "section": "Booklet B",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The bar graph below shows the number of families with different number of children.\n(a) Find the difference between the number of families with 1 child and the number of families with no children.\n(b) What is the total number of families with fewer than 3 children?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the difference between the number of families with 1 child and the number of families with no children."
+      },
+      {
+        "part": "b",
+        "text": "What is the total number of families with fewer than 3 children?"
+      }
+    ],
+    "answer": "12; 80",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "12",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "80",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of number of families by number of children (0, 1, 2, 3, More than 3)",
+    "ocr_fixes": [
+      "statement end 'in a ...' cut by the margin; kept as printed up to 'children'"
+    ],
+    "checked_against_image": [
+      21,
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q39",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 22,
+    "section": "Booklet B",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A rectangular picture 20 cm by 16 cm is mounted onto a rectangular frame, ABCD, leaving a border of 4 cm around it.\n(a) What is the length of the rectangular frame, AB?\n(b) What is the area of the border?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the length of the rectangular frame, AB?"
+      },
+      {
+        "part": "b",
+        "text": "What is the area of the border?"
+      }
+    ],
+    "answer": "28 cm; 352 cm²",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "28",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "352",
+        "unit": "cm²"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "picture inside frame ABCD with 4 cm border, picture 20 cm by 16 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22,
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q40",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 23,
+    "section": "Booklet B",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Randy had three times as many stamps as Larson. After Randy gave away 105 of his stamps, Larson had twice as many stamps as Randy.\n(a) How many stamps did Randy have in the end?\n(b) How many stamps did Larson have?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many stamps did Randy have in the end?"
+      },
+      {
+        "part": "b",
+        "text": "How many stamps did Larson have?"
+      }
+    ],
+    "answer": "21; 42",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "21",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "42",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q41",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 24,
+    "section": "Booklet B",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Betty spent $\\frac{4}{5}$ of her money on a dress. The dress cost ＄120. She spent the rest of her money on some t-shirts.\n(a) What fraction of her money did she spend on the t-shirts?\n(b) Each t-shirt cost ＄6. How many t-shirts did she buy?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of her money did she spend on the t-shirts?"
+      },
+      {
+        "part": "b",
+        "text": "Each t-shirt cost ＄6. How many t-shirts did she buy?"
+      }
+    ],
+    "answer": "$\\frac{1}{5}$; 5",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{1}{5}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "5",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 4/5 restored from image",
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [
+      24,
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q42",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 25,
+    "section": "Booklet B",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Bala bought 4 pens and 2 pencils. Ming Jie bought 2 pens and 4 pencils. Bala paid ＄2.40 more than Ming Jie. A pencil cost ＄1.35.\n(a) What was the cost of a pen?\n(b) How much more did a pen cost than a pencil?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the cost of a pen?"
+      },
+      {
+        "part": "b",
+        "text": "How much more did a pen cost than a pencil?"
+      }
+    ],
+    "answer": "＄2.55; ＄1.20",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2.55",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1.20",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_PeiChun_EOY_Q43",
+    "grade": "P4",
+    "year": "2022",
+    "school": "Pei Chun Public",
+    "exam": "EOY",
+    "source": "(Pei Chun Public) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-PeiChun.pdf",
+    "source_pdf_page": 26,
+    "section": "Booklet B",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Kim bought an equal number of cupcakes and cookies. He spent ＄168 more on the cupcakes than on the cookies. A cupcake cost ＄5 and a cookie cost ＄2.\n(a) How many cookies did he buy?\n(b) How much did he spend on the cupcakes?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many cookies did he buy?"
+      },
+      {
+        "part": "b",
+        "text": "How much did he spend on the cupcakes?"
+      }
+    ],
+    "answer": "56; ＄280",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "56",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "280",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

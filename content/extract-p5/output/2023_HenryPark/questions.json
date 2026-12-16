@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "2023_P5_HenryPark_EOY_Q01",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$80\\,000 + 5000 + 700 + 2 =$ ______",
+    "options": {
+      "1": "85 720",
+      "2": "85 702",
+      "3": "85 072",
+      "4": "80 572"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q02",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $50 - (5 + 21) \\div 2 \\times 3$",
+    "options": {
+      "1": "11",
+      "2": "36",
+      "3": "49",
+      "4": "99"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'÷' read as '+'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q03",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What fraction of the hearts in the box are shaded?",
+    "options": {
+      "1": "$\\frac{3}{8}$",
+      "2": "$\\frac{5}{8}$",
+      "3": "$\\frac{1}{2}$",
+      "4": "$\\frac{3}{5}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 8 hearts, 3 shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q04",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which decimal is greater than 0.08 but smaller than 0.15?",
+    "options": {
+      "1": "0.1",
+      "2": "0.9",
+      "3": "0.01",
+      "4": "0.23"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options re-read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q05",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Keith had 400 marbles. 120 of his marbles were green.\nWhat percentage of Keith's marbles were green?",
+    "options": {
+      "1": "70%",
+      "2": "60%",
+      "3": "40%",
+      "4": "30%"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q06",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "There are 70 buttons in a box. 24 of the buttons are red while the rest are blue.\nExpress the number of red buttons to the number of blue buttons as a ratio in the simplest form.",
+    "options": {
+      "1": "12 : 23",
+      "2": "12 : 35",
+      "3": "23 : 12",
+      "4": "23 : 35"
+    },
+    "answer_key": "1",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q07",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Johan folds 5 paper cranes in 8 minutes.\nAt this rate, how many paper cranes can Johan fold in 40 minutes?",
+    "options": {
+      "1": "25",
+      "2": "64",
+      "3": "200",
+      "4": "320"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q08",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A solid cuboid of height 8 cm has a square base of side 10 cm.\nWhat is its volume?",
+    "options": {
+      "1": "28 cm$^3$",
+      "2": "80 cm$^3$",
+      "3": "640 cm$^3$",
+      "4": "800 cm$^3$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid with height 8 cm and base side 10 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q09",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure, KLMN is a rectangle. Find $\\angle a$.",
+    "options": {
+      "1": "34°",
+      "2": "45°",
+      "3": "46°",
+      "4": "56°"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle KLMN with two lines from N, angles a, 44° and 12°",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q10",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The graph below shows the number of printers sold by a shop from January to April.\nHow many printers did the shop sell in February?",
+    "options": {
+      "1": "23",
+      "2": "26",
+      "3": "30",
+      "4": "32"
+    },
+    "answer_key": "4",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of printers sold, Jan to Apr",
+    "ocr_fixes": [
+      "graph axis read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q11",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The solid below is made up of some identical 1-cm cubes.\nWhat is the volume of the solid?",
+    "options": {
+      "1": "9 cm$^3$",
+      "2": "10 cm$^3$",
+      "3": "17 cm$^3$",
+      "4": "18 cm$^3$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 1-cm cubes",
+    "ocr_fixes": [
+      "option (1) read as 3 cm3, image shows 9 cm3"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok per key (10); hidden cubes not fully countable from the picture",
+    "confidence": "medium"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q12",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "PQRS is a parallelogram and PQT is an isosceles triangle. Find $\\angle TQR$.",
+    "options": {
+      "1": "6°",
+      "2": "8°",
+      "3": "12°",
+      "4": "18°"
+    },
+    "answer_key": "4",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram PQRS with T on SR, PT = QT, 58°, 70°, 110°",
+    "ocr_fixes": [
+      "'is parallelogram' kept as printed"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "reviewed: key says 4 (18), agrees. The 58 degrees is angle SPT (arc spans PS to PT), so QPT = 110-58 = 52 = PQT, and TQR = 70-52 = 18. Earlier reading (58 as QPT, giving 12) was wrong.",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q13",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The ratio of the length of a rectangle to its breadth is 6 : 5. The perimeter of the rectangle is 88 cm. What is the area of the rectangle?",
+    "options": {
+      "1": "120 cm$^2$",
+      "2": "240 cm$^2$",
+      "3": "480 cm$^2$",
+      "4": "4320 cm$^2$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Area of Triangle"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q14",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of 2 squares of sides 5 cm and 3 cm.\nFind the shaded area.",
+    "options": {
+      "1": "7.5 cm$^2$",
+      "2": "12.5 cm$^2$",
+      "3": "15 cm$^2$",
+      "4": "20 cm$^2$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "two squares 5 cm and 3 cm with shaded triangle",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q15",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A table with 4 columns is filled with odd numbers in a certain pattern.\nThe first 4 rows of the table are shown below.\nIn which column will the number 159 appear?",
+    "options": {
+      "1": "Column A",
+      "2": "Column B",
+      "3": "Column C",
+      "4": "Column D"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of odd numbers, Columns A to D, rows 1 to 4",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q16",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the greatest multiple of 8 that is less than 50.",
+    "answer": "48",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q17",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{1}{3} \\times \\frac{5}{7}$.",
+    "answer": "$\\frac{5}{21}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q18",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $7.2 \\div 3$",
+    "answer": "2.4",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q19",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the missing number in the box?\n$63 : \\square = 7 : 2$",
+    "answer": "18",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q20",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Printer A prints 20 posters in 1 minute. Printer B prints 30 posters in 1 minute.\nGiven that printers A and B start printing at the same time, how long does it take for both printers to finish printing 4000 posters altogether?",
+    "answer": "80",
+    "unit": "min",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'4 minute' -> '1 minute'"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q21",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Gwen baked some cupcakes. After Amy took $\\frac{1}{7}$ of the cupcakes and May took $\\frac{2}{3}$ of the cupcakes, there were 24 cupcakes left. How many cupcakes did Gwen bake?",
+    "answer": "126",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q22",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr Lim had a total of 880 chairs in his shop. He sold 45% of the chairs.\nHow many chairs did Mr Lim sell?",
+    "answer": "396",
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q23",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure shows a right-angled triangle. Find the area of the triangle.",
+    "answer": "96",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "right-angled triangle with sides 12 cm, 16 cm, 20 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q24",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A group of 4 boys had an average of 32 stickers. When Edward joined the group, the 5 boys had an average of 42 stickers. How many stickers did Edward have?",
+    "answer": "82",
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q25",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the diagram below, ABC and DBE are straight lines. Find $\\angle p$.",
+    "answer": "98",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two crossing straight lines at B with 110°, 12° and p",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q26",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, ABCD is a rhombus and ADE is an isosceles triangle. EDC is a straight line and AE = AD. Find $\\angle CAE$.",
+    "answer": "75",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus ABCD with triangle ADE, angle 40° at A",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q27",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The average test score of a group of students was 80. When Miss Lim recorded the test score of these students, she wrongly recorded one student's test score as 20 when it should have been 90.\nAs a result, Miss Lim calculated the average test score as 78.\nHow many students were there in the group?",
+    "answer": "35",
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q28",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Kelly and Louis had the same number of cookies at first. Each day, Kelly ate 4 cookies while Louis ate 6 cookies. When Louis had 12 cookies left, Kelly still had 3 times as many cookies as him. How many cookies did Kelly have at first?",
+    "answer": "84",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q29",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABCD is a parallelogram. EFC is a straight line.\n$\\angle DAB = 120°$, $\\angle BEC = 66°$ and $\\angle DFC = 78°$, find $\\angle CBD$.",
+    "answer": "24",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with E on AB, F on BD, EFC line",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q30",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Figure 1 shows a square piece of paper, WXYZ. After Jamie cut 60 identical triangles from the square piece of paper, there was a strip of paper remaining. Figure 2 shows the measurement of one such triangle Jamie cut. The arrangement of how the 60 triangles were cut and the remaining strip of paper are shown in Figure 3.\nGiven that the sides of the square piece of paper are in whole numbers, find the smallest possible area of the remaining strip of paper.",
+    "answer": "40",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1 to 3: square, 3 cm by 4 cm triangle, arrangement and strip",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q31",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The mass of a tennis ball is 58.3 g. The mass of an empty basket is 356 g. Find the total mass of the basket containing 40 such tennis balls.",
+    "answer": "2688",
+    "unit": "g",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'ball' -> 'balls'"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q32",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tom has ＄4200 in his savings account. He earns 2.5% interest each year. How much will Tom have in his account at the end of 1 year?",
+    "answer": "4305",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q33",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The shaded area of the figure below is 50 cm$^2$. Find the area of the unshaded part.",
+    "answer": "220",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle base 30 cm, height 18 cm, side 22 cm, left part shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q34",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, a rectangular piece of paper is folded along DE as shown. Find $\\angle p$.",
+    "answer": "50",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle folded along DE, angle 70° at E",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q35",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Fred and Gary had ＄952 altogether. Gary and Henry had ＄730 altogether. Fred and Henry had ＄638 altogether. How much money did Henry have?",
+    "answer": "208",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q36",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Farah had a bag of coloured beads. She wanted to make 8 bracelets but was short of 145 beads. After she made 3 bracelets, she had 210 beads left. How many beads did Farah have in the bag?",
+    "answer": "423",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'hed' -> 'had'",
+      "'bracalets' -> 'bracelets'",
+      "'lefi' -> 'left'"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q37",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Ahmad baked some chocolate and strawberry cupcakes in the ratio of 2 : 7. He sold $\\frac{1}{2}$ of the strawberry cupcakes in the morning. After that, he had 285 more strawberry cupcakes than chocolate cupcakes left.\nHow many cupcakes did Ahmad bake in total?",
+    "answer": "1710",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q38",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Ms Loh boarded a taxi at the airport and headed to a hotel 16 km 300 m away. Her taxi fare was based on the charges shown below.\nHow much was her taxi fare?",
+    "answer": "18.23",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of taxi charges",
+    "ocr_fixes": [
+      "'Mis Loh' -> 'Ms Loh'"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q39",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, ABCD and DEFG are two parallelograms. AGB is a straight line. $\\angle DEF = 50°$, $\\angle DAG = 75°$ and $\\angle CDE = 156°$.\nFind $\\angle ADG$.",
+    "answer": "31",
+    "unit": "°",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two parallelograms ABCD and DEFG with AGB straight",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q40",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The graph below shows the sale for concert tickets for 6 days.\nUse the graph to answer the following questions.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "On which day was there a decrease in sales by 100 tickets compared to the day before?"
+      },
+      {
+        "part": "b",
+        "text": "$\\frac{7}{10}$ of the total number of tickets sold from Day 4 to Day 6 were child tickets. The rest were adult tickets. The prices of adult and child tickets are shown below.\nAdult ＄45, Child ＄20\nHow much money was collected from the sales of tickets from Day 4 to Day 6?"
+      }
+    ],
+    "answer": "(a) Day 4; (b) 19250",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Day 4",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "19250",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of tickets sold, Day 1 to Day 6",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27,
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q41",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Michael has 5 times as much money as Ravi. They have ＄4560 altogether.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "After each of them bought a standing fan of the same price, Michael had 6 times as much money left as Ravi. How much was the standing fan?"
+      },
+      {
+        "part": "b",
+        "text": "After buying the standing fan, Michael gave Ravi some money. Michael and Ravi then had an equal amount of money. How much money did Michael give to Ravi?"
+      }
+    ],
+    "answer": "(a) 152; (b) 1520",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "152",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1520",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q42",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Ali earns a fixed monthly salary. In June, he spent $\\frac{1}{3}$ of his salary on a table and $\\frac{5}{6}$ of his remaining salary on a television.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of Ali's salary was spent on the television?"
+      },
+      {
+        "part": "b",
+        "text": "After buying the table and television, Ali had ＄360 left. Then, he spent ＄336 to buy a total of 20 plates and bowls. Each bowl cost ＄27 while each plate cost ＄10. What fraction of Ali's salary was spent on the plates?"
+      }
+    ],
+    "answer": "(a) $\\frac{5}{9}$; (b) $\\frac{1}{27}$",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{5}{9}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{1}{27}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q43",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mr Tan sold chairs at a furniture sale event. For every chair sold, he would earn ＄3. For every 25 chairs sold, he would earn an additional ＄10. Given that Mr Tan earned ＄364 from selling the chairs, how many chairs did he sell?",
+    "answer": "108",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q44",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A container measuring 25 cm by 16 cm by 48 cm was $\\frac{1}{3}$-filled with water at first. 500 mℓ of water was then used for watering the plants.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many litres of water were left in the container?"
+      },
+      {
+        "part": "b",
+        "text": "Eric poured all the remaining water in the container into identical bottles. Given that the capacity of each bottle was 200 mℓ, what was the smallest number of such bottles Eric used?"
+      }
+    ],
+    "answer": "(a) 5.9; (b) 30",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "5.9",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "30",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid container 25 cm by 16 cm by 48 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      32
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q45",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A box contains some coloured ribbons. 44% of the ribbons are yellow and the rest are pink and blue. The ratio of the number of pink ribbons to the number of blue ribbons is 3 : 5. There are 1748 more yellow ribbons than pink ribbons. How many ribbons are there altogether?",
+    "answer": "7600",
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q46",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 34,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A durian costs 3 times as much as a mango. Jia Hui spent $\\frac{5}{7}$ of her money on 17 durians and 14 mangoes. Then, she spent $\\frac{1}{2}$ of the remaining money on another 3 durians and some mangoes. How many mangoes did she buy altogether?",
+    "answer": "18",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      34
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P5_HenryPark_EOY_Q47",
+    "grade": "P5",
+    "year": "2023",
+    "school": "Henry Park",
+    "exam": "EOY",
+    "source": "(Henry Park) (EOY) (2023)",
+    "source_pdf": "2023-P5-Maths-EOY-HenryPark.pdf",
+    "source_pdf_page": 35,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Class 5K and Class 5L made some large and small keychains to raise funds for charity. Each large keychain cost 4 times as much as each small keychain. Each large keychain cost ＄14.80.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Class 5K sold an equal number of small and large keychains. They collected ＄629 from the sale of all the keychains. How many large keychains did Class 5K sell?"
+      },
+      {
+        "part": "b",
+        "text": "Class 5L collected ＄529.10 from selling the small and large keychains. The class sold 18 more small keychains than large keychains. How many small keychains did Class 5L sell?"
+      }
+    ],
+    "answer": "(a) 34; (b) 43",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "34",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "43",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

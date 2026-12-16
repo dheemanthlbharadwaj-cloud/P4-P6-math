@@ -1,0 +1,337 @@
+{
+ "2023_P4_MGS_EOY_Q03": {
+  "bbox": [
+   368,
+   2186,
+   1033,
+   2539
+  ],
+  "size": [
+   665,
+   353
+  ],
+  "whited_words": [
+   "5."
+  ],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   2059,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_MGS_EOY_Q04": {
+  "bbox": [
+   699,
+   534,
+   1740,
+   933
+  ],
+  "size": [
+   1041,
+   399
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   423,
+   1712
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q05": {
+  "bbox": [
+   715,
+   1990,
+   1400,
+   2545
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q09": {
+  "bbox": [
+   542,
+   522,
+   1910,
+   927
+  ],
+  "size": [
+   1368,
+   405
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   429,
+   1458
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q13": {
+  "bbox": [
+   397,
+   1234,
+   1887,
+   1407
+  ],
+  "size": [
+   1490,
+   173
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1123,
+   2148
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q16": {
+  "bbox": [
+   766,
+   1413,
+   1842,
+   2342
+  ],
+  "size": [
+   1076,
+   929
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1238,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q17": {
+  "bbox": [
+   1041,
+   547,
+   1504,
+   941
+  ],
+  "size": [
+   463,
+   394
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   407,
+   1444
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q18": {
+  "bbox": [
+   480,
+   1600,
+   1830,
+   2400
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q22": {
+  "bbox": [
+   860,
+   642,
+   954,
+   713
+  ],
+  "size": [
+   94,
+   71
+  ],
+  "whited_words": [
+   "0"
+  ],
+  "ink_regions": 1,
+  "column_x": 1886,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   469,
+   1306
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q25": {
+  "bbox": [
+   491,
+   583,
+   1712,
+   851
+  ],
+  "size": [
+   1221,
+   268
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1926,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   473,
+   1365
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_MGS_EOY_Q27": {
+  "bbox": [
+   1420,
+   2205,
+   1880,
+   2700
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q30": {
+  "bbox": [
+   730,
+   2290,
+   1590,
+   3100
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q33": {
+  "bbox": [
+   340,
+   760,
+   1850,
+   1830
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q35": {
+  "bbox": [
+   780,
+   1780,
+   1690,
+   2230
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q36": {
+  "bbox": [
+   450,
+   670,
+   1890,
+   1105
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": [
+   [
+    450,
+    790,
+    1890,
+    930
+   ]
+  ]
+ },
+ "2023_P4_MGS_EOY_Q40": {
+  "bbox": [
+   385,
+   520,
+   1960,
+   1880
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": [
+   [
+    385,
+    895,
+    1960,
+    1010
+   ],
+   [
+    1790,
+    1790,
+    1960,
+    1880
+   ]
+  ]
+ },
+ "2023_P4_MGS_EOY_Q41": {
+  "bbox": [
+   330,
+   665,
+   1860,
+   955
+  ],
+  "bboxes": [
+   [
+    330,
+    665,
+    1860,
+    955
+   ],
+   [
+    380,
+    1720,
+    1780,
+    2400
+   ]
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q42": {
+  "bbox": [
+   860,
+   760,
+   1340,
+   1580
+  ],
+  "page": 25,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_MGS_EOY_Q44": {
+  "bbox": [
+   690,
+   640,
+   1650,
+   1365
+  ],
+  "page": 27,
+  "manual": true,
+  "whited": []
+ }
+}

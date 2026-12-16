@@ -1,0 +1,1551 @@
+[
+ {
+  "id": "2024_P4_AiTong_EOY_Q01",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "44 thousands and 3 tens is the same as ______.",
+  "options": {
+   "1": "443",
+   "2": "4430",
+   "3": "44 003",
+   "4": "44 030"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'1 44' -> '44'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q02",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "12 658 rounded to the nearest hundred is ______.",
+  "options": {
+   "1": "13 000",
+   "2": "12 700",
+   "3": "12 660",
+   "4": "12 600"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'42 658' -> '12 658' (image)"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q03",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "$7\\frac{5}{8} = \\frac{\\square}{8}$\n\nWhat is the missing number in the box?",
+  "options": {
+   "1": "35",
+   "2": "51",
+   "3": "56",
+   "4": "61"
+  },
+  "answer_key": "4",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "expression read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q04",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express $\\frac{74}{100}$ as a decimal.",
+  "options": {
+   "1": "0.704",
+   "2": "0.074",
+   "3": "0.74",
+   "4": "7.04"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q05",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which number is 2.1 less than 9.37?",
+  "options": {
+   "1": "7.27",
+   "2": "9.16",
+   "3": "9.58",
+   "4": "11.47"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q06",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a factor of both 12 and 28?",
+  "options": {
+   "1": "8",
+   "2": "7",
+   "3": "6",
+   "4": "4"
+  },
+  "answer_key": "4",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q07",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Arrange the following decimals from the smallest to the greatest.\n\n3.504   0.354   35.4   35.04",
+  "options": {
+   "1": "0.354, 3.504, 35.04, 35.4",
+   "2": "0.354, 3.504, 35.4, 35.04",
+   "3": "35.04, 35.4, 3.504, 0.354",
+   "4": "35.4, 35.04, 3.504, 0.354"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options read from image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q08",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following figures has more than 2 pairs of parallel lines?",
+  "options": {
+   "1": "(figure 1)",
+   "2": "(figure 2)",
+   "3": "(figure 3)",
+   "4": "(figure 4)"
+  },
+  "answer_key": 1,
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "four shapes as options",
+  "ocr_fixes": [
+   "options are figures; placeholders used"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed): figure 1 has 3 pairs of parallel sides (top/bottom, left/right, and the two slanted sides); figure 3 only 2; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q09",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "What is 20 minutes before the time shown on the clock?",
+  "options": {
+   "1": "9.15 a.m.",
+   "2": "9.30 a.m.",
+   "3": "10.25 a.m.",
+   "4": "11.05 a.m."
+  },
+  "answer_key": "3",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": true,
+  "figure_note": "clock face (10:45)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q10",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below shows a cube.\n\nWhich of the following is not a net of a cube?",
+  "options": {
+   "1": "(net 1)",
+   "2": "(net 2)",
+   "3": "(net 3)",
+   "4": "(net 4)"
+  },
+  "answer_key": 1,
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "cube and four candidate nets",
+  "ocr_fixes": [
+   "options are figures; placeholders used"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed): net 1 (3 in a row and 3 in a column sharing a corner) does not fold into a cube; nets 2, 3 and 4 do; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q11",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Kelly is 7 years old. Her mother is 6 times as old as she is. How old will Kelly be when her mother is 58 years old?",
+  "options": {
+   "1": "16 years old",
+   "2": "23 years old",
+   "3": "35 years old",
+   "4": "42 years old"
+  },
+  "answer_key": "2",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q12",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The graph below shows the marks scored by 4 girls in a test.\n\nWhich of the following pie charts best represents the data in the bar graph above?",
+  "options": {
+   "1": "(pie chart 1)",
+   "2": "(pie chart 2)",
+   "3": "(pie chart 3)",
+   "4": "(pie chart 4)"
+  },
+  "answer_key": 2,
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of marks for Anna, Betty, Candy, Diana and four pie charts",
+  "ocr_fixes": [
+   "options are figures; placeholders used"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed): marks Betty > Anna > Candy = Diana (about 37%, 28%, 17%, 17%); pie chart 2 matches; key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q13",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Nick bought 7 bars of chocolate. Each bar of chocolate cost ＄2.40. He paid for the chocolate with a ＄50 note. How much change did Nick get?",
+  "options": {
+   "1": "＄16.80",
+   "2": "＄33.20",
+   "3": "＄34.80",
+   "4": "＄40.60"
+  },
+  "answer_key": "2",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q14",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The perimeter of the following rectangle is 48 cm. Its breadth is 8 cm. What is the area of the rectangle?",
+  "options": {
+   "1": "16 cm²",
+   "2": "64 cm²",
+   "3": "128 cm²",
+   "4": "320 cm²"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle labelled Perimeter = 48 cm, breadth 8 cm",
+  "ocr_fixes": [
+   "Q number read as 14 with noise"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q15",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mrs Wong had some cupcakes. She gave $\\frac{1}{4}$ of the cupcakes to her sister and $\\frac{5}{12}$ of them to her neighbours. She gave away 72 cupcakes altogether. How many cupcakes did Mrs Wong have at first?",
+  "options": {
+   "1": "36",
+   "2": "48",
+   "3": "108",
+   "4": "216"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q16",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 8,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the value of the digit 7 in 74 965?",
+  "answer": "70000",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'16 What' spacing"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q17",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 8,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the product of 1370 and 9.",
+  "answer": "12330",
+  "unit": "",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q18",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 8,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, name the two angles that are smaller than 90°.",
+  "answer": "$\\angle c$ and $\\angle e$",
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "pentagon with angles a, b, c, d, e",
+  "ocr_fixes": [
+   "answer from key (c and e)"
+  ],
+  "checked_against_image": [
+   8,
+   25
+  ],
+  "answer_check": "ok (key c and e)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q19",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the missing number in the number pattern below.\n\n2649 , 2799 , 2949 , ______ , 3249",
+  "answer": "3099",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q20",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which two of the fractions below are equivalent to $\\frac{4}{6}$?\n\n$\\frac{8}{12}$ , $\\frac{2}{4}$ , $\\frac{6}{8}$ , $\\frac{2}{3}$",
+  "answer": "$\\frac{8}{12}$ and $\\frac{2}{3}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q21",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "0.38",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 0.3 to 0.4 with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q22",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 9,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write 4 hundredths as a decimal.",
+  "answer": "0.04",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q23",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure shown, ABCD is a square. Find $\\angle y$.",
+  "answer": "53",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD with a line from D side to B, angle 37° and y at B",
+  "ocr_fixes": [
+   "'Zy' -> angle y"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q24",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following fractions from the greatest to the smallest.\n\n$\\frac{3}{4}$ , $\\frac{1}{2}$ , $\\frac{5}{8}$",
+  "answer": "$\\frac{3}{4}$, $\\frac{5}{8}$, $\\frac{1}{2}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q25",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Name the angle that measures 130°.",
+  "answer": "$\\angle EQB$",
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "protractor with rays QA, QB, QC, QD, QE",
+  "ocr_fixes": [
+   "protractor text noise removed"
+  ],
+  "checked_against_image": [
+   10,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q26",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Figure X and Y are 2 different geometric figures.\n\nWrite the letter representing the figure in the table below.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Prism"
+   },
+   {
+    "part": "b",
+    "text": "Pyramid"
+   }
+  ],
+  "answer": "(a) Y; (b) X",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Y",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "X",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "Figure X (pyramid) and Figure Y (prism)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11,
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q27",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Hazli bought a box of pencils that cost ＄4.70. He paid using 7 fifty-cent coins and some twenty-cent coins. How many twenty-cent coins did he use?",
+  "answer": "6",
+  "unit": "",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Hazli' per print; $ -> ＄"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q28",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph shows the number of bicycles sold by a shop from Monday to Saturday. Study the graph carefully and answer questions 28 and 29.\n\nWhat was the decrease in the number of bicycles sold from Friday to Saturday?",
+  "answer": "8",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of bicycles sold Monday to Saturday",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q29",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "On which day was the number of bicycles sold four times as many as that sold on Thursday?",
+  "answer": "Monday",
+  "unit": "",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "same line graph as Q28",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2024_P4_AiTong_EOY_Q28"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q30",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the symmetric figure with the dotted line as the line of symmetry.",
+  "answer": "Reflect the given part of the figure across the dotted vertical line (see figure)",
+  "unit": "",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with partial figure and vertical dotted line of symmetry",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13,
+   26
+  ],
+  "answer_check": "ok (answer is a drawing; key image checked)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q31",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The weighing scale shows the mass of a tray with 5 identical balls. The mass of the tray is 200 g. What is the mass of each ball?",
+  "answer": "56",
+  "unit": "g",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "weighing scale reading 480 g with tray and 5 balls",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q32",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, all lines meet at right angles. Find the perimeter of the figure.",
+  "answer": "118",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "L-shaped figure with sides 16, 18, 9, 32 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q33",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A group of children took part in a race. $\\frac{3}{8}$ of the participants were girls. There were 120 boys. How many girls were there?",
+  "answer": "72",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction read from image"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q34",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Thaddeus uses the letters in his name to form the pattern below.\n\nT H A D D E U S T H A D D E U S T ... ?  (1st ... 65th)\n\nWhat is the 65th letter in the pattern?",
+  "answer": "T",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "pattern read from image"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q35",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Bob jogged a total of 7.3 km from Monday to Friday. He jogged a total of 4.2 km on the first 3 days. He jogged the same distance on each of the remaining 2 days. What distance did Bob jog on Friday?",
+  "answer": "1.55",
+  "unit": "km",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q36",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 16,
+  "section": "C",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Box A, B and C are placed on a weighing balance. Box A has a mass of 44.5 kg. Box B is 31.6 kg heavier than Box A. What is the mass of Box C?",
+  "answer": "120.6",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "balance with boxes A and B on one side and C on the other",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q37",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 17,
+  "section": "C",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A square piece of paper ABCD is folded at a corner as shown below. $\\angle ECF = 26°$. Find $\\angle x$.",
+  "answer": "38",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD folded at corner D to F, angle ECF 26° and x",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q38",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Jerry had 5 kg of rice. He used $\\frac{3}{4}$ kg of it to prepare fried rice and another $\\frac{1}{6}$ kg of it to prepare chicken rice.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much rice did Jerry use altogether? [2]"
+   },
+   {
+    "part": "b",
+    "text": "How much rice did Jerry have left? Give your answer as a mixed number in its simplest form. [2]"
+   }
+  ],
+  "answer": "(a) $\\frac{11}{12}$ kg; (b) $4\\frac{1}{12}$ kg",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{11}{12}$",
+    "unit": "kg"
+   },
+   {
+    "part": "b",
+    "value": "$4\\frac{1}{12}$",
+    "unit": "kg"
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q39",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Devi and Hassan went shopping with the same amount of money. After Devi spent ＄180 and Hassan spent ＄78, Hassan had three times the amount of money left as Devi.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much more money did Devi spend than Hassan? [1]"
+   },
+   {
+    "part": "b",
+    "text": "How much money did Devi go shopping with? [3]"
+   }
+  ],
+  "answer": "(a) ＄102; (b) ＄231",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "102",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "231",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'(6b)' -> '(b)'; $ -> ＄"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q40",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is made up of 7 identical rectangles. The length of each rectangle is 10 cm.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the breadth of each rectangle. [2]"
+   },
+   {
+    "part": "b",
+    "text": "Find the area of the figure. [2]"
+   }
+  ],
+  "answer": "(a) 4 cm; (b) 280 cm²",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "4",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "280",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "5 vertical rectangles above 2 horizontal rectangles of length 10 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20,
+   27
+  ],
+  "answer_check": "ok (key working garbled: 5u=20 cm, u=4; area 14x20=280)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q41",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Vincent mixed 6.4 ℓ of blue paint with 7 ℓ of white paint. After he poured some of the paint into 1 large and 1 small empty tin, there was 2.15 ℓ of paint left. The volume of a large tin was five times as much as a small tin.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much paint did he mix altogether? [1]"
+   },
+   {
+    "part": "b",
+    "text": "How much paint was there in the small tin? Give your answer correct to 1 decimal place. [3]"
+   }
+  ],
+  "answer": "(a) 13.4 ℓ; (b) 1.9 ℓ",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "13.4",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "1.9",
+    "unit": "ℓ"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'6.4 @' -> '6.4 ℓ'; '7 ?' -> '7 ℓ'"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q42",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The pie chart shows the number of animals at a farm. There were 168 animals altogether. Half of the animals at the farm were cows.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many sheep were there in the farm? [2]"
+   },
+   {
+    "part": "b",
+    "text": "What fraction of the animals in the farm were horses? Express your answer in the simplest form. [2]"
+   }
+  ],
+  "answer": "(a) 42; (b) $\\frac{3}{28}$",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "42",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{3}{28}$",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart: Cows half, Ducks 1/7, Sheep right angle, Horses",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_AiTong_EOY_Q43",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Ai Tong",
+  "exam": "EOY",
+  "source": "(Ai Tong) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-AiTong.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "A shop sells T-shirts as shown below. Plain T-shirts are sold in packs of 3 and printed T-shirts are sold in packs of 2.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "John had some money. He bought 6 printed T-shirts and had no money left. How much money did he have at first? [2]"
+   },
+   {
+    "part": "b",
+    "text": "Mei had the same amount of money as John at first. What was the most number of plain T-shirts she could buy? [2]"
+   }
+  ],
+  "answer": "(a) ＄25.65; (b) 9",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "25.65",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "9",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "Printed T-shirts 2 for ＄8.55; Plain T-shirts 3 for ＄8",
+  "ocr_fixes": [
+   "'Ashop' spacing; $ -> ＄"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

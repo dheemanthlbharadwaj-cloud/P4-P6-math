@@ -1,0 +1,1582 @@
+[
+ {
+  "id": "2022_P4_PLMGS_EOY_Q01",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "42 thousands and 8 tens is the same as ______.",
+  "options": {
+   "1": "428",
+   "2": "4280",
+   "3": "42 008",
+   "4": "42 080"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q02",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shown is made up of identical triangles.\nWhat fraction of the figure is shaded?",
+  "options": {
+   "1": "$\\frac{4}{5}$",
+   "2": "$\\frac{4}{8}$",
+   "3": "$\\frac{4}{9}$",
+   "4": "$\\frac{5}{9}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "large triangle made of 9 identical small triangles, 4 shaded",
+  "ocr_fixes": [
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q03",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the number 85.76, the digit ______ is in the hundredths place.",
+  "options": {
+   "1": "5",
+   "2": "6",
+   "3": "7",
+   "4": "8"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q04",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure shown, ABCD is a square. Find $\\angle x$.",
+  "options": {
+   "1": "80°",
+   "2": "60°",
+   "3": "50°",
+   "4": "40°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD with two lines from C; 30 deg, x and 10 deg marked",
+  "ocr_fixes": [
+   "Q number lost; 'Zx' -> angle x"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q05",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "How many one-quarters are there in 3 wholes?",
+  "options": {
+   "1": "$\\frac{3}{4}$",
+   "2": "$1\\frac{1}{3}$",
+   "3": "12",
+   "4": "4"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number lost; options garbled"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q06",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which of the following is a factor of both 12 and 80?",
+  "options": {
+   "1": "10",
+   "2": "9",
+   "3": "6",
+   "4": "4"
+  },
+  "answer_key": "4",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number lost; '807' -> '80?'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q07",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the time taken by 4 boys to run 400 m.\nWho was the fastest runner?",
+  "options": {
+   "1": "Alan",
+   "2": "Bala",
+   "3": "Carl",
+   "4": "Dong Le"
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Time"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Alan 1 min 10 s, Bala 1 min 8 s, Carl 70 s, Dong Le 66 s",
+  "ocr_fixes": [
+   "'imin8gs' -> '1 min 8 s'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q08",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Peter bought one bottle of oil. He used $\\frac{2}{3}$ of the bottle of oil to fry some chicken wings and $\\frac{1}{12}$ of it to bake muffins. How much oil was left in the bottle?",
+  "options": {
+   "1": "$\\frac{1}{3}$",
+   "2": "$\\frac{1}{4}$",
+   "3": "$\\frac{3}{4}$",
+   "4": "$\\frac{7}{12}$"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number lost; fractions garbled"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q09",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The line graph shows the number of visitors who visited the Singapore Bird Park on Saturday from 11 a.m. to 5 p.m.\nIn which one-hour period did the number of visitors decrease the most?",
+  "options": {
+   "1": "12 p.m. to 1 p.m.",
+   "2": "1 p.m. to 2 p.m.",
+   "3": "3 p.m. to 4 p.m.",
+   "4": "4 p.m. to 5 p.m."
+  },
+  "answer_key": "1",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of number of visitors, 11 a.m. to 5 p.m.",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q10",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Express $7\\frac{3}{20}$ as a decimal.",
+  "options": {
+   "1": "7.3",
+   "2": "7.32",
+   "3": "7.15",
+   "4": "7.015"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q11",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Joshua went for a movie which started at 20 30. The movie ended at 23 15. How long was the movie?",
+  "options": {
+   "1": "2 h 15 min",
+   "2": "2 h 45 min",
+   "3": "3 h 15 min",
+   "4": "3 h 45 min"
+  },
+  "answer_key": "2",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q12",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure below is made up of 2 identical rectangles. What is the area of the figure?",
+  "options": {
+   "1": "96 cm$^2$",
+   "2": "64 cm$^2$",
+   "3": "48 cm$^2$",
+   "4": "32 cm$^2$"
+  },
+  "answer_key": 1,
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "two identical rectangles overlapping at a corner; 8 cm and 4 cm marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed): each rectangle is 4 cm by 12 cm (8 cm shown + 4 cm shared edge), area 2 x 48 = 96 cm2; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q13",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Miss Tan conducted a survey to find out the number of hours her pupils slept at night. The bar graph below shows the results of the survey conducted.\nHow many students slept less than 8 hours?",
+  "options": {
+   "1": "35",
+   "2": "24",
+   "3": "18",
+   "4": "11"
+  },
+  "answer_key": "2",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of number of students by hours slept (6 to 10 hours)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q14",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "How many letters in the following word have at least one line of symmetry?\nSHINE",
+  "options": {
+   "1": "5",
+   "2": "2",
+   "3": "3",
+   "4": "4"
+  },
+  "answer_key": "3",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "the word SHINE in capital letters",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q15",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Round ＄83.62 to the nearest ten dollars.",
+  "options": {
+   "1": "＄80",
+   "2": "＄83",
+   "3": "＄84",
+   "4": "＄90"
+  },
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Money"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'ten dollar' kept as printed"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q16",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Study the shape pattern below. Which shape is found in the 115th position?",
+  "options": {
+   "1": "star",
+   "2": "heart",
+   "3": "crescent moon",
+   "4": "sun"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "repeating pattern of star, heart, moon, moon, sun",
+  "ocr_fixes": [
+   "options are pictures; described in words"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q17",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Round 35 620 to the nearest hundred.",
+  "answer": "35 600",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q18",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write $\\frac{17}{4}$ as a mixed number.",
+  "answer": "$4\\frac{1}{4}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q19",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "0.68",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 0.6 to 0.7 with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q20",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 10,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following numbers from the smallest to the greatest.\n3902, 3092, 3920",
+  "answer": "3092, 3902, 3920",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q21",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, name the two angles that are greater than 90°.",
+  "answer": "$\\angle r$ and $\\angle u$",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "point with several rays and angles q, r, s, t, u marked",
+  "ocr_fixes": [
+   "answer blanks '2 and Z' -> angle blanks"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q22",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$\\frac{3}{5}-\\frac{2}{10}=$ ______",
+  "answer": "$\\frac{2}{5}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q22 text lost in OCR; read from image"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q23",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$7.2-0.45=$ ______",
+  "answer": "6.75",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q24",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 11,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the remainder when 4013 is divided by 6?",
+  "answer": "5",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'4' read as separate comma"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q25",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange the following fractions from the greatest to the smallest.\n$\\frac{2}{3}$, $\\frac{1}{2}$, $\\frac{5}{6}$",
+  "answer": "$\\frac{5}{6}$, $\\frac{2}{3}$, $\\frac{1}{2}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q26",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The area of a rectangle is 48 cm$^2$. The length of the rectangle is 8 cm. What is the breadth of the rectangle?",
+  "answer": "6",
+  "unit": "cm",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'cm?' -> 'cm$^2$'"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q27",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "When a number with 1 decimal place is rounded to the nearest whole number, the answer is 89.\n(a) What is the greatest possible number?\n(b) What is the smallest possible number?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the greatest possible number?"
+   },
+   {
+    "part": "b",
+    "text": "What is the smallest possible number?"
+   }
+  ],
+  "answer": "(a) 89.4; (b) 88.5",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "89.4",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "88.5",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q28",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the number of boys and girls in two Primary 4 classes who wear or do not wear spectacles.\n(a) How many boys from both classes wear spectacles?\n(b) How many girls from Primary 4A do not wear spectacles?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many boys from both classes wear spectacles?"
+   },
+   {
+    "part": "b",
+    "text": "How many girls from Primary 4A do not wear spectacles?"
+   }
+  ],
+  "answer": "(a) 21; (b) 12",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "21",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "12",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "table of boys/girls wearing or not wearing spectacles for 4A and 4B with totals 42 and 41",
+  "ocr_fixes": [
+   "table values read from image; 'gins' -> 'girls'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q29",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a rectangle. $\\angle$ADE = $\\angle$EDF = $\\angle$FDC. Find $\\angle$ADE.",
+  "answer": "30",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with lines DE and DF dividing angle D into three angles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q30",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The square grid shows different locations in a school.\n(a) In which direction is the Science Lab from the Hall?\n(b) Mary is standing at Point X, facing the Canteen. She makes a 90° turn anti-clockwise. Where will she be facing after making the turn?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "In which direction is the Science Lab from the Hall?"
+   },
+   {
+    "part": "b",
+    "text": "Mary is standing at Point X, facing the Canteen. She makes a 90° turn anti-clockwise. Where will she be facing after making the turn?"
+   }
+  ],
+  "answer": "(a) North; (b) Field",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "North",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Field",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with Music Room, Hall, Science Lab, Mary (X), Canteen, Library, Field and a north arrow pointing right",
+  "ocr_fixes": [
+   "'tum' -> 'turn'"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok (reviewed): north arrow points right so Science Lab (right of Hall) is North; facing Canteen (down-left) then 90 deg anticlockwise faces down-right = Field; key agrees",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q31",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The perimeter of a square is 72 cm. What is the area of the square?",
+  "answer": "324",
+  "unit": "cm$^2$",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q32",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Mrs Tan took 15 minutes to walk home from the supermarket. She left the supermarket at 1.50 p.m. What time did she reach home? Express the time using the 24-hour clock.",
+  "answer": "14 05",
+  "topic_primary": "Time",
+  "topics": [
+   "Time"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q33",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Bobby had some muffins.\nThe graph below shows the number of muffins sold by Bobby in 4 days.\n$\\frac{3}{4}$ of the total muffins were sold on Monday, Tuesday and Thursday. How many muffins were sold on Wednesday?",
+  "answer": "30",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of muffins sold Monday to Thursday (Wednesday bar missing)",
+  "ocr_fixes": [
+   "fraction garbled"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q34",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the least number of squares needed to be shaded so that the line AB is a line of symmetry for the figure?",
+  "answer": "4",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with partly shaded squares and line AB",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed): mirror of the shaded squares in AB gives 4 more squares needed; key 4",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q35",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the drawing of Square QRST and label the Point T.",
+  "answer": "(square drawn; see answer key page 25)",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with points Q and R",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q36",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 36,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Javier has a rectangular paper measuring 31 cm by 15 cm as shown below. He wants to cut out small squares measuring 2 cm by 2 cm from the piece of rectangular paper. What is the greatest number of small squares that Javier can cut out?",
+  "answer": "105",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 31 cm by 15 cm with a 2 cm by 2 cm square shown",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q37",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 18,
+  "section": "C",
+  "question_no": 37,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Shop X sold 4 times as many cars as Shop Y. Shop Y sold twice as many cars as Shop Z. Shop Z sold 602 fewer cars than Shop X.\n(a) How many cars did Shop Z sell?\n(b) How many cars did the three shops sell altogether?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many cars did Shop Z sell?"
+   },
+   {
+    "part": "b",
+    "text": "How many cars did the three shops sell altogether?"
+   }
+  ],
+  "answer": "(a) 86; (b) 946",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "86",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "946",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q38",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 19,
+  "section": "C",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Belicia mixed 1.43 ℓ of orange syrup with 8 ℓ of water to make an orange drink. The orange drink was then poured into 7 identical jugs.\n(a) How many litres of orange drink were there in total?\n(b) How many litres of orange drink were there in each jug? Round your answer to 2 decimal places.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many litres of orange drink were there in total?"
+   },
+   {
+    "part": "b",
+    "text": "How many litres of orange drink were there in each jug? Round your answer to 2 decimal places."
+   }
+  ],
+  "answer": "(a) 9.43 ℓ; (b) 1.35 ℓ",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "9.43",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "1.35",
+    "unit": "ℓ"
+   }
+  ],
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'8 £ of water' -> '8 ℓ of water'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q39",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 20,
+  "section": "C",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Jamie read $\\frac{2}{9}$ of a book on Monday, $\\frac{1}{3}$ of the book on Tuesday and the remaining pages on Wednesday. She read 25 more pages on Tuesday than on Monday.\n(a) What fraction of the book did she read on Wednesday?\n(b) How many pages were there in the book?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the book did she read on Wednesday?"
+   },
+   {
+    "part": "b",
+    "text": "How many pages were there in the book?"
+   }
+  ],
+  "answer": "(a) $\\frac{4}{9}$; (b) 225",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{4}{9}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "225",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q40",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 21,
+  "section": "C",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Use the information below to answer question 40.\nDazzle Zoological Gardens Ticket Prices: 1 Adult: ＄(hidden) each; 1 child: ＄7.50 each.\nMr. and Mrs. Lee brought their 5 children to Dazzle Zoological Gardens. They paid ＄67.50 in total for their tickets.\n(a) How much did the tickets for 5 children cost?\n(b) Find the cost of 1 adult ticket.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much did the tickets for 5 children cost?"
+   },
+   {
+    "part": "b",
+    "text": "Find the cost of 1 adult ticket."
+   }
+  ],
+  "answer": "(a) ＄37.50; (b) ＄15",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "37.50",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "15",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "ticket price sign: adult price hidden, child ＄7.50",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q41",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 22,
+  "section": "C",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Rectangle ABCD is made up of 4 identical rectangles. The perimeter of the shaded rectangle is 48 cm.\n(a) What is the area of the shaded rectangle?\n(b) What is the perimeter of rectangle ABCD?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the area of the shaded rectangle?"
+   },
+   {
+    "part": "b",
+    "text": "What is the perimeter of rectangle ABCD?"
+   }
+  ],
+  "answer": "(a) 108 cm$^2$; (b) 84 cm",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "108",
+    "unit": "cm$^2$"
+   },
+   {
+    "part": "b",
+    "value": "84",
+    "unit": "cm"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD made of one tall shaded rectangle and three stacked rectangles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q42",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 23,
+  "section": "C",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The table below shows the number of dots and arrows used in each figure to form each figure.\n(a) Complete the table for Figure 6.\n(b) Which figure would have a total of 43 dots?\n(c) How many arrows would be used for Figure 20?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the table for Figure 6."
+   },
+   {
+    "part": "b",
+    "text": "Which figure would have a total of 43 dots?"
+   },
+   {
+    "part": "c",
+    "text": "How many arrows would be used for Figure 20?"
+   }
+  ],
+  "answer": "(a) 13 dots, 36 arrows; (b) Figure 21; (c) 400",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "13 dots, 36 arrows",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Figure 21",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "400",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "Figures 1-4 made of dots and arrows, with a table (dots 3, 5, 7, 9; arrows 1, 4, 9, 16)",
+  "ocr_fixes": [
+   "'ints spat' garbled; sentence reconstructed"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok (reviewed): dots = 2n+1 (13), arrows = n x n (36); 2n+1 = 43 gives Figure 21; Figure 20 has 20 x 20 = 400 arrows; key agrees",
+  "confidence": "high"
+ },
+ {
+  "id": "2022_P4_PLMGS_EOY_Q43",
+  "grade": "P4",
+  "year": "2022",
+  "school": "Paya Lebar Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Paya Lebar Methodist Girls') (EOY) (2022)",
+  "source_pdf": "2022-P4-Maths-EOY-PLMGS.pdf",
+  "source_pdf_page": 24,
+  "section": "C",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Poppy paid ＄375 for 4 similar watches and 5 similar headphones. Melody paid ＄160 less for 2 similar watches and 3 similar headphones.\n(a) What was the cost of 2 similar watches and 3 similar headphones?\n(b) What was the cost of a headphone?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the cost of 2 similar watches and 3 similar headphones?"
+   },
+   {
+    "part": "b",
+    "text": "What was the cost of a headphone?"
+   }
+  ],
+  "answer": "(a) ＄215; (b) ＄55",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "215",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "55",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

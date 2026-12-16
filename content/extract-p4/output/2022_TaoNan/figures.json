@@ -1,0 +1,187 @@
+{
+ "2022_P4_TaoNan_EOY_Q03": {
+  "bbox": [
+   480,
+   2070,
+   1300,
+   2395
+  ],
+  "page": 1,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q06": {
+  "bbox": [
+   1140,
+   2190,
+   1620,
+   2850
+  ],
+  "page": 2,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q07": {
+  "bbox": [
+   1102,
+   430,
+   1694,
+   914
+  ],
+  "size": [
+   592,
+   484
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   309,
+   1102
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_TaoNan_EOY_Q08": {
+  "bbox": [
+   1240,
+   1320,
+   2010,
+   2060
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q15": {
+  "bbox": [
+   520,
+   1130,
+   1780,
+   1560
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": [
+   [
+    1690,
+    1490,
+    1780,
+    1560
+   ]
+  ]
+ },
+ "2022_P4_TaoNan_EOY_Q19": {
+  "bbox": [
+   480,
+   900,
+   1320,
+   1790
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q22": {
+  "bbox": [
+   520,
+   500,
+   1280,
+   1050
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q23": {
+  "bbox": [
+   500,
+   1450,
+   1330,
+   2270
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q28": {
+  "bbox": [
+   400,
+   720,
+   2150,
+   2050
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P4_TaoNan_EOY_Q30": {
+  "bbox": [
+   644,
+   750,
+   1690,
+   1167
+  ],
+  "size": [
+   1046,
+   417
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   396,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2022_P4_TaoNan_EOY_Q38": {
+  "bbox": [
+   404,
+   471,
+   1310,
+   1044
+  ],
+  "size": [
+   906,
+   573
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   307,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2022_P4_TaoNan_EOY_Q40": {
+  "bbox": [
+   385,
+   455,
+   1670,
+   1558
+  ],
+  "size": [
+   1285,
+   1103
+  ],
+  "whited_words": [
+   "|"
+  ],
+  "ink_regions": 8,
+  "column_x": null,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   314,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q01",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In 5 475 830, what is the value of the digit 7?",
+    "options": {
+      "1": "70",
+      "2": "700",
+      "3": "7000",
+      "4": "70 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q02",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following fractions is the greatest?",
+    "options": {
+      "1": "$\\frac{1}{7}$",
+      "2": "$\\frac{1}{5}$",
+      "3": "$\\frac{1}{3}$",
+      "4": "$\\frac{1}{9}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction options re-read from page image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q03",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Write $\\frac{2}{25}$ as a decimal.",
+    "options": {
+      "1": "0.08",
+      "2": "0.225",
+      "3": "0.8",
+      "4": "2.25"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction re-read from page image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q04",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which one of the following is likely to be the height of the classroom door?",
+    "options": {
+      "1": "2100 m",
+      "2": "210 m",
+      "3": "21 m",
+      "4": "2.1 m"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number missing in OCR",
+      "option 4 '24m' -> '2.1 m'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q05",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following lines below is a line of symmetry of the figure?",
+    "options": {
+      "1": "AB",
+      "2": "CD",
+      "3": "EF",
+      "4": "GH"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "figure with four marked lines AB, CD, EF, GH",
+    "ocr_fixes": [
+      "Q number missing in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): pattern is mirror-symmetric left/right about the vertical line GH; not symmetric top/bottom (CD) or about the diagonals; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q06",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the area of triangle ABC as shown in the figure?",
+    "options": {
+      "1": "64 cm²",
+      "2": "80 cm²",
+      "3": "88 cm²",
+      "4": "128 cm²"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC with BC 16 cm, height 8 cm, AC 10 cm, CD 6 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q07",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A machine can print 8 posters in 1 minute. At this rate, how many posters can it print in 2 hours?",
+    "options": {
+      "1": "16",
+      "2": "480",
+      "3": "960",
+      "4": "1600"
+    },
+    "answer_key": "3",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q08",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The bar graph below shows the number of bicycles sold in a shop from February to May.\nHow many bicycles were sold in March?",
+    "options": {
+      "1": "42",
+      "2": "44",
+      "3": "48",
+      "4": "54"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of bicycles sold February to May",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q09",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value when 375 000 is divided by 6000?",
+    "options": {
+      "1": "6.25",
+      "2": "62.5",
+      "3": "625",
+      "4": "6250"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q10",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "How many eighths are there in $3\\frac{3}{4}$?",
+    "options": {
+      "1": "13",
+      "2": "15",
+      "3": "26",
+      "4": "30"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 3",
+      "mixed number re-read from page image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q11",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Benjamin used 20 000 cm³ of liquid cement to make similar bricks as shown below. How many such bricks can Benjamin get?",
+    "options": {
+      "1": "22",
+      "2": "23",
+      "3": "222",
+      "4": "223"
+    },
+    "answer_key": "1",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "brick 15 cm by 6 cm by 10 cm",
+    "ocr_fixes": [
+      "'20 000 cm' -> '20 000 cm³'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q12",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There was a sale at a bakery with information as shown in the poster below.\nSALE! 20% discount for the 2nd cake!\nUsual price for 1 cake: ＄30\nHow much did Nicole pay for 2 cakes during the sale?",
+    "options": {
+      "1": "＄24",
+      "2": "＄36",
+      "3": "＄48",
+      "4": "＄54"
+    },
+    "answer_key": "4",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "sale poster: 20% discount for the 2nd cake, usual price ＄30",
+    "ocr_fixes": [
+      "Q number read as 42"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q13",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The airmail rates to two countries are shown below.\n | China | New Zealand\nFirst 20 g | ＄0.80 | ＄1.40\nEvery additional 10 g | ＄0.25 | ＄0.35\nDavid sent a letter weighing 34 g to China and a letter weighing 10 g to New Zealand by airmail. How much did he pay altogether?",
+    "options": {
+      "1": "＄1.65",
+      "2": "＄2.45",
+      "3": "＄2.70",
+      "4": "＄2.80"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "airmail rates table",
+    "ocr_fixes": [
+      "Q number read as 143",
+      "table rebuilt as text"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q14",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Devi was supposed to multiply a number by 300. Instead, she multiplied the number by 30. The difference between her answer and the actual answer is 67.5. What is the number?",
+    "options": {
+      "1": "7.5",
+      "2": "6.75",
+      "3": "0.25",
+      "4": "0.225"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q15",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The average height of some boys is 124 cm. When 3 girls, with a total height of 324 cm, are included, the average height of the children becomes 118 cm. How many children are there altogether?",
+    "options": {
+      "1": "10",
+      "2": "8",
+      "3": "6",
+      "4": "5"
+    },
+    "answer_key": "2",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q16",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the volume of the cube shown below?",
+    "answer": "64",
+    "unit": "cm³",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cube with edge 4 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q17",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "In the figure below, PQ and RS are straight lines. Which two angles are equal?",
+    "answer": "∠w and ∠x",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "crossing lines PQ and RS forming two triangles with angles u, v, w, x, y, z",
+    "ocr_fixes": [
+      "'Inthe' -> 'In the'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q18",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Kelly needed 2 cups of sugar to make 12 fruit tarts. She wanted to bake 30 such fruit tarts. How many cups of sugar would she need?",
+    "answer": "5",
+    "unit": "cups",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q19",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "The bar graph below shows the test scores for a group of pupils.\nHow many pupils scored 8 marks and above?",
+    "answer": "16",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of number of pupils by test score 5 to 10",
+    "ocr_fixes": [
+      "'helow' -> 'below'"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q20",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "The diagram below shows the seating plan of a classroom.\nWho is sitting north-west of Ali?",
+    "answer": "John",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "seating plan grid with names Gary, John, Chris, Sam, Nic, Ali, Ling, Helen, May",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q21",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 140 $\\div$ 5 − (2 + 8) $\\times$ 2.",
+    "answer": "8",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operators re-read from OCR '140 + 5 ~ (2 + 8) x 2'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q22",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the sum of $2\\frac{5}{6}$ and $\\frac{3}{4}$?\nGive your answer as a mixed number in the simplest form.",
+    "answer": "$3\\frac{7}{12}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions re-read from page image",
+      "key OCR '2543.32' garbled; solved 3 7/12"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok (reviewed): 2 10/12 + 9/12 = 2 19/12 = 3 7/12; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q23",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Lester started doing his homework at 14 25 and completed it at 17 05. He took a 30-minute break in between. How long did he spend doing his homework?",
+    "answer": "2 h 10 min",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'/6' stray mark removed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q24",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The diagram below shows the distances between different attractions at an amusement park.\nDora took the shortest route to walk from the ticket booth to Magic Land. Find the distance she walked in km.",
+    "answer": "2.05",
+    "unit": "km",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "map of an amusement park with distances 650 m, 0.5 km, 0.97 km, 1 km 80 m",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q25",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What are the missing numbers in the boxes?\n☐A : 4 : 5 = 27 : ☐B : 45",
+    "answer": "3; 36",
+    "answer_parts": [
+      {
+        "part": "A",
+        "value": "3",
+        "unit": ""
+      },
+      {
+        "part": "B",
+        "value": "36",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q26",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Alex receives ＄5 for his pocket money every day.\nThe table below shows the amount of pocket money he spent each day from Monday to Friday.\nDay | Monday | Tuesday | Wednesday | Thursday | Friday\nAmount Alex spent | ＄3.80 | ＄2.50 | ＄4 | ＄4.30 | ＄2\nAlex saves what is left of his pocket money each day. On which day did he save the most?",
+    "answer": "Friday",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "table of amounts spent Monday to Friday",
+    "ocr_fixes": [
+      "table rebuilt as text"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q27",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Tan bought some vegetables at the market. She tore the receipt accidentally.\nABC Vegetable Stall, 12 October 2021\nCauliflower ＄2.7_\nCarrots ＄1._\nTotal\nChange\nEach of the statements below is either true, false or not possible to tell from the information given. For each statement, put a tick (✓) to indicate your answer.\nStatement | True | False | Not possible to tell\nThe least possible total amount Mrs Tan spent was ＄3.70.\nMrs Tan gave the cashier ＄10 and received a change of ＄5.10.",
+    "answer": "True; False",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "torn receipt and true/false table",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed): least total 2.70+1.00=3.70 so True; $10-$5.10 = $4.90 but the most she could spend is 2.79+1.99 = 4.78, so False; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q28",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jane stacked 8 unit cubes and glued them together to form the solid below.\n(a) The top view of the solid is shown below. Mark a cross (X) on the face that is not drawn correctly.\n(b) One of the faces in the side view of the solid is missing. Draw the missing face to complete the side view of the solid.",
+    "answer": "(a) cross (X) on the left cell of the middle row of the 3-row by 2-column top view; (b) draw one square on top of the right-hand column so that column is 3 squares high (left column 2 high, middle 1 high)",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 8 cubes with top, front and side views",
+    "ocr_fixes": [
+      "answer is a drawing"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): answer-key picture read directly from the scan: X in 2nd row, left cell; extra square above the right-hand stack; consistent with the solid whose tallest stack is 3 cubes",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q29",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A total of 127 people were in a queue to collect their TraceTogether tokens. There are at least 3 women between any 2 men. What is the greatest possible number of men in the queue?",
+    "answer": "32",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'TraceTogetner' -> 'TraceTogether'"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok (127 = 31 groups of 4 + 3, men at positions 1, 5, 9, ... give 32)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q30",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, XYZ and LMN are triangles. ZLX, XMY and ZNY are straight lines. Find ∠a + ∠b + ∠c + ∠d + ∠e + ∠f.",
+    "answer": "360",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles XYZ and LMN with angles a to f marked",
+    "ocr_fixes": [
+      "'Zat+tZb+ Zo+ Zd+ Zer Zf' -> '∠a + ∠b + ∠c + ∠d + ∠e + ∠f'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q31",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$\\frac{1}{3}$ of a number is 45. What is 40% of the number?",
+    "answer": "54",
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 numbered 31 (PDF holds Paper 1 then Paper 2)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q32",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There were 13 sweets in a packet. Mrs Fong bought a few packets of such sweets. After giving 3 sweets to each of her 27 students, she still had 10 sweets left. How many packets of sweets did she buy?",
+    "answer": "7",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q33",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Lijie has some empty big bottles and 9 empty small bottles. The capacity of the big bottle is 2 ℓ and the capacity of the small bottle is 0.75 ℓ. A total of 28.75 ℓ of water is needed to completely fill up all the bottles. How many big bottles does Lijie have?",
+    "answer": "11",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q3",
+      "'22' -> '2 ℓ', '2' after 0.75 -> 'ℓ'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q34",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ben bought 2 bags of garden soil and a bag of compost for his garden.\nSoil: 2.5 kg (each bag)\nCompost: 75 g\nHe used up all the three bags to make some potting mix. He poured the potting mix equally into 5 flowering pots. How much potting mix was in each flowering pot? Give your answer in kg.",
+    "answer": "1.015",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "bags of soil (2.5 kg) and compost (75 g)",
+    "ocr_fixes": [
+      "Paper 2 Q4",
+      "'soii' -> 'soil'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q35",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the charges for water consumption.\nFirst 40 m³ | ＄1.21 per m³\nEvery additional m³ | ＄1.52 per m³\nMr Li's family used 50 m³ of water for the month. How much must Mr Li pay?",
+    "answer": "63.60",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "water charges table",
+    "ocr_fixes": [
+      "Paper 2 Q5",
+      "table rebuilt as text"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q36",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the square grid below, one side of the triangle XYZ has been drawn.\n(a) Complete triangle XYZ by drawing 2 more lines in the grid. ∠XYZ = 90° and XY = YZ.\n(b) Circle the word that describes ∠YXZ correctly. ∠YXZ is a/an ( acute / right / obtuse ) angle.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Complete triangle XYZ by drawing 2 more lines in the grid. ∠XYZ = 90° and XY = YZ."
+      },
+      {
+        "part": "b",
+        "text": "Circle the word that describes ∠YXZ correctly. ∠YXZ is a/an ( acute / right / obtuse ) angle."
+      }
+    ],
+    "answer": "(a) Z is 6 squares to the right of Y and 6 squares down from Y, so Z is on the vertical line through X, 12 squares below X; draw YZ (a diagonal) and the vertical line XZ; (b) acute",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Z is 6 squares right and 6 squares down from Y (directly below X, 12 squares below X); draw line YZ and vertical line XZ",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "acute",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with one side XY of triangle drawn",
+    "ocr_fixes": [
+      "Paper 2 Q6"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): XY goes 6 right and 6 up from Y; the perpendicular equal side goes 6 right and 6 down; key figure shows the same triangle; angle YXZ = 45 degrees so acute",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q37",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Stella had some stickers at first. She gave $\\frac{2}{9}$ of her stickers to her brother and $\\frac{1}{6}$ of her stickers to her best friend. After that, her mother gave her another 10 stickers. She had 87 stickers in the end. How many stickers did Stella have at first?",
+    "answer": "126",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q7",
+      "fractions inferred from key (87-10=77, 77 ÷ 11 × 18); '1/6' read from garbled OCR"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok (reviewed): given away 2/9+1/6 = 7/18, left 11/18; 87-10 = 77 = 11/18 so 1/18 = 7, total 126; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q38",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mrs Goh gave some money to her three children, Albert, Benny and Carl in the ratio 2 : 9 : 5. Benny received ＄308 more than Albert. How much did Mrs Goh give to her children altogether?",
+    "answer": "704",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q8"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q39",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The usual price of a laptop is ＄2450. Jun Hao bought it at a discount of 30%.\n30% discount! Laptop, Usual Price: ＄2450\nJun Hao had to pay a GST of 7% on the discounted price of the laptop. How much was the GST?",
+    "answer": "120.05",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "poster: 30% discount, laptop, usual price ＄2450",
+    "ocr_fixes": [
+      "Paper 2 Q9"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q40",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "ABCD is a rectangular piece of paper. Corners C and D are folded upwards as shown below. ∠CFG = 23° and ∠DFE = 16°.\n(a) Find ∠CGF.\n(b) Find ∠DFC.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠CGF."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠DFC."
+      }
+    ],
+    "answer": "67 °; 102 °",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "67",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "102",
+        "unit": "°"
+      }
+    ],
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular paper with corners C and D folded up",
+    "ocr_fixes": [
+      "Paper 2 Q10"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): (a) angle C = 90 so CGF = 180-90-23 = 67; (b) DFC = 180-16-16-23-23 = 102; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q41",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "White and grey squares are used to form the figures as shown below.\n(a) How many grey squares are there in Figure 8?\n(b) How many white squares are there in Figure 15?\n(c) Which figure will have 120 white squares?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many grey squares are there in Figure 8?"
+      },
+      {
+        "part": "b",
+        "text": "How many white squares are there in Figure 15?"
+      },
+      {
+        "part": "c",
+        "text": "Which figure will have 120 white squares?"
+      }
+    ],
+    "answer": "16; 64; 29",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "16",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "64",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "29",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1-3 of grey squares in a row with white squares around them",
+    "ocr_fixes": [
+      "Paper 2 Q11"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q42",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Bala saved some money in the form of 20¢, 50¢ and ＄1 coins. There was an equal number of 50¢ and ＄1 coins. The number of 50¢ coins was twice as many as the number of 20¢ coins. The difference in the value of 50¢ coins and ＄1 coins was ＄12.\n(a) How many 50¢ coins did he have?\n(b) How much did he save in total?\n(c) After exchanging some of his ＄1 coins for 20¢ coins, he had an equal number of ＄1 coins and 20¢ coins. How many 20¢ coins did he have in the end?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many 50¢ coins did he have?"
+      },
+      {
+        "part": "b",
+        "text": "How much did he save in total?"
+      },
+      {
+        "part": "c",
+        "text": "After exchanging some of his ＄1 coins for 20¢ coins, he had an equal number of ＄1 coins and 20¢ coins. How many 20¢ coins did he have in the end?"
+      }
+    ],
+    "answer": "24; 38.40 ＄; 22",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "24",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "38.40",
+        "unit": "＄"
+      },
+      {
+        "part": "c",
+        "value": "22",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q12"
+    ],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q43",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "WQY is an isosceles triangle. WY = WQ. PQR is a right-angled triangle and ∠PRQ = 34°. WPQ, RYQ, WXY and PXR are straight lines.\n(a) Find ∠QWY.\n(b) Find ∠PXY.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find ∠QWY."
+      },
+      {
+        "part": "b",
+        "text": "Find ∠PXY."
+      }
+    ],
+    "answer": "68 °; 158 °",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "68",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "158",
+        "unit": "°"
+      }
+    ],
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles WQY and PQR with lines WPQ, RYQ, WXY, PXR",
+    "ocr_fixes": [
+      "Paper 2 Q13"
+    ],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q44",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The graph below shows the height of a plant from March to July.\n(a) The table below shows the increase in the height of the plant when compared to the previous month. Complete the table below.\nApril | May | June | July | August\n2 | 10 | ______ | ______ | 6\n(b) What was the height of the plant in August?\n(c) What was the average height of the plant from March to July?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "The table below shows the increase in the height of the plant when compared to the previous month. Complete the table below.\nApril | May | June | July | August\n2 | 10 | ______ | ______ | 6"
+      },
+      {
+        "part": "b",
+        "text": "What was the height of the plant in August?"
+      },
+      {
+        "part": "c",
+        "text": "What was the average height of the plant from March to July?"
+      }
+    ],
+    "answer": "June 8, July 18; 58 cm; 28.4 cm",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "June 8, July 18",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "58",
+        "unit": "cm"
+      },
+      {
+        "part": "c",
+        "value": "28.4",
+        "unit": "cm"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of plant height March to July (14, 16, 26, 34, 52 cm)",
+    "ocr_fixes": [
+      "Paper 2 Q14",
+      "table rebuilt from page image"
+    ],
+    "checked_against_image": [
+      27,
+      33
+    ],
+    "answer_check": "ok (key (c) written 28 in OCR; computed (14+16+26+34+52) ÷ 5 = 28.4)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q45",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the figure below, PQRS is a rectangle with a perimeter of 84 cm. PU, PR, TU and TR are straight lines. The length of PQ is twice the length of QR.\n(a) What is the area of rectangle PQRS?\n(b) Given that the area of triangle TRU is 91 cm², find the area of triangle SPU.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the area of rectangle PQRS?"
+      },
+      {
+        "part": "b",
+        "text": "Given that the area of triangle TRU is 91 cm², find the area of triangle SPU."
+      }
+    ],
+    "answer": "392 cm²; 105 cm²",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "392",
+        "unit": "cm²"
+      },
+      {
+        "part": "b",
+        "value": "105",
+        "unit": "cm²"
+      }
+    ],
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle PQRS with T on PQ, U on SR, shaded triangle SPU",
+    "ocr_fixes": [
+      "Paper 2 Q15",
+      "'PORS' -> 'PQRS'"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q46",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "A box of pies cost ＄15 while a box of muffins cost ＄17. Each box contained either 4 pies or 3 muffins. Mrs Silva bought the same number of pies and muffins. She paid ＄207 more for the muffins. How many boxes of pies did she buy?",
+    "answer": "27",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q16",
+      "'$4 5' -> '＄15'"
+    ],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_MahaBodhi_EOY_Q47",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Maha Bodhi",
+    "exam": "EOY",
+    "source": "(Maha Bodhi) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-MahaBodhi.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "At a carnival, the children were put into two groups.\n$\\frac{2}{3}$ of Group A were boys and $\\frac{3}{5}$ of Group B were girls.\nGroup B had twice as many children as Group A.\nThere were 26 fewer boys in Group A than Group B.\n(a) What fraction of the total number of children at the carnival were boys? Give your answer in the simplest form.\n(b) What was the total number of children at the carnival?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the total number of children at the carnival were boys? Give your answer in the simplest form."
+      },
+      {
+        "part": "b",
+        "text": "What was the total number of children at the carnival?"
+      }
+    ],
+    "answer": "$\\frac{22}{45}$; 585",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{22}{45}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "585",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q17",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

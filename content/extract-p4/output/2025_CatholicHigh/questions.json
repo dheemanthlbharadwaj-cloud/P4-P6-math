@@ -1,0 +1,1572 @@
+[
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q01",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number 56 780, which digit is in the tens place?",
+    "options": {
+      "1": "5",
+      "2": "6",
+      "3": "7",
+      "4": "8"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok (reviewed): tens digit of 56 780 is 8 = option 4; the printed key (3) belongs to a different option order, so the solved answer is used",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q02",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following are the numbers arranged from the smallest to the greatest?\n1053  1305  1035",
+    "options": {
+      "1": "1053  1035  1305",
+      "2": "1035  1053  1305",
+      "3": "1305  1053  1035",
+      "4": "1035  1305  1053"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "box with numbers 1053 1305 1035",
+    "ocr_fixes": [
+      "option 1 '4305' -> '1305'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok (reviewed): smallest to greatest is 1035, 1053, 1305 = option 2; key (4) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q03",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a multiple of both 4 and 7?",
+    "options": {
+      "1": "11",
+      "2": "24",
+      "3": "56",
+      "4": "63"
+    },
+    "answer_key": "3",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'«11' -> '11'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q04",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following mixed numbers is represented by A in the number line shown?",
+    "options": {
+      "1": "$2\\frac{1}{4}$",
+      "2": "$2\\frac{3}{4}$",
+      "3": "$3\\frac{1}{4}$",
+      "4": "$3\\frac{3}{4}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 2 to 3 in quarters, arrow A at first quarter",
+    "ocr_fixes": [
+      "Q number and options read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (reviewed): between 2 and 3 there are 4 equal gaps and A is at the first tick = 2 1/4 = option 1; key (2) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q05",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "$10.76 \\times 8 =$ ______",
+    "options": {
+      "1": "18.76",
+      "2": "80.76",
+      "3": "86.08",
+      "4": "94.08"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (reviewed): 10.76 x 8 = 86.08 = option 3; the printed key digit does not match the option list",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q06",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the square grid below, which line is parallel to AE?",
+    "options": {
+      "1": "BD",
+      "2": "CE",
+      "3": "DA",
+      "4": "ED"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A,B,C,D,E and lines",
+    "ocr_fixes": [
+      "'fo' -> 'to'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed): AE goes 4 across and 2 down; BD goes 2 across and 1 down, so BD is parallel to AE = option 1; key (2) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q07",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The number of pens in a shop is 4 times the number of rulers. There are 480 more pens than rulers in the shop. How many pens and rulers are there in the shop?",
+    "options": {
+      "1": "160",
+      "2": "800",
+      "3": "1920",
+      "4": "2400"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q08",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Timothy and Zachary bought 2350 stickers altogether. Timothy bought 80 stickers more than Zachary. How many stickers did Timothy buy?",
+    "options": {
+      "1": "1135",
+      "2": "1215",
+      "3": "2270",
+      "4": "2430"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option 2 '1245' -> '1215' (image)"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q09",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are ★ ?",
+    "options": {
+      "1": "$\\frac{3}{5}$",
+      "2": "$\\frac{5}{3}$",
+      "3": "$\\frac{3}{8}$",
+      "4": "$\\frac{5}{8}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 8 shapes: 5 stars and 3 crosses",
+    "ocr_fixes": [
+      "star symbol garbled, read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (reviewed): 5 stars out of 8 shapes = 5/8 = option 4; key (1) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q10",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Tan bought 3 pizzas. She ate half of a pizza and gave $\\frac{1}{4}$ of a pizza to her daughter. How much pizza had Mrs Tan left?",
+    "options": {
+      "1": "$\\frac{1}{4}$",
+      "2": "$\\frac{3}{4}$",
+      "3": "$2\\frac{1}{4}$",
+      "4": "$2\\frac{3}{4}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as '10.' on separate line"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q11",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "There are 126 sheep and cows in a farm altogether. $\\frac{7}{9}$ of the animals are cows. How many sheep are there?",
+    "options": {
+      "1": "14",
+      "2": "28",
+      "3": "70",
+      "4": "98"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 41",
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (reviewed): sheep = 2/9 of 126 = 28 = option 2; key (3) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q12",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The breadth of a rectangular piece of paper is 8 cm. Its perimeter is 96 cm. What is the length of the piece of paper?",
+    "options": {
+      "1": "12 cm",
+      "2": "40 cm",
+      "3": "80 cm",
+      "4": "88 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'reclangular' -> 'rectangular'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q13",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of 4 identical squares, placed side by side. The area of the figure is 144 cm². What is the length of one such square?",
+    "options": {
+      "1": "6 cm",
+      "2": "9 cm",
+      "3": "24 cm",
+      "4": "36 cm"
+    },
+    "answer_key": "1",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "row of 4 squares with side marked ?",
+    "ocr_fixes": [
+      "'cm?' -> 'cm²'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q14",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Alice had more storybooks than Ben at first. After Alice gave 14 storybooks to Ben, she had 29 more storybooks than him. How many more storybooks did Alice have than Ben at first?",
+    "options": {
+      "1": "15",
+      "2": "43",
+      "3": "57",
+      "4": "72"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question text recovered from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q15",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "1 ring file cost twice as much as 1 notepad. Danny paid ＄10.80 for 1 such ring file and 2 such notepads. Find the cost of 1 such notepad.",
+    "options": {
+      "1": "＄2.70",
+      "2": "＄3.60",
+      "3": "＄5.40",
+      "4": "＄7.20"
+    },
+    "answer_key": "1",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok (reviewed): ring file = 2 notepads, so 4 notepad costs = 10.80, 1 notepad = 2.70 = option 1; key (2) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q16",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The following figures are drawn in a square grid. Which of the following figures has a line of symmetry?",
+    "options": {
+      "1": "(figure 1)",
+      "2": "(figure 2)",
+      "3": "(figure 3)",
+      "4": "(figure 4)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "four shaded figures on square grids; (1) is an L-shape of 3 squares, symmetric about a diagonal",
+    "ocr_fixes": [
+      "Q number read as 46",
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (reviewed): figure 1 (L-shaped 3 squares) has a diagonal line of symmetry; figures 2, 3, 4 have none; key (3) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q17",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following represents a prism?",
+    "options": {
+      "1": "(triangular pyramid)",
+      "2": "(pyramid)",
+      "3": "(cone)",
+      "4": "(triangular prism)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four solids drawn in perspective",
+    "ocr_fixes": [
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q18",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the favourite snack of some boys and girls at a party. There was an equal number of boys and girls at the party. Each child chose only 1 favourite snack.\nSnacks | Boys | Girls\nPopcorn Chicken | 20 | 12\nCake | 6 | 15\nBurger | ? | 7\nHow many boys liked burger?",
+    "options": {
+      "1": "7",
+      "2": "8",
+      "3": "34",
+      "4": "68"
+    },
+    "answer_key": "2",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table of snacks by boys and girls",
+    "ocr_fixes": [
+      "'Popcom' -> 'Popcorn'"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q19",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 10,
+    "section": "A",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table shows the number of fruits sold at a shop in a week.\nFruit | Apple | Mango | Pear | Orange\nNumber | 30 | 20 | 12 | 38\nWhich of the following pie charts best represents the table?",
+    "options": {
+      "1": "(pie chart 1)",
+      "2": "(pie chart 2)",
+      "3": "(pie chart 3)",
+      "4": "(pie chart 4)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table plus four pie charts",
+    "ocr_fixes": [
+      "Q number printed as 18 by OCR, is 19",
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok (reviewed): 30/100 = 108 degrees apple, 20% = 72 mango, 12% = 43 pear, 38% = 137 orange; pie chart 4 has about 110, 70, 40, 140; key (1) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q20",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 11,
+    "section": "A",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not a net of a cube?",
+    "options": {
+      "1": "(net 1)",
+      "2": "(net 2)",
+      "3": "(net 3)",
+      "4": "(net 4)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four nets of 6 squares",
+    "ocr_fixes": [
+      "options are pictures"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (reviewed): net 4 has two squares stacked under the second square of a row of four, so they overlap when folded; nets 1, 2, 3 fold into cubes; key (2) is for another option order",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q21",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write forty thousand and eleven in numerals.",
+    "answer": "40011",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q22",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write 8 thousandths as a decimal.",
+    "answer": "0.008",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'thousandihs' -> 'thousandths'"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q23",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{4}{5} + \\frac{9}{10}$?\nExpress your answer as a mixed number.",
+    "answer": "$1\\frac{7}{10}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression read from image"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q24",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{3}{4}$ as a decimal.",
+    "answer": "0.75",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q25",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $3\\frac{3}{7}$ as an improper fraction.",
+    "answer": "$\\frac{24}{7}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number read from image"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q26",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some factors of 32 are 1, 2, 8 and 32. What are the other two factors of 32?",
+    "answer": "4 and 16",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "4 and 16",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q27",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the difference in value between 6.3 and 0.81.",
+    "answer": "5.49",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q28",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange these fractions in decreasing order.\n$\\frac{1}{2}$, $\\frac{5}{6}$, $\\frac{5}{9}$",
+    "answer": "$\\frac{5}{6}$, $\\frac{5}{9}$, $\\frac{1}{2}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q29",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABCD is a square. Find $\\angle x$.",
+    "answer": "50",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABCD with two lines from D making 18 degrees and 22 degrees",
+    "ocr_fixes": [
+      "'2x' -> '∠x'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q30",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the missing number in the number pattern below.\n2628, 2828, 2808, 3008, ______, 3188, 3168, 3368",
+    "answer": "2988",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'2808' etc. checked in image"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q31",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A number has 2 decimal places. It is 4.0 when rounded to the nearest tenth. What is the greatest possible value of that number?",
+    "answer": "4.04",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Amnumber' -> 'A number'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q32",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Joseph is 3 times as heavy as Alice. Alice weighs 35.5 kg. What is the total mass of Joseph and Alice?",
+    "answer": "142",
+    "unit": "kg",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'35,5' -> '35.5'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q33",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Asher gave ＄7 to 4 children. Each child received an equal amount of money. How much money did each child receive?",
+    "answer": "1.75",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'recelved' -> 'received'"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q34",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of identical squares. Line XY is the line of symmetry. Shade two more squares to make the figure symmetric.",
+    "answer": "(drawing) With columns 1-7 from the left and rows 1-7 from the top: shade the square in column 4, row 5 and the square in column 6, row 5 (the mirror images in XY of the shaded squares at column 5, row 4 and column 5, row 6).",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "7 by 7 grid with diagonal line XY and shaded squares",
+    "ocr_fixes": [
+      "'Line XY' read from image"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok (reviewed): reflecting about XY leaves exactly these two squares unshaded; matches key sketch",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q35",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "PQ is one side of a square. Complete the square by drawing the other three sides in the square grid below.",
+    "answer": "(drawing) Grid points counted from the left and from the top: P(1,3), Q(4,1). From Q go 2 right and 3 down to R(6,4); from P go 2 right and 3 down to S(3,6); draw QR, RS and SP.",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with line segment PQ (3 across, 2 up)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok (reviewed): PQ is 3 right 2 up, so the perpendicular sides are 2 right 3 down; matches key sketch",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q36",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the area of the shaded figure below.",
+    "answer": "12",
+    "unit": "cm²",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter"
+    ],
+    "has_figure": true,
+    "figure_note": "shaded figure on a 1 cm grid",
+    "ocr_fixes": [
+      "'icm' -> '1 cm'"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "reviewed: key says 16, correct is 12 because the 4 middle full squares in each of 2 columns give 8 and the 8 half-square triangles at the sides give 4, total 12 cm2",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q37",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 37,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The pie chart shows the number of people who attended a food fair. Find the total number of people who attended the food fair.",
+    "answer": "120",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart with Boys 15 (one eighth), Men, Girls 45, Women",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q38",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 38,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle a$.",
+    "answer": "19",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle a drawn with two arms",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "reviewed: key says 30, measured about 18.6 degrees, answer 19 (accept 18 to 20); the key belongs to another version of the paper",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q39",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 39,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph shows the amount of candy sold over 6 months in a shop. Use the information provided to answer questions 39 and 40.\nDuring which 1-month period was the decrease in the amount of candy sold the least?",
+    "answer": "From March to April",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "From March to April",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph Jan 340, Feb 220, Mar 150, Apr 120, May 140, Jun 260 (kg)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "reviewed: key says April to May, but April to May is an increase; decreases are about 125 (Jan-Feb), 70 (Feb-Mar), 32 (Mar-Apr), so the smallest decrease is March to April",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q40",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 40,
+    "marks": 2,
+    "question_type": "short",
+    "question": "How much more candy did the shop sell in June than in February?",
+    "answer": "40",
+    "unit": "kg",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of candy sold (shared with Q39)",
+    "figure_ref": "2025_P4_CatholicHigh_EOY_Q39",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "reviewed: key says 80 kg, reading the graph June is about 255-260 and February about 215-220, so 40 kg more; key does not match this printed graph",
+    "confidence": "medium"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q41",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 20,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Linda, Mary and Nathan had a total of 264 stickers. Nathan had 24 more stickers than Mary. Linda had twice as many stickers as the total number of stickers Nathan and Mary had. How many more stickers did Linda have than Mary?",
+    "answer": "144",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q42",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 21,
+    "section": "C",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "There were some candies in a bag. Ethan took $\\frac{3}{8}$ of the candies, Fedrick took $\\frac{1}{3}$ of the candies and Germaine took the rest. Ethan took 12 more candies than Germaine.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the candies did Germaine take?"
+      },
+      {
+        "part": "b",
+        "text": "How many candies were there in the bag?"
+      }
+    ],
+    "answer": "(a) 7/24 (b) 144",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{7}{24}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "144",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q43",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 22,
+    "section": "C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In a shop, balloons are sold only in packets of 5 and 7. A packet of 5 heart-shaped balloons cost ＄3.20 and a packet of 7 round-shaped balloons cost ＄2.50.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Meagan bought 15 heart-shaped balloons. How much did she pay for the balloons?"
+      },
+      {
+        "part": "b",
+        "text": "David wants to buy 10 heart-shaped balloons and 22 round-shaped balloons. What is the least amount of money he need to pay for the balloons?"
+      }
+    ],
+    "answer": "(a) ＄9.60 (b) ＄16.40",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "9.60",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "16.40",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "picture of heart-shaped balloons 5 for ＄3.20 and round-shaped balloons 7 for ＄2.50",
+    "ocr_fixes": [
+      "'$3.26' -> '＄3.20'"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q44",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 23,
+    "section": "C",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "4 identical rectangular carpets are laid on a rectangular floor measuring 16 m by 10 m, leaving a border of 2 m around it. AB is the breadth of one such rectangular carpet.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the area of the rectangular floor not covered by the carpets."
+      },
+      {
+        "part": "b",
+        "text": "Find the breadth of the rectangular carpet."
+      }
+    ],
+    "answer": "(a) 88 m² (b) 3 m",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "88",
+        "unit": "m²"
+      },
+      {
+        "part": "b",
+        "value": "3",
+        "unit": "m"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "floor 16 m by 10 m with 4 carpets and 2 m border, AB marked",
+    "ocr_fixes": [
+      "'i9' etc. noise removed"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_CatholicHigh_EOY_Q45",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 24,
+    "section": "C",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The patterns below are made up of identical shaded squares and unshaded squares.\nFigure | Number of shaded squares | Number of unshaded squares | Total number of shaded squares and unshaded squares\n1 | 8 | 1 | 9\n2 | 12 | 4 | 16\n3 | 16 | 9 | 25\n4 |  |  | 36",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Fill in the table for Figure 4."
+      },
+      {
+        "part": "b",
+        "text": "What is the total number of shaded squares and unshaded squares for Figure 9?"
+      }
+    ],
+    "answer": "(a) shaded 20, unshaded 16 (b) 121",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "shaded 20, unshaded 16",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "121",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1 to 3 of square patterns and a table",
+    "ocr_fixes": [
+      "table read from image"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

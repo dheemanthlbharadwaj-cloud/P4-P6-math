@@ -1,0 +1,251 @@
+{
+ "2022_P5_Nanyang_EOY_Q07": {
+  "bbox": [
+   575,
+   645,
+   1925,
+   1752
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q08": {
+  "bbox": [
+   500,
+   800,
+   1615,
+   1550
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q09": {
+  "bbox": [
+   320,
+   2490,
+   1945,
+   3000
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q10": {
+  "bbox": [
+   620,
+   690,
+   1930,
+   1560
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q19": {
+  "bbox": [
+   700,
+   870,
+   1650,
+   1490
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q20": {
+  "bbox": [
+   715,
+   2270,
+   1650,
+   2620
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q21": {
+  "bbox": [
+   660,
+   980,
+   1910,
+   1440
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q23": {
+  "bbox": [
+   870,
+   575,
+   1330,
+   1072
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q24": {
+  "bbox": [
+   565,
+   1920,
+   1780,
+   2330
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q28": {
+  "bbox": [
+   585,
+   785,
+   1925,
+   2610
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": [
+   [
+    540,
+    1572,
+    1915,
+    1640
+   ]
+  ]
+ },
+ "2022_P5_Nanyang_EOY_Q29": {
+  "bbox": [
+   560,
+   720,
+   1815,
+   1150
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q33": {
+  "bbox": [
+   490,
+   627,
+   1965,
+   796
+  ],
+  "size": [
+   1475,
+   169
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   466,
+   1741
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_Nanyang_EOY_Q34": {
+  "bbox": [
+   640,
+   1900,
+   1555,
+   2325
+  ],
+  "page": 21,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q35": {
+  "bbox": [
+   830,
+   1230,
+   1345,
+   2000
+  ],
+  "page": 22,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q37": {
+  "bbox": [
+   630,
+   645,
+   1830,
+   1342
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q38": {
+  "bbox": [
+   602,
+   1164,
+   1962,
+   2188
+  ],
+  "size": [
+   1360,
+   1024
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 25,
+  "band": [
+   458,
+   2296
+  ],
+  "band_from": "text"
+ },
+ "2022_P5_Nanyang_EOY_Q42": {
+  "bbox": [
+   440,
+   835,
+   1885,
+   1285
+  ],
+  "page": 28,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q44": {
+  "bbox": [
+   815,
+   755,
+   1385,
+   1750
+  ],
+  "page": 30,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q45": {
+  "bbox": [
+   595,
+   670,
+   1840,
+   1320
+  ],
+  "page": 31,
+  "manual": true,
+  "whited": []
+ },
+ "2022_P5_Nanyang_EOY_Q47": {
+  "bbox": [
+   400,
+   640,
+   2050,
+   1722
+  ],
+  "page": 33,
+  "manual": true,
+  "whited": []
+ }
+}

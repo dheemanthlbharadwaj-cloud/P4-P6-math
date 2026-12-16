@@ -1,0 +1,98 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2021_CATHOLIC_P2_Q17",
+   "old": {
+    "question": "Mr Lee tries to cover a square floor with as many rectangular tiles of the same size as possible that will cover a pattern as shown. The tiles are either white or grey. (a) What is the greatest possible number of tiles that Mr Lee can use to cover the floor? (b) Of the greatest possible number of tiles that Mr Lee can use to cover the floor, how many of the tiles are grey?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_AiTong_P2_Q16",
+   "old": {
+    "question": "Three girls, Mabel, Candy and Lilian, had the same number of coins. Mabel had only twenty-cent coins. Candy and Lilian each had a mix of twenty-cent and one-dollar coins. Candy had 36 one-dollar coins while Lilian had 13 one-dollar coins. (a) Of the three girls, who had the least and who had the most amount of money? (b) Candy used half of her one-dollar coins and some of her twenty-cent coins to buy a book that cost ＄20.40. How many twenty-cent coins did Candy use? (c) What was the difference in the total value of Mabel and Lilian’s coins?",
+    "question_parts": [
+     {
+      "text": "(a) Of the three girls, who had the least and who had the most amount of money?",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "(b) Candy used half of her one-dollar coins and some of her twenty-cent coins to buy a book that cost ＄20.40. How many twenty-cent coins did Candy use?"
+     },
+     {
+      "text": "(c) What was the difference in the total value of Mabel and Lilian’s coins?",
+      "part": "c"
+     }
+    ],
+    "answer_parts": [
+     {
+      "value": null,
+      "fraction": null,
+      "symbol": "Least: Mabel; Most: Candy",
+      "part": "a",
+      "unit": null
+     },
+     {
+      "unit": null,
+      "part": "b",
+      "symbol": null,
+      "value": 12,
+      "fraction": null
+     },
+     {
+      "unit": null,
+      "part": "c",
+      "fraction": null,
+      "symbol": "＄10.40",
+      "value": null
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_Nanyang_P2_Q13",
+   "old": {
+    "question": "Some children sold cards for a fund-raising event. Each small card was sold at ＄5 and each big card was sold at ＄8. The table below shows the number of cards sold by three children. (a) Which of the three children in the table above collected the most money? What was the amount of money collected? (b) Bradley sold as many cards as Deepa but collected ＄15 less than her. How many small cards did Bradley sell?",
+    "question_parts": [
+     {
+      "text": "Which of the three children in the table above collected the most money? What was the amount of money collected?",
+      "part": "a"
+     },
+     {
+      "text": "Bradley sold as many cards as Deepa but collected ＄15 less than her. How many small cards did Bradley sell?",
+      "part": "b"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_CH_P2_15",
+   "old": {
+    "question_parts": [
+     {
+      "text": "Fill in the table for Figure 5.",
+      "part": "a"
+     },
+     {
+      "text": "Find the number of tiles for Figure 22.",
+      "part": "b"
+     },
+     {
+      "part": "c",
+      "text": "Which figure has a perimeter of 100 cm?"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  }
+ ]
+}

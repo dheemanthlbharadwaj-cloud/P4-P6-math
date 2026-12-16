@@ -1,0 +1,1636 @@
+[
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q01",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 2,
+    "section": "Section A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "73 thousands and 8 tens is the same as ______.",
+    "options": {
+      "1": "738",
+      "2": "7380",
+      "3": "73 008",
+      "4": "73 080"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'73.080' -> '73 080'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q02",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 2,
+    "section": "Section A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "13 845 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "13 800",
+      "2": "13 850",
+      "3": "13 900",
+      "4": "14 000"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'43 845' -> '13 845'",
+      "'13.800' -> '13 800'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q03",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 2,
+    "section": "Section A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "$7\\frac{4}{5} = \\frac{?}{5}$\n\nWhat is the missing number in the box?",
+    "options": {
+      "1": "28",
+      "2": "31",
+      "3": "35",
+      "4": "39"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number and box rebuilt from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q04",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 3,
+    "section": "Section A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are ◆ ?",
+    "options": {
+      "1": "$\\frac{4}{6}$",
+      "2": "$\\frac{4}{10}$",
+      "3": "$\\frac{6}{10}$",
+      "4": "$\\frac{6}{4}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box of 10 shapes: diamonds and stars",
+    "ocr_fixes": [
+      "'@' -> '◆'",
+      "fraction options rebuilt from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q05",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 3,
+    "section": "Section A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the number 45.67, the digit ______ is in the tenths place.",
+    "options": {
+      "1": "7",
+      "2": "6",
+      "3": "5",
+      "4": "4"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option (3) '8' -> '5'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q06",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 3,
+    "section": "Section A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Write $4\\frac{3}{20}$ as a decimal.",
+    "options": {
+      "1": "4.32",
+      "2": "4.3",
+      "3": "4.15",
+      "4": "4.015"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number garbled in OCR, read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q07",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 4,
+    "section": "Section A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Arrange these numbers from the smallest to the greatest.\n5709  5079  5790",
+    "options": {
+      "1": "5790 , 5709 , 5079",
+      "2": "5790 , 5079 , 5709",
+      "3": "5079 , 5709 , 5790",
+      "4": "5079 , 5790 , 5709"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'6790' -> '5790', '§790' -> '5790'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q08",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 4,
+    "section": "Section A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a multiple of both 3 and 4?",
+    "options": {
+      "1": "7",
+      "2": "9",
+      "3": "16",
+      "4": "24"
+    },
+    "answer_key": "4",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q09",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 4,
+    "section": "Section A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Beads are used to form a pattern as shown. How many beads will there be in Figure 6?",
+    "options": {
+      "1": "15",
+      "2": "20",
+      "3": "21",
+      "4": "28"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bead triangles Figure 1 to Figure 4 with 1, 3, 6, 10 beads",
+    "ocr_fixes": [
+      "Q9 text 'wil}' -> 'will'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q10",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 5,
+    "section": "Section A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the numbers when rounded to the nearest tenth becomes 82.3?",
+    "options": {
+      "1": "82.24",
+      "2": "82.34",
+      "3": "82.235",
+      "4": "82.354"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q11",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 5,
+    "section": "Section A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following decimals is closest in value to 0.5?",
+    "options": {
+      "1": "0.4",
+      "2": "0.6",
+      "3": "0.46",
+      "4": "0.56"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q12",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 5,
+    "section": "Section A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mrs Lee bought 9 similar packets of milk. After she used 6 packets of milk to make some cakes, she had 3.42 ℓ of milk left. How many litres of milk did she have at first?",
+    "options": {
+      "1": "6.84 ℓ",
+      "2": "10.26 ℓ",
+      "3": "11.58 ℓ",
+      "4": "13.68 ℓ"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'3.42 2' -> '3.42 ℓ'",
+      "options re-read from image (OCR 6842, 10.262, 14.582, 13.682)"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q13",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 6,
+    "section": "Section A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Similar balloons are tied on a pole and placed at an equal distance. Both ends of the pole are tied with balloons. The distance between two balloons is 1.65 m. What is the total distance between 8 balloons?",
+    "options": {
+      "1": "9.9 m",
+      "2": "11.55 m",
+      "3": "13.2 m",
+      "4": "14.85 m"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "pole with balloons, 1.65 m between two balloons, total ?",
+    "ocr_fixes": [
+      "'7.65 m' -> '1.65 m' (read from image)"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q14",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 6,
+    "section": "Section A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "ABCD is a rectangle. Find $\\angle x$.",
+    "options": {
+      "1": "10°",
+      "2": "30°",
+      "3": "70°",
+      "4": "80°"
+    },
+    "answer_key": "1",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with two lines from D making 20 and 60 degrees, x at the lower line",
+    "ocr_fixes": [
+      "'2x' -> '∠x'",
+      "option (1) '10°' read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q15",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 7,
+    "section": "Section A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Study the piece of folded paper.\n\nWhich symmetrical figure was cut out from it?",
+    "options": {
+      "1": "(figure 1)",
+      "2": "(figure 2)",
+      "3": "(figure 3)",
+      "4": "(figure 4)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "folded paper with a cut edge; four symmetrical figure options",
+    "ocr_fixes": [
+      "Q number read as 48"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q16",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 7,
+    "section": "Section A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jan has $\\frac{3}{4}$ m of cloth. She has $\\frac{1}{2}$ m more cloth than Helen. How much cloth do they have altogether?",
+    "options": {
+      "1": "$\\frac{1}{4}$ m",
+      "2": "1 m",
+      "3": "$1\\frac{1}{4}$ m",
+      "4": "2 m"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions rebuilt from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q17",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 8,
+    "section": "Section A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "How many minutes does it take for a minute hand of a clock to make $1\\frac{1}{4}$ turn round the clock?",
+    "options": {
+      "1": "45 min",
+      "2": "60 min",
+      "3": "75 min",
+      "4": "115 min"
+    },
+    "answer_key": "3",
+    "topic_primary": "Time",
+    "topics": [
+      "Time",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 47",
+      "'116 min' -> '115 min'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q18",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 8,
+    "section": "Section A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jenny was working from 11 10 to 13 05. How much time did she take to complete her work?",
+    "options": {
+      "1": "2 h 15 min",
+      "2": "2 h 05 min",
+      "3": "1 h 55 min",
+      "4": "1 h 15 min"
+    },
+    "answer_key": "3",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 48"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q19",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 8,
+    "section": "Section A",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The area of a square is 36 cm$^2$. What is the perimeter of the square?",
+    "options": {
+      "1": "6 cm",
+      "2": "24 cm",
+      "3": "36 cm",
+      "4": "72 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 49"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q20",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 9,
+    "section": "Section A",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The graph below shows the hourly sales at a departmental store on Saturday.\n\nDuring which one-hour interval had the greatest decrease in sales?",
+    "options": {
+      "1": "6 p.m. to 7 p.m.",
+      "2": "7 p.m. to 8 p.m.",
+      "3": "8 p.m. to 9 p.m.",
+      "4": "9 p.m. to 10 p.m."
+    },
+    "answer_key": "3",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of hourly sales in dollars, 5 p.m. to 10 p.m.",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q21",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 10,
+    "section": "Section B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the missing number in the number pattern below.\n14 000, 13 400, 12 800, 12 200, ______, 11 000",
+    "answer": "11 600",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'44000' -> '14 000'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q22",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 10,
+    "section": "Section B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two factors of 6 are 1 and 6. What are the other two factors of 6?",
+    "answer": "2 and 3",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q23",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 10,
+    "section": "Section B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the remainder when 1095 is divided by 9?",
+    "answer": "6",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q24",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 11,
+    "section": "Section B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $1 - \\frac{1}{8} - \\frac{1}{4}$.",
+    "answer": "$\\frac{5}{8}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression rebuilt from image"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q25",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 11,
+    "section": "Section B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write $2\\frac{3}{7}$ as an improper fraction.",
+    "answer": "$\\frac{17}{7}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number read from image"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q26",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 11,
+    "section": "Section B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express 0.6 as a fraction.",
+    "answer": "$\\frac{3}{5}$",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok (key writes 6/10 = 3/5)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q27",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 11,
+    "section": "Section B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 4.73 $\\times$ 8.",
+    "answer": "37.84",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as a7"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q28",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 12,
+    "section": "Section B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "7.21 − 5.38 =\nRound your answer to the nearest 1 decimal place.",
+    "answer": "1.8",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q29",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 12,
+    "section": "Section B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, one of the angles is a right angle. Name the angle.",
+    "answer": "Angle b",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with angles a, b, c, d marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q30",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 12,
+    "section": "Section B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle X$.",
+    "answer": "30",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle X formed by a horizontal line and a slanted line",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q31",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 13,
+    "section": "Section B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "David spent $\\frac{1}{5}$ of his money on a wallet and gave ＄90 to his mother. He had ＄104 left. How much money did he spend on the wallet?",
+    "answer": "48.50",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 34",
+      "'$' -> '＄'"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q32",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 13,
+    "section": "Section B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Doughnuts are sold in boxes of 6, 3 and 2. John bought exactly 119 doughnuts. What was the least number of boxes of each type of doughnuts John bought?",
+    "answer": "19 boxes of 6; 1 box of 3; 1 box of 2",
+    "unit": "",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "three boxes of doughnuts holding 6, 3 and 2",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q33",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 13,
+    "section": "Section B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Complete the symmetric figure below with line AB as the line of symmetry.",
+    "answer": "figure completed symmetrically about AB (see diagram)",
+    "unit": "",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with half a figure and vertical line of symmetry AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q34",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 14,
+    "section": "Section B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table describes the properties of different figures W, X, Y and Z. Which figure is most likely to be a rectangle?",
+    "answer": "W",
+    "unit": "",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "table of properties for figures W, X, Y, Z with ticks",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q35",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 14,
+    "section": "Section B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure is made up of a square ABEF and a rectangle BCDE. The area of the square is 16 cm$^2$. What is the area of the figure ACDF?",
+    "answer": "68",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABEF joined to rectangle BCDE, BC = 13 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q36",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 14,
+    "section": "Section B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the perimeter of the following figure.",
+    "answer": "90",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "staircase-shaped figure with sides 7 cm, 6 cm, 7 cm, 20 cm, 25 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q37",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 15,
+    "section": "Section B",
+    "question_no": 37,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The plan of the garden is shown in the square grid.\n(a) In which direction is the pond from the tree?\n(b) May is in the garden. She stands at a location south-east of the statue and west of a bench. Cross out (×) in the square where May is standing.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "In which direction is the pond from the tree?"
+      },
+      {
+        "part": "b",
+        "text": "May is in the garden. She stands at a location south-east of the statue and west of a bench. Cross out (×) in the square where May is standing."
+      }
+    ],
+    "answer": "North; square marked with a cross (see diagram)",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "North",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "square marked with a cross (see diagram)",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "garden plan on a square grid with statue, pond, bench, tree and north arrow",
+    "ocr_fixes": [
+      "a/b parts restored"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (compass directions; part b is a marking task)",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q38",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 16,
+    "section": "Section B",
+    "question_no": 38,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph shows the amount of rainfall over 8 months.\n\nWhich months had the same amount of rainfall?",
+    "answer": "January, June and July",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of rainfall (cm) Jan to Aug",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q39",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 16,
+    "section": "Section B",
+    "question_no": 39,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of marbles that 4 children have. Some numbers are missing in the table.\n\nSandy, Matt and Elena have the same total number of marbles. How many red marbles does Matt have?",
+    "answer": "19",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table of blue, red and total marbles for Sandy, Russell, Elena, Matt with missing entries",
+    "ocr_fixes": [
+      "Q number read as Tne"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q40",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 17,
+    "section": "Section B",
+    "question_no": 40,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of problem sums solved by each pupil in a group. Part of the table is covered by an ink blot. There were 35 pupils who solved 2 or more problem sums.\n\nNumber of problem sums: 0, 1, 2, 3, 4\nNumber of pupils: 7, 6, 20, (covered), (covered)\n\nEach of the statements is either true or false from the information given. For each statement, put a tick to indicate your answer.\n1. 7 pupils did not solve any problem sums.\n2. The number of pupils who solved 3 problem sums is equal to the number of pupils who solved 4 problem sums.\n3. There were 67 pupils in the group altogether.",
+    "answer": "True; False; False",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "1",
+        "value": "True",
+        "unit": ""
+      },
+      {
+        "part": "2",
+        "value": "False",
+        "unit": ""
+      },
+      {
+        "part": "3",
+        "value": "False",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of problem sums solved with ink blot, and a True/False tick table",
+    "ocr_fixes": [
+      "statements listed in order"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q41",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 18,
+    "section": "Section C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a concert, $\\frac{3}{10}$ of the audience are women and $\\frac{1}{5}$ of the audience are men. The rest of the audience are children.\n(a) What fraction of the audience are children? [Leave your answer in the simplest form]\n(b) There are 180 more children than women. How many women and men are there altogether?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the audience are children? [Leave your answer in the simplest form]"
+      },
+      {
+        "part": "b",
+        "text": "There are 180 more children than women. How many women and men are there altogether?"
+      }
+    ],
+    "answer": "$\\frac{1}{2}$; 450",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{1}{2}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "450",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions rebuilt from image"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q42",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 19,
+    "section": "Section C",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Andy, Ben and Cindy share ＄1900 altogether. Ben has ＄145 more than Cindy. Cindy has twice as much money as Andy.\n(a) How much money does Andy have?\n(b) Find the total amount of money Ben and Cindy have.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much money does Andy have?"
+      },
+      {
+        "part": "b",
+        "text": "Find the total amount of money Ben and Cindy have."
+      }
+    ],
+    "answer": "351; 1549",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "351",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "1549",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q43",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 20,
+    "section": "Section C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A bottle had some amount of milk at first. Peter drank $\\frac{1}{4}$ ℓ of milk in the morning and $\\frac{1}{5}$ ℓ of milk in the afternoon.\n(a) How many litres of milk did Peter drink in total?\n(b) Peter had $\\frac{3}{5}$ ℓ of milk at first. What was the amount of milk left in the bottle?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many litres of milk did Peter drink in total?"
+      },
+      {
+        "part": "b",
+        "text": "Peter had $\\frac{3}{5}$ ℓ of milk at first. What was the amount of milk left in the bottle?"
+      }
+    ],
+    "answer": "$\\frac{9}{20}$; $\\frac{3}{20}$",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{9}{20}$",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{3}{20}$",
+        "unit": "ℓ"
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions rebuilt from image",
+      "'2e' -> 'ℓ'"
+    ],
+    "checked_against_image": [
+      20,
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q44",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 21,
+    "section": "Section C",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mr Tan had an equal number of apples and oranges. After giving 48 apples and 36 oranges to Mr Lim, the oranges left was three times the number of apples left.\n(a) How many apples did Mr Tan have at first?\n(b) How many oranges were left?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many apples did Mr Tan have at first?"
+      },
+      {
+        "part": "b",
+        "text": "How many oranges were left?"
+      }
+    ],
+    "answer": "54; 18",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "54",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "18",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21,
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2023_P4_PeiHwa_EOY_Q45",
+    "grade": "P4",
+    "year": "2023",
+    "school": "Pei Hwa Presbyterian",
+    "exam": "EOY",
+    "source": "(Pei Hwa Presbyterian) (EOY) (2023)",
+    "source_pdf": "2023-P4-Maths-EOY-PeiHwa.pdf",
+    "source_pdf_page": 22,
+    "section": "Section C",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table below shows the start time of each of Jean's activities every Sunday.\n\nTime | Activity\n08 00 | Wake up and wash up\n08 15 | Breakfast\n08 50 | Art and Craft\n10 50 | Watch TV\n? | Play computer games\n13 25 | Lunch\n(a) Jean spent 90 minutes on computer games before having lunch. What time did she start playing? Express the time using the 12-hour clock. Draw a timeline to represent the situation.\n(b) During the Art and Craft activity, Jean formed a figure by pasting 2 identical square papers over one another as shown. Find the total area of the figure formed.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Jean spent 90 minutes on computer games before having lunch. What time did she start playing? Express the time using the 12-hour clock. Draw a timeline to represent the situation."
+      },
+      {
+        "part": "b",
+        "text": "During the Art and Craft activity, Jean formed a figure by pasting 2 identical square papers over one another as shown. Find the total area of the figure formed."
+      }
+    ],
+    "answer": "11.55 a.m.; 175",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "11.55 a.m.",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "175",
+        "unit": "cm$^2$"
+      }
+    ],
+    "topic_primary": "Time",
+    "topics": [
+      "Time",
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "table of start times; two overlapping squares of side 10 cm with 5 cm offsets",
+    "ocr_fixes": [
+      "'410 50' -> '10 50'"
+    ],
+    "checked_against_image": [
+      22,
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "2022_P5_AiTong_EOY_Q01",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $(100 + 250 \\div 10) \\times 3$.",
+    "options": {
+      "1": "105",
+      "2": "175",
+      "3": "325",
+      "4": "375"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'+' before 10 read as ÷ from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q02",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following numbers when rounded to the nearest hundred becomes 61 400?",
+    "options": {
+      "1": "61 349",
+      "2": "61 449",
+      "3": "61 450",
+      "4": "61 495"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q03",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "How many sixths are there in $4\\frac{5}{6}$?",
+    "options": {
+      "1": "29",
+      "2": "26",
+      "3": "15",
+      "4": "5"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q04",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following is not equal to $\\frac{1}{2}$?",
+    "options": {
+      "1": "$\\frac{1}{3} + \\frac{1}{6}$",
+      "2": "$\\frac{1}{4} + \\frac{3}{8}$",
+      "3": "$\\frac{1}{5} + \\frac{3}{10}$",
+      "4": "$\\frac{3}{7} + \\frac{1}{14}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q05",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value of X in the scale below?",
+    "options": {
+      "1": "5.04",
+      "2": "5.02",
+      "3": "5.2",
+      "4": "5.4"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "scale 4.8, 4.9, 5.0 with arrow X just past 5.0",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed): 5.0 at tick 0, ticks every 0.02, X is 2 ticks right = 5.04; key 1",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q06",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "A typist can type 160 words in 5 minutes. At this rate, how long does the typist take to type 320 words?",
+    "options": {
+      "1": "10 minutes",
+      "2": "2 minutes",
+      "3": "32 minutes",
+      "4": "64 minutes"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q07",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the missing number in the box? $7 : \\square = 3 : 15$",
+    "options": {
+      "1": "19",
+      "2": "21",
+      "3": "24",
+      "4": "35"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options (1)19 (2)21 (3)24 (4)35 read from image"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q08",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Four letters P, E, A, and R are shown below. How many of the letters has/have a line of symmetry?",
+    "options": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "2",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "outline letters P E A R",
+    "ocr_fixes": [
+      "'&' -> 'E'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q09",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, AF, BD and CE are straight lines. $\\angle AFE = 43^\\circ$. $\\angle AFB$ is a right angle. Find $\\angle CFD$.",
+    "options": {
+      "1": "47°",
+      "2": "137°",
+      "3": "133°",
+      "4": "129°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "three lines through F with angles",
+    "ocr_fixes": [
+      "option (1) '444°' -> 47° (guess)"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (reviewed): DFE=90-43=47, CFD=180-47=133; key 3",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q10",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the area of triangle ABC?",
+    "options": {
+      "1": "90 cm²",
+      "2": "108 cm²",
+      "3": "120 cm²",
+      "4": "240 cm²"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle ABC, AC 9 cm, CB 20 cm, AB 24 cm, altitude from C 10 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q11",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The ratio of the cost of an eraser to the cost of a pen is 2 : 5. A ruler costs twice as much as the eraser. What is the ratio of the cost of the ruler to the cost of the eraser to the total cost of the three items?",
+    "options": {
+      "1": "2 : 4 : 5",
+      "2": "4 : 2 : 5",
+      "3": "2 : 4 : 11",
+      "4": "4 : 2 : 11"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 41",
+      "options read from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q12",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The average mass of four boys is 52 kg. The masses of Cameron and James are shown in the table below. Leon and Zach are of the same mass each. What is the total mass of Zach and Cameron?",
+    "options": {
+      "1": "55 kg",
+      "2": "92 kg",
+      "3": "97 kg",
+      "4": "110 kg"
+    },
+    "answer_key": "3",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "table Cameron 42 kg, James 56 kg, Leon ?, Zach ?",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q13",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jovan had a piece of rectangular paper and folded it along the dotted line as shown below. Find $\\angle y$.",
+    "options": {
+      "1": "117°",
+      "2": "126°",
+      "3": "144°",
+      "4": "153°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "paper folded along dotted line, 63 degree angle and y",
+    "ocr_fixes": [
+      "options read from image"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q14",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which one of the figures below shows that 40% of the figure is shaded?",
+    "options": {
+      "1": "Figure A",
+      "2": "Figure B",
+      "3": "Figure C",
+      "4": "Figure D"
+    },
+    "answer_key": "3",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "four shaded grids A to D",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q15",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, a rectangular glass box is filled with some 1-cm cubes. What is the volume of the rectangular glass box?",
+    "options": {
+      "1": "8 cm³",
+      "2": "12 cm³",
+      "3": "33 cm³",
+      "4": "45 cm³"
+    },
+    "answer_key": "4",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "glass box partly filled with 1-cm cubes",
+    "ocr_fixes": [
+      "'4-cm cubes' -> '1-cm cubes' read from image"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q16",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Express 1.3 ℓ in litres and millilitres.",
+    "answer": "1 ℓ 300 mℓ",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "1 ℓ 300 mℓ",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q17",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $0.32 \\times 40$.",
+    "answer": "12.8",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q18",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{5}{6} - \\frac{4}{9}$. Give your answer in the simplest form.",
+    "answer": "$\\frac{7}{18}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q19",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Mr Muthu bought 1 plush toy. He had to pay 7% GST. How much did Mr Muthu pay for the plush toy inclusive of GST? (The plush toy is priced 1 for ＄20.)",
+    "answer": "21.40",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "picture of plush toy with sign '1 for $20'",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q20",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Express $\\frac{3}{8}$ as a decimal.",
+    "answer": "0.375",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q21",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 3 identical rectangles. The area of the figure is 24 cm². What is the perimeter of the figure?",
+    "answer": "20",
+    "unit": "cm",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle made of 3 identical rectangles",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q22",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Theo is making some cookies based on this cookie recipe. He makes 8 cookies each time. Mini chocolate cookies (Makes 8 cookies): 90 g flour, 100 g sugar, 40 g cocoa powder. He has 600 g of flour, 420 g of sugar and 280 g of cocoa powder. How many cookies can Theo make at most?",
+    "answer": "32",
+    "unit": "cookies",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "recipe box: 90 g flour, 100 g sugar, 40 g cocoa powder",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q23",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 13,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Joash stacked 12 unit cubes to form the solid below. Draw the front view and the top view of the solid on the grids below.",
+    "answer": "Front view: left column 3 squares high, middle column 1 square high, right column 2 squares high (all sitting on one base row). Top view: left column of 4 squares, plus a 2-square column on the right, joined to the left column by 1 square in the second row",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 12 unit cubes with views and dotted grids",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13,
+      35
+    ],
+    "answer_check": "reviewed: drawing; description read from the key's drawn grids",
+    "confidence": "medium",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q24",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The time Janet spends on her piano, dance and swimming lessons is in the ratio of 5 : 4 : 3. She spends 8 hours on all these enrichment lessons. How much time does she spend on her dance lesson? Leave your answer as a mixed number.",
+    "answer": "$2\\frac{2}{3}$",
+    "unit": "h",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q25",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure, PQRS is a rhombus. Find $\\angle y$.",
+    "answer": "22",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus PQRS with diagonals/lines, 120 and 104 degrees, y",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14,
+      36
+    ],
+    "answer_check": "ok (reviewed): triangle with 120 -> 60, 16 deg at R; angle QRP=(180-104)/2=38; y=38-16=22; key 22",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q26",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Tan baked a cake. She gave $\\frac{1}{3}$ of the cake to Shirley. Then she gave $\\frac{1}{6}$ of the remaining cake to Peter. What fraction of the cake was Mrs Tan left with?",
+    "answer": "$\\frac{5}{9}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q27",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the charges of an inline skates rental shop. RENTAL CHARGES: For the first 30 minutes ＄4. For every subsequent $\\frac{1}{2}$ hour or part thereof ＄2.50. Elaine and Alicia each rented a pair of inline skates for 3.5 hours. How much did they have to pay altogether?",
+    "answer": "38",
+    "unit": "＄",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "rental charges table",
+    "ocr_fixes": [
+      "table read from image"
+    ],
+    "checked_against_image": [
+      15,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q28",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Deena had 20 fewer stamps than Joey at first. Deena gave 12 of her stamps to Joey. Joey now has 3 times as many stamps as Deena. How many stamps did Deena have at first?",
+    "answer": "34",
+    "unit": "stamps",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q29",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ABC is a straight line. $\\angle ABD$ is $149^\\circ$ and $\\angle EBC$ is $118^\\circ$. Find $\\angle EBD$.",
+    "answer": "87",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "straight line ABC with rays BE and BD",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q30",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Two 1-cm grids are shown below. Triangle A is drawn on the grid. Draw a right-angled triangle with the same area as triangle A on the second grid below.",
+    "answer": "Triangle A has base 4 cm and height 3 cm (area 6 cm2). Any right-angled triangle of area 6 cm2, e.g. legs 3 cm and 4 cm (or 2 cm and 6 cm), on grid points",
+    "unit": "",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "two 1-cm grids, triangle A on the first",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17,
+      36
+    ],
+    "answer_check": "reviewed: drawing; key shows a right triangle with legs 3 and 4 grid units",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q31",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Patricia has 0.35 kg of flour. Mary has 0.68 kg more flour than Patricia. How much flour do they have altogether?",
+    "answer": "1.38",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q32",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "After Patrick spent ＄6 on a meal, he had ＄24 left. What percentage of his money did he spend?",
+    "answer": "20",
+    "unit": "%",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ to ＄"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q33",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mdm Koh paid ＄266 for 8 swimming lessons. She paid the same amount for each lesson. At this rate, how much would she need to pay for 6 lessons only?",
+    "answer": "199.50",
+    "unit": "＄",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "＄286 -> ＄266 (key: 266 ÷ 8 = 33.25)"
+    ],
+    "checked_against_image": [
+      21,
+      37
+    ],
+    "answer_check": "ok (reviewed): 266/8x6 = 199.50; key P2 Q3 $199.50",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q34",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A shop opens daily for the time shown in the table below. Opening hours: 8.30 am to 12.30 pm; 2 pm to 4.45 pm; 5.30 pm to 9 pm. How many hours and minutes is the shop open each day?",
+    "answer": "10 h 15 min",
+    "unit": "h min",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of opening hours",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q35",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, all lines meet at the right angles. What is the perimeter of the figure below?",
+    "answer": "82",
+    "unit": "m",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "rectilinear figure with sides 20 m and 21 m",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      22,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q36",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure, ABCD is a trapezium and BCDE is a rhombus. AE = ED. $\\angle AED = 128^\\circ$. Find $\\angle ADC$.",
+    "answer": "154",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "trapezium ABCD with rhombus BCDE inside",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q37",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A wooden plank is sawed into two parts. The first part is 3.75 m long. It is 1.38 m longer than the second part. How long was the wooden plank before it was sawed?",
+    "answer": "6.12",
+    "unit": "m",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q38",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "There were 147 children and some adults at a carnival. $\\frac{2}{3}$ of the adults were men and the rest were women. $\\frac{2}{9}$ of the people at the carnival were women. How many people were at the carnival?",
+    "answer": "441",
+    "unit": "people",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      24,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q39",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, RSTU is a parallelogram. RS = RV and $\\angle SRV = 46^\\circ$.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Name an angle that has the same size as $\\angle STU$."
+      },
+      {
+        "part": "b",
+        "text": "Find $\\angle RVU$."
+      }
+    ],
+    "answer": "(a) $\\angle SRU$; (b) 113°",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\angle SRU$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "113",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram RSTU with point V on SU",
+    "ocr_fixes": [
+      "angle symbols restored"
+    ],
+    "checked_against_image": [
+      25,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q40",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "David used 60 blue tiles, 48 red tiles and 24 green tiles to design a project.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the ratio of the number of blue tiles to the number of red tiles to the total number of tiles that he used for the project. Give your answer in its simplest form."
+      },
+      {
+        "part": "b",
+        "text": "David designed another project using blue, red and green tiles in the same ratio as above. He used a total of 792 tiles. How many green tiles did he use?"
+      }
+    ],
+    "answer": "(a) 5 : 4 : 11; (b) 144",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "5 : 4 : 11",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "144",
+        "unit": "green tiles"
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'to design project. a' as printed (missing 'a')"
+    ],
+    "checked_against_image": [
+      26,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q41",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Aisha, Belle and Carl baked an average of 128 cupcakes. Aisha and Belle baked an average of 126 cupcakes. Belle and Carl baked an average of 115 cupcakes. How many cupcakes did Belle bake?",
+    "answer": "98",
+    "unit": "cupcakes",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27,
+      37
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q42",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a sports carnival, cups of Milo were distributed from a Milo van to students. The line graph shows the volume of Milo left in the Milo van at different times of the day.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "During which two-hour interval was the decrease in the volume of Milo the greatest?"
+      },
+      {
+        "part": "b",
+        "text": "How many litres of Milo was distributed from 09 00 to 17 00?"
+      },
+      {
+        "part": "c",
+        "text": "The volume of each cup of Milo distributed was 120 mℓ. How many cups of Milo were distributed from 09 00 to 17 00?"
+      }
+    ],
+    "answer": "(a) 11 00 to 13 00; (b) 300 ℓ; (c) 2500 cups",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "11 00 to 13 00",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "300",
+        "unit": "ℓ"
+      },
+      {
+        "part": "c",
+        "value": "2500",
+        "unit": "cups"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of Milo volume left vs time",
+    "ocr_fixes": [
+      "'ml' -> 'mℓ'"
+    ],
+    "checked_against_image": [
+      28,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q43",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In the diagram, UVW is a triangle. VYX and UYZ are straight lines. Y is the mid-point of UZ and Z is the mid-point of VW. WX is twice as long as UX. UZ is 48 cm and VW is 52 cm. What is the area of the shaded part WXYZ?",
+    "answer": "520",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle UVW with lines VX, UZ and shaded quadrilateral WXYZ",
+    "ocr_fixes": [
+      "Q number read as 43"
+    ],
+    "checked_against_image": [
+      29,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q44",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Alice, Brenda, Charles and David shared a box of cards. David took $\\frac{2}{5}$ of the cards from the box. Charles took $\\frac{3}{10}$ of the remaining cards. Brenda took 18 more cards than Charles and Alice took the rest of the cards. Alice had 54 cards. How many cards were there in the box at first?",
+    "answer": "300",
+    "unit": "cards",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      30,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q45",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Lines are drawn to form figures that follow a pattern.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many lines are needed to form Figure 4?"
+      },
+      {
+        "part": "b",
+        "text": "How many squares are there in Figure 36?"
+      },
+      {
+        "part": "c",
+        "text": "Which Figure is drawn with 62 lines?"
+      }
+    ],
+    "answer": "(a) 22; (b) 72; (c) Figure 12",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "22",
+        "unit": "lines"
+      },
+      {
+        "part": "b",
+        "value": "72",
+        "unit": "squares"
+      },
+      {
+        "part": "c",
+        "value": "Figure 12",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "figures 1-3 of squares and table of squares/lines (2,4,6,8 squares; 7,12,17,? lines)",
+    "ocr_fixes": [
+      "Q number read as 15"
+    ],
+    "checked_against_image": [
+      31,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q46",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A rectangular tank 31 cm long, 46 cm wide and 50 cm high contained 6.8 ℓ of water at first.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the capacity of the rectangular tank?"
+      },
+      {
+        "part": "b",
+        "text": "The tap was turned on. Water flowed from the tap into the tank at a rate of 3 ℓ per minute. At this rate, how long did it take to fill the tank?"
+      }
+    ],
+    "answer": "(a) 71 300 cm³; (b) 21.5 min",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "71300",
+        "unit": "cm³"
+      },
+      {
+        "part": "b",
+        "value": "21.5",
+        "unit": "min"
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Rate"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular tank 31 by 46 by 50 cm, tap above",
+    "ocr_fixes": [
+      "Q number read as 16"
+    ],
+    "checked_against_image": [
+      32,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_AiTong_EOY_Q47",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Marcus bought some books and files for a total of ＄192. 2 books and 1 file cost ＄11.20. Each book cost 3 times as much as a file. He bought 8 more books than files.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the cost of 1 file?"
+      },
+      {
+        "part": "b",
+        "text": "How many files did Marcus buy?"
+      }
+    ],
+    "answer": "(a) ＄1.60; (b) 24",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1.60",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "24",
+        "unit": "files"
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "$ to ＄"
+    ],
+    "checked_against_image": [
+      33,
+      38
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

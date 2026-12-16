@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "2021_P5_HenryPark_EOY_Q01",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of the digit 9 in the number 493 572?",
+  "options": {
+   "1": "90",
+   "2": "900",
+   "3": "9000",
+   "4": "90 000"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q02",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find the value of 80 $\\div$ 400.",
+  "options": {
+   "1": "0.02",
+   "2": "0.2",
+   "3": "5",
+   "4": "50"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'+' read for ÷"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q03",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The opening hours of a bakery are shown below. How long is the bakery open each day?\nDuffy's Bakery, Open Daily, 9.45 a.m. to 5.00 p.m.",
+  "options": {
+   "1": "6 h 15 min",
+   "2": "6 h 45 min",
+   "3": "7 h 15 min",
+   "4": "7 h 45 min"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bakery sign: Open Daily 9.45 a.m. to 5.00 p.m.",
+  "ocr_fixes": [
+   "option 3 '7h45 min' -> '7 h 15 min'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q04",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Jack had ＄200. He spent 75% of his money. How much money did he spend?",
+  "options": {
+   "1": "＄25",
+   "2": "＄50",
+   "3": "＄125",
+   "4": "＄150"
+  },
+  "answer_key": "4",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q05",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "After giving away 90 cupcakes, Mrs Chua was left with $\\frac{2}{5}$ of her cupcakes. How many cupcakes did she have left?",
+  "options": {
+   "1": "36",
+   "2": "60",
+   "3": "135",
+   "4": "225"
+  },
+  "answer_key": "2",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing in OCR",
+   "'(i)' -> '(1)'",
+   "fraction re-read from page image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q06",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Michelle has 84 red and blue buttons in total. She has 12 blue buttons. What is the ratio of the number of blue buttons to the number of red buttons that Michelle has?",
+  "options": {
+   "1": "1 : 6",
+   "2": "1 : 7",
+   "3": "6 : 1",
+   "4": "7 : 1"
+  },
+  "answer_key": "1",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q07",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A printer can print 40 posters in 2 minutes. At this rate, how many posters can the printer print in an hour?",
+  "options": {
+   "1": "1200",
+   "2": "2000",
+   "3": "2400",
+   "4": "4000"
+  },
+  "answer_key": "1",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number missing in OCR"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q08",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "A figure is drawn on the square grid shown.\nWhich one of the following statements is true?",
+  "options": {
+   "1": "AF is perpendicular to AB",
+   "2": "AF is perpendicular to EF",
+   "3": "AF is parallel to ED",
+   "4": "AF is parallel to BC"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "polygon ABCDEF drawn on a square grid",
+  "ocr_fixes": [
+   "option (4) '(A)' -> '(4)'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (AF and BC checked parallel on the grid; topic is parallel lines, Angles used as nearest)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q09",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the number line below, what is the mixed number represented by X?",
+  "options": {
+   "1": "$6\\frac{2}{3}$",
+   "2": "$6\\frac{3}{4}$",
+   "3": "$6\\frac{3}{5}$",
+   "4": "$6\\frac{4}{5}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 5 to 7 with arrow X",
+  "ocr_fixes": [
+   "options re-read from page image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q10",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Use the information below to answer Questions 10 and 11.\nThe graph below shows the number of pens sold at a shop in each month from January to June. The bar for the month of June has not been drawn.\nThe shop sold twice as many pens in June as May. How many pens did the shop sell in June?",
+  "options": {
+   "1": "240",
+   "2": "840",
+   "3": "880",
+   "4": "960"
+  },
+  "answer_key": "4",
+  "topic_primary": "Average",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of pens sold Jan-May (400, 720, 440, 600, 480), June bar missing",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q11",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Use the information below to answer Questions 10 and 11.\nThe graph below shows the number of pens sold at a shop in each month from January to June. The bar for the month of June has not been drawn.\nWhat is the average number of pens sold in each month from January to April?",
+  "options": {
+   "1": "520",
+   "2": "528",
+   "3": "540",
+   "4": "600"
+  },
+  "answer_key": "3",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "same bar graph as Q10",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high",
+  "figure_ref": "2021_P5_HenryPark_EOY_Q10"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q12",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure, AB and CD are straight lines. Find ∠p.",
+  "options": {
+   "1": "42°",
+   "2": "48°",
+   "3": "87°",
+   "4": "132°"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines AB and CD crossing, right angle and 138° marked, p",
+  "ocr_fixes": [
+   "option (1) '(4)' -> '(1)'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q13",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "At a party, the ratio of the number of adults to the number of children is 7 : 3. Given that there are 56 adults, how many more adults than children were there?",
+  "options": {
+   "1": "24",
+   "2": "32",
+   "3": "60",
+   "4": "80"
+  },
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option numbering '(4)' -> '(1)'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q14",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The solids below are made up of unit cubes. How many more unit cubes are used to form solid B than solid A?",
+  "options": {
+   "1": "12",
+   "2": "13",
+   "3": "14",
+   "4": "27"
+  },
+  "answer_key": "2",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "stepped Solid A and 3 by 3 by 3 Solid B",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed); key 2 (13): B=27, A=14",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q15",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Andy had a number of oranges. He could pack all his oranges equally into 25 boxes. If he packed 3 fewer oranges in each box, he would be able to pack all his oranges equally into 30 boxes. How many oranges did Andy have altogether?",
+  "options": {
+   "1": "90",
+   "2": "375",
+   "3": "450",
+   "4": "540"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'andy' -> 'Andy'",
+   "'lf' -> 'If'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q16",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{3}{8} - \\frac{1}{6}$.",
+  "answer": "$\\frac{5}{24}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction expression re-read from page image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q17",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of 14.21 $\\div$ 7.",
+  "answer": "2.03",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q18",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 9,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of 16 − 72 $\\div$ 8 + (21 − 15).",
+  "answer": "13",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'~', '+' read as '−', '÷'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q19",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Write down all the common factors of 12 and 40.",
+  "answer": "1, 2, 4",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'ail' -> 'all'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q20",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "What is the missing number in the box?\n15 : 45 = 4 : ☐",
+  "answer": "12",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q21",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "(a) In the figure, A, B and C are three points on a map. Point B is north of point C. In what direction is point B from point A?\n(b) Complete the drawing of the symmetric figure with XY as the line of symmetry.",
+  "answer": "(a) South-West; (b) mirror image of the figure in line XY (swap x and y, origin at bottom-left of the 8x8 grid): reflect points (1,7)->(7,1), (4,5)->(5,4), (5,7)->(7,5), (3,4)->(4,3), (1,2)->(2,1); points (7,7) and (2,2) on XY stay; join them as in the original (a star shape symmetric about XY)",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "South-West",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "Mirror image in XY: (1,7)->(7,1), (4,5)->(5,4), (5,7)->(7,5), (3,4)->(4,3), (1,2)->(2,1) (x,y from bottom-left corner of grid), joined like the original",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "map with points A, B, C, compass and 135° angle; grid figure with line of symmetry XY",
+  "ocr_fixes": [
+   "'tine' -> 'line'"
+  ],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok (reviewed); key (a) South West, (b) drawing, matches",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q22",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A car needs 7 litres of petrol to travel a distance of 56 km. At this rate, how much petrol does the car need to travel a distance of 144 km?",
+  "answer": "18",
+  "unit": "ℓ",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q23",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Express $\\frac{5}{9}$ as a decimal. Give your answer correct to 2 decimal places.",
+  "answer": "0.56",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction re-read from page image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q24",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the area of the shaded triangle.",
+  "answer": "60",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle 15 cm by 10 cm with shaded triangle, 3 cm gap marked",
+  "ocr_fixes": [
+   "'15¢om' -> '15 cm'"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q25",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The solid below is made up of 6 cubes.\nDraw the front view and the side view of the solid on the grids below. (The printed text says \"top view\" but the grids are labelled Front View and Side View.)",
+  "answer": "Front view: L-shape of 4 squares, bottom row 3 squares wide with 1 extra square on top of the left-most square. Side view: bottom row 3 squares wide with 1 square on top of the middle square.",
+  "unit": "",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of 6 cubes with front and side view arrows and blank grid",
+  "ocr_fixes": [
+   "'tap' -> 'top'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed); key shows Front View and Side View grids (printed \"top view\" is a typo)",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q26",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, ABK and PQK are equilateral triangles. Find ∠BKQ.",
+  "answer": "40",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "two equilateral triangles ABK and PQK meeting at K, 200° marked",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q27",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 2 rectangles. The ratio of the area of the large rectangle to that of the small rectangle is 5 : 3. Find the area of the unshaded part of the figure.",
+  "answer": "24",
+  "unit": "cm²",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "large rectangle 10 cm by 6 cm containing a shaded tilted rectangle",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q28",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, ABC is an isosceles triangle where AB = AC. ACE and BCD are straight lines. Given that ∠DCE = 55°, find ∠BAC.",
+  "answer": "70",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "isosceles triangle ABC with lines ACE and BCD, 55° at C",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q29",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 3 squares. The sides of the squares measure 4 cm, 5 cm and 6 cm. Find the perimeter of the figure.",
+  "answer": "40",
+  "unit": "cm",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "three overlapping squares of sides 4, 5 and 6 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q30",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$\\frac{5}{9}$ of the fruits in a basket are apples and the rest are pears. $\\frac{3}{10}$ of the apples are green apples. There are 21 green apples. How many fruits are there in the basket altogether?",
+  "answer": "126",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q31",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Amy has some blue, yellow and orange marbles. $\\frac{1}{6}$ of her marbles are blue. $\\frac{1}{3}$ of her remaining marbles are yellow and the rest are orange. What fraction of her marbles are orange?",
+  "answer": "$\\frac{5}{9}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q1 numbered 31 (PDF holds Paper 1 then Paper 2)",
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q32",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A cubical container is filled with water to a height of 16 cm as shown below. How much more water is needed to fill the container to the brim? Express your answer in litres.",
+  "answer": "158.4",
+  "unit": "ℓ",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cube container 60 cm edge with water 16 cm deep",
+  "ocr_fixes": [
+   "Paper 2 Q2"
+  ],
+  "checked_against_image": [
+   19
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q33",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure, ABCD is a rectangle where AC and BD are straight lines. Given that ∠AEB = 130° and AE = EC = DE = EB, find ∠ADB.",
+  "answer": "65",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with diagonals meeting at E, 130° at E",
+  "ocr_fixes": [
+   "Paper 2 Q3"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q34",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Li Wen used some toothpicks and 35 stars to form a figure that follows a repeated pattern as shown below. How many toothpicks did he use to form the figure?",
+  "answer": "171",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "row of houses made of toothpicks with stars between them",
+  "ocr_fixes": [
+   "Paper 2 Q4"
+  ],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok (reviewed); key 171: (35-1)x5+1",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q35",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jane, Kelly and Lina had a sum of money. Jane and Kelly had ＄212 altogether. Kelly and Lina had ＄334 altogether. The amount that the three girls had in total was 6 times the amount that Kelly had. How much did Kelly have?",
+  "answer": "78",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q5"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q36",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The table below shows the parking charges at a carpark.\nParking Charges\nFor the first hour | ＄1.70\nFor every additional $\\frac{1}{2}$ h | ＄0.90\n(a) Mrs Tan paid ＄3.50 for her parking charges. What was the longest possible duration she could have parked her car?\n(b) Mrs Lee parked her car from 9 a.m. to 1.30 p.m. How much did she pay for her parking charges?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Mrs Tan paid ＄3.50 for her parking charges. What was the longest possible duration she could have parked her car?"
+   },
+   {
+    "part": "b",
+    "text": "Mrs Lee parked her car from 9 a.m. to 1.30 p.m. How much did she pay for her parking charges?"
+   }
+  ],
+  "answer": "2 hours; 8 ＄",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "2",
+    "unit": "hours"
+   },
+   {
+    "part": "b",
+    "value": "8",
+    "unit": "＄"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "parking charges table",
+  "ocr_fixes": [
+   "Paper 2 Q6",
+   "'3h' -> '$\\frac{1}{2}$ h'"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q37",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Elaine baked a total of 425 chocolate and vanilla cupcakes. After she sold 85 vanilla cupcakes, the ratio of the number of chocolate cupcakes to the number of vanilla cupcakes left was 4 : 1.\n(a) How many vanilla cupcakes did Elaine have left?\n(b) What percentage of the cupcakes that she baked were chocolate cupcakes?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many vanilla cupcakes did Elaine have left?"
+   },
+   {
+    "part": "b",
+    "text": "What percentage of the cupcakes that she baked were chocolate cupcakes?"
+   }
+  ],
+  "answer": "68; 64 %",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "68",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "64",
+    "unit": "%"
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q7"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q38",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Ivan has some black and white marbles. The total mass of all his marbles is 231 g. He has 3 more white than black marbles. The average mass of the black marbles is 8 g. The average mass of the white marbles is 9 g. How many marbles does Ivan have altogether?",
+  "answer": "27",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q8",
+   "'ivan', 'biack' fixed"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q39",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, ABCD is a rectangle and BDE is an isosceles triangle. Given that BD = BE, ∠BED = 55° and ∠ADE = 253°, find ∠DBC.",
+  "answer": "52",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with isosceles triangle BDE, 55° and reflex 253° marked",
+  "ocr_fixes": [
+   "Paper 2 Q9"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok (reviewed); key 52 (360-253=107, 107-90=17, 107-55=52, 180-90-38)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q40",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The graph below shows the number of books loaned out each year by a school library from 2014 to 2018.\nThe average number of books loaned out each year by the school library from 2014 to 2020 is 450. Find the possible numbers of books loaned out in 2019 and 2020.",
+  "answer": "300 and 350 (any two numbers that total 650)",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of books loaned 2014-2018",
+  "ocr_fixes": [
+   "Paper 2 Q10",
+   "'20202' -> '2020?'"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok (reviewed); key reads clearly 300 and 350 (total 650 = 450x7-2500)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q41",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Kenji had some money. He spent $\\frac{1}{6}$ of his money on food and ＄180 on transport. He spent $\\frac{2}{5}$ of the remaining money on a new watch. In the end, he had ＄2730 left.\n(a) What was the cost of the new watch?\n(b) How much money did Kenji spend on food?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the cost of the new watch?"
+   },
+   {
+    "part": "b",
+    "text": "How much money did Kenji spend on food?"
+   }
+  ],
+  "answer": "1820 ＄; 946 ＄",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "1820",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "946",
+    "unit": "＄"
+   }
+  ],
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q11",
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q42",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 3,
+  "question_type": "long",
+  "question": "There are some ＄2 and ＄5 notes in a box. There are thrice as many ＄2 notes as ＄5 notes. Given that the total amount of money in the box is ＄2255, how many ＄2 notes are there in the box?",
+  "answer": "615",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q12",
+   "'42' -> '12'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q43",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 3,
+  "question_type": "long",
+  "question": "At a shop, sofa sets and dining chairs were sold at the prices shown.\nSofa Sets: Usual Price ＄1978 each\nDining Chairs: Usual Price ＄65 each\n(a) Mrs Ang bought a sofa set at a discount of 35%. How much was the discount?\n(b) Mr Abdul bought some dining chairs at a discount of 20%. He paid ＄416 in total. How many dining chairs did he buy?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Mrs Ang bought a sofa set at a discount of 35%. How much was the discount?"
+   },
+   {
+    "part": "b",
+    "text": "Mr Abdul bought some dining chairs at a discount of 20%. He paid ＄416 in total. How many dining chairs did he buy?"
+   }
+  ],
+  "answer": "692.30 ＄; 8",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "692.30",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "8",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "pictures of a sofa set and a dining chair with usual prices",
+  "ocr_fixes": [
+   "Paper 2 Q13"
+  ],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q44",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Yan Ting and Emily bought sandwiches at the prices shown below.\nSalmon Sandwiches: ＄9.60 each\nTuna Sandwiches: ＄6.40 each\n(a) Yan Ting spent ＄464 on some salmon and tuna sandwiches. She bought 15 more salmon than tuna sandwiches. How many tuna sandwiches did Yan Ting buy?\n(b) Emily spent an equal amount of money on the salmon and tuna sandwiches. What fraction of the sandwiches Emily bought were salmon sandwiches?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Yan Ting spent ＄464 on some salmon and tuna sandwiches. She bought 15 more salmon than tuna sandwiches. How many tuna sandwiches did Yan Ting buy?"
+   },
+   {
+    "part": "b",
+    "text": "Emily spent an equal amount of money on the salmon and tuna sandwiches. What fraction of the sandwiches Emily bought were salmon sandwiches?"
+   }
+  ],
+  "answer": "20; $\\frac{2}{5}$",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "20",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "$\\frac{2}{5}$",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "pictures of salmon and tuna sandwiches with prices",
+  "ocr_fixes": [
+   "Paper 2 Q14"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed); key (a) 20, (b) 2/5",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q45",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Peter had a square piece of paper. He cut it along the dotted lines as shown in Figure 1 to get one small square of side 2 cm and four identical right-angled triangles. One such triangle is shown in Figure 2. Find the perimeter of the square piece of paper in Figure 1 before it was cut.",
+  "answer": "40",
+  "unit": "cm",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "Figure 1 square cut into four triangles and a 2 cm square; Figure 2 triangle with 6 cm side",
+  "ocr_fixes": [
+   "Paper 2 Q15"
+  ],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q46",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 4,
+  "question_type": "long",
+  "question": "At first, Foo, Garrett and Hong had the same amount of money. After Hong spent some of his money, Foo spent $\\frac{2}{5}$ of his money and Garrett spent $\\frac{3}{4}$ of his money, Foo had ＄238 more than Garrett. In the end, the total amount of money the three boys had left was ＄703. How much money did Hong spend?",
+  "answer": "555",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q16",
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_HenryPark_EOY_Q47",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Henry Park",
+  "exam": "EOY",
+  "source": "(Henry Park) (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-HenryPark.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The first four figures of a pattern are shown below.\nThe table below shows the number of circles and triangles used in each figure.\nFigure Number | Figure 1 | Figure 2 | Figure 3 | Figure 4 | Figure 5\nNumber of circles | 5 | 8 | 11 | 14 | ______\nNumber of triangles | 4 | 12 | 24 | 40 | ______\n(a) Fill in the table for Figure 5.\n(b) How many circles are there in Figure 39?\n(c) How many triangles are there in Figure 60?",
+  "answer": "17 circles, 60 triangles; 119; 7320",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "17 circles, 60 triangles",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "119",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "7320",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "Figures 1-4 of triangles and circles with table",
+  "ocr_fixes": [
+   "Paper 2 Q17",
+   "table values re-read from page image"
+  ],
+  "checked_against_image": [
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1680 @@
+[
+ {
+  "id": "2023_P5_ACSP_EOY_Q01",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which one of the following is sixty-three thousand and forty in numerals?",
+  "options": {
+   "1": "6340",
+   "2": "63 040",
+   "3": "63 400",
+   "4": "630 040"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q02",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure below is made up of 20 identical small rectangles. What percentage of the figure is shaded?",
+  "options": {
+   "1": "35%",
+   "2": "20%",
+   "3": "3%",
+   "4": "7%"
+  },
+  "answer_key": "1",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "4 by 5 grid with 7 shaded rectangles",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q03",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is equal to $4\\frac{5}{7}$?",
+  "options": {
+   "1": "$\\frac{20}{7}$",
+   "2": "$\\frac{27}{7}$",
+   "3": "$\\frac{33}{7}$",
+   "4": "$\\frac{45}{7}$"
+  },
+  "answer_key": "3",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q04",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Given that AD is the base of triangle ABD. Identify the height that is related to the base AD.",
+  "options": {
+   "1": "AB",
+   "2": "AC",
+   "3": "BD",
+   "4": "BE"
+  },
+  "answer_key": "4",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Triangles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABD with perpendiculars AC to BD and BE to AD",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q05",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of the digit 5 in 50 146?",
+  "options": {
+   "1": "50",
+   "2": "500",
+   "3": "5000",
+   "4": "50 000"
+  },
+  "answer_key": "4",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'501467' -> '50 146'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q06",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Mrs Tan bought 4 kg of vegetables. She cooked $\\frac{5}{8}$ of them. How many kilograms of vegetables did she have left?",
+  "options": {
+   "1": "$1\\frac{1}{2}$ kg",
+   "2": "$2\\frac{1}{2}$ kg",
+   "3": "$3\\frac{5}{8}$ kg",
+   "4": "$4\\frac{3}{8}$ kg"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q07",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following numbers is the smallest?",
+  "options": {
+   "1": "0.13",
+   "2": "0.31",
+   "3": "0.103",
+   "4": "0.301"
+  },
+  "answer_key": "3",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'0.304' -> '0.301'"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q08",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, AE, BF and CG are straight lines. Which two angles are equal?",
+  "options": {
+   "1": "$\\angle$a and $\\angle$c",
+   "2": "$\\angle$a and $\\angle$d",
+   "3": "$\\angle$b and $\\angle$c",
+   "4": "$\\angle$b and $\\angle$d"
+  },
+  "answer_key": "4",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "three straight lines through a point with angles a, b, c, d",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q09",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Find $\\angle$a in the figure shown below.",
+  "options": {
+   "1": "20°",
+   "2": "25°",
+   "3": "30°",
+   "4": "35°"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angles at a point: 100°, right angle, 85°, 60°, a",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q10",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Tina drew a boat using circles, triangles and rectangles. What is the ratio of the number of circles to the total number of triangles and rectangles? Give your answer in its simplest form.",
+  "options": {
+   "1": "1 : 1",
+   "2": "2 : 3",
+   "3": "2 : 5",
+   "4": "5 : 2"
+  },
+  "answer_key": "3",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "boat drawn with circles, triangles and rectangles",
+  "ocr_fixes": [
+   "option 4 '6:2' -> '5 : 2'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q11",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A solid cuboid of height 10 cm has a square base of side 2 cm. What is its volume?",
+  "options": {
+   "1": "20 cm³",
+   "2": "40 cm³",
+   "3": "120 cm³",
+   "4": "200 cm³"
+  },
+  "answer_key": "2",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid 2 cm base, 10 cm height",
+  "ocr_fixes": [
+   "Q number read as 13"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q12",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the prices for a farm tour.\nFirst 10 tickets | ＄8 each; Every additional ticket | ＄5\nA group went for the farm tour and paid ＄160. How many tickets did the group buy?",
+  "options": {
+   "1": "16",
+   "2": "20",
+   "3": "26",
+   "4": "32"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "farm tour price table",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q13",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, ACD and BCE are straight lines. Find $\\angle$CDE.",
+  "options": {
+   "1": "61°",
+   "2": "55°",
+   "3": "29°",
+   "4": "26°"
+  },
+  "answer_key": "1",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangles ABC and CDE with 35°, 64° and a right angle at A",
+  "ocr_fixes": [
+   "Q number read as 13 (is 13)"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q14",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Minyi received ＄300 as a prize. He gave ＄60 to his father. What percentage of the prize money did Minyi give to his father?",
+  "options": {
+   "1": "20%",
+   "2": "40%",
+   "3": "60%",
+   "4": "80%"
+  },
+  "answer_key": "1",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q15",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "John had 30 more stamps than Peter at first. Peter gave 18 of his stamps to John. John now has 3 times as many stamps as Peter. How many stamps did Peter have at first?",
+  "options": {
+   "1": "42",
+   "2": "51",
+   "3": "72",
+   "4": "81"
+  },
+  "answer_key": "2",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q16",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the largest multiple of 7 that is smaller than 60.",
+  "answer": "56",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q17",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Round 33.652 to the nearest tenth.",
+  "answer": "33.7",
+  "unit": "",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q18",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{2}{9} \\times \\frac{3}{5}$. Give your answer in its simplest form.",
+  "answer": "$\\frac{2}{15}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q19",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "A baker sells 65 slices of cakes per day. How many slices of cakes will the baker sell in a week?",
+  "answer": "455",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q20",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "What is the value of 20 + (24 $-$ 6) $\\div$ 6 $\\times$ 3?",
+  "answer": "29",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   11
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q21",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A machine takes 3 minutes to print 7 posters. At the same rate, how long will it take to print 42 posters?",
+  "answer": "18",
+  "unit": "min",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q22",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A piece of string is cut into three pieces in the ratio 2 : 4 : 7. The longest piece is 40 cm longer than the shortest piece. Find the original length of the piece of string.",
+  "answer": "1.04",
+  "unit": "m",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q23",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A box can hold either 12 big cubes or 48 small cubes. Keane put 6 big cubes and 7 small cubes in the box. How many more small cubes can Keane put into the box?",
+  "answer": "17",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio",
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q24",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ACD is an isosceles triangle and BCD is a straight line. $\\angle$ABC = 42° and $\\angle$ADC = 70°. Find $\\angle$BAC.",
+  "answer": "28",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle ABC attached to isosceles triangle ACD along line BCD",
+  "ocr_fixes": [
+   "'ZABG' -> 'ABC'"
+  ],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q25",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Carol has ＄215 more than Raju. Raju has ＄35 less than Joel. Carol has ＄148 more than the total amount of money Raju and Joel have. How much money does Raju have?",
+  "answer": "32",
+  "unit": "＄",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q26",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table below shows the number of pages of a book Anna read from Monday to Friday.\nDay: Mon, Tue, Wed, Thu, Fri; Number of pages: 6, 5, 8, 7, ?\nAnna read an average of 8 pages from Monday to Friday. How many pages did she read on Friday?",
+  "answer": "14",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "table of pages read Monday to Friday",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q27",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ACDE is a parallelogram. $\\angle$AEB = 36° and $\\angle$CBE = 157°. Find $\\angle$BCD.",
+  "answer": "59",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "parallelogram ACDE with point B on AC",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q28",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Annie, Ben and Caili shared some money. The ratio of Annie's money to Ben's money was 4 : 1. Caili received ＄84 and she had ＄24 more than Annie. How much money did Ben receive?",
+  "answer": "15",
+  "unit": "＄",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'Calli' -> 'Caili'"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q29",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ABD is an equilateral triangle and ABCE is a trapezium. CDE is a straight line and $\\angle$DAE = 49°. Find $\\angle$CBD.",
+  "answer": "11",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Parallelogram, Rhombus and Trapezium",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "equilateral triangle ABD with trapezium ABCE",
+  "ocr_fixes": [
+   "'CBO' -> 'CBD'"
+  ],
+  "checked_against_image": [
+   16
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q30",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 17,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A triangular piece of paper is folded at one corner to form 3 smaller identical triangles as shown below. Find the area of the triangular piece of paper before it was folded.",
+  "answer": "240",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "folded triangle; figure shows 10 cm and 6 cm marked (OCR read 12 cm)",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   17
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q31",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2 Section A",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "7500 mℓ of water was poured into 6 containers equally. How many litres of water were there in one container?",
+  "answer": "1.25",
+  "unit": "ℓ",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q32",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2 Section A",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "There are less than 40 apples in a box. Adam, Chloe and Eddy shared the box of apples in the ratio 3 : 1 : 5.\nEach statement below is either true, false or not possible to tell from the information given. For each statement, put a tick to indicate your answer.\n1. There are 9 apples in the box.\n2. Adam received 10 more apples than Chloe.",
+  "answer": "1: Not possible to tell; 2: False",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "two-statement true/false/not possible table",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   20,
+   35
+  ],
+  "answer_check": "ok (key: Not possible to tell; False)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q33",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2 Section A",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The solid below is made up of 1-cm cubes.\n(a) What is the volume of the solid?\n(b) Draw the front view of the solid on the square grid below.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the volume of the solid?"
+   },
+   {
+    "part": "b",
+    "text": "Draw the front view of the solid on the square grid below."
+   }
+  ],
+  "answer": "(a) 13 cm³ (b) drawing: front view on the grid, 4 squares wide with column heights from left to right 3, 2, 2, 1 squares.",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "13",
+    "unit": "cm³"
+   },
+   {
+    "part": "b",
+    "value": "(drawing: front view on grid)",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid of 1-cm cubes with Front View arrow, and blank 7 by 5 grid",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   21,
+   36
+  ],
+  "answer_check": "volume per key; hidden cubes not recounted; drawing described from key",
+  "confidence": "medium",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q34",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2 Section A",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the postage rates for sending mails in Singapore.\nMass step not over | Small envelope | Large envelope: 20 g | ＄0.31 | ＄0.60; 40 g | ＄0.38 | ＄0.60; 100 g | (hidden) | ＄0.60; 250 g | (hidden) | ＄0.90; 500 g | (hidden) | ＄1.15\nMr Cheng sent a small envelope with a mass of 30 g and a large envelope with a mass of 400 g. How much postage did Mr Cheng pay altogether?",
+  "answer": "1.53",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "postage rate table with hidden cells",
+  "ocr_fixes": [
+   "'$0.60' small 40 g read as ＄0.38 from image"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q35",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2 Section A",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Siti spent $\\frac{1}{3}$ of her money on a dress and $\\frac{1}{5}$ of her money on a handbag. She had ＄168 left. How much money did she spend on her handbag?",
+  "answer": "72",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q36",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2 Section B",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "In the figure below, ABCE is a rhombus and CDE is a right-angled triangle. $\\angle$ABC = 56° and $\\angle$AED = 97°. Find $\\angle$CDE.",
+  "answer": "49",
+  "unit": "°",
+  "topic_primary": "Parallelogram, Rhombus and Trapezium",
+  "topics": [
+   "Parallelogram, Rhombus and Trapezium",
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rhombus ABCE with right triangle CDE",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q37",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2 Section B",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "There are some paper clips in a box. $\\frac{4}{5}$ of them are blue. $\\frac{3}{4}$ of the remaining paper clips are red and the rest are yellow. There are 48 red paper clips. How many paper clips are there in the box?",
+  "answer": "320",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions garbled in OCR"
+  ],
+  "checked_against_image": [
+   24
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q38",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2 Section B",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "There was a total of 185 mugs and cups in a shop. There were 4 times as many mugs as cups. After 70 mugs and some cups were sold, there were 3 times as many mugs as cups left. How many cups were left?",
+  "answer": "26",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q39",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2 Section B",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The figure below is made up of square ABDE and triangle CDE. The area of square ABDE is 64 cm² and the height of triangle CDE is 20 cm. Find the area of the shaded triangle CBD.",
+  "answer": "48",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABDE with triangle CDE on side DE, shaded CBD",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q40",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2 Section B",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The line graph shows the number of visitors at a science exhibition from January to June.\n(a) During which one-month period did the number of visitors increase the most?\n(b) Each visitor paid ＄6.50 for a ticket to the exhibition. How much money was collected from the sales of the total number of tickets from January to April?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "During which one-month period did the number of visitors increase the most?"
+   },
+   {
+    "part": "b",
+    "text": "Each visitor paid ＄6.50 for a ticket to the exhibition. How much money was collected from the sales of the total number of tickets from January to April?"
+   }
+  ],
+  "answer": "May to June; 15340",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "May to June",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "15340",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of visitors Jan to Jun",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   27
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q41",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2 Section B",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In a race, there were 1050 participants altogether. 70% of the participants were men and the rest were women. 80% of the women and some men finished the race. A total of 230 participants did not finish the race.\n(a) How many women joined the race?\n(b) How many men finished the race?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many women joined the race?"
+   },
+   {
+    "part": "b",
+    "text": "How many men finished the race?"
+   }
+  ],
+  "answer": "315; 568",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "315",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "568",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q42",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2 Section B",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Alice has some paperclips. If she gives each friend 14 paperclips, she will have 4 paperclips left. If she gives each of them 20 paperclips, she will be short of 68 paperclips.\n(a) How many friends did Alice have?\n(b) How many paperclips did Alice have?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many friends did Alice have?"
+   },
+   {
+    "part": "b",
+    "text": "How many paperclips did Alice have?"
+   }
+  ],
+  "answer": "12; 172",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "172",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q43",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 30,
+  "section": "Paper 2 Section B",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Alex, Ben and Charles shared some stickers. Ben received 3 times as many stickers as Charles. The number of stickers Alex received was $\\frac{3}{5}$ the total number of stickers. Alex received 120 more stickers than Charles.\n(a) What fraction of the stickers did Charles have?\n(b) How many stickers did the boys have altogether?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the stickers did Charles have?"
+   },
+   {
+    "part": "b",
+    "text": "How many stickers did the boys have altogether?"
+   }
+  ],
+  "answer": "$\\frac{1}{10}$; 240",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{1}{10}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "240",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions",
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction of Alex's share read from key working"
+  ],
+  "checked_against_image": [
+   30
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q44",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 31,
+  "section": "Paper 2 Section B",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Simon bought an equal number of sandwiches and pies. A sandwich cost ＄4 and a pie cost ＄1.80 less than a sandwich. He paid a total of ＄279. How much did Simon pay for the pies?",
+  "answer": "99",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   31
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q45",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 32,
+  "section": "Paper 2 Section B",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Container A measuring 30 cm by 16 cm by 15 cm was completely filled with water at first. Container B is a cubical tank of edge 10 cm. Ravi poured some of the water from Container A into Container B to fill it completely.\n(a) How much water was left in Container A?\n(b) After Ravi used some water to water his plants, he had 5150 mℓ of water left. How much water did Ravi use to water his plants? Give your answer in litres.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much water was left in Container A?"
+   },
+   {
+    "part": "b",
+    "text": "After Ravi used some water to water his plants, he had 5150 mℓ of water left. How much water did Ravi use to water his plants? Give your answer in litres."
+   }
+  ],
+  "answer": "6200; 1.05",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "6200",
+    "unit": "mℓ"
+   },
+   {
+    "part": "b",
+    "value": "1.05",
+    "unit": "ℓ"
+   }
+  ],
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "Container A cuboid 30 by 16 by 15 cm and cubical Container B 10 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q46",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 33,
+  "section": "Paper 2 Section B",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The bar graph below shows the number of cupcakes sold from Monday to Friday.\n(a) What was the average number of cupcakes sold on Monday and Tuesday?\n(b) Find the total number of cupcakes sold from Monday to Thursday.\n(c) The average number of cupcakes sold for the 5 days was 56. Find the number of cupcakes sold on Friday. Shade your answer in the graph above.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What was the average number of cupcakes sold on Monday and Tuesday?"
+   },
+   {
+    "part": "b",
+    "text": "Find the total number of cupcakes sold from Monday to Thursday."
+   },
+   {
+    "part": "c",
+    "text": "The average number of cupcakes sold for the 5 days was 56. Find the number of cupcakes sold on Friday. Shade your answer in the graph above."
+   }
+  ],
+  "answer": "45; 230; 50",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "45",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "230",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "50",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of cupcakes sold Monday to Friday (Mon 35, Tue 55, Wed 65, Thu 75, Fri blank)",
+  "ocr_fixes": [
+   "Friday = 56x5-230 = 50 (own working; key bar not legible)"
+  ],
+  "checked_against_image": [
+   33,
+   37
+  ],
+  "answer_check": "ok (reviewed)",
+  "confidence": "high"
+ },
+ {
+  "id": "2023_P5_ACSP_EOY_Q47",
+  "grade": "P5",
+  "year": "2023",
+  "school": "ACS (Primary)",
+  "exam": "EOY",
+  "source": "(ACS (Primary)) (EOY) (2023)",
+  "source_pdf": "2023-P5-Maths-EOY-ACSP.pdf",
+  "source_pdf_page": 34,
+  "section": "Paper 2 Section B",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The pattern below is made up of squares and dots. Study the pattern carefully and answer the following questions.\nFigure 1 to Figure 4: number of squares 1, 3, 5, 7; number of dots 3, 7, 11, 15\n(a) Complete the table below by filling in the number of dots in Figure 5.\n(b) How many squares are there in Figure 12?\n(c) In which figure are there 295 dots?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Complete the table below by filling in the number of dots in Figure 5."
+   },
+   {
+    "part": "b",
+    "text": "How many squares are there in Figure 12?"
+   },
+   {
+    "part": "c",
+    "text": "In which figure are there 295 dots?"
+   }
+  ],
+  "answer": "19; 23; Figure 74",
+  "unit": "",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "19",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "23",
+    "unit": ""
+   },
+   {
+    "part": "c",
+    "value": "Figure 74",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "pattern of squares and dots, Figures 1 to 4, and table",
+  "ocr_fixes": [
+   "table values read from key"
+  ],
+  "checked_against_image": [
+   34,
+   37
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

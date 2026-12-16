@@ -1,0 +1,218 @@
+{
+ "2021_P4_CatholicHigh_EOY_Q04": {
+  "bbox": [
+   640,
+   470,
+   1450,
+   630
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q06": {
+  "bbox": [
+   670,
+   1890,
+   1510,
+   2285
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q07": {
+  "bbox": [
+   490,
+   455,
+   1050,
+   1535
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q10": {
+  "bbox": [
+   400,
+   1360,
+   1930,
+   2830
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": [
+   [
+    1650,
+    2806,
+    1930,
+    2830
+   ]
+  ]
+ },
+ "2021_P4_CatholicHigh_EOY_Q11": {
+  "bbox": [
+   800,
+   400,
+   1410,
+   800
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q12": {
+  "bbox": [
+   444,
+   1382,
+   1816,
+   2106
+  ],
+  "size": [
+   1372,
+   724
+  ],
+  "whited_words": [],
+  "ink_regions": 12,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1262,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_CatholicHigh_EOY_Q14": {
+  "bbox": [
+   678,
+   1291,
+   1758,
+   2220
+  ],
+  "size": [
+   1080,
+   929
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1104,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P4_CatholicHigh_EOY_Q20": {
+  "bbox": [
+   540,
+   1050,
+   1750,
+   2100
+  ],
+  "page": 10,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q22": {
+  "bbox": [
+   570,
+   1330,
+   1490,
+   1430
+  ],
+  "page": 11,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q26": {
+  "bbox": [
+   430,
+   465,
+   1660,
+   1295
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q34": {
+  "bbox": [
+   690,
+   1750,
+   1640,
+   2410
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q35": {
+  "bbox": [
+   550,
+   380,
+   1830,
+   1195
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q36": {
+  "bbox": [
+   750,
+   1895,
+   1500,
+   2440
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q37": {
+  "bbox": [
+   650,
+   455,
+   1520,
+   950
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q39": {
+  "bbox": [
+   475,
+   478,
+   1815,
+   1505
+  ],
+  "page": 19,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q44": {
+  "bbox": [
+   630,
+   530,
+   1620,
+   1440
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P4_CatholicHigh_EOY_Q45": {
+  "bbox": [
+   420,
+   545,
+   1750,
+   1090
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ }
+}

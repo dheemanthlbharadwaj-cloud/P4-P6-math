@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "2022_P5_Rosyth_EOY_Q01",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Seven million, five hundred thousand and ninety-six when written in numerals is ______.",
+    "options": {
+      "1": "7 500 096",
+      "2": "7 050 096",
+      "3": "7 005 096",
+      "4": "7 000 596"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'q.' -> '1.'",
+      "options re-read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q02",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Round off 6 309 057 to the nearest thousand.",
+    "options": {
+      "1": "6 000 000",
+      "2": "6 300 000",
+      "3": "6 310 000",
+      "4": "6 309 000"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'6 309 07' -> '6 309 057'",
+      "option (4) read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q03",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "$100 \\div 40 =$ ______",
+    "options": {
+      "1": "0.4",
+      "2": "2.5",
+      "3": "25",
+      "4": "4"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number 3 restored; '(44)' -> '(4)'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q04",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "For every 14 boys who enter the hall, 6 girls will enter the hall. What is the ratio of the number of girls to the number of boys in the hall?",
+    "options": {
+      "1": "3 : 7",
+      "2": "3 : 10",
+      "3": "7 : 3",
+      "4": "7 : 10"
+    },
+    "answer_key": "1",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number 4 restored"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q05",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure, AOD, BOE and COF are straight lines. Find $\\angle COD$.",
+    "options": {
+      "1": "31°",
+      "2": "54°",
+      "3": "77°",
+      "4": "113°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "three straight lines through O with 36° and 67° marked",
+    "ocr_fixes": [
+      "Q number 5 missing in OCR"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q06",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, XYZ is an isosceles triangle. $\\angle ZXO = 24^\\circ$ and $\\angle XZO = 68^\\circ$. Find $\\angle OXY$.",
+    "options": {
+      "1": "20°",
+      "2": "44°",
+      "3": "88°",
+      "4": "92°"
+    },
+    "answer_key": "1",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "isosceles triangle XYZ with line XO to base",
+    "ocr_fixes": [
+      "'EKQ' -> ZXO",
+      "'XZO' restored"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q07",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The solid is formed by stacking 1-cm cubes at the corner of the room. What is the volume of the solid?",
+    "options": {
+      "1": "7 cm$^3$",
+      "2": "8 cm$^3$",
+      "3": "10 cm$^3$",
+      "4": "11 cm$^3$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "stack of 1-cm cubes at a corner",
+    "ocr_fixes": [
+      "answer 11 from key; cubes not recounted"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok per key (11); hidden cubes cannot be counted from the picture",
+    "confidence": "medium"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q08",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The ratio of the number of adults to the number of children attending a party is 1 : 5. What fraction of the people attending the party are children?",
+    "options": {
+      "1": "$\\frac{1}{5}$",
+      "2": "$\\frac{1}{6}$",
+      "3": "$\\frac{5}{6}$",
+      "4": "$\\frac{4}{5}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'71 : 5' -> '1 : 5'; fractions from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q09",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express 0.001 as a percentage.",
+    "options": {
+      "1": "1%",
+      "2": "0.1%",
+      "3": "0.01%",
+      "4": "10%"
+    },
+    "answer_key": "2",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q10",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The average pocket money of 3 boys is ＄24. Find the total amount of pocket money of the 3 boys.",
+    "options": {
+      "1": "＄8",
+      "2": "＄21",
+      "3": "＄72",
+      "4": "＄216"
+    },
+    "answer_key": "3",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q11",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 11,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Kenisha has 80 pieces of ribbons. Each piece of ribbon is 1.04 m long. What is the total length of the 80 pieces of ribbons?",
+    "options": {
+      "1": "8.32 cm",
+      "2": "83.2 cm",
+      "3": "832 cm",
+      "4": "8320 cm"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'41.' -> '11.'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q12",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Melissa cut a pie into 10 equal pieces. She ate 3 pieces and gave a few pieces to her father. After that, $\\frac{1}{5}$ of the pie was left. What fraction of the pie did Melissa give to her father?",
+    "options": {
+      "1": "$\\frac{1}{2}$",
+      "2": "$\\frac{3}{5}$",
+      "3": "$\\frac{3}{10}$",
+      "4": "$\\frac{7}{10}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q13",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Selva had 3 kg of sand. He used $\\frac{2}{3}$ of the sand and threw away $\\frac{1}{6}$ kg of the sand. How much sand was Mr Selva left with?",
+    "options": {
+      "1": "$\\frac{1}{6}$ kg",
+      "2": "$\\frac{5}{6}$ kg",
+      "3": "$\\frac{7}{9}$ kg",
+      "4": "$\\frac{13}{6}$ kg"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q14",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Boston has an equal number of twenty-cent and fifty-cent coins. The total value of his coins is ＄14. How many coins does Boston have altogether?",
+    "options": {
+      "1": "20",
+      "2": "28",
+      "3": "40",
+      "4": "70"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q15",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is made up of 4 identical rectangles. What fraction of the figure is shaded? Give your answer in its simplest form.",
+    "options": {
+      "1": "$\\frac{1}{4}$",
+      "2": "$\\frac{1}{2}$",
+      "3": "$\\frac{3}{4}$",
+      "4": "$\\frac{3}{8}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle divided into 4 strips with a shaded tilted rectangle",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q16",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Write down a decimal that is greater than $\\frac{1}{5}$ but smaller than $\\frac{1}{4}$. Give your answer in 2 decimal places.",
+    "answer": "0.23 (any of 0.21, 0.22, 0.23, 0.24)",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q has many valid answers (0.21 to 0.24); key gives 0.23"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q17",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "What is the value of $7 + 3 \\times 6 - 3$?",
+    "answer": "22",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q18",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $\\frac{2}{9} \\times \\frac{27}{8}$. Give your answer as a fraction in the simplest form.",
+    "answer": "$\\frac{3}{4}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q19",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Which two lines in the square grid are parallel to each other?",
+    "answer": "Line AF // Line CD",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with lines AB, BC, CD, DE, EF, FA forming a hexagon",
+    "ocr_fixes": [
+      "'Line ___ // Line ___' answer; key: AF // CD (figure labels A-F)"
+    ],
+    "checked_against_image": [
+      11,
+      33
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q20",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "In the figure below, find the value of $\\angle k$.",
+    "answer": "234",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle k at a point with 36° and a right angle",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q21",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Alynna wanted to multiply a number by 20. Instead of pressing the multiplication sign, she pressed the division sign on the calculator. She obtained the incorrect answer of 112.2. What should the correct answer be?",
+    "answer": "44880",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q22",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The students in a school take the bus, walk or cycle home in the ratio of 6 : 1 : 2. 189 students walk to school, how many students are there in the school?",
+    "answer": "1701",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q23",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Liew deposits ＄90 000 in a bank for one year. The interest rate is 2% per year. What is the total amount of money she will have in the bank at the end of one year?",
+    "answer": "91800",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q24",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A container of sweets was shared equally among 20 children. 4 of them gave all their sweets to the rest of the children. As a result, the rest of the children received 160 more sweets altogether. How many sweets were there in the container at first?",
+    "answer": "800",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q25",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle y$.",
+    "answer": "43",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle y between a horizontal line and a slanted line",
+    "ocr_fixes": [
+      "measurement answer from key"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q26",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the figure below, PRS and QRT are triangles. RTS is a straight line and QT = QR. $\\angle QTR = 64^\\circ$, $\\angle QRP = 27^\\circ$ and $\\angle PST = 77^\\circ$. Find $\\angle SPR$.",
+    "answer": "66",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles PRS and QRT overlapping, with 77°, 64°, 27° marked",
+    "ocr_fixes": [
+      "'OT=OR' -> 'QT = QR'"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q27",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph shows the daily pocket money some students receive from their parents. $\\frac{1}{5}$ of these students receive ＄2.50 for their pocket money daily. Draw the bar that shows the number of students who receive ＄2.50 for their pocket money daily.",
+    "answer": "Drawing: bar above ＄2.50, 2 gridlines high (same height as the ＄3 bar); the other bars are 3, 2 and 3 units, so 2 out of 10 students = 1/5",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph with bars at ＄2, ＄3, ＄3.50 and an empty column for ＄2.50",
+    "ocr_fixes": [
+      "'ne bar graph' -> 'The bar graph'"
+    ],
+    "checked_against_image": [
+      15,
+      34
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q28",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure shown below is made up of square ABEF and rectangle BCDE. FD = 20 cm and AF = 8 cm. Find the area of the shaded triangle ADE.",
+    "answer": "48",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABEF and rectangle BCDE with triangle ADE shaded",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q29",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular container is filled with water to a depth of 14 cm. Hannah pours another 1.05 litres of water into the container. How much water is there in the container in the end? Express your answer in litres and millilitres.",
+    "answer": "3 ℓ 850 mℓ",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "3 ℓ 850 mℓ",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid container 20 cm by 10 cm with water 14 cm deep",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q30",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A rectangular piece of paper was folded as shown below. Find $\\angle x$.",
+    "answer": "50",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "folded rectangle with 70° and angles x, y marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q31",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "long",
+    "question": "A shaded triangle is drawn inside a rectangle in the diagram shown below. Find the area of the shaded triangle.",
+    "answer": "1085",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle with shaded triangle, dimensions 45 cm, 25 cm, 26 cm, 14 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q32",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "long",
+    "question": "The table below shows the parking charges at a shopping mall.\nMr Wong parked his car at the shopping mall from 5.45 p.m. to 7.55 p.m. How much was his parking charges?",
+    "answer": "5.50",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table: 1st hour or part thereof ＄2.80; subsequent 30 minutes or part thereof ＄0.90",
+    "ocr_fixes": [
+      "table values from image"
+    ],
+    "checked_against_image": [
+      20,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q33",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Sam had ＄340 more than John. Daniel had twice as much money as Sam. The total amount of money that Sam and Daniel had was ＄1230. How much money did John have?",
+    "answer": "70",
+    "unit": "＄",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      20,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q34",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Daryl and James spent an average of ＄12.20 on their dinner. Daryl spent ＄2.40 less than James. How much did James spend on his dinner?",
+    "answer": "13.40",
+    "unit": "＄",
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "',' -> '.'"
+    ],
+    "checked_against_image": [
+      21,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q35",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "long",
+    "question": "The figure is made up of 3 triangles. Find the sum of $\\angle a + \\angle b + \\angle c + \\angle d$.",
+    "answer": "394",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "large triangle split into 3 triangles by two lines from a vertex, 73° marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q36",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Mdm Ong had some sugar. She used $\\frac{3}{7}$ of it to make lollipops. She then used $\\frac{2}{5}$ of the remainder to make muffins. 210 kg of the sugar was left. What was the amount of sugar that she had at first?",
+    "answer": "612.5",
+    "unit": "kg",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image"
+    ],
+    "checked_against_image": [
+      22,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q37",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The figure below is made up of 3 different triangles, ADE, ABD and BCD. ADE and BCD are isosceles triangles. $\\angle DAE$ is 37° and $\\angle BAD$ is 63°. EDC is a straight line.\nFind $\\angle ABD$.",
+    "answer": "60.5",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles ADE, ABD, BCD with E, D, C collinear; 37°, 63°, 52° marked",
+    "ocr_fixes": [
+      "figure shows 52° at C; key working uses (180-52-71.5)"
+    ],
+    "checked_against_image": [
+      22,
+      35
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q38",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "At a funfair, the ratio of the number of children to the number of adults was 4 : 9. The ratio of the boys to the number of girls was 3 : 4. There was a total of 64 girls. How many adults were there altogether?",
+    "answer": "252",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q39",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A box with 9 identical ring files has a mass of 2 kg 2 g. The same box with 14 such ring files has a mass of 2642 g. What is the mass of the box? Give your answer in kg.",
+    "answer": "0.85",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      23,
+      35
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q40",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "4 identical right-angled triangles were cut out from a piece of square paper. The piece of square paper has an area of 64 cm². The 4 right-angled triangles were used to form the shape as shown below on the right. The perimeter of the shaded rectangle formed is 20 cm. Find the area of the shaded rectangle.",
+    "answer": "24",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square paper with tilted square cut out, and the shape formed by 4 triangles with a shaded rectangle",
+    "ocr_fixes": [
+      "'cm*' -> 'cm²'"
+    ],
+    "checked_against_image": [
+      24,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q41",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "James had a rectangular container measuring 55 cm by 28 cm by 24 cm. It was $\\frac{5}{8}$ filled with water. James then poured out $\\frac{1}{4}$ of the water. How much water remained in the container? Leave your answer in litres and millilitres.",
+    "answer": "17 ℓ 325 mℓ",
+    "answer_parts": [
+      {
+        "part": "",
+        "value": "17 ℓ 325 mℓ",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid container 55 cm by 28 cm by 24 cm",
+    "ocr_fixes": [
+      "'14.' -> '11.'; fractions from image"
+    ],
+    "checked_against_image": [
+      25,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q42",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Ahmad spent ＄112 for 5 identical books and 5 identical pens. The cost of 4 pens is the same as 3 books. What is the cost of 1 pen?",
+    "answer": "9.60",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'42.' -> '12.'"
+    ],
+    "checked_against_image": [
+      26,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q43",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 7,
+    "question_type": "long",
+    "question": "Elena bought many types of toys at an average cost of ＄12. She then bought one of each of the following two toys (＄28 and ＄10) and the average cost of all her toys became ＄14.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many toys did she buy in total?"
+      },
+      {
+        "part": "b",
+        "text": "What was the total cost of all her toys that she bought?"
+      }
+    ],
+    "answer": "None",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "7",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "98",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "pictures of a robot priced ＄28 and a horse priced ＄10",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q44",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "There were 25 similar cones that are placed at equal distance along a straight road. The first cone was placed at the start of the road and the 25th cone is placed exactly at the end of the road as shown below. The length of the base of each cone was 0.3 m and the distance between 2 cones was 8 m.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the length of the road."
+      },
+      {
+        "part": "b",
+        "text": "4 of the cones were removed and the rest of the cones were rearranged at equal distance from one another with the first cone placed at the start of the road and the last cone at the end of the road. What was the new distance between each of the cones?"
+      }
+    ],
+    "answer": "None",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "199.5",
+        "unit": "m"
+      },
+      {
+        "part": "b",
+        "value": "9.66",
+        "unit": "m"
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "row of cones along a road: base 0.3 m, gaps 8 m, from 1st to 25th cone",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      28,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q45",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "There are some red, green and black beans in a tin. 28% of the beans in the tin are red. The ratio of the number of the green beans to the number of black beans is 8 : 1. There are 468 more green beans than red beans. How many red beans are there?",
+    "answer": "364",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      29,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q46",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The 2 tables below show the delivery fee for parcels of 2 different companies, Fast Express and SaSamoveit.\nThe delivery fee is made up of 2 parts, a service fee and a fee based on distance.\nFast Express: service fee ＄9; first 5 km ＄1.20 per km or part thereof; above 5 km ＄0.70 per km or part thereof.\nSaSamoveit: service fee ＄12; first 3 km ＄1 per km or part thereof; above 3 km ＄0.45 per km or part thereof.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Mr Lee wants to send a parcel from RH School to NR School which is 4.4 km away. What is the delivery fee he needs to pay if he uses SaSamoveit?"
+      },
+      {
+        "part": "b",
+        "text": "Mrs Wen wants to send a parcel from her house to her friend's house which is 8.7 km away.\n(i) Which company should she choose to save money? Circle the correct company. Fast Express / SaSamoveit.\n(ii) How much will she save when she uses the cheaper company?"
+      }
+    ],
+    "answer": "None",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "15.90",
+        "unit": "＄"
+      },
+      {
+        "part": "b(i)",
+        "value": "SaSamoveit",
+        "unit": ""
+      },
+      {
+        "part": "b(ii)",
+        "value": "0.10",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "two fee tables for Fast Express and SaSamoveit",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      30,
+      36
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P5_Rosyth_EOY_Q47",
+    "grade": "P5",
+    "year": "2022",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2022)",
+    "source_pdf": "2022-P5-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Eddie had some engine oil. He sold $\\frac{2}{3}$ of his engine oil on Monday. He then sold $\\frac{4}{9}$ of the remainder and an extra 340 litres on Tuesday. On Wednesday, he sold $\\frac{1}{2}$ of the remainder and an extra 200 litres. Eddie then kept the remaining 1260 litres of engine oil for himself. How much engine oil did he have at first?",
+    "answer": "17604",
+    "unit": "ℓ",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions from image; key last line garbled (17604), confirmed by solving"
+    ],
+    "checked_against_image": [
+      31,
+      37
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  }
+]

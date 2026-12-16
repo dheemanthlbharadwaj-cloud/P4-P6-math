@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "2025_P4_TaoNan_EOY_Q01",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following does the digit 8 stand for 800?",
+    "options": {
+      "1": "3284",
+      "2": "4328",
+      "3": "4823",
+      "4": "8432"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 4",
+      "'8007' -> '800?'"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q02",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a multiple of both 4 and 6?",
+    "options": {
+      "1": "36",
+      "2": "20",
+      "3": "18",
+      "4": "10"
+    },
+    "answer_key": "1",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q03",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which mixed number is represented by A in the number line shown?",
+    "options": {
+      "1": "$1\\frac{3}{8}$",
+      "2": "$1\\frac{5}{8}$",
+      "3": "$2\\frac{3}{8}$",
+      "4": "$2\\frac{5}{8}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 0 to 2 with eighths marked and arrow A",
+    "ocr_fixes": [
+      "options read from image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q04",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is not an equivalent fraction of $\\frac{2}{3}$ ?",
+    "options": {
+      "1": "$\\frac{4}{6}$",
+      "2": "$\\frac{6}{9}$",
+      "3": "$\\frac{12}{18}$",
+      "4": "$\\frac{18}{24}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q05",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "10.36 × 8 = ______",
+    "options": {
+      "1": "82.88",
+      "2": "80.88",
+      "3": "80.36",
+      "4": "18.36"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q06",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "ABCD is a square. Find ∠x.",
+    "options": {
+      "1": "43°",
+      "2": "47°",
+      "3": "67°",
+      "4": "70°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABCD with diagonal and angles 23°, 20° and x at C",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q07",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Find the total volume of water in the four containers.",
+    "options": {
+      "1": "970 mℓ",
+      "2": "1843 mℓ",
+      "3": "1870 mℓ",
+      "4": "18 430 mℓ"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "four containers with water levels (two 1 ℓ beakers, two 100 mℓ beakers)",
+    "ocr_fixes": [
+      "'ml' -> 'mℓ'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q08",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Joyce has 40 marbles. 10 marbles are red, 18 marbles are green and the rest are purple. What fraction of the marbles are purple?",
+    "options": {
+      "1": "$\\frac{1}{4}$",
+      "2": "$\\frac{3}{10}$",
+      "3": "$\\frac{7}{10}$",
+      "4": "$\\frac{9}{20}$"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number placement"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q09",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure shows a pyramid. Which of the following is a net of the pyramid?",
+    "options": {
+      "1": "(net 1)",
+      "2": "(net 2)",
+      "3": "(net 3)",
+      "4": "(net 4)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "a square-based pyramid and four candidate nets",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (key 4, nets not re-derived)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q10",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure is made up of 5 identical rectangles. What is the perimeter of the figure?",
+    "options": {
+      "1": "20 cm",
+      "2": "80 cm",
+      "3": "180 cm",
+      "4": "360 cm"
+    },
+    "answer_key": "4",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "figure of 5 identical rectangles, total width 100 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q11",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet B",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the remainder when 1362 is divided by 9?",
+    "answer": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q12",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet B",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange these numbers from the greatest to the smallest. 489 , 948 , 984 , 498",
+    "answer": "984, 948, 498, 489",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'42.' -> '12.'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q13",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet B",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write forty thousand and thirty-seven in numerals.",
+    "answer": "40 037",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q14",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet B",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Which two of the fractions below are smaller than $\\frac{1}{2}$ ? $\\frac{2}{3}$ , $\\frac{4}{9}$ , $\\frac{5}{11}$ , $\\frac{6}{12}$",
+    "answer": "$\\frac{4}{9}$ and $\\frac{5}{11}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q15",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{5}{6} + \\frac{7}{12}$ ? Express your answer as a mixed number.",
+    "answer": "$1\\frac{5}{12}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q16",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write 7 thousandths as a decimal.",
+    "answer": "0.007",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q17",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "8.3 − 3.57 = ______",
+    "answer": "4.73",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'83-357' -> '8.3 − 3.57'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q18",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "$0.6 = \\frac{6}{\\square}$ What is the missing number in the box?",
+    "answer": "10",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "number 419 -> 18; fraction read from image"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q19",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of ∠x.",
+    "answer": "164",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "angle x to be measured with a protractor",
+    "ocr_fixes": [
+      "'419.' -> '19.'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q20",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "How many minutes are there in 4 hours and 27 minutes?",
+    "answer": "267",
+    "unit": "min",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q21",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There are 5 shaded squares in the figure. Shade 2 more squares to form a symmetric figure with AB as the line of symmetry.",
+    "answer": "Shade the two unshaded diamonds in the top row (the left and middle ones): they mirror the shaded squares in the bottom-right and middle-right on the other side of AB",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "grid of diamond-shaped squares with 5 shaded and line AB",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q22",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph shows the amount of rainfall from January to June. In which month was there an increase of 40 mm rainfall from the previous month?",
+    "answer": "April",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of rainfall (mm), January to June",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q23",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the number of fruits in 2 baskets. Complete the table. (Basket A: apples 24, oranges ?, total 71. Basket B: apples 65, oranges 14, total ?)",
+    "answer": "A oranges 47; B total 79",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table of apples, oranges and total for baskets A and B",
+    "ocr_fixes": [
+      "table read from image"
+    ],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q24",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph represents the number of books sold from January to May. The number of books sold is not shown on the scale. 520 books were sold in April. What was the total number of books sold in January and February?",
+    "answer": "1040",
+    "unit": "books",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of books sold, January to May, without scale numbers",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q25",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "John drank 0.84 ℓ of orange juice. He drank 0.44 ℓ of orange juice less than Sam. How much orange juice did the two boys drink altogether?",
+    "answer": "2.12",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q26",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Bobby had ＄54. He spent $\\frac{1}{6}$ of it on some books. How much money did he have left?",
+    "answer": "45",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q27",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The square grid shows lines AB and AD, which are two sides of a rectangle. Use a pencil to draw rectangle ABCD and label it clearly. Ensure precision in your drawing.",
+    "answer": "C is 2 squares right and 2 down from B (the same as 3 right and 3 up from D); join B-C and D-C and label C",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with lines AB and AD",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q28",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Ali and Devi had a total of 842 stamps. After Ali gave 79 stamps to Devi, they had the same number of stamps. Find the number of stamps Ali had at first.",
+    "answer": "500",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q29",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Amanda had ＄1240 and Sophie had ＄1304 in savings at first. Then, Amanda saved ＄20 each day while Sophie saved ＄12 each day. After how many days did the 2 girls have the same amount of money?",
+    "answer": "8",
+    "unit": "days",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q30",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tom bought 4 erasers and 3 pencils from the bookshop for ＄6.10. Jane bought 7 erasers and 3 pencils for ＄7.30. What is the price of 1 pencil?",
+    "answer": "1.50",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q31",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A shop sells doughnuts at the prices shown. (1 doughnut for ＄2; Buy 5 doughnuts and get 1 free)",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Mrs Ho has ＄14. What is the greatest number of doughnuts she can get? [2]"
+      },
+      {
+        "part": "b",
+        "text": "Suki wants to buy 15 doughnuts. What is the least amount she has to pay? [2]"
+      }
+    ],
+    "answer": "a) 8 b) ＄26",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "26",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "Doughnuts for Sale sign: 1 doughnut for ＄2, buy 5 get 1 free",
+    "ocr_fixes": [
+      "Paper 2 Q1 -> Q31"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q32",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A shopkeeper had 9 bags of potatoes. Each bag contained 12.25 kg of potatoes.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the total mass of potatoes in the 9 bags? [1]"
+      },
+      {
+        "part": "b",
+        "text": "The shopkeeper bought another 24.75 kg of potatoes. He then packed all the potatoes into bags of 3 kg each. He sold all the bags at a cost of ＄6 for each bag. How much did he receive from the sale of the potatoes? [3]"
+      }
+    ],
+    "answer": "a) 110.25 kg b) ＄270",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "110.25",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "270",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q2 -> Q32",
+      "'Ashopkeeper' -> 'A shopkeeper'"
+    ],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q33",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The table shows part of a schedule for a shuttle bus service between a ferry terminal and an airport. The schedule was partly torn.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Elliot was waiting to take the shuttle bus from the ferry terminal to the airport at 09 55. What was the earliest time he would arrive at the airport? [1]"
+      },
+      {
+        "part": "b",
+        "text": "The shuttle bus Mr Maran took arrived at the airport at 13 22. At what time did the shuttle bus depart from the ferry terminal? [3]"
+      }
+    ],
+    "answer": "a) 10 52 b) 12 40",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "10 52",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "12 40",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": true,
+    "figure_note": "shuttle bus schedule: departs ferry terminal, arrives at airport, departs airport (partly torn)",
+    "ocr_fixes": [
+      "Paper 2 Q3 -> Q33",
+      "'0S 55' -> '09 55'"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok (key 10 52 and 12 40; part b uses the 42 min trip duration)",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q34",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 17,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mdm Nura baked some apple, blueberry and chocolate tarts. She baked 4 apple tarts and twice as many blueberry tarts as apple tarts. She baked 3 more chocolate tarts than blueberry tarts.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many tarts did she bake altogether? [2]"
+      },
+      {
+        "part": "b",
+        "text": "Mdm Nura sold all the apple and blueberry tarts which she had baked. How much did she receive from the sale of all the apple and blueberry tarts? (Cost of each tart: Apple ＄45, Blueberry ＄58, Chocolate ＄55) [2]"
+      }
+    ],
+    "answer": "a) 23 b) ＄644",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "23",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "644",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "table of cost of each tart (part b)",
+    "ocr_fixes": [
+      "Paper 2 Q4 -> Q34"
+    ],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q35",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In March, some students were asked to choose their favourite sport. The pie chart represents their choices.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the total number of students. [2]"
+      },
+      {
+        "part": "b",
+        "text": "In April, 8 new students chose badminton as their favourite sport. The number of students who chose tennis remained unchanged. What fraction of the students chose tennis as their favourite sport in April? Give your answer in the simplest form. [2]"
+      }
+    ],
+    "answer": "a) 312 b) $\\frac{1}{8}$",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "312",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{1}{8}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart: Tennis 40, Swimming, Volleyball 26, Badminton 90, Basketball",
+    "ocr_fixes": [
+      "Paper 2 Q5 -> Q35"
+    ],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q36",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mr Lee had red, yellow and purple files. $\\frac{1}{4}$ of the files were red and $\\frac{3}{5}$ of the files were yellow. The rest of the files were purple.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of the files were purple? [2]"
+      },
+      {
+        "part": "b",
+        "text": "Mr Lee had 40 red files. What was the difference between the number of yellow files and the number of purple files? [2]"
+      }
+    ],
+    "answer": "a) $\\frac{3}{20}$ b) 72",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{3}{20}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "72",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q6 -> Q36",
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q37",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a mall, a watch cost 6 times as much as a bag. The bag cost ＄91.25 less than the watch. Mrs Tan bought a watch and 3 bags.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much did Mrs Tan spend? [2]"
+      },
+      {
+        "part": "b",
+        "text": "Mrs Tan paid the cashier with two ＄100 notes. How much change did she get? [2]"
+      }
+    ],
+    "answer": "a) ＄164.25 b) ＄35.75",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "164.25",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "35.75",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q7 -> Q37",
+      "'Atamall' -> 'At a mall'"
+    ],
+    "checked_against_image": [
+      20
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q38",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A bookstore had an equal number of pens and rulers. After 1852 pens and 547 rulers were sold, there were 4 times as many rulers as pens left.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many pens were there at first? [3]"
+      },
+      {
+        "part": "b",
+        "text": "The cost of each pen was ＄2 and the cost of each ruler was 70¢. How much was collected from the sale of pens and rulers? [1]"
+      }
+    ],
+    "answer": "a) 2287 b) ＄4086.90",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "2287",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "4086.90",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q8 -> Q38",
+      "'Abookstore' -> 'A bookstore'"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q39",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Answer the following questions.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "The sum of two numbers is 29. One of the numbers is a factor of 45. The other number is a multiple of 5. What is the difference between the two numbers? [2]"
+      },
+      {
+        "part": "b",
+        "text": "The sum of two numbers is 561. One of the numbers is a 2-digit number. The other number is a 3-digit number. What is the smallest possible difference between the two numbers? [2]"
+      }
+    ],
+    "answer": "a) 11 b) 363",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "11",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "363",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q9 -> Q39"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2025_P4_TaoNan_EOY_Q40",
+    "grade": "P4",
+    "year": "2025",
+    "school": "Tao Nan",
+    "exam": "EOY",
+    "source": "(Tao Nan) (EOY) (2025)",
+    "source_pdf": "2025-P4-Maths-EOY-TaoNan.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure is made up of square A and rectangles B, C and D. The perimeter of the figure is 80 cm and the perimeter of rectangle C is 48 cm. The area of rectangle B is 24 cm² less than the area of square A.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the length of square A? [2]"
+      },
+      {
+        "part": "b",
+        "text": "What is the area of the figure? [2]"
+      }
+    ],
+    "answer": "a) 8 cm b) 351 cm²",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "8",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "351",
+        "unit": "cm²"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "figure of square A and rectangles B, C, D (2 by 2 layout)",
+    "ocr_fixes": [
+      "Paper 2 Q10 -> Q40",
+      "cm? -> cm²"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

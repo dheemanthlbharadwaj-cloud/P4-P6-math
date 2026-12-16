@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "2024_P4_Rosyth_EOY_Q01",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In which of the following does the digit 5 stand for 500?",
+    "options": {
+      "1": "3657",
+      "2": "5736",
+      "3": "6573",
+      "4": "7365"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'(1}' option marks"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q02",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a factor of both 24 and 30?",
+    "options": {
+      "1": "8",
+      "2": "6",
+      "3": "5",
+      "4": "4"
+    },
+    "answer_key": "2",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q03",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which number when rounded to the nearest ten becomes 53 200?",
+    "options": {
+      "1": "53 194",
+      "2": "53 196",
+      "3": "53 208",
+      "4": "53 213"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'53 2007' -> '53 200?'",
+      "option (3) '83. 208' -> '53 208'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (53 196 rounds to 53 200)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q04",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes are [star symbol]?",
+    "options": {
+      "1": "$\\frac{3}{9}$",
+      "2": "$\\frac{3}{6}$",
+      "3": "$\\frac{6}{9}$",
+      "4": "$\\frac{6}{3}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "9 shapes: 3 stars and 6 crescents",
+    "ocr_fixes": [
+      "fraction options read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q05",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "How many one-fifths are there in 3 wholes?",
+    "options": {
+      "1": "$\\frac{5}{3}$",
+      "2": "$\\frac{3}{5}$",
+      "3": "3",
+      "4": "15"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options read from image"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q06",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The digit 6 in 23.16 stands for 6 ______.",
+    "options": {
+      "1": "tens",
+      "2": "ones",
+      "3": "tenths",
+      "4": "hundredths"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'23.46' -> '23.16' (read from image)"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q07",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The bar graph below shows the number of flowers Mrs Soh sold over 5 days.\nOn which day did Mrs Soh sell twice as many flowers as on Tuesday?",
+    "options": {
+      "1": "Monday",
+      "2": "Wednesday",
+      "3": "Thursday",
+      "4": "Friday"
+    },
+    "answer_key": "1",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of flowers sold, Monday to Friday",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q08",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the favourite canteen stalls of 40 students.\nStall A 7, B 10, C 20, D 3.\nWhich of the following pie charts shows the above information?",
+    "options": {
+      "1": "(pie chart 1)",
+      "2": "(pie chart 2)",
+      "3": "(pie chart 3)",
+      "4": "(pie chart 4)"
+    },
+    "answer_key": "3",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of canteen stalls and four pie chart options",
+    "ocr_fixes": [
+      "table values: B read as 10 (OCR 40), C as 20 (OCR 26)"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (C half, B quarter, A larger than D: chart 3)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q09",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure shown is made up of Square P of side 5 cm and Rectangle Q with breadth 3 cm. What is the length of rectangle Q?",
+    "options": {
+      "1": "5 cm",
+      "2": "7 cm",
+      "3": "8 cm",
+      "4": "10 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares",
+      "Area and Perimeter"
+    ],
+    "has_figure": true,
+    "figure_note": "square P (5 cm) beside rectangle Q (3 cm wide) with a 2 cm step",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q10",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is formed by two rectangles PQRS and STUV. $\\angle PST = 41^\\circ$. Find $\\angle PSV$.",
+    "options": {
+      "1": "49°",
+      "2": "90°",
+      "3": "131°",
+      "4": "139°"
+    },
+    "answer_key": "3",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "two overlapping rectangles PQRS and STUV with 41 degree angle at S",
+    "ocr_fixes": [
+      "option (3) '134' -> '131' (read from image)"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q11",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following dotted line in the figure does not show the correct line of symmetry?",
+    "options": {
+      "1": "(figure 1)",
+      "2": "(figure 2)",
+      "3": "(figure 3)",
+      "4": "(figure 4)"
+    },
+    "answer_key": "4",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "four figures each with a dotted line (options are pictures)",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q12",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 9,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Which of the following is a net of a cube?",
+    "options": {
+      "1": "(net 1)",
+      "2": "(net 2)",
+      "3": "(net 3)",
+      "4": "(net 4)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four nets (options are pictures)",
+    "ocr_fixes": [
+      "'42.' -> '12.'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q13",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The rectangle below has a perimeter of 36 cm. The length is 12 cm. Find the area of the rectangle.",
+    "options": {
+      "1": "30 cm$^2$",
+      "2": "48 cm$^2$",
+      "3": "72 cm$^2$",
+      "4": "144 cm$^2$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle with length 12 cm",
+    "ocr_fixes": [
+      "'44.' -> '14.' on next question",
+      "unit 'cm?' -> 'cm$^2$'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q14",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 10,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Devi made a bracelet using some beads strung together in a repeated pattern. The first 13 beads are shown below.\nWhich of the following is the 100th bead?",
+    "options": {
+      "1": "(white bead)",
+      "2": "(light grey bead)",
+      "3": "(dark grey bead)",
+      "4": "(striped bead)"
+    },
+    "answer_key": "1",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "13 beads in a pattern of 6 and four bead options",
+    "ocr_fixes": [
+      "'44.' -> '14.'"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok (pattern of 6, 100 = 16 x 6 + 4, white)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q15",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 11,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Ahmad folds a rectangular piece of paper along the dotted line as shown below. Find $\\angle a$.",
+    "options": {
+      "1": "10°",
+      "2": "20°",
+      "3": "35°",
+      "4": "55°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle folded along a diagonal, angle a and 35 degrees",
+    "ocr_fixes": [
+      "'15.' number"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q16",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "short",
+    "question": "45 069 = 40 000 + 5000 + ? + 9\nWhat is the missing number?",
+    "answer": "60",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q17",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the missing number in the number pattern below.\n11 000, 10 600, 10 200, ______, 9400",
+    "answer": "9800",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'41 600, 16 600' -> '11 000, 10 600' (read from image)"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q18",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Which two of the fractions below are smaller than $\\frac{1}{2}$?\n$\\frac{3}{4}$, $\\frac{4}{9}$, $\\frac{5}{10}$, $\\frac{3}{7}$",
+    "answer": "$\\frac{4}{9}$ and $\\frac{3}{7}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q19",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{2}{3} + \\frac{5}{6}$? Express your answer as a mixed number.",
+    "answer": "$1\\frac{1}{2}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression read from image"
+    ],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q20",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "short",
+    "question": "EFGH is a square. Find $\\angle y$.",
+    "answer": "48",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square EFGH with a line from E, angle 42 degrees and angle y",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q21",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express 0.15 as a fraction.",
+    "answer": "$\\frac{3}{20}$",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      13
+    ],
+    "answer_check": "key shows 15/100 (equal to 3/20, simplest form)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q22",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Round 18.57 to the nearest whole number.",
+    "answer": "19",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q23",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "7.3 $-$ 0.92 =",
+    "answer": "6.38",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operator read as minus from key 6.38"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q24",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of 5.79 $\\times$ 6.",
+    "answer": "34.74",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q25",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The pie chart below shows how Edwin uses his monthly pocket money.\nWhat fraction of Edwin's monthly pocket money is spent on stationery?",
+    "answer": "$\\frac{1}{12}$",
+    "unit": "",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "pie chart of Edwin's pocket money use",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q26",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the favourite fruits of a group of students.\nApple 35, Mango ?, Orange 32, Papaya 54.\n$\\frac{2}{5}$ of the students chose papaya as their favourite fruit. How many students chose mango as their favourite fruit?",
+    "answer": "14",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "table of favourite fruits with mango unknown",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q27",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph below shows the amount of money spent by Cindy over 5 days.\nCindy was given ＄20 pocket money on each day. How much money did she have left at the end of the 5 days?",
+    "answer": "40",
+    "unit": "＄",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of money spent over 5 days",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q28",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mrs Lim wants to buy 35 cupcakes. What is the least amount of money she must pay for them?\nSave more when you buy more!\n1 cupcake for ＄4\n3 cupcakes for ＄10",
+    "answer": "118",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money"
+    ],
+    "has_figure": true,
+    "figure_note": "price board: 1 cupcake ＄4, 3 cupcakes ＄10",
+    "ocr_fixes": [
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q29",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Sally mixed 1.73 ℓ of orange syrup with 4.55 ℓ of water. She poured the mixture equally into 4 bottles. How many litres of the mixture were there in each bottle?",
+    "answer": "1.57",
+    "unit": "ℓ",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q30",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The mass of a watermelon is 3.4 kg. It is 5 times as heavy as a pear. What is the total mass of the pear and the watermelon?",
+    "answer": "4.08",
+    "unit": "kg",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key 3.4 / 5 = 0.68; 3.4 + 0.68 = 4.08)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q31",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 19,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Mr and Mrs Fan took their children to watch a circus show on a Sunday. They bought 5 tickets in total. They had 3 children whose ages were 8, 13 and 14.\nCircus Show Ticket Prices: Adult Mon - Fri ＄33.50, Sat - Sun ＄38.50; Children (12 years and below) Mon - Fri ＄16, Sat - Sun ＄22.\nHow much did the 5 tickets cost altogether?",
+    "answer": "176",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "ticket price table",
+    "ocr_fixes": [
+      "'34.' -> '31.'",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q32",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 20,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Name the angle that is equal to 105°.",
+    "answer": "$\\angle DBG$",
+    "unit": "",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "diagram with several angles at B",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q33",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 20,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Use a ruler to draw the line of symmetry in the figure below.",
+    "answer": "The diagonal from the bottom-left corner to the top-right corner of the figure",
+    "unit": "",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "shaded square pattern",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q34",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 21,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below shows a prism.\n(a) Draw its 3-dimensional shape using the isometric grid below.\n(b) The figure below is not a net of the prism given above because it has an extra face. Find the extra face and put a cross (x) on it.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Draw its 3-dimensional shape using the isometric grid below."
+      },
+      {
+        "part": "b",
+        "text": "The figure below is not a net of the prism given above because it has an extra face. Find the extra face and put a cross (x) on it."
+      }
+    ],
+    "answer": "(a) a triangular prism standing on its triangular base: triangle sides 2 units, height 4 units, drawn on the isometric grid; (b) the cross goes on the bottom (fourth) rectangle of the net, because only 3 rectangles are needed around the triangle ends",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "isometric drawing of the triangular prism, 2-unit triangle base, 4 units high",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "cross on the bottom rectangle of the net",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "prism with 4 units dimensions, isometric dot grid and an incorrect net",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21,
+      32
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q35",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 22,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of straight lines that meet at right angles. Find its area.",
+    "answer": "83",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter"
+    ],
+    "has_figure": true,
+    "figure_note": "rectilinear figure with 10 cm, 3 cm, 11 cm marked",
+    "ocr_fixes": [
+      "'atright' -> 'at right'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q36",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 23,
+    "section": "B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A piece of wire was bent to form a square of side 12 cm as shown in Figure 1. The same piece of wire was then bent to form a rectangle as shown in Figure 2. The length of the rectangle was twice as long as its breadth. Find the length of the rectangle in Figure 2.",
+    "answer": "16",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "Figure 1: square of side 12 cm; Figure 2: rectangle",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (perimeter 48, 6 units = 48, length 2 units = 16)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q37",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 24,
+    "section": "C",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "short",
+    "question": "The cost of 6 identical laptops is ＄7692. Find the cost of 5 such laptops.",
+    "answer": "6410",
+    "unit": "＄",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'taptops' -> 'laptops'",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q38",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 24,
+    "section": "C",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "short",
+    "question": "Leon has $\\frac{2}{5}$ kg of flour in a container. He has $\\frac{1}{2}$ kg of flour less than Siti. How much flour do they have altogether? Express your answer as a mixed number in its simplest form.",
+    "answer": "$1\\frac{3}{10}$",
+    "unit": "kg",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions read from image"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q39",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 25,
+    "section": "C",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "short",
+    "question": "A tank was completely filled with water at first. The line graph below shows the volume of water left in the tank over a 5-hour period.\n(a) At what time was the tank half filled with water?\n(b) What fraction of the tank was filled with water at 14 00? Express your answer in its simplest form.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "At what time was the tank half filled with water?"
+      },
+      {
+        "part": "b",
+        "text": "What fraction of the tank was filled with water at 14 00? Express your answer in its simplest form."
+      }
+    ],
+    "answer": "12 00; $\\frac{1}{5}$",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "12 00",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{1}{5}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Fractions",
+      "Time"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of volume of water (litres) in a tank from 09 00 to 14 00",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q40",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 26,
+    "section": "C",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "short",
+    "question": "The figure below is made up of 4 identical rectangular tiles and 1 grey square tile. The length of the grey square tile is 2 cm.\n(a) Find the breadth of the rectangle.\n(b) Samy rearranged the tiles to form the figure below. Find the perimeter of the new figure.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Find the breadth of the rectangle."
+      },
+      {
+        "part": "b",
+        "text": "Samy rearranged the tiles to form the figure below. Find the perimeter of the new figure."
+      }
+    ],
+    "answer": "5; 70",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "5",
+        "unit": "cm"
+      },
+      {
+        "part": "b",
+        "value": "70",
+        "unit": "cm"
+      }
+    ],
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "four rectangular tiles around a grey square; rearranged figure",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q41",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 27,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mrs Lee baked some cookies and ate $\\frac{2}{9}$ of the cookies. She gave 12 cookies to her friend and had 9 cookies left.\n(a) How many cookies did she bake?\n(b) What fraction of the cookies did she have left? Express your answer in its simplest form.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many cookies did she bake?"
+      },
+      {
+        "part": "b",
+        "text": "What fraction of the cookies did she have left? Express your answer in its simplest form."
+      }
+    ],
+    "answer": "27; $\\frac{1}{3}$",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "27",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{1}{3}$",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction read from image"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q42",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 28,
+    "section": "C",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Sharon and Leo had a total of 3260 stickers. Sharon had 3 times as many stickers as Leo. How many stickers must Sharon give to Leo so that Sharon has 270 more stickers than Leo?",
+    "answer": "680",
+    "unit": "stickers",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'Léo' -> 'Leo'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q43",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 29,
+    "section": "C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A bookshop sells pencils in packs of 4 and erasers in packs of 6.\n4 pencils for ＄3; 6 erasers for ＄5.\n(a) Henry bought an equal number of pencils and erasers. What is the least number of pencils he could have bought?\n(b) Liling used all her money to buy 44 pencils. Using the same amount of money, what is the greatest number of erasers she could buy?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Henry bought an equal number of pencils and erasers. What is the least number of pencils he could have bought?"
+      },
+      {
+        "part": "b",
+        "text": "Liling used all her money to buy 44 pencils. Using the same amount of money, what is the greatest number of erasers she could buy?"
+      }
+    ],
+    "answer": "12; 36",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "12",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "36",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples",
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "packs: 4 pencils for ＄3, 6 erasers for ＄5",
+    "ocr_fixes": [
+      "part (b) wording restored from garbled OCR ('44 pencils')",
+      "$ -> ＄"
+    ],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "ok (11 packs of pencils = 33 dollars, 6 packs of erasers = 36)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P4_Rosyth_EOY_Q44",
+    "grade": "P4",
+    "year": "2024",
+    "school": "Rosyth",
+    "exam": "EOY",
+    "source": "(Rosyth) (EOY) (2024)",
+    "source_pdf": "2024-P4-Maths-EOY-Rosyth.pdf",
+    "source_pdf_page": 30,
+    "section": "C",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Keith and Sam had the same amount of money. Keith bought 6 egg tarts and had ＄1.90 left. Sam wanted to buy 10 egg tarts but was short of ＄5.50.\n(a) What was the cost of 1 egg tart?\n(b) How much money did Sam have?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What was the cost of 1 egg tart?"
+      },
+      {
+        "part": "b",
+        "text": "How much money did Sam have?"
+      }
+    ],
+    "answer": "1.85; 13",
+    "unit": "",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1.85",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "13",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'$1.96' -> '＄1.90' (image)"
+    ],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

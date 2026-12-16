@@ -1,0 +1,330 @@
+{
+ "2023_P4_Rosyth_EOY_Q04": {
+  "bbox": [
+   866,
+   632,
+   1137,
+   1136
+  ],
+  "size": [
+   271,
+   504
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   468,
+   1915
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q06": {
+  "bbox": [
+   777,
+   545,
+   1390,
+   1124
+  ],
+  "size": [
+   613,
+   579
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   423,
+   1607
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q09": {
+  "bbox": [
+   395,
+   612,
+   2030,
+   1290
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Rosyth_EOY_Q10": {
+  "bbox": [
+   460,
+   1665,
+   1700,
+   2295
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Rosyth_EOY_Q11": {
+  "bbox": [
+   505,
+   575,
+   1100,
+   2525
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Rosyth_EOY_Q13": {
+  "bbox": [
+   787,
+   2038,
+   1506,
+   2390
+  ],
+  "size": [
+   719,
+   352
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1841,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q15": {
+  "bbox": [
+   698,
+   1390,
+   1707,
+   2301
+  ],
+  "size": [
+   1009,
+   911
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   1171,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q20": {
+  "bbox": [
+   554,
+   1207,
+   1427,
+   1751
+  ],
+  "size": [
+   873,
+   544
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2022,
+  "picture_options": false,
+  "page": 11,
+  "band": [
+   1084,
+   2361
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q25": {
+  "bbox": [
+   434,
+   651,
+   1944,
+   1587
+  ],
+  "size": [
+   1510,
+   936
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2024,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   428,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q27": {
+  "bbox": [
+   420,
+   2150,
+   1410,
+   2990
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Rosyth_EOY_Q28": {
+  "bbox": [
+   496,
+   559,
+   1798,
+   1843
+  ],
+  "size": [
+   1302,
+   1284
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2019,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   415,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q29": {
+  "bbox": [
+   364,
+   659,
+   1860,
+   1624
+  ],
+  "size": [
+   1496,
+   965
+  ],
+  "whited_words": [
+   "70"
+  ],
+  "ink_regions": 1,
+  "column_x": 1996,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   476,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_Rosyth_EOY_Q30": {
+  "bbox": [
+   464,
+   632,
+   1005,
+   1521
+  ],
+  "size": [
+   541,
+   889
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2025,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   438,
+   1797
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Rosyth_EOY_Q31": {
+  "bbox": [
+   700,
+   1955,
+   1690,
+   2335
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_Rosyth_EOY_Q32": {
+  "bbox": [
+   739,
+   769,
+   1469,
+   1224
+  ],
+  "size": [
+   730,
+   455
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1986,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   460,
+   1897
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Rosyth_EOY_Q33": {
+  "bbox": [
+   430,
+   2178,
+   1901,
+   2688
+  ],
+  "size": [
+   1471,
+   510
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1986,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   1897,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2023_P4_Rosyth_EOY_Q39": {
+  "bbox": [
+   280,
+   695,
+   1735,
+   1775
+  ],
+  "page": 22,
+  "manual": true,
+  "whited": [
+   [
+    450,
+    750,
+    590,
+    815
+   ]
+  ]
+ },
+ "2023_P4_Rosyth_EOY_Q40": {
+  "bbox": [
+   850,
+   590,
+   1290,
+   895
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": []
+ }
+}

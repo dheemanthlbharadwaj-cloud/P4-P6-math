@@ -1,0 +1,342 @@
+{
+ "2021_P5_MGS_EOY_Q05": {
+  "bbox": [
+   280,
+   1085,
+   1160,
+   1462
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q06": {
+  "bbox": [
+   556,
+   2191,
+   1493,
+   2597
+  ],
+  "size": [
+   937,
+   406
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1984,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q07": {
+  "bbox": [
+   355,
+   425,
+   1060,
+   968
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q10": {
+  "bbox": [
+   720,
+   415,
+   1480,
+   910
+  ],
+  "page": 5,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q13": {
+  "bbox": [
+   440,
+   1535,
+   1620,
+   2340
+  ],
+  "page": 6,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q14": {
+  "bbox": [
+   369,
+   485,
+   1266,
+   1120
+  ],
+  "size": [
+   897,
+   635
+  ],
+  "whited_words": [
+   "statements"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   314,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q15": {
+  "bbox": [
+   400,
+   555,
+   1860,
+   1490
+  ],
+  "page": 8,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q19": {
+  "bbox": [
+   380,
+   368,
+   1670,
+   1103
+  ],
+  "size": [
+   1290,
+   735
+  ],
+  "whited_words": [
+   "In-the",
+   "figure",
+   "below,",
+   "AOB",
+   "is",
+   "a",
+   "straight",
+   "line.",
+   "Find",
+   "2",
+   "DOB."
+  ],
+  "ink_regions": 4,
+  "column_x": 1968,
+  "picture_options": false,
+  "page": 11,
+  "band": [
+   323,
+   2097
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q22": {
+  "bbox": [
+   379,
+   1939,
+   964,
+   2305
+  ],
+  "size": [
+   585,
+   366
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1904,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1520,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q24": {
+  "bbox": [
+   110,
+   1225,
+   1840,
+   1445
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": [
+   [
+    320,
+    1190,
+    1900,
+    1268
+   ]
+  ]
+ },
+ "2021_P5_MGS_EOY_Q26": {
+  "bbox": [
+   414,
+   426,
+   1429,
+   1025
+  ],
+  "size": [
+   1015,
+   599
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2033,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   303,
+   1655
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q27": {
+  "bbox": [
+   436,
+   1809,
+   874,
+   2484
+  ],
+  "size": [
+   438,
+   675
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2033,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   1655,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2021_P5_MGS_EOY_Q28": {
+  "bbox": [
+   280,
+   670,
+   1080,
+   1215
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q29": {
+  "bbox": [
+   260,
+   2100,
+   1095,
+   2720
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q30": {
+  "bbox": [
+   270,
+   478,
+   1660,
+   1712
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q33": {
+  "bbox": [
+   370,
+   400,
+   880,
+   950
+  ],
+  "page": 19,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q35": {
+  "bbox": [
+   379,
+   667,
+   1887,
+   1588
+  ],
+  "size": [
+   1508,
+   921
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 1964,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   246,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_MGS_EOY_Q38": {
+  "bbox": [
+   424,
+   529,
+   1754,
+   1217
+  ],
+  "size": [
+   1330,
+   688
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 2011,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   256,
+   1892
+  ],
+  "band_from": "text"
+ },
+ "2021_P5_MGS_EOY_Q42": {
+  "bbox": [
+   320,
+   365,
+   1835,
+   595
+  ],
+  "page": 24,
+  "manual": true,
+  "whited": []
+ },
+ "2021_P5_MGS_EOY_Q44": {
+  "bbox": [
+   411,
+   463,
+   1420,
+   1287
+  ],
+  "size": [
+   1009,
+   824
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1916,
+  "picture_options": false,
+  "page": 26,
+  "band": [
+   238,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

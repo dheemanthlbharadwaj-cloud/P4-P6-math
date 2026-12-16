@@ -1,0 +1,1477 @@
+[
+  {
+    "id": "2022_P4_ACSJ_EOY_Q01",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 1,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The value of the digit 9 in 59 048 is ______.",
+    "options": {
+      "1": "90",
+      "2": "900",
+      "3": "9000",
+      "4": "90 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 4"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q02",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 2,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Write $5\\frac{9}{20}$ as a decimal.",
+    "options": {
+      "1": "5.9",
+      "2": "5.92",
+      "3": "5.45",
+      "4": "5.045"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction 5 9/20 garbled"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q03",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 3,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "How many one-quarters are there in 3 wholes?",
+    "options": {
+      "1": "$\\frac{3}{4}$",
+      "2": "$1\\frac{1}{3}$",
+      "3": "12",
+      "4": "4"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "options garbled"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q04",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "One of the lines in the figure is parallel to AC. Which line is parallel to AC?",
+    "options": {
+      "1": "DA",
+      "2": "DE",
+      "3": "EA",
+      "4": "EB"
+    },
+    "answer_key": "2",
+    "topic_primary": "Rectangles and Squares",
+    "topics": [
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with lines A-B-C, A-D, B-E, D-E, A-E",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q05",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 5,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "49 696 rounded to the nearest hundred is ______.",
+    "options": {
+      "1": "49 600",
+      "2": "49 690",
+      "3": "49 700",
+      "4": "50 000"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q5 key missing in OCR; read from image"
+    ],
+    "checked_against_image": [
+      3,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q06",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 6,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What fraction of the shapes in the box are [dark circle]?",
+    "options": {
+      "1": "$\\frac{3}{8}$",
+      "2": "$\\frac{3}{5}$",
+      "3": "$\\frac{5}{8}$",
+      "4": "$\\frac{5}{3}$"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "box with 5 stars and 3 dark circles",
+    "ocr_fixes": [
+      "fraction options garbled"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q07",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 7,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, which angle is greater than a right angle?",
+    "options": {
+      "1": "$\\angle a$",
+      "2": "$\\angle b$",
+      "3": "$\\angle c$",
+      "4": "$\\angle d$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "quadrilateral with marked angles a, b, c, d",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q08",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 8,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The graph below shows the favourite food of a group of students.\nA total number of 72 students choose two types of food. Name the two types of food.",
+    "options": {
+      "1": "Burger and Chicken Rice",
+      "2": "Burger and Nasi Lemak",
+      "3": "Nasi Lemak and Chicken Rice",
+      "4": "Nasi Lemak and Roti Prata"
+    },
+    "answer_key": "2",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of favourite food (Burger 48, Chicken Rice 36, Nasi Lemak 24, Roti Prata 42)",
+    "ocr_fixes": [
+      "'Rota Prata' -> 'Roti Prata'"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q09",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 9,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "A movie started at 15 45 and ended at 1700. How long was the movie?",
+    "options": {
+      "1": "1 h 15 min",
+      "2": "1 h 55 min",
+      "3": "2 h 15 min",
+      "4": "2 h 55 min"
+    },
+    "answer_key": "1",
+    "topic_primary": "Time",
+    "topics": [
+      "Time"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'9,' -> '9.'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q10",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "What is the perimeter of the rectangle below?",
+    "options": {
+      "1": "324 cm",
+      "2": "26 cm",
+      "3": "13 cm",
+      "4": "4 cm"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle, area 36 cm$^2$, one side 9 cm",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q11",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "After giving 12 stickers to each of her 28 friends, Lucy had 7 stickers left. How many stickers did Lucy have at first?",
+    "options": {
+      "1": "329",
+      "2": "336",
+      "3": "343",
+      "4": "420"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q12",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Look at the figures below. Which figure does not have any lines of symmetry?",
+    "options": {
+      "1": "rounded rectangle",
+      "2": "heart",
+      "3": "right-angled triangle",
+      "4": "circle with a quarter removed"
+    },
+    "answer_key": "3",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "four shapes: rounded rectangle, heart, right-angled triangle, circle with quarter cut out",
+    "ocr_fixes": [
+      "options are pictures; described in words"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q13",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mr Goh had $\\frac{9}{10}$ kg of flour. He had $\\frac{1}{4}$ kg of flour less than Miss Chua. How many kilograms of flour did Miss Chua have?",
+    "options": {
+      "1": "$\\frac{5}{7}$ kg",
+      "2": "$\\frac{13}{20}$ kg",
+      "3": "$1\\frac{1}{3}$ kg",
+      "4": "$1\\frac{3}{20}$ kg"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled ('To kg')"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q14",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, ABCD is a square. Find angle $\\angle y$.",
+    "options": {
+      "1": "62°",
+      "2": "54°",
+      "3": "36°",
+      "4": "26°"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "square ABCD with two lines from D making 28 deg, y and 36 deg",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q15",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "1 file cost as much as 3 pens. Siti spent ＄6.30 for 1 file and 6 pens. Find the cost of 1 pen.",
+    "options": {
+      "1": "＄0.70",
+      "2": "＄0.90",
+      "3": "＄1.05",
+      "4": "＄2.10"
+    },
+    "answer_key": "1",
+    "topic_primary": "Money",
+    "topics": [
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q5 key missing in OCR (key 1 from image)"
+    ],
+    "checked_against_image": [
+      7,
+      33
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q16",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 16,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The table below shows the number of books borrowed by a group of students.\nHow many books were borrowed by the students altogether?",
+    "options": {
+      "1": "108",
+      "2": "118",
+      "3": "137",
+      "4": "159"
+    },
+    "answer_key": "3",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table: books borrowed 0-4 vs students 36,30,25,11,6",
+    "ocr_fixes": [
+      "table row '4 2' -> '1 2'"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q17",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 17,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The figure below is formed by cutting out a 4-cm square from a rectangle. Find the perimeter of the figure.",
+    "options": {
+      "1": "24 cm",
+      "2": "36 cm",
+      "3": "40 cm",
+      "4": "48 cm"
+    },
+    "answer_key": "4",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "12 cm by 8 cm rectangle with a 4 cm square notch cut from the top edge",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q18",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 18,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Siti and Tammy had 1400 beads altogether. Tammy had 80 more beads than Siti. How many beads did Siti have?",
+    "options": {
+      "1": "620",
+      "2": "660",
+      "3": "740",
+      "4": "780"
+    },
+    "answer_key": "2",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q19",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 19,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Lincoln and Mark had some cards. Lincoln gave 24 cards to Mark. In the end, Lincoln had 36 cards more than Mark. How many more cards did Lincoln have more than Mark at first?",
+    "options": {
+      "1": "48",
+      "2": "60",
+      "3": "84",
+      "4": "96"
+    },
+    "answer_key": "3",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'in' -> 'In'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q20",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 8,
+    "section": "A",
+    "question_no": 20,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Jenny had some money. She bought a wallet for ＄18 and a bag for ＄24. She was left with $\\frac{2}{5}$ of her money. How much money did she have at first?",
+    "options": {
+      "1": "＄42",
+      "2": "＄70",
+      "3": "＄84",
+      "4": "＄105"
+    },
+    "answer_key": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction garbled; 'first’?' -> 'first?'"
+    ],
+    "checked_against_image": [
+      8
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q21",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write ninety-seven thousand and eighty-six in figures.",
+    "answer": "97086",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q22",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $6.74 \\times 8$.",
+    "answer": "53.92",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q23",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the value of $\\frac{5}{9}+\\frac{2}{3}$?\nExpress your answer as a mixed number.",
+    "answer": "$1\\frac{2}{9}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'248' -> fractions 5/9 + 2/3"
+    ],
+    "checked_against_image": [
+      10
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q24",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Measure and write down the size of $\\angle x$.",
+    "answer": "120",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "obtuse angle x to be measured with a protractor",
+    "ocr_fixes": [
+      "'2x' -> angle x"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q25",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Arrange the following numbers in order from the greatest to the smallest.\n0.053, 0.305, 0.503",
+    "answer": "0.503, 0.305, 0.053",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q26",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Find the value of $1-\\frac{1}{8}-\\frac{1}{4}$.",
+    "answer": "$\\frac{5}{8}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "expression garbled"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q27",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the decimal represented by A.",
+    "answer": "0.47",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 0.4 to 0.5 with point A",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q28",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write the missing number in the number pattern below.\n15 000, 14 400, 13 800, 13 200, ______, 12 000",
+    "answer": "12 600",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q29",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Some factors of 32 are 1, 2, 4 and 32. What are the other two factors of 32?",
+    "answer": "8 and 16",
+    "topic_primary": "Factors and Multiples",
+    "topics": [
+      "Factors and Multiples"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'29,' -> '29.'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q30",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Shade three more squares so that the shaded parts are symmetrical along XY line.",
+    "answer": "shade 3 more squares (see answer key figure, page 33)",
+    "topic_primary": "Line Symmetry",
+    "topics": [
+      "Line Symmetry"
+    ],
+    "has_figure": true,
+    "figure_note": "grid with diagonal line XY and some shaded squares",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q31",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The area of a square is 36 cm$^2$. Find its perimeter.",
+    "answer": "24",
+    "unit": "cm",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'cm?' -> 'cm$^2$'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q32",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 18 rectangles. How many more rectangles need to be shaded such that $\\frac{5}{9}$ of the figure is shaded?",
+    "answer": "2",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "3 by 6 grid with 8 squares shaded",
+    "ocr_fixes": [
+      "fraction garbled"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q33",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the time the bus leaves the interchange for the airport.\nEvan needs to arrive at the airport before 10 45. What is the latest time that he must board the bus so that he will be punctual?",
+    "answer": "09 45",
+    "topic_primary": "Time",
+    "topics": [
+      "Time",
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "timetable: leaves interchange / arrives airport (5 rows)",
+    "ocr_fixes": [
+      "table values fixed from image (09 20 -> 10 05, 09 45 -> 10 30, 10 30 -> 11 15)"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q34",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of students in two CCAs from four Primary 4 classes. Each class has the same number of students. Use the following table to answer questions 34 and 35.\nHow many students are in Badminton CCA from Primary 4C?",
+    "answer": "27",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "table of Badminton and Tennis numbers for classes 4A-4D with totals",
+    "ocr_fixes": [
+      "'34,' -> '34.'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q35",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "(Refer to the table in question 34.) What is the total number of students who are in Tennis CCA?",
+    "answer": "79",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs",
+      "Four Operations"
+    ],
+    "has_figure": true,
+    "figure_note": "same table as Q34",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high",
+    "figure_ref": "2022_P4_ACSJ_EOY_Q34"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q36",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 36,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below is made up of 2 identical squares, X and Y, and a big square, Z. The length of square Z is 8 cm. Find the area of the figure.",
+    "answer": "96",
+    "unit": "cm$^2$",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "big square Z on top of two small squares X and Y side by side",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q37",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 37,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The line graph below shows the number of books borrowed by students from a class at the school library from April to August.\nBetween which two months was the increase in the number of books borrowed the greatest?",
+    "answer": "June to July",
+    "topic_primary": "Tables and Line Graphs",
+    "topics": [
+      "Tables and Line Graphs"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of books borrowed April to August",
+    "ocr_fixes": [
+      "printed as 'bar graph' but the picture is a line graph; kept as printed apart from this note"
+    ],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q38",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 17,
+    "section": "B",
+    "question_no": 38,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tom is facing the bowling centre now. After making a $\\frac{3}{4}$-turn in the anti-clockwise direction, where will he be facing?",
+    "answer": "Hotel",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "Tom in the centre with eight places around him (Clinic, Mama Shop, Bus Stop, Post Office, Bowling Centre, Barber Shop, Hotel, Fruit Stall)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      17
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q39",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 39,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Jamie and Ken had an equal amount of money at first. Jamie spent ＄36 and Ken spent ＄84. In the end, Jamie had 3 times as much money as Ken. How much money did Jamie have at first?",
+    "answer": "108",
+    "unit": "＄",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q40",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 18,
+    "section": "B",
+    "question_no": 40,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the greatest number of 2-cm squares that can be cut out from the rectangular piece of cardboard?",
+    "answer": "18",
+    "topic_primary": "Area and Perimeter",
+    "topics": [
+      "Area and Perimeter",
+      "Rectangles and Squares"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle 13 cm by 7 cm with a 2 cm square shown",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (key working 6x3=18)",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q41",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 19,
+    "section": "C",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Brian saved ＄56.60 in August and ＄83.20 in September. From the amount he had saved, he kept ＄36.30 for himself and gave the rest to his 3 sisters equally. How much did Brian give to each of his sisters?",
+    "answer": "34.50",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Money",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q42",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 20,
+    "section": "C",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Eric, Farid and Govind had a total of 165 stickers. Eric had twice as many stickers as Farid and Farid had 15 more stickers than Govind. How many stickers did Govind have?",
+    "answer": "30",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q43",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 21,
+    "section": "C",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The mass of a packet of flour is 0.4 kg. The mass of a bag of rice is 4 times the mass of the packet of flour.\na) What is the mass of the bag of rice? Leave your answer in kilograms.\nb) Mrs Wong bought the same number of packets of flour and bags of rice. The total mass of all packets of flour and bags of rice was 32 kg. How many packets of flour did she buy?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the mass of the bag of rice? Leave your answer in kilograms."
+      },
+      {
+        "part": "b",
+        "text": "Mrs Wong bought the same number of packets of flour and bags of rice. The total mass of all packets of flour and bags of rice was 32 kg. How many packets of flour did she buy?"
+      }
+    ],
+    "answer": "a) 1.6 kg; b) 16",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1.6",
+        "unit": "kg"
+      },
+      {
+        "part": "b",
+        "value": "16",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q44",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 22,
+    "section": "C",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "In a ball pit, $\\frac{7}{12}$ of the balls are red and $\\frac{1}{4}$ of the balls are green. The rest of the balls are yellow. There are 650 more red than yellow balls in the pit.\na) What fraction of balls are yellow? (Express your answer in the simplest form.)\nb) How many balls are there altogether?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What fraction of balls are yellow? (Express your answer in the simplest form.)"
+      },
+      {
+        "part": "b",
+        "text": "How many balls are there altogether?"
+      }
+    ],
+    "answer": "a) $\\frac{1}{6}$; b) 1560",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{1}{6}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "1560",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Four Operations"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled"
+    ],
+    "checked_against_image": [
+      22
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2022_P4_ACSJ_EOY_Q45",
+    "grade": "P4",
+    "year": "2022",
+    "school": "ACS (Junior)",
+    "exam": "EOY",
+    "source": "(ACS (Junior)) (EOY) (2022)",
+    "source_pdf": "2022-P4-Maths-EOY-ACSJ.pdf",
+    "source_pdf_page": 23,
+    "section": "C",
+    "question_no": 45,
+    "marks": 4,
+    "question_type": "long",
+    "question": "One box of cookies cost ＄4. For every 6 boxes of cookies that Mrs Tan bought, she would receive 1 box of cookies free of charge. Mrs Tan paid ＄120 for some boxes of cookies. How many boxes of cookies did she get at most?",
+    "answer": "35",
+    "topic_primary": "Four Operations",
+    "topics": [
+      "Four Operations",
+      "Money"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'rnany boxes of gookies' -> 'many boxes of cookies'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

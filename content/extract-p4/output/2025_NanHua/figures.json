@@ -1,0 +1,456 @@
+{
+ "2025_P4_NanHua_EOY_Q04": {
+  "bbox": [
+   755,
+   554,
+   1482,
+   815
+  ],
+  "size": [
+   727,
+   261
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   455,
+   1604
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_NanHua_EOY_Q06": {
+  "bbox": [
+   890,
+   524,
+   1386,
+   1060
+  ],
+  "size": [
+   496,
+   536
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   421,
+   1157
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_NanHua_EOY_Q07": {
+  "bbox": [
+   999,
+   1224,
+   1540,
+   1680
+  ],
+  "size": [
+   541,
+   456
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   1157,
+   2194
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_NanHua_EOY_Q09": {
+  "bbox": [
+   313,
+   652,
+   1991,
+   1024
+  ],
+  "size": [
+   1678,
+   372
+  ],
+  "whited_words": [],
+  "ink_regions": 6,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   459,
+   1191
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q11": {
+  "bbox": [
+   552,
+   2317,
+   2168,
+   2808
+  ],
+  "size": [
+   1616,
+   491
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   2135,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q12": {
+  "bbox": [
+   531,
+   595,
+   2072,
+   1607
+  ],
+  "size": [
+   1541,
+   1012
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   426,
+   2260
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q13": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 6,
+  "band": [
+   2260,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q15": {
+  "bbox": [
+   817,
+   1484,
+   1916,
+   2065
+  ],
+  "size": [
+   1099,
+   581
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1221,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q16": {
+  "bbox": [
+   1667,
+   590,
+   2100,
+   1331
+  ],
+  "size": [
+   433,
+   741
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   411,
+   1393
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q19": {
+  "bbox": [
+   1194,
+   609,
+   2201,
+   959
+  ],
+  "size": [
+   1007,
+   350
+  ],
+  "whited_words": [
+   "a"
+  ],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   465,
+   1090
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q20": {
+  "bbox": [
+   540,
+   1250,
+   2140,
+   2170
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_NanHua_EOY_Q29": {
+  "bbox": [
+   540,
+   524,
+   1069,
+   829
+  ],
+  "size": [
+   529,
+   305
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2045,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   413,
+   1153
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q30": {
+  "bbox": [
+   484,
+   1338,
+   1346,
+   2160
+  ],
+  "size": [
+   862,
+   822
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2045,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1153,
+   2288
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q32": {
+  "bbox": [
+   475,
+   665,
+   2090,
+   1708
+  ],
+  "page": 13,
+  "manual": true,
+  "whited": [],
+  "note": "two stacked crops: books table and statements table (page 13)"
+ },
+ "2025_P4_NanHua_EOY_Q36": {
+  "bbox": [
+   470,
+   575,
+   2010,
+   895
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_NanHua_EOY_Q37": {
+  "bbox": [
+   640,
+   2650,
+   1420,
+   2735
+  ],
+  "page": 15,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_NanHua_EOY_Q38": {
+  "bbox": [
+   487,
+   587,
+   1794,
+   2526
+  ],
+  "size": [
+   1307,
+   1939
+  ],
+  "whited_words": [
+   "The",
+   "information",
+   "is",
+   "also",
+   "represented",
+   "by",
+   "a",
+   "pie",
+   "chart.",
+   "Label",
+   "the",
+   "pie",
+   "chart",
+   "by",
+   "writing",
+   "M",
+   "for",
+   "men,",
+   "W",
+   "for",
+   "women,",
+   "B",
+   "for",
+   "boys",
+   "and",
+   "in",
+   "the",
+   "blanks",
+   "below."
+  ],
+  "ink_regions": 4,
+  "column_x": 2093,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   405,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q39": {
+  "bbox": [
+   690,
+   595,
+   1200,
+   1000
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2025_P4_NanHua_EOY_Q40": {
+  "bbox": [
+   636,
+   1769,
+   1312,
+   2420
+  ],
+  "size": [
+   676,
+   651
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2087,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   1649,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q44": {
+  "bbox": [
+   500,
+   657,
+   2076,
+   1068
+  ],
+  "size": [
+   1576,
+   411
+  ],
+  "whited_words": [
+   "O00"
+  ],
+  "ink_regions": 3,
+  "column_x": 2063,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   430,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q45": {
+  "bbox": [
+   1276,
+   675,
+   1846,
+   1224
+  ],
+  "size": [
+   570,
+   549
+  ],
+  "whited_words": [
+   "cookles?"
+  ],
+  "ink_regions": 3,
+  "column_x": 2042,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   394,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_NanHua_EOY_Q46": {
+  "bbox": [
+   448,
+   648,
+   1910,
+   1091
+  ],
+  "size": [
+   1462,
+   443
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2030,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   407,
+   3508
+  ],
+  "band_from": "index"
+ }
+}

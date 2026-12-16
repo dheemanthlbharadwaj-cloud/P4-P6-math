@@ -1,0 +1,360 @@
+{
+ "2024_P4_Rulang_EOY_Q07": {
+  "bbox": [
+   560,
+   970,
+   1860,
+   1685
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q08": {
+  "bbox": [
+   1270,
+   2138,
+   1880,
+   2565
+  ],
+  "page": 3,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q11": {
+  "bbox": [
+   530,
+   905,
+   1240,
+   1725
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q12": {
+  "bbox": [
+   560,
+   1900,
+   1990,
+   2765
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q13": {
+  "bbox": [
+   1082,
+   462,
+   1982,
+   779
+  ],
+  "size": [
+   900,
+   317
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   359,
+   960
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Rulang_EOY_Q14": {
+  "bbox": [
+   925,
+   1071,
+   1421,
+   1567
+  ],
+  "size": [
+   496,
+   496
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   960,
+   2019
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Rulang_EOY_Q15": {
+  "bbox": [
+   607,
+   2231,
+   1536,
+   3040
+  ],
+  "size": [
+   929,
+   809
+  ],
+  "whited_words": [
+   "32cm",
+   "62cm",
+   "72em"
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   2019,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Rulang_EOY_Q23": {
+  "bbox": [
+   534,
+   1462,
+   1285,
+   1985
+  ],
+  "size": [
+   751,
+   523
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1349,
+   2200
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q24": {
+  "bbox": [
+   531,
+   2285,
+   1253,
+   2712
+  ],
+  "size": [
+   722,
+   427
+  ],
+  "whited_words": [
+   "A",
+   "D"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   2200,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q27": {
+  "bbox": [
+   555,
+   1844,
+   2231,
+   2191
+  ],
+  "size": [
+   1676,
+   347
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1705,
+   3508
+  ],
+  "band_from": "text",
+  "merged_from": "no-index run"
+ },
+ "2024_P4_Rulang_EOY_Q28": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 8,
+  "band": [
+   2654,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Rulang_EOY_Q29": {
+  "bbox": [
+   530,
+   513,
+   1514,
+   1088
+  ],
+  "size": [
+   984,
+   575
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 9,
+  "band": [
+   336,
+   1470
+  ],
+  "band_from": "index"
+ },
+ "2024_P4_Rulang_EOY_Q30": {
+  "bbox": [
+   510,
+   1755,
+   2200,
+   2510
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q34": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 12,
+  "band": [
+   306,
+   998
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q35": {
+  "bbox": [
+   527,
+   1158,
+   1153,
+   1846
+  ],
+  "size": [
+   626,
+   688
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   998,
+   1988
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q36": {
+  "bbox": [
+   545,
+   2213,
+   1379,
+   2725
+  ],
+  "size": [
+   834,
+   512
+  ],
+  "whited_words": [
+   "|"
+  ],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1988,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q37": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 13,
+  "band": [
+   331,
+   393
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q38": {
+  "bbox": [
+   465,
+   512,
+   2114,
+   1481
+  ],
+  "size": [
+   1649,
+   969
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   393,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q39": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 14,
+  "band": [
+   307,
+   365
+  ],
+  "band_from": "text"
+ },
+ "2024_P4_Rulang_EOY_Q40": {
+  "bbox": [
+   700,
+   585,
+   2000,
+   1975
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P4_Rulang_EOY_Q44": {
+  "bbox": [
+   760,
+   481,
+   1741,
+   1201
+  ],
+  "size": [
+   981,
+   720
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 18,
+  "band": [
+   311,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

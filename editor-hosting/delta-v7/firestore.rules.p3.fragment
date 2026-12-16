@@ -1,0 +1,15 @@
+    // P3 bank (questions_p3): same rules as `questions`, but the P3 topic lives in topic_primary (P3 docs have no
+    // chapter / selected / excluded). Master: full access. Volunteer: read and update inside their access keys only;
+    // no creates or deletes; access_key must stay topic_primary|difficulty and the topic itself cannot change.
+    match /questions_p3/{qid} {
+      allow read: if isMaster() || inScope(resource.data.access_key);
+      allow create, delete: if isMaster();
+      allow update: if isMaster() || (
+        inScope(resource.data.access_key) &&
+        inScope(request.resource.data.access_key) &&
+        request.resource.data.access_key == request.resource.data.topic_primary + '|' + request.resource.data.difficulty &&
+        request.resource.data.topic_primary == resource.data.topic_primary &&
+        request.resource.data.id == resource.data.id &&
+        request.resource.data.last_edited_by == vol().username
+      );
+    }

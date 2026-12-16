@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "2021_P5_AiTong_EOY_Q01",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Write one million, one hundred and nine thousand and eight in numerals.",
+    "options": {
+      "1": "1 009 108",
+      "2": "1 019 008",
+      "3": "1 090 108",
+      "4": "1 109 008"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q02",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which one of the following fractions is in its simplest form?",
+    "options": {
+      "1": "$\\frac{3}{18}$",
+      "2": "$\\frac{4}{20}$",
+      "3": "$\\frac{5}{12}$",
+      "4": "$\\frac{6}{15}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction options re-read from page image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q03",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 2,
+    "section": "Paper 1 Booklet A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "How many fifths are there in $12\\frac{2}{5}$?",
+    "options": {
+      "1": "19",
+      "2": "2",
+      "3": "29",
+      "4": "62"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number re-read from page image"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q04",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following could be the height of a classroom door?",
+    "options": {
+      "1": "210 cm",
+      "2": "210 m",
+      "3": "21 cm",
+      "4": "21 m"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'-240.cm' -> '210 cm'",
+      "Q number missing in OCR"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q05",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the number line below, what is the value of Q?",
+    "options": {
+      "1": "3.720",
+      "2": "3.710",
+      "3": "3.660",
+      "4": "3.651"
+    },
+    "answer_key": "1",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "number line from 3.4 to 3.8 with arrow Q",
+    "ocr_fixes": [
+      "option 4 '3.654' -> '3.651'"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q06",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 3,
+    "section": "Paper 1 Booklet A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the ratio of the number of star shapes to the number of heart shapes to the total number of shapes in the box below?",
+    "options": {
+      "1": "9 : 12 : 3",
+      "2": "3 : 9 : 12",
+      "3": "4 : 1 : 3",
+      "4": "3 : 1 : 4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "box of star and heart shapes",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q07",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the missing number in the box?\n7 : ☐ = 2 : 8",
+    "options": {
+      "1": "56",
+      "2": "28",
+      "3": "13",
+      "4": "10"
+    },
+    "answer_key": "2",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q08",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following letters shown below does not have any line of symmetry?",
+    "options": {
+      "1": "N",
+      "2": "Y",
+      "3": "D",
+      "4": "H"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "letters N, Y, D, H",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q09",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 4,
+    "section": "Paper 1 Booklet A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value of (18 + 12 $\\div$ 2) $\\times$ 3?",
+    "options": {
+      "1": "20",
+      "2": "36",
+      "3": "45",
+      "4": "72"
+    },
+    "answer_key": "4",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operators re-read from OCR 'ө' garble: (18+ 12 +2) 37 -> (18 + 12 ÷ 2) × 3"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q10",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "The diagram below shows a road map.\nA car travelled along Road S towards the south. After turning into another road, the car was facing south-east. Which road did it turn into?",
+    "options": {
+      "1": "Road W",
+      "2": "Road X",
+      "3": "Road Y",
+      "4": "Road Z"
+    },
+    "answer_key": "4",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "road map with Roads S, W, X, Y, Z and north arrow",
+    "ocr_fixes": [
+      "Q number read as 40",
+      "'tuming' -> 'turning'"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "reviewed: stored key was 2 but the printed key says Q10 = 4; Road Z points straight down = south-east when north is up-right",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q11",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 5,
+    "section": "Paper 1 Booklet A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The average of 7 numbers is 70. One of the numbers is 160. What is the average of the other 6 numbers?",
+    "options": {
+      "1": "330",
+      "2": "150",
+      "3": "55",
+      "4": "15"
+    },
+    "answer_key": "3",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 44"
+    ],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q12",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Identical rectangular pieces, each measuring 3 cm by 10 cm, were cut out from a square piece of card. Three such rectangular pieces are shown in the figure below. What is the most number of such rectangular pieces that can be cut out from the square piece of card?",
+    "options": {
+      "1": "6",
+      "2": "12",
+      "3": "13",
+      "4": "14"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "square card with a 3 cm by 10 cm piece marked",
+    "ocr_fixes": [
+      "leading '12' is the question number, not part of the text"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (reviewed): square is 20 cm (two 10 cm lengths), area allows 13 but only 12 fit; key 2",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q13",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 6,
+    "section": "Paper 1 Booklet A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "In the figure below, a rectangular piece of paper ABCD was folded along AC. ∠DAC is 62°. Find ∠DCB.",
+    "options": {
+      "1": "62°",
+      "2": "34°",
+      "3": "31°",
+      "4": "28°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle folded along AC, angle DAC 62 degrees",
+    "ocr_fixes": [
+      "option 3 read as '34°' -> '31°'",
+      "'413' -> '13'"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (reviewed)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q14",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Container R is filled with water to a height of 13 cm at first. Container S is a 9-cm cubical container which is empty at first. After pouring all the water from container R into container S without spilling, how much more water is needed to fill container S to the brim?",
+    "options": {
+      "1": "209 cm³",
+      "2": "439 cm³",
+      "3": "520 cm³",
+      "4": "729 cm³"
+    },
+    "answer_key": "1",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "cuboid R (8 by 5 cm base, water 13 cm) and 9 cm cube S",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q15",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 7,
+    "section": "Paper 1 Booklet A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Points U, V, W, X, Y and Z are points drawn on a pair of parallel lines. Points U, Y and Z have been joined to form Triangle UYZ.\nWhich 3 of the points shown can be joined to form another triangle with the same area as Triangle UYZ?",
+    "options": {
+      "1": "U, W and Z",
+      "2": "U, X and Z",
+      "3": "V, Y and Z",
+      "4": "X, W and Z"
+    },
+    "answer_key": "3",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "two parallel lines with points X, Y, Z above and U, V, W below",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q16",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 123.6 − 29.02.",
+    "answer": "94.58",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q17",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 8,
+    "section": "Paper 1 Booklet B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "5 children shared 4 pizzas equally. What fraction of a pizza did each child get?",
+    "answer": "$\\frac{4}{5}$",
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q18",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "$\\frac{7}{12}$ of the pupils in a class wear spectacles. Find the ratio of the number of pupils who do not wear spectacles to the number of pupils who wear spectacles in the class.",
+    "answer": "5 : 7",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q19",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Express $\\frac{2}{7}$ as a decimal. Give your answer correct to 2 decimal places.",
+    "answer": "0.29",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      9
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q20",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 9,
+    "section": "Paper 1 Booklet B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "There are 350 markers in a box. 12% of them are red markers. How many red markers are there in the box?",
+    "answer": "42",
+    "unit": "",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q21",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 10,
+    "section": "Paper 1 Booklet B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Johnny stacked 7 unit cubes to form the solid below.\nDraw the front view and the top view of the solid on the grids below.",
+    "answer": "Front view: 2 columns by 2 rows of squares (as in the key). Top view: L-shaped set of squares (as in the key).",
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 7 unit cubes with front, side and top view arrows, two blank dot grids",
+    "ocr_fixes": [
+      "OCR dot-grid noise removed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "reviewed: drawing; text description from the key's drawn grids (fine details of the key sketch are small)",
+    "confidence": "medium",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q22",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Use all the digits 4, 1, 5, 9 to form\n(a) the smallest multiple of 5\n(b) the number closest to 5000",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "the smallest multiple of 5"
+      },
+      {
+        "part": "b",
+        "text": "the number closest to 5000"
+      }
+    ],
+    "answer": "1495; 4951",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "1495",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "4951",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q23",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "There were 140 red apples and some green apples in a crate. For every 5 red apples, there were 2 green ones. How many apples were there in all?",
+    "answer": "196",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'appies' -> 'apples'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q24",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 11,
+    "section": "Paper 1 Booklet B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Daley had $\\frac{9}{10}$ m of yarn. He used $\\frac{5}{6}$ of it to knit a small pouch. How many metres of yarn did he use?\nGive your answer as a fraction in its simplest form.",
+    "answer": "$\\frac{3}{4}$",
+    "unit": "m",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "'simpiest' -> 'simplest'",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      11
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q25",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table shows the parking charges at a car park.\nPARKING CHARGES\nFor the first hour | ＄1.60\nFor every subsequent $\\frac{1}{2}$ hour or part thereof | ＄0.90\nHow much did Mr Lee pay to park his car there from 2.40 p.m. to 5.00 p.m.?",
+    "answer": "4.30",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "parking charges table",
+    "ocr_fixes": [
+      "Q number read as 2",
+      "table rebuilt as text"
+    ],
+    "checked_against_image": [
+      12
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q26",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 12,
+    "section": "Paper 1 Booklet B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "In the diagram below, ABC is an isosceles triangle. AC = BC, ∠ACY = 132° and XY is a straight line. Find ∠ABX.",
+    "answer": "114",
+    "unit": "°",
+    "topic_primary": "Triangles",
+    "topics": [
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "isosceles triangle ABC on straight line XY",
+    "ocr_fixes": [
+      "'—' filler removed"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q27",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The bar graph shows the number of movies watched by a group of children during the holidays. What percentage of the children watched more than 2 movies?",
+    "answer": "40",
+    "unit": "%",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of number of children by number of movies watched (7, 8, 5, 3, 2)",
+    "ocr_fixes": [
+      "Q number 27 ok"
+    ],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q28",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 14,
+    "section": "Paper 1 Booklet B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Kate, Meg and Liz have an average mass of 49 kg. William and Henry have an average mass of 62 kg. What is the average mass of the five children?",
+    "answer": "54.2",
+    "unit": "kg",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Q number read as 23"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q29",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 15,
+    "section": "Paper 1 Booklet B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "long",
+    "question": "4 triangles, A, B, C and D, are shown in the square grid below.\n(a) In the grid, draw a rectangle that has an area 4 times the area of Triangle A. This rectangle must not overlap with any of the triangles shown.\n(b) Name all the triangles that have the same area.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "In the grid, draw a rectangle that has an area 4 times the area of Triangle A. This rectangle must not overlap with any of the triangles shown."
+      },
+      {
+        "part": "b",
+        "text": "Name all the triangles that have the same area."
+      }
+    ],
+    "answer": "(a) any rectangle of area 8 square units (e.g. 4 by 2 squares) not overlapping the triangles; (b) A, B, D",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "rectangle 4 squares by 2 squares (area 8 sq units = 4 x area of A, which is 2 sq units), not overlapping any triangle",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "A, B, D",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with triangles A, B, C, D",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (reviewed): A is a right triangle 2 by 2 squares (area 2 sq units); key draws a 4 by 2 rectangle; key (b) A, B, D",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q30",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 16,
+    "section": "Paper 1 Booklet B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "At first, Pavani had 30 fewer stickers than En Ling. After En Ling gave Pavani some stickers, Pavani had 62 more stickers than En Ling. How many stickers did En Ling give Pavani?",
+    "answer": "46",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q31",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Write down one decimal with a value between 7.8 and 7.9.",
+    "answer": "7.85",
+    "unit": "",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q1 numbered 31 (PDF holds Paper 1 then Paper 2)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (any decimal between 7.8 and 7.9; key gives 7.85)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q32",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "What is the price of the headphones after adding 7% GST?\n＄495 (GST not included)",
+    "answer": "529.65",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": true,
+    "figure_note": "headphones with price tag ＄495 (GST not included)",
+    "ocr_fixes": [
+      "Paper 2 Q2"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q33",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "8 kg of rice was repacked into small packets. Each packet contained 200 g of rice. How many such small packets of rice were there?",
+    "answer": "40",
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q3"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q34",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Yasmin made 90 sandwiches for a picnic. For every 20 sandwiches, she used 6 eggs. How many eggs did she use altogether?",
+    "answer": "27",
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q4"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q35",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Rectangle ABCD is made up of 1 big shaded rectangle and 5 identical smaller unshaded rectangles. The area of the shaded rectangle is 35 cm² and the length of DC is 15 cm. What is the area of Rectangle ABCD?",
+    "answer": "135",
+    "unit": "cm²",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle ABCD with shaded rectangle (35 cm²) and 5 small rectangles, DC 15 cm",
+    "ocr_fixes": [
+      "Paper 2 Q5"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q36",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, AOC and BOD are straight lines. ∠AOD = 97° and ∠DOE = 151°. Find ∠EOC.",
+    "answer": "68",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "lines AOC, BOD and ray OE",
+    "ocr_fixes": [
+      "Paper 2 Q6",
+      "'zAQD' -> '∠AOD'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q37",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "David wants to buy some erasers and pencils with a sum of money. If he buys 8 erasers and 6 pencils, he will have ＄3.50 left. If he buys 28 erasers and no pencils, he will have no money left. Each pencil costs ＄1.25. How much money does David have?",
+    "answer": "15.40",
+    "unit": "＄",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q7",
+      "'if' -> 'If'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q38",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Janet spent $\\frac{2}{5}$ of her money on 5 identical pairs of socks and $\\frac{1}{2}$ of the remaining amount on a cap. The cap cost ＄9.75. How much did each pair of socks cost?",
+    "answer": "2.60",
+    "unit": "＄",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q8",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q39",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the figure below, ABCD is a parallelogram. BC = BE, ∠AEB = 73° and ∠ADE = 115°.\n(a) Each statement below is either true, false, or not possible to tell from the information given. For each statement, put a tick (✓) in the correct column.\nStatement | True | False | Not possible to tell\n∠ADC and ∠ABC are equal.\n∠BAE and ∠AEC add up to 180°.\nTriangle ABE is an isosceles triangle.\n(b) Find ∠DAE.",
+    "answer": "True; True; False; 23 °",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "True; True; False",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "23",
+        "unit": "°"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Triangles",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "parallelogram ABCD with point E on DC, line AE",
+    "ocr_fixes": [
+      "Paper 2 Q9",
+      "Q number read as '9'"
+    ],
+    "checked_against_image": [
+      22,
+      34
+    ],
+    "answer_check": "ok (reviewed): ADC=ABC true; BAE=AED so sum with AEC=180 true; ABE=65,AEB=73,BAE=42 not isosceles false; DAE=180-115-42=23",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q40",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "Four classes 5A, 5B, 5C and 5D donated money at a charity event. 5A, 5B and 5C donated a total of ＄380. 5C and 5D donated a total of ＄208. The ratio of the amount donated by 5C to the total amount donated by the four classes is 1 : 6. What is the amount donated by 5C?",
+    "answer": "84",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q10",
+      "'Sharity' -> 'charity'",
+      "Q number read as 40 (is 10)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q41",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Last week, a shop sold a different number of cups of bubble tea every day from Monday to Sunday. It sold the fewest cups of bubble tea on Thursday.\nThe table below shows the number of cups of bubble tea sold at the shop from Monday to Friday only.\nMonday | Tuesday | Wednesday | Thursday | Friday\n160 | 134 | 100 | 95 | 156\n(a) What is the average number of cups of bubble tea sold from Monday to Friday?\n(b) The number of cups of bubble tea sold on Thursday was 87 less than the average number of cups of bubble tea sold on Saturday and Sunday. Write down one possible set of values for the number of cups of bubble tea sold on Saturday and on Sunday.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "What is the average number of cups of bubble tea sold from Monday to Friday?"
+      },
+      {
+        "part": "b",
+        "text": "The number of cups of bubble tea sold on Thursday was 87 less than the average number of cups of bubble tea sold on Saturday and Sunday. Write down one possible set of values for the number of cups of bubble tea sold on Saturday and on Sunday."
+      }
+    ],
+    "answer": "129; 183 and 181 (one possible answer)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "129",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "183 and 181 (one possible answer)",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "table of cups sold Monday to Friday",
+    "ocr_fixes": [
+      "Paper 2 Q11"
+    ],
+    "checked_against_image": [
+      24
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q42",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The figure below is made up of triangle PQR, square PQUV and rectangle RSTU. RT and PT are straight lines. The square has an area of 121 cm². UT is three times as long as VU and ST is 20 cm.\nWhat is the area of the shaded triangle PRT?",
+    "answer": "258.5",
+    "unit": "cm²",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle PQR on square PQUV beside rectangle RSTU, shaded triangle PRT",
+    "ocr_fixes": [
+      "Paper 2 Q12",
+      "'121 cm?' -> '121 cm²'"
+    ],
+    "checked_against_image": [
+      25,
+      35
+    ],
+    "answer_check": "ok (key 258.5 cm² verified: 830.5 - 330 - 242)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q43",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Sam had ＄900 at the end of June. He spent some of this amount from July to October. The line graph below shows the amount of money he had left at the end of each month.\n(a) How much did he have left in October?\n(b) How much did he spend in July?\n(c) What was the ratio of the total amount he spent from June to October to the amount he had left in the end? Give your answer in its simplest form.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much did he have left in October?"
+      },
+      {
+        "part": "b",
+        "text": "How much did he spend in July?"
+      },
+      {
+        "part": "c",
+        "text": "What was the ratio of the total amount he spent from June to October to the amount he had left in the end? Give your answer in its simplest form."
+      }
+    ],
+    "answer": "340 ＄; 120 ＄; 28 : 17",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "340",
+        "unit": "＄"
+      },
+      {
+        "part": "b",
+        "value": "120",
+        "unit": "＄"
+      },
+      {
+        "part": "c",
+        "value": "28 : 17",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of amount of money left, June to October",
+    "ocr_fixes": [
+      "Paper 2 Q13",
+      "'from-dune-to' -> 'from June to'"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q44",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 4,
+    "question_type": "long",
+    "question": "An empty rectangular tank measuring 80 cm by 65 cm by 24 cm was placed under 2 taps. Tap A was turned on first, with water filling the tank at a rate of 3 ℓ per minute. After 10 minutes, Tap B was turned on too, with water filling the tank at a rate of 1.74 ℓ per minute. The 2 taps were turned off once the tank was filled to the brim.\n(a) How much water was needed to fill the tank to the brim?\n(b) For how long was Tap B turned on?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How much water was needed to fill the tank to the brim?"
+      },
+      {
+        "part": "b",
+        "text": "For how long was Tap B turned on?"
+      }
+    ],
+    "answer": "124.8 ℓ; 20 min",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "124.8",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "20",
+        "unit": "min"
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Rate",
+      "Decimals"
+    ],
+    "has_figure": true,
+    "figure_note": "tank 80 by 65 by 24 cm under taps A and B",
+    "ocr_fixes": [
+      "Paper 2 Q14",
+      "'3 2per' -> '3 ℓ per'"
+    ],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q45",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Aunt Stacey baked some buns to sell. $\\frac{3}{4}$ of the buns were butter buns and the rest were cheese buns. After $\\frac{5}{6}$ of the butter buns and 42 cheese buns were sold, she had $\\frac{1}{5}$ of all the buns left.\n(a) How many buns did she bake in all?\n(b) What fraction of the buns sold were cheese buns? Give your answer in its simplest form.",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "How many buns did she bake in all?"
+      },
+      {
+        "part": "b",
+        "text": "What fraction of the buns sold were cheese buns? Give your answer in its simplest form."
+      }
+    ],
+    "answer": "240; $\\frac{7}{32}$",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "240",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "$\\frac{7}{32}$",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q15",
+      "fractions re-read from page image"
+    ],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok (key (b) 7/32 read from key's 42/192)",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q46",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "long",
+    "question": "50 boxes were used to pack a total of 471 calculators and board games at an event. Each box contained either only 25 calculators or only 6 board games.\n(a) Were there more calculators or more board games in all? Circle the correct item in the answer blank.\n(b) How many more?",
+    "question_parts": [
+      {
+        "part": "a",
+        "text": "Were there more calculators or more board games in all? Circle the correct item in the answer blank."
+      },
+      {
+        "part": "b",
+        "text": "How many more?"
+      }
+    ],
+    "answer": "board games; 21",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "board games",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "21",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "Paper 2 Q16",
+      "Q number read as 46"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2021_P5_AiTong_EOY_Q47",
+    "grade": "P5",
+    "year": "2021",
+    "school": "Ai Tong",
+    "exam": "EOY",
+    "source": "(Ai Tong) (EOY) (2021)",
+    "source_pdf": "2021-P5-Maths-EOY-AiTong.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 5,
+    "question_type": "long",
+    "question": "The figures below are formed using lines, ovals and rectangles in a pattern.\nThe table below shows the number of lines, ovals and rectangles used to form each figure.\nFigure Number | Number of lines | Number of ovals | Number of rectangles\n1 | 4 | 4 | 1\n2 | 8 | 7 | 2\n3 | 12 | 10 | 3\n4 | 16 | 13 | 4\n(a) How many lines are there in Figure 5?\n(b) Which figure number has 112 lines?\n(c) A figure has 51 rectangles. How many ovals are there in this figure?",
+    "answer": "20; 28; 154",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "20",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "28",
+        "unit": ""
+      },
+      {
+        "part": "c",
+        "value": "154",
+        "unit": ""
+      }
+    ],
+    "unit": "",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "Figures 1 to 4 made of lines, ovals and rectangles",
+    "ocr_fixes": [
+      "Paper 2 Q17",
+      "table rows rebuilt (Figure 1 rectangles read as 1)"
+    ],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  }
+]

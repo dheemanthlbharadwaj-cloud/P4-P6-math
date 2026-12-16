@@ -1,0 +1,431 @@
+{
+ "2024_P5_StNicholas_EOY_Q04": {
+  "bbox": [
+   880,
+   1289,
+   1471,
+   1602
+  ],
+  "size": [
+   591,
+   313
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   1144,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q06": {
+  "bbox": [
+   483,
+   1425,
+   1389,
+   1776
+  ],
+  "size": [
+   906,
+   351
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   1289,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q07": {
+  "bbox": [
+   666,
+   505,
+   2069,
+   1041
+  ],
+  "size": [
+   1403,
+   536
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   384,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q08": {
+  "bbox": [
+   306,
+   584,
+   2079,
+   1493
+  ],
+  "size": [
+   1773,
+   909
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   352,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q09": {
+  "bbox": [
+   500,
+   530,
+   990,
+   985
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q10": {
+  "bbox": [
+   420,
+   1975,
+   1240,
+   2420
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q13": {
+  "bbox": [
+   530,
+   645,
+   2050,
+   915
+  ],
+  "page": 9,
+  "manual": true,
+  "whited": [],
+  "size": [
+   1520,
+   270
+  ]
+ },
+ "2024_P5_StNicholas_EOY_Q22": {
+  "bbox": [
+   460,
+   1625,
+   868,
+   2245
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": [],
+  "size": [
+   408,
+   620
+  ]
+ },
+ "2024_P5_StNicholas_EOY_Q23": {
+  "bbox": [
+   452,
+   497,
+   1857,
+   1890
+  ],
+  "size": [
+   1405,
+   1393
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2051,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   355,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q24": {
+  "bbox": [
+   399,
+   575,
+   1217,
+   1359
+  ],
+  "size": [
+   818,
+   784
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2082,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   382,
+   2242
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q25": {
+  "bbox": [
+   425,
+   2335,
+   1330,
+   2780
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q28": {
+  "bbox": [
+   680,
+   550,
+   1990,
+   1010
+  ],
+  "page": 18,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q29": {
+  "bbox": [
+   470,
+   450,
+   1945,
+   935
+  ],
+  "page": 19,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q33": {
+  "bbox": [
+   395,
+   425,
+   2000,
+   1725
+  ],
+  "page": 23,
+  "manual": true,
+  "whited": [
+   [
+    1450,
+    750,
+    2010,
+    820
+   ],
+   [
+    430,
+    960,
+    1260,
+    1020
+   ]
+  ]
+ },
+ "2024_P5_StNicholas_EOY_Q34": {
+  "bbox": [
+   398,
+   2040,
+   1213,
+   2849
+  ],
+  "size": [
+   815,
+   809
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2112,
+  "picture_options": false,
+  "page": 23,
+  "band": [
+   1899,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q35": {
+  "bbox": [
+   447,
+   560,
+   1977,
+   1372
+  ],
+  "size": [
+   1530,
+   812
+  ],
+  "whited_words": [
+   "done"
+  ],
+  "ink_regions": 4,
+  "column_x": 2100,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   379,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q38": {
+  "bbox": [
+   500,
+   515,
+   1975,
+   925
+  ],
+  "page": 27,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q40": {
+  "bbox": [
+   480,
+   540,
+   1020,
+   1115
+  ],
+  "page": 29,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q41": {
+  "bbox": [
+   505,
+   540,
+   1900,
+   2830
+  ],
+  "page": 30,
+  "manual": true,
+  "whited": [
+   [
+    500,
+    1590,
+    1900,
+    2125
+   ]
+  ]
+ },
+ "2024_P5_StNicholas_EOY_Q42": {
+  "bbox": [
+   420,
+   484,
+   1861,
+   1092
+  ],
+  "size": [
+   1441,
+   608
+  ],
+  "whited_words": [],
+  "ink_regions": 11,
+  "column_x": 2071,
+  "picture_options": false,
+  "page": 31,
+  "band": [
+   341,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q43": {
+  "bbox": [
+   507,
+   560,
+   1944,
+   1633
+  ],
+  "size": [
+   1437,
+   1073
+  ],
+  "whited_words": [
+   "ZL",
+   "6——_-"
+  ],
+  "ink_regions": 11,
+  "column_x": 2084,
+  "picture_options": false,
+  "page": 32,
+  "band": [
+   360,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2024_P5_StNicholas_EOY_Q44": {
+  "bbox": [
+   308,
+   578,
+   1795,
+   1628
+  ],
+  "size": [
+   1487,
+   1050
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": 2090,
+  "picture_options": false,
+  "page": 33,
+  "band": [
+   345,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2024_P5_StNicholas_EOY_Q45": {
+  "bbox": [
+   425,
+   430,
+   2090,
+   1160
+  ],
+  "page": 34,
+  "manual": true,
+  "whited": []
+ },
+ "2024_P5_StNicholas_EOY_Q46": {
+  "bbox": [
+   572,
+   621,
+   1918,
+   1257
+  ],
+  "size": [
+   1346,
+   636
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2113,
+  "picture_options": false,
+  "page": 35,
+  "band": [
+   286,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q01",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 1,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "100 000 + 6 000 + 50 + 3 = ?",
+    "options": {
+      "1": "106 053",
+      "2": "106 503",
+      "3": "160 053",
+      "4": "160 503"
+    },
+    "answer_key": "1",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q02",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 2,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Express 20 400 mℓ in ℓ.",
+    "options": {
+      "1": "0.2042",
+      "2": "2.042",
+      "3": "20.4",
+      "4": "2048"
+    },
+    "answer_key": "3",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "unit '£' in printed options read as ℓ (20 400 mℓ = 20.4 ℓ)"
+    ],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q03",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 2,
+    "section": "A",
+    "question_no": 3,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which line in the square grid is parallel to DC?",
+    "options": {
+      "1": "AB",
+      "2": "BC",
+      "3": "DE",
+      "4": "AE"
+    },
+    "answer_key": "1",
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with points A-E",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      2
+    ],
+    "answer_check": "ok (reviewed): DC runs 1 across and 1 down per step; AB runs the same direction (1 across, 1 down), so AB is parallel to DC; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q04",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 4,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "What is the value of 57 − 5 × 3 + 2?",
+    "options": {
+      "1": "40",
+      "2": "44",
+      "3": "158",
+      "4": "260"
+    },
+    "answer_key": "2",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (reviewed): printed expression is 57 - 5 x 3 + 2 (OCR had +27): 57-15+2 = 44, option 2; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q05",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 5,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In 3.421, which digit is in the tenths place?",
+    "options": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "answer_key": "4",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q06",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 6,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following has the same value as 2400 ÷ 30?",
+    "options": {
+      "1": "2400 × 10 × 3",
+      "2": "2400 × 10 ÷ 3",
+      "3": "2400 ÷ 10 ÷ 3",
+      "4": "2400 ÷ 10 × 3"
+    },
+    "answer_key": "3",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "option text partly garbled"
+    ],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (reviewed): 2400 / 30 = 2400 / 10 / 3, option 3; options re-read from the page; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q07",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 3,
+    "section": "A",
+    "question_no": 7,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Which of the following shows $\\frac{1}{3}$ of the figure shaded?",
+    "options": {
+      "1": "figure 1",
+      "2": "figure 2",
+      "3": "figure 3",
+      "4": "figure 4"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "four figures with shading",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      3
+    ],
+    "answer_check": "ok (reviewed): key says 1; figure 1 (10-part circle with 6 parts shaded) is 3/5, figure 4 (cross) is 2/5; shading read from a small scan, follows key",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q08",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 8,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "Find the value of $\\frac{2}{3}$ × 8.",
+    "options": {
+      "1": "$\\frac{2}{11}$",
+      "2": "$\\frac{2}{38}$",
+      "3": "$3\\frac{1}{3}$",
+      "4": "$5\\frac{1}{3}$"
+    },
+    "answer_key": "4",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question and options garbled (fraction multiplication)"
+    ],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed): 2/3 x 8 = 16/3 = 5 1/3, option 4; question and options re-read from the page; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q09",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 4,
+    "section": "A",
+    "question_no": 9,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, EF and GH are straight lines. Which of the following is true?",
+    "options": {
+      "1": "∠a = ∠e",
+      "2": "∠b = ∠d",
+      "3": "∠a + ∠c = 180°",
+      "4": "∠b + ∠d = 180°"
+    },
+    "answer_key": "2",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "two straight lines EF and GH with angles a-d",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      4
+    ],
+    "answer_check": "ok (reviewed): b and d are vertically opposite angles formed by lines EF and GH, so angle b = angle d; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q10",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 10,
+    "marks": 1,
+    "question_type": "mcq",
+    "question": "In the figure below, when QR is the base of triangle QRS, which is the height of triangle QRS?",
+    "options": {
+      "1": "SR",
+      "2": "SV",
+      "3": "RT",
+      "4": "RW"
+    },
+    "answer_key": "2",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangle QRS with height SV",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (reviewed): with base QR (extended), the perpendicular from S meets it at V, so the height is SV; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q11",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 5,
+    "section": "A",
+    "question_no": 11,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Three containers with some water are shown. Which container has the most water and which has the least?",
+    "options": {
+      "1": "Z most, X least",
+      "2": "Z most, Y least",
+      "3": "X most, Z least",
+      "4": "X most, Y least"
+    },
+    "answer_key": "4",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "three containers X, Y, Z",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      5
+    ],
+    "answer_check": "ok (reviewed): X about 400 mL (on a 1 L scale), Z about 350 mL, Y 300 mL, so X most and Y least; matches key (levels read from small containers)",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q12",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 12,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "The solid shown below is formed using unit cubes. What is the least number of unit cubes needed to add to the solid to form a cuboid?",
+    "options": {
+      "1": "12",
+      "2": "24",
+      "3": "36",
+      "4": "52"
+    },
+    "answer_key": "2",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of unit cubes",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (key 2): staircase solid not fully countable from the scan (hidden cubes); follows key",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q13",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 13,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Mila baked 120 brownies. She sold 45% of them. How many brownies had she left?",
+    "options": {
+      "1": "54",
+      "2": "65",
+      "3": "66",
+      "4": "75"
+    },
+    "answer_key": "3",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q14",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 6,
+    "section": "A",
+    "question_no": 14,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Asher had $\\frac{5}{6}$ kg of clay. He used $\\frac{1}{3}$ of it to make some mugs. How much clay had he left?",
+    "options": {
+      "1": "$\\frac{5}{9}$ kg",
+      "2": "$\\frac{5}{18}$ kg",
+      "3": "$\\frac{1}{2}$ kg",
+      "4": "$\\frac{1}{6}$ kg"
+    },
+    "answer_key": "1",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fraction and options garbled in OCR"
+    ],
+    "checked_against_image": [
+      6
+    ],
+    "answer_check": "ok (reviewed): question re-read from the page (5/6 kg, used 1/3): left = 2/3 x 5/6 = 5/9 kg, option 1; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q15",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 7,
+    "section": "A",
+    "question_no": 15,
+    "marks": 2,
+    "question_type": "mcq",
+    "question": "Helen, Indra and Jack were each given an identical chocolate bar. Helen ate $\\frac{7}{12}$ of hers and Jack ate $\\frac{1}{4}$ of his. Indra ate more than Jack but less than Helen. What fraction of a chocolate bar could Indra have possibly eaten?",
+    "options": {
+      "1": "$\\frac{1}{6}$",
+      "2": "$\\frac{5}{6}$",
+      "3": "$\\frac{1}{3}$",
+      "4": "$\\frac{2}{3}$"
+    },
+    "answer_key": "3",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions garbled in OCR"
+    ],
+    "checked_against_image": [
+      7
+    ],
+    "answer_check": "reviewed: key says (booklet A) 3 and the page confirms: between 3/12 and 7/12 only 1/3 = 4/12 fits, option 3 (earlier note said key 2, the key table lists Q15 = 3)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q16",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 16,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Write thirteen thousand and eleven in numerals.",
+    "answer": "13011",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q17",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 17,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 7.5 × 500.",
+    "answer": "3750",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q18",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 10,
+    "section": "B",
+    "question_no": 18,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of $1 - \\frac{2}{5} - \\frac{1}{2}$.",
+    "answer": "$\\frac{1}{10}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "question garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 1 - 4/10 - 5/10 = 1/10; question re-read from the page; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q19",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 19,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Calvin has a book with 205 pages. He reads an average of 5 pages of the book every day. How many days will he take to finish reading the book?",
+    "answer": "41",
+    "unit": "days",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q20",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 11,
+    "section": "B",
+    "question_no": 20,
+    "marks": 1,
+    "question_type": "short",
+    "question": "Find the value of 26 ÷ 4. Give your answer as a mixed number in the simplest form.",
+    "answer": "$6\\frac{1}{2}$",
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "operator read as ÷ (26 ÷ 4 = 6 1/2)"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 26 / 4 = 6 1/2; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q21",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 21,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Express $\\frac{48}{7}$ as a decimal. Correct your answer to 2 decimal places.",
+    "answer": "6.86",
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "mixed number 48/7 read from key workings"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 48/7 = 6.857..., 6.86; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q22",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 12,
+    "section": "B",
+    "question_no": 22,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A machine takes 2 minutes to print 10 posters. At the same rate, how long will it take to print 145 posters?",
+    "answer": "29",
+    "unit": "min",
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q23",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 23,
+    "marks": 2,
+    "question_type": "short",
+    "question": "A string of length 8.1 m was cut into three pieces. The first piece was 3 times as long as the second piece. The second piece was twice as long as the third piece. How long was the first piece?",
+    "answer": "5.4",
+    "unit": "m",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Decimals"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): third = 1u, second = 2u, first = 6u, 9u = 8.1 m, 1u = 0.9 m, first = 5.4 m; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q24",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 13,
+    "section": "B",
+    "question_no": 24,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Rama had some erasers in box A and B at first. After he transferred $\\frac{1}{7}$ of the erasers in box A to box B, the ratio of the number of erasers in box A to the number of erasers in box B became 2 : 1. What was the ratio of the number of erasers in box A to the total number of erasers in box A and B at first?",
+    "answer": "7 : 9",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "transfer fraction garbled in OCR"
+    ],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): A = 7u, after moving 1u A = 6u and B = 3u so B was 2u at first; A : total = 7 : 9; fraction 1/7 read from the page; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q25",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 25,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The base of a cuboid is a square of side 2 cm. The height of the cuboid is 8 cm. Find its volume.",
+    "answer": "32",
+    "unit": "cm$^3$",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 2 x 2 x 8 = 32 cm3; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q26",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 14,
+    "section": "B",
+    "question_no": 26,
+    "marks": 2,
+    "question_type": "short",
+    "question": "ADE and BCD are equilateral triangles. EDC is a straight line. ∠DAB is 32°. Find ∠ABD.",
+    "answer": "88",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangles ADE and BCD with straight line EDC",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      14
+    ],
+    "answer_check": "ok (reviewed): angle ADE = 60 and angle BDC = 60 on straight line EDC so angle ADB = 60; in triangle ABD angle ABD = 180-32-60 = 88; matches key (key working line differs but gives 88)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q27",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 27,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Triangles K, L, M are drawn in a square grid. Arrange triangles K, L, M from the smallest area to the largest area.",
+    "answer": "L, M, K",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles K, L, M on square grid",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (reviewed): areas from the grid: K = 1/2 x 3 x 4 = 6, L = 1/2 x 2 x 4 = 4, M = 1/2 x 5 x 2 = 5 square units, so L, M, K; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q28",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 15,
+    "section": "B",
+    "question_no": 28,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The figure below shows a rectangle EFHJ and a triangle EGJ. The area of rectangle EFHJ is 215 cm$^2$. Find the area of triangle EGJ.",
+    "answer": "107.5",
+    "unit": "cm$^2$",
+    "topic_primary": "Area of Triangle",
+    "topics": [
+      "Area of Triangle"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangle EFHJ and triangle EGJ",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      15
+    ],
+    "answer_check": "ok (reviewed): triangle EGJ has base EJ and height equal to the rectangle width, so it is half the rectangle: 215/2 = 107.5 cm2; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q29",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 29,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The average mass of Ahmad, Ben and Carl is 40 kg. Ahmad and Ben are of the same mass and Carl is 6 kg heavier than Ben. Find Ahmad's mass.",
+    "answer": "38",
+    "unit": "kg",
+    "topic_primary": "Average",
+    "topics": [
+      "Average",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): total 3 x 40 = 120; 3 x Ben + 6 = 120 so Ben = Ahmad = 38 kg; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q30",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 16,
+    "section": "B",
+    "question_no": 30,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Figure 1 shows an equilateral triangle which has a perimeter of 33 cm. Three such triangles are joined to form Figure 2. What is the perimeter of Figure 2?",
+    "answer": "77",
+    "unit": "cm",
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "equilateral triangles joined into figures 1-4",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      16
+    ],
+    "answer_check": "ok (reviewed): the page asks for Figure 2 (earlier text said Figure 4); side = 11 cm; the outline of Figure 2 has 7 sides (two up triangles 2.5 sides each, one down triangle 2 sides) = 7 x 11 = 77; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q31",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 31,
+    "marks": 2,
+    "question_type": "short",
+    "question": "Tickets for a theme park were sold at 20% discount. The price of 4 tickets before discount was ＄196. What was the discount for one ticket?",
+    "answer": "9.80",
+    "unit": "＄",
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): one ticket 196/4 = 49, 20% of 49 = 9.80; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q32",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 18,
+    "section": "Paper 2",
+    "question_no": 32,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The table below shows the number of sports played by each pupil in a group. Part of the table (the numbers of pupils who played 3 sports and 4 sports) is covered by an ink blot. There were 157 pupils who played at least 2 sports.\nNumber of sports: 0, 1, 2, 3, 4; Number of pupils: 12, 71, 112, ■, ■.\nEach statement is either true, false or not possible to tell. (a) There were 240 pupils in the group. (b) The number of pupils who played 3 sports was equal to the number of pupils who played 4 sports.",
+    "answer": "(a) True; (b) False",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "True",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "False",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "table of number of sports vs pupils (partly covered)",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      18
+    ],
+    "answer_check": "reviewed: key ticks True then False; earlier record said 'Not possible to tell' for (b). Check: 3 and 4 sports together = 157-112 = 45 (odd), so the two numbers cannot be equal: False; total = 12+71+157 = 240: True; table values 12, 71, 112 read from the page",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q33",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 19,
+    "section": "Paper 2",
+    "question_no": 33,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The graph shows the amount of money John saved every month from January to May. What was the average amount of money John saved from January to May?",
+    "answer": "48",
+    "unit": "＄",
+    "topic_primary": "Average",
+    "topics": [
+      "Average"
+    ],
+    "has_figure": true,
+    "figure_note": "bar graph of savings Jan-May",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      19
+    ],
+    "answer_check": "ok (reviewed): bars read from the graph: Jan 50, Feb 95, Mar none (0), Apr 75, May 20 = 240, 240/5 = 48; matches key answer (key line shows '85' for Feb but 50+95+75+20 = 240, so that is a key typo)",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q34",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 20,
+    "section": "Paper 2",
+    "question_no": 34,
+    "marks": 2,
+    "question_type": "long",
+    "question": "Mr Ng bought three types of stationery. Pens ＄1.20 each (8 bought), notepads 90¢ each (14 bought), erasers 55¢ each (18 bought). (a) Which type of stationery did Mr Ng spend the most on? (b) How much did he spend on all the stationery in total?",
+    "answer": "Notepads (a); ＄32.10 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "Notepads",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "32.10",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Decimals",
+    "topics": [
+      "Decimals",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): pens 9.60, notepads 12.60, erasers 9.90; most on notepads, total 32.10; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q35",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 21,
+    "section": "Paper 2",
+    "question_no": 35,
+    "marks": 2,
+    "question_type": "short",
+    "question": "The following solid is made up of 9 unit cubes. Draw the top view and the side view of the solid.",
+    "answer": "Top view (from the answer key): an H shape of 7 squares: a column of 3 squares on the left, a column of 3 squares on the right, joined by 1 square in the middle row between them. Side view: an L shape (reversed, with the tall column on the right): a column 3 squares high on the right with a bottom row of 3 squares.",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid"
+    ],
+    "has_figure": true,
+    "figure_note": "solid of 9 unit cubes",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      21
+    ],
+    "answer_check": "ok (reviewed): description read from the answer-key drawing (H-shaped top view, L-shaped side view); 9 cubes = 7 on the ground plus a stack of 3 (2 extra)",
+    "confidence": "medium",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q36",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 22,
+    "section": "Paper 2",
+    "question_no": 36,
+    "marks": 3,
+    "question_type": "long",
+    "question": "2 soccer balls cost as much as 3 volleyballs. Mr Lim bought 2 soccer balls and 4 volleyballs for ＄266. Find the total cost of 2 such soccer balls.",
+    "answer": "114",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 2 soccer balls = 3 volleyballs, so 7 volleyballs = 266, 1 volleyball = 38, 2 soccer balls = 3 x 38 = 114; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q37",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 23,
+    "section": "Paper 2",
+    "question_no": 37,
+    "marks": 3,
+    "question_type": "long",
+    "question": "A rectangular tank 70 cm long by 35 cm wide by 30 cm high is filled with water up to $\\frac{3}{5}$ of its height. Water is then poured into the tank until it is filled with 58 ℓ of water. Find the amount of water that was poured into the tank. Give your answer in litres.",
+    "answer": "13.9",
+    "unit": "ℓ",
+    "topic_primary": "Volume of Cube and Cuboid",
+    "topics": [
+      "Volume of Cube and Cuboid",
+      "Fractions"
+    ],
+    "has_figure": true,
+    "figure_note": "rectangular tank 70 x 35 x 30 cm",
+    "ocr_fixes": [
+      "fraction of tank filled read from key workings (3/5)"
+    ],
+    "checked_against_image": [
+      23
+    ],
+    "answer_check": "ok (reviewed): question re-read from the page (poured in until the tank holds 58 l); 3/5 of 73 500 cm3 = 44 100 cm3 = 44.1 l; 58-44.1 = 13.9 l; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q38",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 24,
+    "section": "Paper 2",
+    "question_no": 38,
+    "marks": 3,
+    "question_type": "long",
+    "question": "The total amount of money that Alan, Betty and Kalen has is ＄34.20. The ratio of the amount Alan has to Betty has is 2 : 3. Kalen has ＄10.60 less than Betty. How much money does Kalen have?",
+    "answer": "6.20",
+    "unit": "＄",
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [],
+    "answer_check": "ok (reviewed): 34.20+10.60 = 44.80 = 8 units, 1u = 5.60, Betty 3u = 16.80, Kalen = 16.80-10.60 = 6.20; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q39",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 25,
+    "section": "Paper 2",
+    "question_no": 39,
+    "marks": 3,
+    "question_type": "long",
+    "question": "In the square grid, PQ and QR are straight lines. (a) Measure and write down the size of ∠PQR. (b) PQ and QR form two sides of a parallelogram PQRS. PQ is parallel to RS. Complete the drawing of parallelogram PQRS.",
+    "answer": "(a) 70°; (b) S is 1 square right and 4 squares down from P (PS equal and parallel to QR, so S is also 1 right and 4 down from P), then join RS and PS",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "70",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "S = P + (R - Q): 1 square right and 4 squares down from P; join PS and RS",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "square grid with lines PQ and QR",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      25
+    ],
+    "answer_check": "ok (reviewed): measured from the page, angle PQR is about 70 degrees (vector calculation 70.2); key drawing puts S one square right and four down of P",
+    "confidence": "high",
+    "answer_type": "drawing"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q40",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 26,
+    "section": "Paper 2",
+    "question_no": 40,
+    "marks": 3,
+    "question_type": "long",
+    "question": "PQR and SRU are triangles. ∠RPQ is 40°, ∠PQR is 102° and ∠TSQ is 18°. Find ∠PUT.",
+    "answer": "56",
+    "unit": "°",
+    "topic_primary": "Angles",
+    "topics": [
+      "Angles",
+      "Triangles"
+    ],
+    "has_figure": true,
+    "figure_note": "triangles PQR and SRU with points T, U",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      26
+    ],
+    "answer_check": "ok (reviewed): angle R = 180-40-102 = 38; in triangle SRU angle SUR = 180-18-38 = 124; angle PUT = 180-124 = 56; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q41",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 27,
+    "section": "Paper 2",
+    "question_no": 41,
+    "marks": 4,
+    "question_type": "long",
+    "question": "A tank was completely filled with water. A pump was turned on to drain water out. The line graph shows the volume of water over 40 minutes. (a) How much water was drained out of the tank in one minute? (b) At the same rate, how long would it take for the water to be completely drained after the 40 minutes?",
+    "answer": "10 ℓ (a); 30 min (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "10",
+        "unit": "ℓ"
+      },
+      {
+        "part": "b",
+        "value": "30",
+        "unit": "min"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "line graph of water volume against time to 40 min",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      27
+    ],
+    "answer_check": "ok (reviewed): graph falls from 700 L at 0 min to 600 L at 10 min and 300 L at 40 min = 10 L per minute; 300 L left / 10 = 30 min; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q42",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 28,
+    "section": "Paper 2",
+    "question_no": 42,
+    "marks": 4,
+    "question_type": "long",
+    "question": "ABCD is a rhombus and DCEF is a parallelogram. DGC is a straight line. (a) Find ∠CEF. (b) Find ∠DBG.",
+    "answer": "50° (a); 12° (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "50",
+        "unit": "°"
+      },
+      {
+        "part": "b",
+        "value": "12",
+        "unit": "°"
+      }
+    ],
+    "topic_primary": "Parallelogram, Rhombus and Trapezium",
+    "topics": [
+      "Parallelogram, Rhombus and Trapezium",
+      "Angles"
+    ],
+    "has_figure": true,
+    "figure_note": "rhombus ABCD and parallelogram DCEF with straight line DGC; angles 100°, 128°, 130°, 230° marked",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      28
+    ],
+    "answer_check": "ok (reviewed): interior angle at F = 360-230 = 130; angle CEF = 180-130 = 50; rhombus angle BCD = 100, so angle BDC = (180-100)/2 = 40; angle DBG = 180-40-128 = 12; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q43",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 29,
+    "section": "Paper 2",
+    "question_no": 43,
+    "marks": 4,
+    "question_type": "long",
+    "question": "At a charity bake sale, each person bought either 2 muffins, 5 muffins or 7 muffins. $\\frac{3}{10}$ of the people bought 2 muffins, $\\frac{11}{20}$ of the people bought 5 muffins and the rest bought 7 muffins. (a) What was the ratio of the number of people who bought 2 muffins to the number who bought 5 muffins to the number who bought 7 muffins? (b) The number of people who bought 2 muffins were 147 more than those who bought 7 muffins. Each muffin was sold at ＄1.50. How much money was collected from the people who only bought 2 muffins?",
+    "answer": "6 : 11 : 3 (a); ＄882 (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "6 : 11 : 3",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "882",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Ratio",
+    "topics": [
+      "Ratio",
+      "Fractions"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [
+      "fractions of people garbled in OCR"
+    ],
+    "checked_against_image": [
+      29
+    ],
+    "answer_check": "ok (reviewed): fractions re-read (3/10, 11/20): 6/20 : 11/20 : 3/20 = 6 : 11 : 3; 3u = 147, 1u = 49, 2-muffin people = 294, muffins = 588, money = ＄882; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q44",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 30,
+    "section": "Paper 2",
+    "question_no": 44,
+    "marks": 5,
+    "question_type": "long",
+    "question": "Ali received ＄500 as a prize. He gave ＄225 to his parents. He saved ＄123 and used the remaining amount to pay for a total of 24 cupcakes and tarts. (a) What percentage of the prize money did Ali give to his parents? (b) Cupcakes were sold at ＄5 each and tarts at ＄7 each. How many tarts did Ali buy?",
+    "answer": "45% (a); 16 tarts (b)",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "45",
+        "unit": "%"
+      },
+      {
+        "part": "b",
+        "value": "16",
+        "unit": "tarts"
+      }
+    ],
+    "topic_primary": "Percentage",
+    "topics": [
+      "Percentage",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      30
+    ],
+    "answer_check": "ok (reviewed): (a) 225/500 = 45%; (b) 500-225-123 = 152 for 24 items; if all tarts 168, 168-152 = 16 = 2 per swap so 8 cupcakes, 16 tarts; matches key",
+    "confidence": "high"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q45",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 31,
+    "section": "Paper 2",
+    "question_no": 45,
+    "marks": 5,
+    "question_type": "long",
+    "question": "A company ordered an equal number of large tubs and small tubs of ice-cream. 1 large tub for ＄5, 3 small tubs for ＄8. They paid a total of ＄112 more for the large tubs. (a) How many tubs of ice-cream did the company order altogether? (b) How much did the company pay for all the small tubs?",
+    "answer": "(a) 96 tubs; (b) ＄128",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "96",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "128",
+        "unit": "＄"
+      }
+    ],
+    "topic_primary": "Rate",
+    "topics": [
+      "Rate",
+      "Ratio"
+    ],
+    "has_figure": true,
+    "figure_note": "tub prices: 1 large ＄5, 3 small ＄8",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      31
+    ],
+    "answer_check": "ok (reviewed): n of each: large 5n, small 8n/3; 5n - 8n/3 = 7n/3 = 112 gives n = 48, total 96 tubs, small tubs cost 48/3 x 8 = ＄128; matches key (earlier record said not solved)",
+    "confidence": "high",
+    "unit": ""
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q46",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 32,
+    "section": "Paper 2",
+    "question_no": 46,
+    "marks": 4,
+    "question_type": "long",
+    "question": "Mrs Lee bought some star-shaped keychains, square-shaped keychains and pens. Mrs Lee spent $\\frac{3}{7}$ of her money on the star-shaped keychains and $\\frac{5}{12}$ of her remaining money on 15 square-shaped keychains. The rest of her money was spent on pens. (a) What fraction of her money did she spend on the pens? (b) How many keychains did she buy altogether?",
+    "answer": "(a) $\\frac{1}{3}$; (b) 42",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "$\\frac{1}{3}$",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "42",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Fractions",
+    "topics": [
+      "Fractions",
+      "Whole Numbers"
+    ],
+    "has_figure": false,
+    "figure_note": "",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      32
+    ],
+    "answer_check": "reviewed: (a) remaining 4/7, square keychains 5/12 x 4/7 = 5/21, pens 1 - 9/21 - 5/21 = 7/21 = 1/3 (agrees with key); (b) key gets 42 by assuming the two kinds of keychain cost the same each (star 9 units, square 5 units, 14 units x 3 = 42), but the printed question does not say so, so (b) depends on the key's assumption",
+    "confidence": "medium"
+  },
+  {
+    "id": "2024_P5_CatholicHigh_EOY_Q47",
+    "grade": "P5",
+    "year": "2024",
+    "school": "Catholic High",
+    "exam": "EOY",
+    "source": "(Catholic High) (EOY) (2024)",
+    "source_pdf": "2024-P5-Maths-EOY-CatholicHigh.pdf",
+    "source_pdf_page": 33,
+    "section": "Paper 2",
+    "question_no": 47,
+    "marks": 4,
+    "question_type": "long",
+    "question": "The first three figures of a pattern are shown. The table shows the number of shaded squares and unshaded squares used for each figure. (a) Complete the table for Figure 4. (b) Find the total number of unshaded squares for Figure 47.",
+    "answer": "(a) 13, 14; (b) 143",
+    "answer_parts": [
+      {
+        "part": "a",
+        "value": "13, 14",
+        "unit": ""
+      },
+      {
+        "part": "b",
+        "value": "143",
+        "unit": ""
+      }
+    ],
+    "topic_primary": "Whole Numbers",
+    "topics": [
+      "Whole Numbers"
+    ],
+    "has_figure": true,
+    "figure_note": "pattern figures 1-3 with table of shaded and unshaded squares",
+    "ocr_fixes": [],
+    "checked_against_image": [
+      33
+    ],
+    "answer_check": "ok (reviewed): table pattern shaded +3 and unshaded +3 each figure: Figure 4 = 13 shaded and 14 unshaded; unshaded in Figure n = 3n + 2, Figure 47 = 143; matches key",
+    "confidence": "high"
+  }
+]

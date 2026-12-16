@@ -1,0 +1,458 @@
+{
+ "2025_P4_Rosyth_EOY_Q04": {
+  "bbox": [
+   856,
+   605,
+   1127,
+   1109
+  ],
+  "size": [
+   271,
+   504
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 3,
+  "band": [
+   433,
+   1881
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_Rosyth_EOY_Q06": {
+  "bbox": [
+   737,
+   545,
+   1333,
+   1125
+  ],
+  "size": [
+   596,
+   580
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 4,
+  "band": [
+   423,
+   1605
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_Rosyth_EOY_Q09": {
+  "bbox": [
+   434,
+   622,
+   2026,
+   1115
+  ],
+  "size": [
+   1592,
+   493
+  ],
+  "whited_words": [],
+  "ink_regions": 5,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   443,
+   1415
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_Rosyth_EOY_Q10": {
+  "bbox": [
+   438,
+   1649,
+   1665,
+   2269
+  ],
+  "size": [
+   1227,
+   620
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1415,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2025_P4_Rosyth_EOY_Q11": {
+  "bbox": [
+   609,
+   579,
+   1060,
+   2537
+  ],
+  "size": [
+   451,
+   1958
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   431,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q12": {
+  "bbox": [
+   431,
+   680,
+   1865,
+   1030
+  ],
+  "size": [
+   1434,
+   350
+  ],
+  "whited_words": [
+   "students",
+   "|",
+   "|"
+  ],
+  "ink_regions": 13,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   441,
+   1826
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q13": {
+  "bbox": [
+   589,
+   2027,
+   1475,
+   2693
+  ],
+  "size": [
+   886,
+   666
+  ],
+  "whited_words": [
+   "20",
+   "cm",
+   "40",
+   "cm"
+  ],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 7,
+  "band": [
+   1826,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q15": {
+  "bbox": [
+   657,
+   1395,
+   1660,
+   2313
+  ],
+  "size": [
+   1003,
+   918
+  ],
+  "whited_words": [],
+  "ink_regions": 4,
+  "column_x": null,
+  "picture_options": false,
+  "page": 8,
+  "band": [
+   1173,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q20": {
+  "bbox": [
+   510,
+   1210,
+   1381,
+   1758
+  ],
+  "size": [
+   871,
+   548
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1976,
+  "picture_options": false,
+  "page": 10,
+  "band": [
+   1073,
+   2367
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q25": {
+  "bbox": [
+   312,
+   649,
+   1907,
+   1598
+  ],
+  "size": [
+   1595,
+   949
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1981,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   411,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q27": {
+  "bbox": [
+   464,
+   2157,
+   1353,
+   3240
+  ],
+  "size": [
+   889,
+   1083
+  ],
+  "whited_words": [
+   "NIA",
+   "West",
+   "East"
+  ],
+  "ink_regions": 8,
+  "column_x": 1965,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   1761,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q28": {
+  "bbox": [
+   463,
+   560,
+   1776,
+   1851
+  ],
+  "size": [
+   1313,
+   1291
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1992,
+  "picture_options": false,
+  "page": 14,
+  "band": [
+   411,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q29": {
+  "bbox": [
+   357,
+   633,
+   1838,
+   1613
+  ],
+  "size": [
+   1481,
+   980
+  ],
+  "whited_words": [
+   "70"
+  ],
+  "ink_regions": 1,
+  "column_x": 1963,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   441,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q30": {
+  "bbox": [
+   424,
+   622,
+   965,
+   1514
+  ],
+  "size": [
+   541,
+   892
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1988,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   427,
+   1791
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q31": {
+  "bbox": [
+   664,
+   1962,
+   1644,
+   3222
+  ],
+  "size": [
+   980,
+   1260
+  ],
+  "whited_words": [
+   "Ans:"
+  ],
+  "ink_regions": 3,
+  "column_x": 1988,
+  "picture_options": false,
+  "page": 16,
+  "band": [
+   1791,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q32": {
+  "bbox": [
+   724,
+   756,
+   1453,
+   1216
+  ],
+  "size": [
+   729,
+   460
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 1963,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   438,
+   1895
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q33": {
+  "bbox": [
+   400,
+   2176,
+   1873,
+   2689
+  ],
+  "size": [
+   1473,
+   513
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": 1963,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   1895,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q39": {
+  "bbox": [
+   252,
+   682,
+   1722,
+   1922
+  ],
+  "size": [
+   1470,
+   1240
+  ],
+  "whited_words": [
+   "(a)",
+   "Between",
+   "January",
+   "to",
+   "June,",
+   "which",
+   "month",
+   "has",
+   "the",
+   "least",
+   "number",
+   "6"
+  ],
+  "ink_regions": 2,
+  "column_x": 1956,
+  "picture_options": false,
+  "page": 21,
+  "band": [
+   431,
+   3508
+  ],
+  "band_from": "text"
+ },
+ "2025_P4_Rosyth_EOY_Q40": {
+  "bbox": [
+   808,
+   588,
+   1260,
+   3211
+  ],
+  "size": [
+   452,
+   2623
+  ],
+  "whited_words": [
+   "square",
+   "is",
+   "25",
+   "cm*.",
+   "What",
+   "is",
+   "the"
+  ],
+  "ink_regions": 2,
+  "column_x": 1987,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   422,
+   3508
+  ],
+  "band_from": "text"
+ }
+}

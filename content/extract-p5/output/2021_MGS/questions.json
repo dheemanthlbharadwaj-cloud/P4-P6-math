@@ -1,0 +1,1583 @@
+[
+ {
+  "id": "2021_P5_MGS_EOY_Q01",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 1,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "There were 314 089 spectators at a tennis match last year. Express this number to the nearest thousand.",
+  "options": {
+   "1": "300 000",
+   "2": "310 000",
+   "3": "314 000",
+   "4": "315 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q02",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 2,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Express $1\\frac{2}{5}$ as a decimal.",
+  "options": {
+   "1": "1.25",
+   "2": "1.4",
+   "3": "1.5",
+   "4": "1.52"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "mixed number and option 3 re-read from page image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q03",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 2,
+  "section": "Paper 1 Booklet A",
+  "question_no": 3,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of $\\frac{2}{7} \\times \\frac{3}{7}$?",
+  "options": {
+   "1": "$\\frac{6}{49}$",
+   "2": "$\\frac{6}{14}$",
+   "3": "$\\frac{6}{7}$",
+   "4": "$\\frac{5}{7}$"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q04",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 4,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What percentage of 24 is 12?",
+  "options": {
+   "1": "0.5%",
+   "2": "2%",
+   "3": "50%",
+   "4": "200%"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q05",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 5,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the ratio of the number of shaded 1-cm squares to the total number of 1-cm squares?",
+  "options": {
+   "1": "1 : 2",
+   "2": "1 : 3",
+   "3": "2 : 3",
+   "4": "3 : 1"
+  },
+  "answer_key": "2",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": true,
+  "figure_note": "grid of 18 squares with 6 shaded",
+  "ocr_fixes": [
+   "Q number '§' -> '5'",
+   "option 1 '14:2' -> '1 : 2'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q06",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 3,
+  "section": "Paper 1 Booklet A",
+  "question_no": 6,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "In the figure below, PQ is the base of the triangle PQR and ______ is its height.",
+  "options": {
+   "1": "SP",
+   "2": "SR",
+   "3": "PO",
+   "4": "PR"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "obtuse triangle PQR with S, R, P, Q and a dashed line PO",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q07",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 7,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The solid below is built using 1-cm cubes. What is the volume of the solid in cubic centimetres?",
+  "options": {
+   "1": "14 cm³",
+   "2": "15 cm³",
+   "3": "19 cm³",
+   "4": "21 cm³"
+  },
+  "answer_key": "4",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "solid built from 1-cm cubes",
+  "ocr_fixes": [
+   "options were blank in OCR, read from page image"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok (reviewed); key 4 = 21 cm3 (tower 3x3x3=9, wall 3x2=6, platform 3x2=6 consistent)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q08",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 8,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "What is the value of 0.14 $\\times$ 50?",
+  "options": {
+   "1": "0.7",
+   "2": "7",
+   "3": "70",
+   "4": "700"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q09",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 4,
+  "section": "Paper 1 Booklet A",
+  "question_no": 9,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "Which of the following is the same as 8050 mℓ?",
+  "options": {
+   "1": "8 ℓ 5 mℓ",
+   "2": "8 ℓ 50 mℓ",
+   "3": "80 ℓ 5 mℓ",
+   "4": "80 ℓ 50 mℓ"
+  },
+  "answer_key": "2",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'mt', 'me' -> 'mℓ'",
+   "'8f£' -> '8 ℓ'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q10",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 10,
+  "marks": 1,
+  "question_type": "mcq",
+  "question": "The figure below is not drawn to scale. Find ∠x.",
+  "options": {
+   "1": "155°",
+   "2": "205°",
+   "3": "270°",
+   "4": "295°"
+  },
+  "answer_key": "2",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "angle x around a point with a right angle and 65° marked",
+  "ocr_fixes": [
+   "option 2 '208°' -> '205°'"
+  ],
+  "checked_against_image": [
+   5
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q11",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 5,
+  "section": "Paper 1 Booklet A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Find the value of 32 $\\div$ (8 − 4) $\\times$ 2 + 5.",
+  "options": {
+   "1": "5",
+   "2": "9",
+   "3": "21",
+   "4": "56"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 41",
+   "operators ÷ and × read from OCR 32 + (8-4) x2 +5"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed); 32 / 4 x 2 + 5 = 21, key 3",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q12",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Lisa wanted to buy a handbag that cost ＄40. What would be the amount she needs to pay for the handbag including 7% GST?",
+  "options": {
+   "1": "＄2.80",
+   "2": "＄37.20",
+   "3": "＄42.80",
+   "4": "＄47.00"
+  },
+  "answer_key": "3",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "$ -> ＄"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q13",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 6,
+  "section": "Paper 1 Booklet A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, AOD and FOC are straight lines. Find ∠x.",
+  "options": {
+   "1": "69°",
+   "2": "75°",
+   "3": "96°",
+   "4": "111°"
+  },
+  "answer_key": "3",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines AOD, FOC and rays OB, OE with 21° and 15° marked, x",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok (reviewed); option 4 was misread as 114, printed 111. COD=90-21=69, FOD=111, x=111-15=96; key 3",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q14",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 7,
+  "section": "Paper 1 Booklet A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In the figure below, PQRS is a rectangle. TU and PW are straight lines.\nWhich of the following statements are false?",
+  "options": {
+   "1": "∠a = ∠b",
+   "2": "∠c = ∠f",
+   "3": "∠g = ∠d + ∠e",
+   "4": "∠d + ∠f = 90°"
+  },
+  "answer_key": "1",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle PQRS crossed by lines TU and PW with angles a to g marked",
+  "ocr_fixes": [
+   "'isa' -> 'is a'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok (reviewed); a=d, b=90+d so (1) is false; key 1",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q15",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 8,
+  "section": "Paper 1 Booklet A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Mr Tan has a fixed salary every month. Every month, he spends some amount from his salary and saves the rest. The graph shows the amount of money he saves each month.\nIn which month did he spend the most?",
+  "options": {
+   "1": "Sep",
+   "2": "Oct",
+   "3": "Nov",
+   "4": "Dec"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "bar graph of money saved Sep 370, Oct 400, Nov 285, Dec 345",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q16",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 16,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Write 4 500 809 in words.",
+  "answer": "Four million, five hundred thousand, eight hundred and nine",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q17",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 17,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Find the value of $\\frac{2}{3} + \\frac{4}{7}$.\nGive your answer as a mixed number in the simplest form.",
+  "answer": "$1\\frac{5}{21}$",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q18",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 10,
+  "section": "Paper 1 Booklet B",
+  "question_no": 18,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Jimmy has 200 marbles. 40 of the marbles are red. What percentage of the marbles are red?",
+  "answer": "20",
+  "unit": "%",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q19",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 19,
+  "marks": 1,
+  "question_type": "short",
+  "question": "In the figure below, AOB is a straight line. Find ∠DOB.",
+  "answer": "112",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "straight line AOB with ray OD, angles 22° and 46° marked",
+  "ocr_fixes": [
+   "'2 DOB' -> '∠DOB'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q20",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 11,
+  "section": "Paper 1 Booklet B",
+  "question_no": 20,
+  "marks": 1,
+  "question_type": "short",
+  "question": "Express 1060 metres in kilometres.",
+  "answer": "1.06",
+  "unit": "km",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q21",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "There were 450 spectators at a soccer match. $\\frac{3}{5}$ of them were adults and the rest were children. How many children were at the match?",
+  "answer": "180",
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fraction re-read from page image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q22",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 12,
+  "section": "Paper 1 Booklet B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Make the greatest sum by placing the following 5 digits in each of the boxes below. All digits must be used once only.\n4  6  7  5  8\n☐☐☐ + ☐☐",
+  "answer": "939",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "digits 4 6 7 5 8 and five blank boxes (three plus two)",
+  "ocr_fixes": [
+   "box layout 3 digits + 2 digits from page image"
+  ],
+  "checked_against_image": [
+   12
+  ],
+  "answer_check": "ok (key 939, e.g. 875 + 64)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q23",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Jane has 90 stickers and Renee has 150 stickers. What is the ratio of the number of stickers Jane has to the number of stickers Renee has? Express the ratio in its simplest form.",
+  "answer": "3 : 5",
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q24",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A roll of ribbon is made up of white, grey and black segments. Each segment is 1 cm long. The segments follow a repeated colour pattern as shown below.\nA piece of ribbon 45 cm long is cut from the start of the roll. In that piece, how many grey segments are there?",
+  "answer": "18",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "strip of repeating white, white, black, grey, grey segments",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q25",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 13,
+  "section": "Paper 1 Booklet B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A printer prints 80 pages in 4 minutes. If two identical printers start printing at the same time, how many minutes will it take to print a total of 480 pages?",
+  "answer": "12",
+  "unit": "min",
+  "topic_primary": "Rate",
+  "topics": [
+   "Rate"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q26",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the area of the shaded triangle.",
+  "answer": "40.5",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle"
+  ],
+  "has_figure": true,
+  "figure_note": "triangle with base 9 cm, height 9 cm, sides 15 cm and 7 cm",
+  "ocr_fixes": [
+   "quote mark before 'Find' removed"
+  ],
+  "checked_against_image": [
+   14
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q27",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 14,
+  "section": "Paper 1 Booklet B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the volume of the cuboid with a square base.",
+  "answer": "500",
+  "unit": "cm³",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid"
+  ],
+  "has_figure": true,
+  "figure_note": "cuboid with square base 5 cm and height 20 cm",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q28",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "A rectangular tank measuring 20 cm by 10 cm by 12 cm contained 1.2 ℓ of water at first. Some water was poured out from the tank until it was $\\frac{1}{3}$ full. How much water was poured out of the tank?",
+  "answer": "400",
+  "unit": "mℓ",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "tank 20 by 10 by 12 cm with water level",
+  "ocr_fixes": [
+   "OCR '20 by 50 by 80' corrected to 20 by 10 by 12 (page image)",
+   "'1/22' -> '1.2 ℓ'"
+  ],
+  "checked_against_image": [
+   15
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q29",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 15,
+  "section": "Paper 1 Booklet B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Sam folded a rectangular piece of paper as shown below. Find ∠a.",
+  "answer": "55",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "folded rectangular paper with angle a",
+  "ocr_fixes": [],
+  "checked_against_image": [],
+  "answer_check": "ok (reviewed); fold: 70+a+a=180, a=55; key 55",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q30",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 16,
+  "section": "Paper 1 Booklet B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph below shows the amount of food thrown away at a café from January to May.\nWhat was the average amount of food thrown away each month?",
+  "answer": "33.4",
+  "unit": "kg",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of food thrown away Jan-May (30, 28, 40, 36, 33)",
+  "ocr_fixes": [
+   "'cafe' accent kept as printed"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q31",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Each box of apples contained 25 apples. Adam sold each apple for ＄0.70. How much money did he collect from the sale of 8 such boxes?",
+  "answer": "140",
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q1 numbered 31 (PDF holds Paper 1 then Paper 2)",
+   "'coliect' -> 'collect'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q32",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 18,
+  "section": "Paper 2",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Find the values of A and B.\n☐A : 4 : 12 = 6 : ☐B : 9",
+  "answer": "8; 3",
+  "answer_parts": [
+   {
+    "part": "A",
+    "value": "8",
+    "unit": ""
+   },
+   {
+    "part": "B",
+    "value": "3",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q2",
+   "ratio re-read from page image"
+  ],
+  "checked_against_image": [
+   18
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q33",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "ABCD is a square. BDE is a straight line. ∠ADF = 28°. Find ∠FDE.",
+  "answer": "107",
+  "unit": "°",
+  "topic_primary": "Triangles",
+  "topics": [
+   "Triangles",
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABCD with line BDE and ray DF",
+  "ocr_fixes": [
+   "Paper 2 Q3",
+   "'ZADF' -> '∠ADF'"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q34",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 19,
+  "section": "Paper 2",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Esther packed 2855 sweets equally into 25 bags and had some sweets left. How many sweets had she left?",
+  "answer": "5",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q4"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q35",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 20,
+  "section": "Paper 2",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In a basketball game, the average score of 10 players in a team was 13.2 points.\nEach statement below is either true, false, or not possible to tell from the information given. For each statement, put a tick (✓) in the correct column.\nStatement | True | False | Not possible to tell\n(a) Every player scored at least 13 points.\n(b) After including two more players who scored 10 and 12 points respectively, the average score of each player in the team would decrease.",
+  "answer": "(a) Not possible to tell; (b) True",
+  "unit": "",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": true,
+  "figure_note": "true/false table of two statements",
+  "ocr_fixes": [
+   "Paper 2 Q5"
+  ],
+  "checked_against_image": [
+   20,
+   34
+  ],
+  "answer_check": "ok (reviewed); (a) not possible to tell, (b) true (154/12=12.8 < 13.2)",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q36",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Wesley and Xavier have 217 marbles altogether. Xavier and Yixian have 105 marbles altogether. Wesley has 3 times as many marbles as Yixian. How many marbles does Xavier have?",
+  "answer": "49",
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q6"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q37",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 21,
+  "section": "Paper 2",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Joan spent ＄168 on a rice cooker and $\\frac{3}{8}$ of the remainder of her money on an oven. She then had ＄1015 left. How much money did she have at first?",
+  "answer": "1792",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q7",
+   "fraction re-read from page image"
+  ],
+  "checked_against_image": [
+   21
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q38",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 38,
+  "marks": 3,
+  "question_type": "long",
+  "question": "There was a promotion on movie tickets at Cinema A as shown below.\n20% discount for child below 12 years old!\nUsual ticket price = ＄13.50\nMr Tan brought his wife and 2 children, aged 10 and 15 years old, to watch a movie at Cinema A together. How much did he pay for the tickets?",
+  "answer": "51.30",
+  "unit": "＄",
+  "topic_primary": "Percentage",
+  "topics": [
+   "Percentage"
+  ],
+  "has_figure": true,
+  "figure_note": "promotion burst: 20% discount for child below 12 years old, usual price ＄13.50, ticket picture",
+  "ocr_fixes": [
+   "Paper 2 Q8",
+   "'as shown be-' completed to 'as shown below'"
+  ],
+  "checked_against_image": [
+   22
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q39",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 22,
+  "section": "Paper 2",
+  "question_no": 39,
+  "marks": 3,
+  "question_type": "long",
+  "question": "Suresh is 12 years old now. The ratio of his age to his brother's age now is 2 : 3. In how many years would the ratio of his age to his brother's age be 5 : 7?",
+  "answer": "3",
+  "unit": "years",
+  "topic_primary": "Ratio",
+  "topics": [
+   "Ratio"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q9"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q40",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 40,
+  "marks": 3,
+  "question_type": "long",
+  "question": "A rectangular tank measuring 20 cm by 42 cm by 16 cm was $\\frac{2}{3}$ filled with water. There was a leak at the bottom of the tank and water seeped out at the rate of 8 mℓ per second. How many minutes would it take to empty the tank completely?\nLeave your answer correct to 1 decimal place.",
+  "answer": "18.7",
+  "unit": "min",
+  "topic_primary": "Volume of Cube and Cuboid",
+  "topics": [
+   "Volume of Cube and Cuboid",
+   "Rate",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q10",
+   "'F filled', 'd water' joined; 'me' -> 'mℓ'",
+   "fraction re-read from page image"
+  ],
+  "checked_against_image": [
+   23
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q41",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 23,
+  "section": "Paper 2",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Thiru played 5 games of bowling. His scores for the first 4 games were 120, 105, 176 and 169 points respectively.\n(a) Find his average score for the first 4 games.\n(b) After his fifth game, his average score increased by 3.1 points. Find his score for his fifth game.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find his average score for the first 4 games."
+   },
+   {
+    "part": "b",
+    "text": "After his fifth game, his average score increased by 3.1 points. Find his score for his fifth game."
+   }
+  ],
+  "answer": "142.5 points; 158 points",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "142.5",
+    "unit": "points"
+   },
+   {
+    "part": "b",
+    "value": "158",
+    "unit": "points"
+   }
+  ],
+  "unit": "points",
+  "topic_primary": "Average",
+  "topics": [
+   "Average"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q11"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q42",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 24,
+  "section": "Paper 2",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The table below shows the parking fees at a car park.\nFirst 1 hour or less | ＄2.50\nEvery additional 30 minutes or part thereof | ＄1.20\nOvernight parking (from 10 p.m. to 6.30 a.m.) | ＄10\n(a) Tom parked his car at the carpark at noon time for 1 hour and 19 minutes. How much did he have to pay?\n(b) Mindy parked her car at the car park from 5.10 p.m. on Monday to 9 a.m. on Tuesday. Find the amount of parking fees that she had to pay.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Tom parked his car at the carpark at noon time for 1 hour and 19 minutes. How much did he have to pay?"
+   },
+   {
+    "part": "b",
+    "text": "Mindy parked her car at the car park from 5.10 p.m. on Monday to 9 a.m. on Tuesday. Find the amount of parking fees that she had to pay."
+   }
+  ],
+  "answer": "3.70 ＄; 28.10 ＄",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "3.70",
+    "unit": "＄"
+   },
+   {
+    "part": "b",
+    "value": "28.10",
+    "unit": "＄"
+   }
+  ],
+  "unit": "＄",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "parking fees table",
+  "ocr_fixes": [
+   "Paper 2 Q12",
+   "table rebuilt as text"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q43",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 25,
+  "section": "Paper 2",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "June spent $\\frac{1}{9}$ of her money to buy 5 m of ribbon. She then spent $\\frac{3}{4}$ of her remaining money to buy more ribbon to complete her project. Each metre of ribbon cost ＄0.90. How much did she pay for all the ribbon?",
+  "answer": "31.50",
+  "unit": "＄",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q13",
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   25
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q44",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 26,
+  "section": "Paper 2",
+  "question_no": 44,
+  "marks": 4,
+  "question_type": "long",
+  "question": "In the figure below, ABJM is a square and CEGH is a rectangle. AB = 12 cm, AN = 7 cm and CD = 3 cm. DE = EF = FG = ML = LK = KJ.\nFind the area of the shaded part.",
+  "answer": "166",
+  "unit": "cm²",
+  "topic_primary": "Area of Triangle",
+  "topics": [
+   "Area of Triangle",
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "square ABJM beside rectangle CEGH with shaded part",
+  "ocr_fixes": [
+   "Paper 2 Q14"
+  ],
+  "checked_against_image": [
+   26
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q45",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 27,
+  "section": "Paper 2",
+  "question_no": 45,
+  "marks": 4,
+  "question_type": "long",
+  "question": "John and Keith had the same number of sweets. Each of them packed his own sweets into packets. John packed 5 sweets in each packet and had 2 sweets left. Keith packed 8 sweets in each packet and was short of 4 sweets.\n(a) How many sweets did each of them have if they used the same number of packets?\n(b) What was the smallest possible number of sweets each of them had if they used different number of packets?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many sweets did each of them have if they used the same number of packets?"
+   },
+   {
+    "part": "b",
+    "text": "What was the smallest possible number of sweets each of them had if they used different number of packets?"
+   }
+  ],
+  "answer": "12; 52",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "12",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "52",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q15"
+  ],
+  "checked_against_image": [],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q46",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 28,
+  "section": "Paper 2",
+  "question_no": 46,
+  "marks": 5,
+  "question_type": "long",
+  "question": "Dan had some marbles. He placed $\\frac{1}{6}$ of them in Box A and $\\frac{1}{4}$ of the remainder in Box B. The rest were placed in Box C. Dan moved 2 marbles from Box C to Box B and some marbles from Box C to Box A. In the end, each box contained the same number of marbles.\n(a) What fraction of the marbles was in Box C at first? Give your answer in the simplest form.\n(b) How many marbles were there altogether?",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What fraction of the marbles was in Box C at first? Give your answer in the simplest form."
+   },
+   {
+    "part": "b",
+    "text": "How many marbles were there altogether?"
+   }
+  ],
+  "answer": "$\\frac{5}{8}$; 168",
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$\\frac{5}{8}$",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "168",
+    "unit": ""
+   }
+  ],
+  "unit": "",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q16",
+   "fractions re-read from page image"
+  ],
+  "checked_against_image": [
+   28
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2021_P5_MGS_EOY_Q47",
+  "grade": "P5",
+  "year": "2021",
+  "school": "Methodist Girls'",
+  "exam": "EOY",
+  "source": "(Methodist Girls') (EOY) (2021)",
+  "source_pdf": "2021-P5-Maths-EOY-MGS.pdf",
+  "source_pdf_page": 29,
+  "section": "Paper 2",
+  "question_no": 47,
+  "marks": 5,
+  "question_type": "long",
+  "question": "The total mass of 7 identical cubes and 4 identical balls in a basket was 2554 g. After Nazim removed 2 cubes and 2 balls from the basket, the total mass became 1994 g. Each ball weighs 24 g more than a cube. Find the mass of the basket in kilograms.",
+  "answer": "1.05",
+  "unit": "kg",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Paper 2 Q17"
+  ],
+  "checked_against_image": [
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ }
+]

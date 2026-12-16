@@ -1,0 +1,1611 @@
+[
+ {
+  "id": "2024_P4_Nanyang_EOY_Q01",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 1,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The value of digit 5 in 75 328 is ______.",
+  "options": {
+   "1": "50",
+   "2": "500",
+   "3": "5000",
+   "4": "50 000"
+  },
+  "answer_key": "3",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (1) OCR '60' -> '50'"
+  ],
+  "checked_against_image": [
+   2,
+   29
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q02",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 2,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "36 258 rounded to the nearest hundred is ______.",
+  "options": {
+   "1": "36 300",
+   "2": "36 260",
+   "3": "36 200",
+   "4": "36 000"
+  },
+  "answer_key": "1",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'36.000' -> '36 000'"
+  ],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q03",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 2,
+  "section": "A",
+  "question_no": 3,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "3 and 4 are factors of ______.",
+  "options": {
+   "1": "8",
+   "2": "18",
+   "3": "24",
+   "4": "34"
+  },
+  "answer_key": "3",
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   2
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q04",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 4,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "How many one-thirds are there in 4 wholes?",
+  "options": {
+   "1": "12",
+   "2": "$\\frac{3}{4}$",
+   "3": "$1\\frac{1}{3}$",
+   "4": "4"
+  },
+  "answer_key": "1",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'4,' -> '4.'",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q05",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 5,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "In which of the following does the digit 7 stand for 7 tenths?",
+  "options": {
+   "1": "13.75",
+   "2": "37.68",
+   "3": "45.37",
+   "4": "71.54"
+  },
+  "answer_key": "1",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "option (1) read as (4)",
+   "'74.54' -> '71.54'"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q06",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 3,
+  "section": "A",
+  "question_no": 6,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Which figure has perpendicular lines?",
+  "options": {
+   "1": "A",
+   "2": "H",
+   "3": "N",
+   "4": "V"
+  },
+  "answer_key": "2",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "",
+  "ocr_fixes": [
+   "options are large letters A, H, N, V"
+  ],
+  "checked_against_image": [
+   3
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q07",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 4,
+  "section": "A",
+  "question_no": 7,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Each figure below is made up of 4 identical squares and 2 identical rectangles. Which one has a line of symmetry?",
+  "options": {
+   "1": "[figure 1]",
+   "2": "[figure 2]",
+   "3": "[figure 3]",
+   "4": "[figure 4]"
+  },
+  "answer_key": "4",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "four arrangements of squares and rectangles (options are pictures)",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   4
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q08",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 5,
+  "section": "A",
+  "question_no": 8,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The figure shows a pyramid.\nWhich of the following is a net of the pyramid?",
+  "options": {
+   "1": "[net 1]",
+   "2": "[net 2]",
+   "3": "[net 3]",
+   "4": "[net 4]"
+  },
+  "answer_key": 2,
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square-based pyramid and four nets (options are pictures)",
+  "ocr_fixes": [
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   5,
+   29
+  ],
+  "answer_check": "ok (reviewed): net 2: the 4 triangles fan around one point and one is joined to the square by its base; nets 1, 3, 4 are not (triangles in a strip or on opposite square sides); key 2",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q09",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 9,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The area of rectangle B is 56 m². Its length is 8 m. Find the breadth of rectangle B.",
+  "options": {
+   "1": "6 m",
+   "2": "7 m",
+   "3": "8 m",
+   "4": "9 m"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle B with length 8 m and breadth ?",
+  "ocr_fixes": [
+   "question text started on previous OCR line; 'm2' -> 'm²'"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q10",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 6,
+  "section": "A",
+  "question_no": 10,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A rectangle is divided into 4 identical squares as shown below. The perimeter of the rectangle is 80 cm. What is the length of the rectangle?",
+  "options": {
+   "1": "16 cm",
+   "2": "32 cm",
+   "3": "48 cm",
+   "4": "64 cm"
+  },
+  "answer_key": "2",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle divided into 4 identical squares, length ?",
+  "ocr_fixes": [
+   "Q number read as 410"
+  ],
+  "checked_against_image": [
+   6
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q11",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 11,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "A square piece of paper as shown in Figure 1 is folded twice into the shape of a smaller square as shown in Figure 3 below. The area of the smaller square is 9 cm². What is the perimeter of the square piece of paper as shown in Figure 1?",
+  "options": {
+   "1": "12 cm",
+   "2": "18 cm",
+   "3": "24 cm",
+   "4": "36 cm"
+  },
+  "answer_key": "3",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "Figures 1-3 showing a square folded twice",
+  "ocr_fixes": [
+   "Q number read as 114",
+   "'cm?' -> 'cm²'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q12",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 7,
+  "section": "A",
+  "question_no": 12,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "Jun Kai earned ＄130 for a day of work. How much did Jun Kai earn for 14 days of work?",
+  "options": {
+   "1": "＄550",
+   "2": "＄650",
+   "3": "＄1720",
+   "4": "＄1820"
+  },
+  "answer_key": "4",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   7
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q13",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 8,
+  "section": "A",
+  "question_no": 13,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table below shows the number of customers at a drinks stall from Monday to Friday.\nWhich one of the line graphs below best represents the information in the table?",
+  "options": {
+   "1": "[line graph 1]",
+   "2": "[line graph 2]",
+   "3": "[line graph 3]",
+   "4": "[line graph 4]"
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table (Mon 450, Tue 300, Wed 500, Thu 250, Fri 450) and four line graphs (options are pictures)",
+  "ocr_fixes": [
+   "Q number read as 18",
+   "options are pictures"
+  ],
+  "checked_against_image": [
+   8
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q14",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 9,
+  "section": "A",
+  "question_no": 14,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The pie chart shows the favourite types of food of a group of 60 children.\nWhich statement best represents the data in the pie chart?",
+  "options": {
+   "1": "Chicken rice is the least favourite food among the children.",
+   "2": "The number of children who chose bee hoon is twice the number of children who chose roti prata.",
+   "3": "$\\frac{1}{10}$ of the children chose fishball noodles as their favourite food.",
+   "4": "20 children chose roti prata as their favourite food."
+  },
+  "answer_key": "4",
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "pie chart: Fishball Noodles, Bee Hoon 1/6, Chicken Rice 5/12, Roti Prata 1/3",
+  "ocr_fixes": [
+   "Q number read as 44",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   9
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q15",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 10,
+  "section": "A",
+  "question_no": 15,
+  "marks": 2,
+  "question_type": "mcq",
+  "question": "The table shows the prices of tickets for a concert.\nHow much does a family of 2 adults and 3 children have to pay for the concert that will be held on a Saturday?",
+  "options": {
+   "1": "＄110.90",
+   "2": "＄126.60",
+   "3": "＄144.90",
+   "4": "＄162.60"
+  },
+  "answer_key": "3",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "price table: Adult ＄31.60 / ＄39.60, Child ＄15.90 / ＄21.90",
+  "ocr_fixes": [
+   "'$' -> '＄'",
+   "'Friday' header"
+  ],
+  "checked_against_image": [
+   10
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q16",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 16,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What is the remainder when 1786 is divided by 9?",
+  "answer": "4",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations",
+   "Factors and Multiples"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 46"
+  ],
+  "checked_against_image": [
+   12,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q17",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 17,
+  "marks": 2,
+  "question_type": "short",
+  "question": "What fraction of the triangles shown are black in colour?",
+  "answer": "$\\frac{5}{14}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": true,
+  "figure_note": "row of 14 triangles, some black",
+  "ocr_fixes": [
+   "Q number read as 47"
+  ],
+  "checked_against_image": [
+   12,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q18",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 12,
+  "section": "B",
+  "question_no": 18,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Express $\\frac{9}{12}$ in its simplest form.",
+  "answer": "$\\frac{3}{4}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 18 ok",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   12,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q19",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 19,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Which two of the fractions below are smaller than $\\frac{1}{2}$?\n$\\frac{3}{5}$, $\\frac{2}{7}$, $\\frac{4}{8}$, $\\frac{5}{12}$",
+  "answer": "$\\frac{2}{7}$ and $\\frac{5}{12}$",
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "Q number read as 49",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   13,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q20",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 20,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Write the decimal represented by A.",
+  "answer": "0.83",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": true,
+  "figure_note": "number line from 0.8 to 0.9 with arrow A",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q21",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 21,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Round 23.45 to the nearest whole number.",
+  "answer": "23",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   13,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q22",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 13,
+  "section": "B",
+  "question_no": 22,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Arrange these numbers from the smallest to the greatest.\n$\\frac{2}{5}$, 0.408, 0.048",
+  "answer": "0.048, $\\frac{2}{5}$, 0.408",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'smallest fo' -> 'smallest to'",
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   13,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q23",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 23,
+  "marks": 2,
+  "question_type": "short",
+  "question": "$6.3 - 0.74 =$ ______",
+  "answer": "5.56",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q24",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 24,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Name the smallest angle.",
+  "answer": "∠e",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "lines through a point forming angles e, f, g, h",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   32
+  ],
+  "answer_check": "ok (reviewed): measured about e 51 deg, f 66 deg, h 100 deg, g 143 deg; smallest is e; key agrees",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q25",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 14,
+  "section": "B",
+  "question_no": 25,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the figure below, ABCD is a rectangle. ∠EBC = 15°. Find ∠ABE.",
+  "answer": "75",
+  "unit": "°",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "rectangle ABCD with point E on CD and angle EBC 15°",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   14,
+   32
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q26",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 26,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The table shows the number of boys and girls in two Primary 4 classes who took part in two sports events, Long Jump and High Jump.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many boys in 4B took part in High Jump?"
+   },
+   {
+    "part": "b",
+    "text": "How many girls in 4A took part in Long Jump?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "8",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "14",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "table of boys and girls in 4A and 4B for Long Jump and High Jump",
+  "ocr_fixes": [
+   "'clasgag' -> 'classes'"
+  ],
+  "checked_against_image": [
+   15,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q27",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 15,
+  "section": "B",
+  "question_no": 27,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Use all the digits below to form the smallest 5-digit even number. Each digit can only be used once.\n3, 0, 9, 1, 8",
+  "answer": "10 398",
+  "topic_primary": "Whole Numbers",
+  "topics": [
+   "Whole Numbers"
+  ],
+  "has_figure": true,
+  "figure_note": "five digit cards 3 0 9 4 8",
+  "ocr_fixes": [
+   "'3 0 9 4 8' -> 3 0 9 1 8 (digit card read as 1)"
+  ],
+  "checked_against_image": [
+   15,
+   33
+  ],
+  "answer_check": "ok (10398)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q28",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 28,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The difference between two numbers is 1340. The greater number is 5 times the smaller number. What is the greater number?",
+  "answer": "1675",
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   16,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q29",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 16,
+  "section": "B",
+  "question_no": 29,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Joseph spent ＄21.95. He spent ＄3.25 more than Muthu. How much did Joseph and Muthu spend altogether?",
+  "answer": "40.65",
+  "unit": "＄",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Decimals"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'29,' -> '29.'",
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   16,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q30",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 30,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The figure below is made up of 2 identical squares and 4 identical rectangles. The length of AB is 45 cm. Find the area of a square.",
+  "answer": "81",
+  "unit": "cm²",
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "long figure of 2 squares and 4 rectangles with AB = 45 cm",
+  "ocr_fixes": [
+   "'cm?' -> 'cm²'"
+  ],
+  "checked_against_image": [
+   17,
+   33
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q31",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 17,
+  "section": "B",
+  "question_no": 31,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Using a protractor and a ruler, draw ∠PQR = 104°. Mark and label the angle. The line QR has been drawn for you.",
+  "answer": "(drawing) ray QP from Q so that angle PQR = 104 degrees (obtuse), P above line QR (up and to the left of Q; protractor centred on Q, base line along QR); mark the angle with an arc and label it 104 degrees",
+  "topic_primary": "Angles",
+  "topics": [
+   "Angles"
+  ],
+  "has_figure": true,
+  "figure_note": "line QR drawn, point Q and R",
+  "ocr_fixes": [
+   "'s' stray at start (Q number 31)"
+  ],
+  "checked_against_image": [
+   17,
+   33
+  ],
+  "answer_check": "ok (reviewed): drawing question",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q32",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 32,
+  "marks": 2,
+  "question_type": "short",
+  "question": "In the square grid below, line EF and line FG form two sides of a square EFGH. Complete the drawing of square EFGH.",
+  "answer": "(drawing) square EFGH: EF goes 2 squares right and 4 squares up (E to F), FG goes 4 squares right and 2 squares down (F to G). Draw H = 4 squares right and 2 squares down from E (and 2 squares left, 4 squares down from G), then join E to H and G to H",
+  "topic_primary": "Rectangles and Squares",
+  "topics": [
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "square grid with lines EF and FG",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18,
+   33
+  ],
+  "answer_check": "ok (reviewed): EF and FG are equal and perpendicular; H = E + FG",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q33",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 18,
+  "section": "B",
+  "question_no": 33,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Complete the symmetric figure with XY as the line of symmetry.",
+  "answer": "(drawing) mirror image in the dashed line XY (X top-right, Y bottom-left). Counting grid points from the top-left corner (column, row), the line is column + row = 8; the given outline (7,1)-(5,1)-(5,2)-(2,2)-(1,3)-(2,6) is reflected to (7,1)-(7,3)-(6,3)-(6,6)-(5,7)-(2,6)",
+  "topic_primary": "Line Symmetry",
+  "topics": [
+   "Line Symmetry"
+  ],
+  "has_figure": true,
+  "figure_note": "grid with half a figure and line XY",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   18,
+   33
+  ],
+  "answer_check": "ok (reviewed): read from the grid; reflection in an anti-diagonal swaps (c, r) to (8-r, 8-c)",
+  "confidence": "high",
+  "answer_type": "drawing"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q34",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 19,
+  "section": "B",
+  "question_no": 34,
+  "marks": 2,
+  "question_type": "short",
+  "question": "The line graph shows the number of members in a golf club from 2019 to 2023.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "During which 1-year period was there a greatest increase in the number of members in the golf club?"
+   },
+   {
+    "part": "b",
+    "text": "How many fewer members were there in 2021 than 2020?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "2022 to 2023",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "70",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs"
+  ],
+  "has_figure": true,
+  "figure_note": "line graph of number of members in a golf club 2019-2023",
+  "ocr_fixes": [
+   "'34,' -> '34.'"
+  ],
+  "checked_against_image": [
+   19,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q35",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 20,
+  "section": "B",
+  "question_no": 35,
+  "marks": 2,
+  "question_type": "short",
+  "question": "Two types of cardboard are sold at the prices shown.\nsmall: ＄3, large: ＄5\nMeiling bought a total of 23 cardboards. She paid ＄85 altogether. How many small cardboards did she buy?",
+  "answer": "15",
+  "topic_primary": "Money",
+  "topics": [
+   "Money",
+   "Four Operations"
+  ],
+  "has_figure": true,
+  "figure_note": "small cardboard ＄3 and large cardboard ＄5 pictures",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   20,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q36",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 21,
+  "section": "B",
+  "question_no": 36,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The table shows the number of pancakes and tarts sold in a cafe from Friday to Sunday.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "On which day were there more tarts sold than pancakes?"
+   },
+   {
+    "part": "b",
+    "text": "Each pancake was sold at ＄3. How much more money was collected from the sale of the pancakes on Saturday than on Friday?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "Sunday",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "21",
+    "unit": "＄"
+   }
+  ],
+  "topic_primary": "Tables and Line Graphs",
+  "topics": [
+   "Tables and Line Graphs",
+   "Money"
+  ],
+  "has_figure": true,
+  "figure_note": "table: Friday 45 pancakes 42 tarts, Saturday 52/33, Sunday 48/51",
+  "ocr_fixes": [
+   "'$' -> '＄'"
+  ],
+  "checked_against_image": [
+   21,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q37",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 22,
+  "section": "B",
+  "question_no": 37,
+  "marks": 3,
+  "question_type": "long",
+  "question": "The mass of a box with 5 identical cubes weighed 31.7 kg. 2 cubes were removed from the box. The mass of the box with the remaining number of cubes weighed 20.3 kg. What was the mass of the empty box?",
+  "answer": "3.2",
+  "unit": "kg",
+  "topic_primary": "Decimals",
+  "topics": [
+   "Decimals",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'§' -> '5'"
+  ],
+  "checked_against_image": [
+   22,
+   34
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q38",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 23,
+  "section": "B",
+  "question_no": 38,
+  "marks": 4,
+  "question_type": "long",
+  "question": "James bought an equal number of muffins and cookies for a group of friends. When he gave them 5 muffins each, he had 6 muffins left. When he gave them 7 cookies each, he was short of 4 cookies.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many muffins and cookies did James buy altogether?"
+   },
+   {
+    "part": "b",
+    "text": "How many friends did James give the muffins and cookies to?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "62",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "5",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Factors and Multiples",
+  "topics": [
+   "Factors and Multiples",
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'ames' -> 'James'"
+  ],
+  "checked_against_image": [
+   23,
+   35
+  ],
+  "answer_check": "ok (31 each, 5 friends)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q39",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 24,
+  "section": "B",
+  "question_no": 39,
+  "marks": 4,
+  "question_type": "long",
+  "question": "The figure below is made up of straight lines that meet at right angles.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "Find the perimeter of the figure."
+   },
+   {
+    "part": "b",
+    "text": "Find the area of the figure."
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "78",
+    "unit": "m"
+   },
+   {
+    "part": "b",
+    "value": "224",
+    "unit": "m²"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter"
+  ],
+  "has_figure": true,
+  "figure_note": "rectilinear figure with 7 m, 6 m, 7 m, 26 m labels",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   24,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q40",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 25,
+  "section": "B",
+  "question_no": 40,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There is a rectangular piece of cardboard measuring 23 cm by 19 cm. Danissa pasted a photograph at the centre of the cardboard, leaving a border of 4 cm all around it.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "What is the perimeter of the photograph?"
+   },
+   {
+    "part": "b",
+    "text": "What is the area of the photograph?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "52",
+    "unit": "cm"
+   },
+   {
+    "part": "b",
+    "value": "165",
+    "unit": "cm²"
+   }
+  ],
+  "topic_primary": "Area and Perimeter",
+  "topics": [
+   "Area and Perimeter",
+   "Rectangles and Squares"
+  ],
+  "has_figure": true,
+  "figure_note": "cardboard 23 cm by 19 cm with a centred photograph and 4 cm borders",
+  "ocr_fixes": [],
+  "checked_against_image": [
+   25,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q41",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 26,
+  "section": "B",
+  "question_no": 41,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Mrs Singh baked some cupcakes for a party. $\\frac{2}{7}$ of them were chocolate cupcakes, $\\frac{4}{7}$ of them were strawberry cupcakes and the rest were vanilla cupcakes. There were 56 strawberry cupcakes.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many chocolate cupcakes did Mrs Singh bake?"
+   },
+   {
+    "part": "b",
+    "text": "How many more strawberry cupcakes than vanilla cupcakes did Mrs Singh bake?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "28",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "42",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image"
+  ],
+  "checked_against_image": [
+   26,
+   35
+  ],
+  "answer_check": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q42",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 27,
+  "section": "B",
+  "question_no": 42,
+  "marks": 4,
+  "question_type": "long",
+  "question": "Cassie and Eli had some orange juice at first. Cassie gave $\\frac{3}{4}$ ℓ of orange juice to Dayan. Eli then gave Cassie $\\frac{5}{8}$ ℓ of orange juice. Cassie had $\\frac{9}{10}$ ℓ of orange juice in the end.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How much orange juice did Cassie have at first? Express your answer as a mixed number."
+   },
+   {
+    "part": "b",
+    "text": "Each of the statements is either true (T), false (F), or not possible to tell (NPTT) from the information given. For each statement, put a tick (✓) to indicate your answer.\nEli had $\\frac{3}{8}$ ℓ of orange juice left.\nThe amount of orange juice Eli gave to Cassie was less than the amount of orange juice Cassie gave to Dayan.\nCassie poured the amount of orange juice she had in the end into 2 cups. The amount of orange juice she poured into each cup was more than $\\frac{1}{2}$ ℓ."
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "$1\\frac{1}{40}$",
+    "unit": "ℓ"
+   },
+   {
+    "part": "b",
+    "value": "NPTT, T, F",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Fractions",
+  "topics": [
+   "Fractions"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "fractions read from image",
+   "'(7)' -> '(T)'"
+  ],
+  "checked_against_image": [
+   27,
+   36
+  ],
+  "answer_check": "ok (key worked answer)",
+  "confidence": "high"
+ },
+ {
+  "id": "2024_P4_Nanyang_EOY_Q43",
+  "grade": "P4",
+  "year": "2024",
+  "school": "Nanyang",
+  "exam": "EOY",
+  "source": "(Nanyang) (EOY) (2024)",
+  "source_pdf": "2024-P4-Maths-EOY-Nanyang.pdf",
+  "source_pdf_page": 28,
+  "section": "B",
+  "question_no": 43,
+  "marks": 4,
+  "question_type": "long",
+  "question": "There were 76 more belts than caps at first. After 158 belts and 30 caps were sold, there were 3 times as many caps as belts left.",
+  "question_parts": [
+   {
+    "part": "a",
+    "text": "How many belts were there in the end?"
+   },
+   {
+    "part": "b",
+    "text": "How many caps were there at first?"
+   }
+  ],
+  "answer_parts": [
+   {
+    "part": "a",
+    "value": "26",
+    "unit": ""
+   },
+   {
+    "part": "b",
+    "value": "108",
+    "unit": ""
+   }
+  ],
+  "topic_primary": "Four Operations",
+  "topics": [
+   "Four Operations"
+  ],
+  "has_figure": false,
+  "figure_note": "",
+  "ocr_fixes": [
+   "'43,' -> '43.'"
+  ],
+  "checked_against_image": [
+   28,
+   36
+  ],
+  "answer_check": "ok (belts 184, caps 108 at first)",
+  "confidence": "high"
+ }
+]

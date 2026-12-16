@@ -1,0 +1,333 @@
+{
+ "2023_P4_SCGS_EOY_Q05": {
+  "bbox": [
+   410,
+   540,
+   690,
+   1450
+  ],
+  "page": 4,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_SCGS_EOY_Q08": {
+  "bbox": [
+   582,
+   552,
+   1710,
+   895
+  ],
+  "size": [
+   1128,
+   343
+  ],
+  "whited_words": [],
+  "ink_regions": 3,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   367,
+   1712
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q09": {
+  "bbox": [
+   772,
+   1925,
+   1903,
+   2801
+  ],
+  "size": [
+   1131,
+   876
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": null,
+  "picture_options": false,
+  "page": 5,
+  "band": [
+   1712,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q12": {
+  "bbox": [
+   716,
+   2317,
+   1459,
+   2633
+  ],
+  "size": [
+   743,
+   316
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": null,
+  "picture_options": false,
+  "page": 6,
+  "band": [
+   2142,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q14": {
+  "bbox": [
+   450,
+   1070,
+   2100,
+   2045
+  ],
+  "page": 7,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_SCGS_EOY_Q20": {
+  "bbox": [
+   402,
+   1562,
+   1812,
+   1880
+  ],
+  "size": [
+   1410,
+   318
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2054,
+  "picture_options": false,
+  "page": 12,
+  "band": [
+   1485,
+   2442
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q22": {
+  "bbox": [
+   565,
+   587,
+   1638,
+   1129
+  ],
+  "size": [
+   1073,
+   542
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2066,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   498,
+   1328
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q24": {
+  "bbox": [
+   651,
+   2556,
+   1699,
+   2796
+  ],
+  "size": [
+   1048,
+   240
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2066,
+  "picture_options": false,
+  "page": 13,
+  "band": [
+   2233,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q25": {
+  "bbox": [
+   660,
+   640,
+   1700,
+   1305
+  ],
+  "page": 14,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_SCGS_EOY_Q30": {
+  "bbox": [
+   781,
+   2298,
+   1542,
+   2994
+  ],
+  "size": [
+   761,
+   696
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2063,
+  "picture_options": false,
+  "page": 15,
+  "band": [
+   2097,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q31": {
+  "bbox": [
+   405,
+   675,
+   1825,
+   1745
+  ],
+  "page": 16,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_SCGS_EOY_Q32": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 16,
+  "band": [
+   2250,
+   2732
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q33": {
+  "bbox": null,
+  "note": "no drawing found in band",
+  "page": 16,
+  "band": [
+   2732,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q34": {
+  "bbox": [
+   468,
+   657,
+   1671,
+   1396
+  ],
+  "size": [
+   1203,
+   739
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 2055,
+  "picture_options": false,
+  "page": 17,
+  "band": [
+   357,
+   1643
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q35": {
+  "bbox": [
+   860,
+   1880,
+   1880,
+   2480
+  ],
+  "page": 17,
+  "manual": true,
+  "whited": []
+ },
+ "2023_P4_SCGS_EOY_Q38": {
+  "bbox": [
+   375,
+   519,
+   1821,
+   1087
+  ],
+  "size": [
+   1446,
+   568
+  ],
+  "whited_words": [
+   "The",
+   "table",
+   "below",
+   "shows",
+   "the",
+   "mass",
+   "of",
+   "meat",
+   "sold",
+   "by",
+   "a",
+   "butcher",
+   "day."
+  ],
+  "ink_regions": 1,
+  "column_x": 2002,
+  "picture_options": false,
+  "page": 20,
+  "band": [
+   501,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q40": {
+  "bbox": [
+   463,
+   692,
+   1737,
+   1211
+  ],
+  "size": [
+   1274,
+   519
+  ],
+  "whited_words": [],
+  "ink_regions": 1,
+  "column_x": 1996,
+  "picture_options": false,
+  "page": 22,
+  "band": [
+   474,
+   3508
+  ],
+  "band_from": "index"
+ },
+ "2023_P4_SCGS_EOY_Q42": {
+  "bbox": [
+   418,
+   695,
+   1754,
+   1551
+  ],
+  "size": [
+   1336,
+   856
+  ],
+  "whited_words": [],
+  "ink_regions": 2,
+  "column_x": 2012,
+  "picture_options": false,
+  "page": 24,
+  "band": [
+   431,
+   3508
+  ],
+  "band_from": "index"
+ }
+}
