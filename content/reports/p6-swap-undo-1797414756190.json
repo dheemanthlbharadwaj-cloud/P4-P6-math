@@ -1,0 +1,325 @@
+{
+ "collection": "questions",
+ "docs": [
+  {
+   "id": "2024_ACSP_P1A_Q09",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": true,
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  },
+  {
+   "id": "2023_Rosyth_P1A_Q08",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_ACS_P2_Q6",
+   "old": {
+    "selected": true,
+    "selected_rank": 1,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:20:07.423Z"
+   }
+  },
+  {
+   "id": "2022_Nan_Chiau_P1_Q20",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_TaoNan_P1_Q22",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:18:58.469Z"
+   }
+  },
+  {
+   "id": "2021_TAO_NAN_P2_Q13",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_RedSwastika_P2_Q03",
+   "old": {
+    "selected": true,
+    "selected_rank": 1,
+    "excluded": true,
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  },
+  {
+   "id": "2022_Henry_P2_Q15",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:15:25.596Z"
+   }
+  },
+  {
+   "id": "2026_Tao_Nan_P1A_Q18",
+   "old": {
+    "selected": true,
+    "selected_rank": 5,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:38:00.248Z"
+   }
+  },
+  {
+   "id": "2023_Tao_Nan_P1A_Q13",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_MGS_P2_Q05",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_ACSJ_P1_Q20",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:16:30.947Z"
+   }
+  },
+  {
+   "id": "2025_TaoNan_P1_Q18",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_HENRY_P1_Q23",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_SCGS_P1_Q21",
+   "old": {
+    "selected": true,
+    "selected_rank": 5,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_Henry_P1_Q27",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_Nan_Hua_P1A_Q07",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_Tao_Nan_P1A_Q04",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_ACSJ_P1A_Q06",
+   "old": {
+    "selected": true,
+    "selected_rank": 5,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_MGSPayaLebar_P1_Q17",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_ACSP_P1_Q20",
+   "old": {
+    "selected": true,
+    "selected_rank": 3,
+    "excluded": false,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:17:50.363Z"
+   }
+  },
+  {
+   "id": "2025_RedSwastika_P2_Q8",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_MGS_P1_21",
+   "old": {
+    "selected": true,
+    "selected_rank": 5,
+    "excluded": false,
+    "last_edited_by": "ocr-operator-fix",
+    "last_edited_at": "2026-10-05T07:50:25.412537+00:00"
+   }
+  },
+  {
+   "id": "2022_ACSJ_P2_Q6",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_PeiChun_P1_Q22",
+   "old": {
+    "selected": true,
+    "selected_rank": 4,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_SCGS_P2_Q6",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_MGS_P1_Q21",
+   "old": {
+    "selected": true,
+    "selected_rank": 2,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_HenryPark_P1_Q23",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_Henry_Park_P1A_Q14",
+   "old": {
+    "selected": true,
+    "selected_rank": 1,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_Nanyang_P1A_Q08",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_NY_P2_01",
+   "old": {
+    "selected": true,
+    "selected_rank": 2,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_Nanyang_P2_Q1",
+   "old": {
+    "selected": false,
+    "selected_rank": null,
+    "excluded": false,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  }
+ ]
+}

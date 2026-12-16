@@ -1,0 +1,210 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2025_RafflesGirls_P2_Q12",
+   "old": {
+    "question": "JKM and NKM are triangles. NKLM is a trapezium with NM parallel to KL. (a) Find $\\angle NML$. (b) Find $\\angle LMN$.",
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  },
+  {
+   "id": "2025_Nanyang_P2_Q15",
+   "old": {
+    "question": "GOF is a rhombus and GOEF is a parallelogram. AOE, GOC, FOB, FED and ABCD are straight lines. $\\angle OFG=76^\\circ$ and $\\angle GAB=90^\\circ$. (a) Find $\\angle EAD$. (b) Find $\\angle CDE$. (c) Circle the words that describe CDFG correctly: Since DF (is / is not) parallel to CG and CD (is / is not) parallel to GF, CDFG is a (parallelogram / trapezium).",
+    "answer_parts": [
+     {
+      "unit": null,
+      "part": "a",
+      "fraction": null,
+      "symbol": "$14^\\circ$",
+      "value": null
+     },
+     {
+      "unit": null,
+      "fraction": null,
+      "value": null,
+      "symbol": "$38^\\circ$",
+      "part": "b"
+     },
+     {
+      "unit": null,
+      "value": null,
+      "fraction": null,
+      "part": "c",
+      "symbol": "is not; is not; trapezium"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_NanHua_P1_Q29",
+   "old": {
+    "answer_parts": [
+     {
+      "fraction": null,
+      "value": null,
+      "part": "a",
+      "symbol": "$68^\\circ$",
+      "unit": null
+     },
+     {
+      "symbol": "$65^\\circ$",
+      "unit": null,
+      "part": "b",
+      "fraction": null,
+      "value": null
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:36:22.951Z"
+   }
+  },
+  {
+   "id": "2026_AT_P2_03",
+   "old": {
+    "question": "The figure below is made up of a rectangle ABCD and a square EFGC overlapping each other. (a) Find ∠x. (b) Find ∠y.",
+    "question_parts": [
+     {
+      "text": "Find ∠x.",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "Find ∠y."
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_ACSJ_P2_Q13",
+   "old": {
+    "question": "In the figure, ABCD is a rhombus and ADEF is a trapezium. AF is parallel to DE. (a) Find $x$. (b) Find $y$.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_MGS_P2_Q11",
+   "old": {
+    "answer_parts": [
+     {
+      "part": "a",
+      "value": "∠GFB",
+      "symbol": null,
+      "fraction": null,
+      "unit": null
+     },
+     {
+      "part": "b",
+      "value": "77°",
+      "unit": null,
+      "fraction": null,
+      "symbol": null
+     },
+     {
+      "symbol": null,
+      "value": "is not; trapezium",
+      "unit": null,
+      "part": "c",
+      "fraction": null
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_SCGS_P2_Q12",
+   "old": {
+    "answer_parts": [
+     {
+      "fraction": null,
+      "part": "a",
+      "unit": "°",
+      "value": 100,
+      "symbol": null
+     },
+     {
+      "value": 80,
+      "unit": "°",
+      "symbol": null,
+      "part": "b",
+      "fraction": null
+     },
+     {
+      "fraction": null,
+      "unit": "°",
+      "value": 20,
+      "symbol": null,
+      "part": "c"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_RS_P2_11",
+   "old": {
+    "question": "PORS is a square and RST is an equilateral triangle. (a) Find ∠PRT. (b) Find ∠QPT.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_SCGS_P2_Q17",
+   "old": {
+    "question": "A square is divided into W, X, Y and Z. Area W:X=1:4, X:Y=3:2, and Z=52.5 cm². Find the side length of the square.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_Tao_Nan_P2_Q17",
+   "old": {
+    "question": "Two identical wheels with centres P and Q are 264 cm apart. Figure 1 shows the wheels turn along straight line CD towards each other. After each wheel makes 6 complete turns, they touch each other as shown in Figure 2.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_Nanyang_P2_Q12",
+   "old": {
+    "question": "Shu Xin cut a block into 2-cm cubes. The block measured 32 cm by 12 cm by 24 cm. (a) How many 2-cm cubes did Shu Xin cut from the block? (b) How many of these 2-cm cubes had none of the faces painted?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_StNicholas_P1_Q22",
+   "old": {
+    "question": "The average number of vases sold in October and November was 18 more than the average number of vases sold from June to September. Find the total number of vases sold in October and November.",
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:36:47.419Z"
+   }
+  },
+  {
+   "id": "2026_ACS_P2_Q7",
+   "old": {
+    "question": "",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_MGS_P2_15",
+   "old": {
+    "question": "The table below shows the ticket prices for entry into Cove Park. (a) In July, Suresh bought 5 adult and 6 child tickets to Cove Park. How much did he pay for the tickets altogether? (b) In August, Cove Park offered 2 promotion packages as shown in the table. Tickets can be bought in any combinations. Andy bought 6 adult and 6 child tickets at the lowest possible price. How much less did Andy pay than Suresh for the tickets?",
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  }
+ ]
+}
