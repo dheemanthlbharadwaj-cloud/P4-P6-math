@@ -1,6 +1,7 @@
 // Answer checking — pure, shared by the app (marking) and the content pipeline (autoMarkable check).
 // Signatures are frozen.
 import type { AnswerSpec, Question } from "./types";
+import { convertUnit, dropLabel, exprEqual, listEqual, roundedRepeat, timeDayNorm } from "./answerExtra";
 
 const MONEY_TOLERANCE = 0.005;
 
@@ -169,17 +170,24 @@ export function checkAnswer(spec: AnswerSpec, raw: string): boolean {
   if (norm === "") return false;
   switch (spec.kind) {
     case "number": {
-      const p = parseValue(norm);
-      if (!p || p.kind !== "num") return false;
       const tol = spec.tolerance ?? (isMoney(spec, raw) ? MONEY_TOLERANCE : 0);
-      return close(p.value, spec.value, tol);
+      const p = parseValue(norm);
+      if (p && p.kind === "num" && close(p.value, spec.value, tol)) return true;
+      // another unit of the same kind ("1950 ml" for 1.95 ℓ), or a leading label ("Figure 12", "Year 2020")
+      const conv = convertUnit(raw, spec.unit);
+      if (conv !== null && close(conv, spec.value, Math.max(tol, 1e-9))) return true;
+      const unlabelled = dropLabel(raw);
+      return unlabelled !== null && unlabelled !== raw && checkAnswer(spec, unlabelled);
     }
     case "fraction": {
       if (spec.den === 0) return false;
       const p = parseValue(norm);
       if (!p || p.kind !== "num") return false;
       const target = (spec.whole ?? 0) + spec.num / spec.den;
-      return close(p.value, target, 0);
+      if (close(p.value, target, 0)) return true;
+      // a decimal rounded from a repeating value: 13.33 (%) for 13 1/3 (%)
+      const pct = spec.unit === "%" || /%/.test(String(raw));
+      return pct && /^\s*[+-]?\d*\.\d+/.test(norm) && roundedRepeat(p.value, spec.num, spec.den, spec.whole ?? 0);
     }
     case "ratio": {
       const p = parseValue(norm);
@@ -191,10 +199,23 @@ export function checkAnswer(spec: AnswerSpec, raw: string): boolean {
       return spec.accepted.some((a) => {
         const ca = new Set([compact(normalizeInput(a)), compact(a.normalize("NFKC").toLowerCase())]);
         for (const c of cands) if (ca.has(c)) return true;
-        return looseTextMatch(a, String(raw)); // forgiving match, only ever adds accepted answers
+        if (looseTextMatch(a, String(raw))) return true; // forgiving match, only ever adds accepted answers
+        return extraTextMatch(a, String(raw));
       });
     }
   }
+}
+
+/** Further forgiving text matches (answerExtra.ts): algebra in any equivalent form, lists in any order, times and day
+ *  names, a leading label word. Only ever adds accepted answers. */
+function extraTextMatch(accepted: string, raw: string): boolean {
+  if (exprEqual(accepted, raw)) return true;
+  const a = timeDayNorm(accepted), r = timeDayNorm(raw);
+  if ((a !== accepted.toLowerCase() || r !== raw.toLowerCase()) && (compact(a) === compact(r) || looseTextMatch(a, r))) return true;
+  const same = (x: string, y: string) => compact(timeDayNorm(x)) === compact(timeDayNorm(y)) || exprEqual(x, y);
+  if (listEqual(accepted, raw, same)) return true;
+  const unlabelled = dropLabel(raw);
+  return unlabelled !== null && unlabelled.trim() !== "" && (compact(unlabelled.toLowerCase()) === compact(accepted.toLowerCase()) || looseTextMatch(accepted, unlabelled));
 }
 
 /** Mark a whole question. MCQ: `responses[0]` is the option key. Open: one response per part, in order. */

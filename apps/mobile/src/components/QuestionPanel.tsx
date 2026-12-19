@@ -6,6 +6,7 @@ import { Image, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleShee
 import type { Grade, Question, ReportQuestionRequest } from "@p6/shared";
 import { answerFormatHint } from "@p6/shared";
 import { RichText } from "./RichText";
+import { labelInStem } from "../logic/partLabel";
 import { Button } from "./ui";
 import { CalculatorModal, CalculatorPanel } from "./Calculator";
 import { FigureViewer } from "./FigureViewer";
@@ -153,16 +154,17 @@ export function QuestionPanel({ question: q, grade, reveal, onSubmit, onSkip, tr
         ) : (
           <View style={{ marginTop: space.l }}>
             {(q.parts ?? []).map((p, i) => {
+              const showLabel = !!p.label?.length && !labelInStem(q.stem, p.label); // the stem already asks it: no second copy
               const kind = p.answer.kind;
               const unit = "unit" in p.answer ? p.answer.unit : undefined;
               const state = reveal ? (reveal.perPart[i] ? "right" : "wrong") : "idle";
               const hint = answerFormatHint(p); // the fraction helper line below already explains the fraction format
               return (
                 <View key={i} style={{ marginBottom: space.m }}>
-                  {p.label?.length || p.part ? (
+                  {showLabel || p.part ? (
                     <View style={{ flexDirection: "row", marginBottom: 4 }}>
                       {p.part ? <Text style={styles.partTag}>({p.part}) </Text> : null}
-                      {p.label?.length ? <View style={{ flex: 1 }}><RichText tokens={p.label} size={font.body} /></View> : null}
+                      {showLabel && p.label ? <View style={{ flex: 1 }}><RichText tokens={p.label} size={font.body} /></View> : null}
                     </View>
                   ) : null}
                   {viewOnly ? null : <View style={{ flexDirection: "row", alignItems: "center" }}>

@@ -1,0 +1,23 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2024_NanHua_P2_Q14",
+   "old": {
+    "question_parts": [
+     {
+      "text": "(a) What is the height of the water level in Figure A?",
+      "part": "a"
+     },
+     {
+      "text": "(b) What is the height of the new water level in Figure B?",
+      "part": "b"
+     }
+    ],
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-19T03:52:05.184Z"
+   }
+  }
+ ]
+}

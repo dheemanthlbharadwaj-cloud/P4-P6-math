@@ -1,0 +1,770 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2026_Nan_Hua_P1A_Q06",
+   "old": {
+    "answer_key": 2,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:37:21.650Z"
+   }
+  },
+  {
+   "id": "2025_NanHua_P1_Q21",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_MGS_P2_Q01",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:17:00.754Z"
+   }
+  },
+  {
+   "id": "2025_MGSPayaLebar_P2_Q2",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_PeiChun_P2_Q14",
+   "old": {
+    "question": "Jill had a roll of lace. He used $\\frac{4}{7}$ of the lace to make 15 similar blouses and 7 similar skirts. The length of the lace used for 5 blouses was the same as the length of the lace used for 3 skirts. (a) How many skirts can he make with the same length of lace used for 15 similar blouses? (b) What is the greatest number of skirts he can make with $\\frac{5}{6}$ of the remaining lace?",
+    "question_parts": null,
+    "answer_parts": null,
+    "last_edited_by": "p6-beta-swap",
+    "last_edited_at": "2026-12-12T05:56:13.051Z"
+   }
+  },
+  {
+   "id": "2021_REDSWASTIKA_P1_Q27",
+   "old": {
+    "question": "Use the information below to answer Questions 27 and 28. There are three different objects A, B and C. The graph below shows the total mass of any two objects when they are weighed together. What is the ratio of the total mass of objects A and B to the total mass of objects B and C? Give your answer in the simplest form.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_REDSWASTIKA_P2_Q07",
+   "old": {
+    "question": "Helen received a coupon as shown beiow. A printing error had covered ‘the price of prawns before discount. Membership coupon Usual Price before discount Member's Discount Prawns at ＄ @per kg 30% Fish at ＄13 per kg 40% Helen went to purchase the 2 items. She paid a total of ＄48 to buy 1 kg of prawns and 4 kg of fish using the coupon. What was the price of 1 kg of prawns before discount? 3 soll www sg6xam.com",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_Henry_P2_Q10",
+   "old": {
+    "question_parts": [
+     {
+      "text": "What fraction of the tickets sold were ＄100-tickets? Express your answer in the simplest form.",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "A total of ＄10\\,810$ was collected from the sale of all the tickets. How much was collected from the sale of ＄10$-tickets?"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:35:04.291Z"
+   }
+  },
+  {
+   "id": "2023_ACSP_P2_Q10",
+   "old": {
+    "answer_parts": [
+     {
+      "part": "a",
+      "value": null,
+      "unit": null,
+      "symbol": "$15+\\frac{2940}{p}$ min",
+      "fraction": null
+     },
+     {
+      "fraction": null,
+      "part": "b",
+      "unit": "min",
+      "value": 64,
+      "symbol": null
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-04T16:24:41.392Z"
+   }
+  },
+  {
+   "id": "2023_ACSP_P2_Q16",
+   "old": {
+    "question": "The figure below is not drawn to scale. ABE is an equilateral triangle and BCD is an isosceles triangle. ABC and BDF are straight lines and AC is parallel to EF. $\\angle EBD=90^\\circ$ and $\\angle BED=43^\\circ$.",
+    "answer_parts": [
+     {
+      "symbol": null,
+      "value": 30,
+      "unit": "°",
+      "fraction": null,
+      "part": "a"
+     },
+     {
+      "symbol": null,
+      "part": "b",
+      "fraction": null,
+      "unit": "°",
+      "value": 30
+     },
+     {
+      "value": 133,
+      "unit": "°",
+      "part": "c",
+      "fraction": null,
+      "symbol": null
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:16:37.447Z"
+   }
+  },
+  {
+   "id": "2023_Nanyang_P2_Q15",
+   "old": {
+    "question": "EFGH is a square. FG = MG and EK = JK. FGL, EMG, EKL and EHU are straight lines. $\\angle FEL$ is $2\\angle FLE$. Find:",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_RedSwastika_P2_Q7",
+   "old": {
+    "question": "Three students collected plastic bottles for recycling. Kim collected m bottles fewer than Siti. The table gives Paul = 4+m, Siti = 2+3m, Kim = 2+2m. (a) Find the total in terms of m. (b) Given m=12, find the total.",
+    "question_parts": [
+     {
+      "text": "(a) Three students collected plastic bottles for recycling. Kim collected m bottles fewer than Siti. The table gives Paul = 4+m, Siti = 2+3m, Kim = 2+2m. Find the total in terms of m.",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "(b) Given m=12, find the total."
+     }
+    ],
+    "last_edited_by": "ocr-operator-fix",
+    "last_edited_at": "2026-10-05T07:50:25.412537+00:00"
+   }
+  },
+  {
+   "id": "2025_AiTong_P2_Q14",
+   "old": {
+    "question": "In the figure, ABCD is a square. ABE is an equilateral triangle and DEGF is a trapezium. DE is parallel to FC, and FDA is a straight line. (a) Find $\\angle DEC$. (b) Find $\\angle DFC$.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_TaoNan_P2_Q17",
+   "old": {
+    "question": "(a) Figure 1 shows three identical rectangles. The area of the shaded triangle is 256 cm, Find the difference in area between the shaded and unshaded parts. Figure 1",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_CH_P1_Q22_22",
+   "old": {
+    "question": "The figure is made up of a square of side 7 cm, a semicircle and a quarter circle of the same radius. What is the area of the shaded figure? (Take ＄\\pi=22/7＄.)",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_NANCHIAU_P1_Q25",
+   "old": {
+    "question": "Use the table and bar graph below to answer questions 24 and 25. Muthu received the same amount of allowance each month from January to April. The table below shows the amount of money Muthu spent from January to April. The amount of money saved is represented by the bar graph below. The bar for the amount of money saved in April has not been drawn. What percentage of his total allowance received from January to April did Muthu spend?",
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-18T07:17:42.315Z"
+   }
+  },
+  {
+   "id": "2021_NANYANG_P2_Q02",
+   "old": {
+    "answer": 12.8,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_Nanyang_P2_Q04",
+   "old": {
+    "answer": 961.2,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_Nan_Hua_P1A_Q15",
+   "old": {
+    "question": "Hallm's result slip was accidentally torn. His average mark for 4 subjects is 78. Part of his Mathematics and Science marks are missing. English = 80, Chinese = 76, Mathematics begins with 8, and Science begins with 7. What is the greatest possible difference between Hallm's Mathematics and Science mark?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_NanHua_P1_Q17",
+   "old": {
+    "answer": 589,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_Pei_Chun_P1A_Q06",
+   "old": {
+    "question": "The bar graph below shows the number of members in a fitness club from 2018 to 2022. Study the graph and answer questions 5 and 6.\n\nBetween which 2 years was there more than 100% increase in membership?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_ROS_P2_Q9",
+   "old": {
+    "question_parts": [
+     {
+      "text": "What was the height of water in container B?",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "From which container should water be poured out from such that both containers would have the same amount of water? How much water should be poured?"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:17:27.775Z"
+   }
+  },
+  {
+   "id": "2023_SCGS_P1A_Q14",
+   "old": {
+    "question": "Study the table below (Row 1-3 show columns A, B, C, D with values 4-15 in a pattern). Which algebraic expression is for Row n, Column C?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_TAO_P1_Q23",
+   "old": {
+    "answer": 6.4,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_Catholic_High_P1A_Q01",
+   "old": {
+    "options": {
+     "1": "5 m 8 m",
+     "2": "5 m 80 cm",
+     "3": "50 m 8 cm",
+     "4": "50 m 80 cm"
+    },
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_Rosyth_P2_Q7",
+   "old": {
+    "answer": 687,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_Rosyth_P2_Q16",
+   "old": {
+    "question_parts": [
+     {
+      "part": "a",
+      "text": "(a) Complete the table for Figure 5."
+     },
+     {
+      "part": "b",
+      "text": "(b) A figure in the pattern has 144 squares in total. What is the figure number?"
+     },
+     {
+      "text": "(c) Another figure in the pattern has 30 more grey squares than white squares. How many white squares are there in this figure?",
+      "part": "c"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:36:46.528Z"
+   }
+  },
+  {
+   "id": "2025_StNicholas_P2_Q9",
+   "old": {
+    "question": "The table shows how much an electrical company charges for electricity. The charges are before GST. First 180 units cost ＄0.25 per unit. Any usage above 180 units costs ＄0.35 per unit. (a) In January, the Wang family used 260 units of electricity. How much did the Wang family pay for their usage after including a 9% GST? (b) In February, the charges of electricity for the Wang family was ＄60.05 before GST. How many units of electricity did the Wang family use in February?",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_HP_P1_21",
+   "old": {
+    "answer": 600,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_MGS_P2_05",
+   "old": {
+    "answer": 50,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_NH_P1_28",
+   "old": {
+    "question": "A baker baked the same number of buns every day. The line graph shows the number of buns left unsold at the end of each day from Wednesday to Saturday. The bar graph shows the number of buns sold each day from Wednesday to Saturday. Label the graph by writing W for Wed, T for Thu, F for Fri and S for Sat.",
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_NH_P2_11",
+   "old": {
+    "answer": 468,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_RS_P1_26",
+   "old": {
+    "answer": 11.1,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_SN_P2_09",
+   "old": {
+    "answer_parts": [
+     {
+      "part": "a",
+      "value": null,
+      "unit": null,
+      "fraction": null,
+      "symbol": "5:4"
+     },
+     {
+      "part": "b",
+      "unit": "＄",
+      "symbol": null,
+      "value": 1.8,
+      "fraction": null
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_TN_P1_28",
+   "old": {
+    "question": "The table shows the parking charges at a car park: for the first hour, and ＄0.50 for every additional 15 minutes or part thereof. Mr Ravi parked his car from 3:48 pm to 5:50 pm. He paid ＄4.30 in parking charges. How much did it cost to park for the first hour?",
+    "answer": 1.8,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_NANHUA_P2_Q09",
+   "old": {
+    "question_parts": [
+     {
+      "text": "Each of the statements below is either true, false or not possible to tell from the information given in the question above: (i) There were more yellow beads than green beads at first. (ii) The number of yellow beads at first was a multiple of 5.",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "If 60% of the beads were used, how many beads were there at first?"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_REDSWASTIKA_P1_Q23",
+   "old": {
+    "answer_parts": [
+     {
+      "symbol": "19/8",
+      "fraction": null,
+      "value": null,
+      "part": "a",
+      "unit": null
+     },
+     {
+      "value": null,
+      "symbol": "38/16",
+      "fraction": null,
+      "unit": null,
+      "part": "b"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2023_ACSJ_P2_Q12",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_Henry_Park_P1_Q21",
+   "old": {
+    "question_parts": [
+     {
+      "text": "(a) Find the ratio of the heights of plant B to plant C to plant D in January. Give your answer in the simplest form.",
+      "part": "a"
+     },
+     {
+      "text": "(b) Name the plant with the greatest difference in heights between January and February. Find this difference.",
+      "part": "b"
+     }
+    ],
+    "answer_parts": [
+     {
+      "symbol": null,
+      "part": "a",
+      "unit": null,
+      "value": "5 : 6 : 9",
+      "fraction": null
+     },
+     {
+      "fraction": null,
+      "unit": null,
+      "part": "b",
+      "value": "Plant C; 29 cm",
+      "symbol": null
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2024_PeiChun_P2_Q15",
+   "old": {
+    "question_parts": null,
+    "answer_parts": null,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:18:23.703Z"
+   }
+  },
+  {
+   "id": "2024_PeiChun_P2_Q17",
+   "old": {
+    "question_parts": null,
+    "answer_parts": null,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-12-17T13:15:55.070Z"
+   }
+  },
+  {
+   "id": "2025_AiTong_P1_Q27",
+   "old": {
+    "answer_parts": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_HenryPark_P1_Q21",
+   "old": {
+    "question_parts": [
+     {
+      "text": "(a) Name the solid.",
+      "part": "a"
+     },
+     {
+      "text": "(b) How many faces does the solid have?",
+      "part": "b"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:19:10.420Z"
+   }
+  },
+  {
+   "id": "2025_StNicholas_P2_Q1",
+   "old": {
+    "answer_parts": null,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:36:49.900Z"
+   }
+  },
+  {
+   "id": "2026_ACS_P1B_Q24",
+   "old": {
+    "question_parts": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_AT_P2_07",
+   "old": {
+    "question_parts": [
+     {
+      "part": "a",
+      "text": "How many brownies did Renee bake?"
+     },
+     {
+      "part": "b",
+      "text": "Which type of dessert did Renee sell the most? How many of this type of dessert did she sell?"
+     }
+    ],
+    "answer_parts": [
+     {
+      "symbol": null,
+      "fraction": null,
+      "part": "a",
+      "unit": "brownies",
+      "value": 51
+     },
+     {
+      "fraction": null,
+      "symbol": null,
+      "unit": "cookies",
+      "part": "b",
+      "value": 41
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_MGS_P2_09",
+   "old": {
+    "question_parts": [
+     {
+      "part": "a",
+      "text": "What was the temperature of the water recorded at 10:10?"
+     },
+     {
+      "text": "Between which ten-minute interval was the increase in temperature the greatest?",
+      "part": "b"
+     },
+     {
+      "text": "What was the percentage increase in the temperature from 10:20 to 10:30? Give your answer correct to 1 decimal place.",
+      "part": "c"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2026_RG_P2_06",
+   "old": {
+    "answer_parts": [
+     {
+      "value": null,
+      "fraction": null,
+      "symbol": "$\\frac{8w+11}{5}$",
+      "part": "a",
+      "unit": "＄"
+     },
+     {
+      "unit": "＄",
+      "part": "b",
+      "symbol": null,
+      "value": 23,
+      "fraction": null
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_HENRY_P1_Q16",
+   "old": {
+    "answer_parts": null,
+    "last_edited_by": "p6-beta-swap",
+    "last_edited_at": "2026-12-11T11:32:07.021Z"
+   }
+  },
+  {
+   "id": "2021_PEIHWA_P2_Q05",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2021_PEIHWA_P2_Q07",
+   "old": {
+    "question_parts": [
+     {
+      "text": "Kelly sent a parcel weighing 250 g to Korea by sea. How much did she pay for the mailing charges?",
+      "part": "a"
+     },
+     {
+      "text": "Mary paid a total of ＄29.20 to send a parcel to Korea. By which way did she send the parcel? What was the greatest possible mass of the parcel in kilograms?",
+      "part": "b"
+     }
+    ],
+    "answer_parts": [
+     {
+      "value": 2.8,
+      "part": "a",
+      "unit": "＄",
+      "fraction": null,
+      "symbol": null
+     },
+     {
+      "part": "b",
+      "symbol": "Sea; 2.5 kg",
+      "unit": null,
+      "value": null,
+      "fraction": null
+     }
+    ],
+    "last_edited_by": "p6-beta-swap",
+    "last_edited_at": "2026-12-11T11:45:34.570Z"
+   }
+  },
+  {
+   "id": "2022_RedSwastika_P1_Q17",
+   "old": {
+    "excluded": false,
+    "excluded_reason": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2022_St_Nicholas_P2_Q10",
+   "old": {
+    "question_parts": null,
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:16:16.835Z"
+   }
+  },
+  {
+   "id": "2023_RedSwastika_P2_Q14",
+   "old": {
+    "answer_parts": [
+     {
+      "part": "a",
+      "unit": "m",
+      "value": 480,
+      "fraction": null,
+      "symbol": null
+     },
+     {
+      "value": 3200,
+      "fraction": null,
+      "part": "b",
+      "unit": "m",
+      "symbol": null
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-05T08:35:44.359Z"
+   }
+  },
+  {
+   "id": "2024_MGS_P2_Q15",
+   "old": {
+    "answer_parts": [
+     {
+      "unit": null,
+      "part": "a",
+      "value": "630 ml",
+      "symbol": null,
+      "fraction": null
+     },
+     {
+      "fraction": null,
+      "symbol": null,
+      "value": "28.5 cm",
+      "part": "b",
+      "unit": null
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-18T07:17:53.824Z"
+   }
+  },
+  {
+   "id": "2025_AiTong_P2_Q13",
+   "old": {
+    "question_parts": [
+     {
+      "text": "(a) What was the volume of water in Tank A at first?",
+      "part": "a"
+     },
+     {
+      "part": "b",
+      "text": "(b) Both taps were then turned on at the same time. Water from both taps flowed at the same rate of 2.4 litres per minute. How long did it take for the height of the water in both tanks to be the same?"
+     }
+    ],
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  },
+  {
+   "id": "2025_MGS_P2_Q16",
+   "old": {
+    "answer_parts": [
+     {
+      "symbol": "8.2 L",
+      "unit": null,
+      "part": "a",
+      "fraction": null,
+      "value": null
+     },
+     {
+      "value": null,
+      "fraction": null,
+      "unit": null,
+      "part": "b",
+      "symbol": "23 cm"
+     }
+    ],
+    "last_edited_by": "app-recrop",
+    "last_edited_at": "2026-10-17T07:19:20.989Z"
+   }
+  },
+  {
+   "id": "2026_SN_P2_01",
+   "old": {
+    "answer_parts": null,
+    "last_edited_by": "structure-v1",
+    "last_edited_at": "2026-10-01T09:53:25.593718+00:00"
+   }
+  }
+ ]
+}

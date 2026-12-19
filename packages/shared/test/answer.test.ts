@@ -176,9 +176,11 @@ describe("forgiving text answers", () => {
   });
   it("lists keep their order and every item", () => {
     ok(text("15 and 21"), "15, 21", "15 & 21", "15 21", "15 and 21");
-    no(text("15 and 21"), "21 and 15", "15", "21", "15 and 22", "15, 21, 3");
+    no(text("15 and 21"), "15", "21", "15 and 22", "15, 21, 3");
+    ok(text("15 and 21"), "21 and 15"); // ascending whole numbers are a set (factors, pairs): any order (19 Dec 2026)
     ok(text("1, 2, 3, 6"), "1 2 3 6", "1,2,3,6", "1, 2, 3 and 6");
-    no(text("1, 2, 3, 6"), "1, 2, 3", "1, 2, 6", "6, 3, 2, 1");
+    no(text("1, 2, 3, 6"), "1, 2, 3", "1, 2, 6");
+    ok(text("1, 2, 3, 6"), "6, 3, 2, 1"); // factor lists: any order (19 Dec 2026)
     ok(text("9/8, 2/3, 5/9"), "9/8 2/3 5/9", "9/8,2/3,5/9");
     no(text("9/8, 2/3, 5/9"), "9/8, 5/9, 2/3", "9/8, 2/3");
   });
