@@ -1,0 +1,14 @@
+{
+ "collection": "questions",
+ "undo": "write these old values back",
+ "docs": [
+  {
+   "id": "2023_MGS_P1_Q30",
+   "old": {
+    "question": "A player has to score an average of 18 points and above over 5 rounds of a game to qualify for the next level. The scores for the first four rounds are: Round One 20, Round Two 15, Round Three 25, Round Four 15. What is the lowest score Mathew can get in the fifth round in order to qualify for the next level?",
+    "last_edited_by": "p6-beta-fix",
+    "last_edited_at": "2026-12-08T16:41:53.920Z"
+   }
+  }
+ ]
+}
