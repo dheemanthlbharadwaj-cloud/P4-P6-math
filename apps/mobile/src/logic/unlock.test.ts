@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { effectiveOpenAll } from "../dev/devTools";
 import { applyLevelResult, emptyGradeProgress, isLevelComplete, isLevelUnlocked, levelStarCount, nextMapLevel, isTopicUnlocked, mergeGradeProgress, unlockTopic } from "./unlock";
 
 const L = ["a", "b", "c", "d", "e"];
@@ -108,26 +107,11 @@ describe("retired questions in progress", () => {
   });
 });
 
-describe("Dev Tools open-all gate", () => {
-  const subIds = ["a", "b"];
-  const p = emptyGradeProgress("P6", ["t1"]);
-  it("normal locks stay when off", () => {
-    expect(isLevelUnlocked(p, subIds, 3)).toBe(false);
-    expect(isLevelUnlocked(p, subIds, 3, undefined, false)).toBe(false);
+describe("locks", () => {
+  it("a new student has no way past a locked level or map", () => {
+    const p = emptyGradeProgress("P6", ["t1"]);
+    expect(isLevelUnlocked(p, ["a", "b"], 3)).toBe(false);
     expect(isTopicUnlocked(p, "t2")).toBe(false);
-  });
-  it("opens every level and topic without touching progress when on", () => {
-    expect(isLevelUnlocked(p, subIds, 3, undefined, true)).toBe(true);
-    expect(isLevelUnlocked(p, subIds, 2, undefined, true)).toBe(true);
-    expect(isTopicUnlocked(p, "t2", true)).toBe(true);
-    expect(isLevelComplete(p, "a", 1)).toBe(false); // nothing marked done
-    expect(p.levels).toEqual({});
-    expect(nextMapLevel(p, subIds, "a", 1, undefined, true)).toEqual({ subtopicId: "b", level: 1 });
-    expect(nextMapLevel(p, subIds, "b", 1, undefined, false)).toBeNull(); // normal: LV2 still locked
-  });
-  it("only effective in dev/test builds", () => {
-    expect(effectiveOpenAll(true, true)).toBe(true);
-    expect(effectiveOpenAll(false, true)).toBe(false);
-    expect(effectiveOpenAll(true, false)).toBe(false);
+    expect(nextMapLevel(p, ["a", "b"], "b", 1)).toBeNull();
   });
 });

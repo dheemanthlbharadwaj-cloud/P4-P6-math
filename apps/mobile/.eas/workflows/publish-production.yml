@@ -1,0 +1,15 @@
+# Over-the-air update for the Play Store app (channel "production"). Runs only when started by hand, after the change was
+# checked: it reaches every student with the same app version. Set the owner's AdMob / RevenueCat ids in the EAS "production"
+# environment before the first run (same values as the store build), or an update would switch ads and purchases off.
+name: Publish production update
+
+jobs:
+  publish_production_update:
+    name: Publish production update (Android)
+    type: update
+    environment: production
+    env:
+      EXPO_PUBLIC_APP_ENV: production
+    params:
+      branch: production
+      platform: android

@@ -23,7 +23,6 @@ import { useHydrated } from "../src/hooks/useHydrated";
 import { colors } from "../src/theme/colors";
 import { prefetchGradeFigures } from "../src/content";
 import { lockPortrait } from "../src/hooks/useQuestionOrientation";
-import { DevToolsButton } from "../src/dev/DevToolsPanel";
 
 export default function RootLayout() {
   const hydrated = useHydrated();
@@ -151,7 +150,6 @@ export default function RootLayout() {
         <Stack.Screen name="level/[grade]/[nodeId]/[level]" options={{ gestureEnabled: false }} />
         <Stack.Screen name="minigame/[mode]" options={{ gestureEnabled: false }} />
       </Stack>
-      <DevToolsButton />
       {/* Looking the account up after sign-in: cover the screens instead of unmounting the navigator (a remount loses
           the route and lands on a screen without its params). */}
       {restoring ? (

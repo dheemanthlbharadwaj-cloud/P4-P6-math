@@ -206,3 +206,6 @@ export function validateSyncProgress(r: unknown): Fail | Ok<{ grade: GradeProgre
   }
   return { ok: true, grade, progress, wrong, pull: x.pull === true };
 }
+
+/** Does a result of `grade` earn stars for an account whose wallet is tied to `walletGrade` (set by a grade change)? */
+export const gradeCounts = (walletGrade: unknown, grade: string): boolean => typeof walletGrade !== "string" || walletGrade === grade;

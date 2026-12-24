@@ -33,7 +33,6 @@ export interface TopicMapPageProps {
   unlocked: boolean;
   progress: GradeProgress | undefined;
   /** Dev Tools "Open all levels": every level button is open (progress itself is unchanged). */
-  openAll?: boolean;
   friends: PublicProfile[];
   /** friend uid → topic id → levelKey of the furthest level that friend completed on that map */
   friendSpots: Record<string, Record<string, string>>;
@@ -103,7 +102,7 @@ function buildRoute(path: [number, number, 0 | 1][], width: number, height: numb
   return { at, length };
 }
 
-export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked, progress, openAll = false, friends, friendSpots, onNodePress, onLockPress }: TopicMapPageProps) {
+export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked, progress, friends, friendSpots, onNodePress, onLockPress }: TopicMapPageProps) {
   const ref = useRef<ScrollView>(null);
   const subs = useMemo(() => [...topic.subtopics].sort((a, b) => a.order - b.order), [topic]);
   // Bottom → top: every subtopic's Level 1, then every Level 2, then every Level 3.
@@ -130,11 +129,11 @@ export function TopicMapPage({ topic, width, height: pageHeight, grade, unlocked
       const cur = getLevelIds(grade, s.id, level);
       return {
         done: isLevelComplete(progress, s.id, level, idsOf),
-        open: isLevelUnlocked(progress, subIds, level, idsOf, openAll),
+        open: isLevelUnlocked(progress, subIds, level, idsOf),
         stars: levelStarCount(progress, s.id, level, 5, { ids: cur.ids, slots: cur.total }),
       };
     });
-  }, [nodes, subIds, progress, patchState, grade, openAll]);
+  }, [nodes, subIds, progress, patchState, grade]);
   // The student's cat stands on the furthest level they have completed (the first button before any is done).
   const lastDone = state.reduce((acc, x, i) => (x.done ? i : acc), -1);
   const currentIdx = n ? Math.max(0, lastDone) : -1;

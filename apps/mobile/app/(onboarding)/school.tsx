@@ -9,7 +9,7 @@ export default function SchoolStep() {
   const router = useRouter();
   const [school, setSchool] = useState(useProfile.getState().school);
   return (
-    <OnboardingFrame cat={catPoses.laptop} step={2} title="Which school are you from?" nextDisabled={school.trim().length < 2} onBack={() => router.back()}
+    <OnboardingFrame cat={catPoses.laptop} step="school" title="Which school are you from?" nextDisabled={school.trim().length < 2} onBack={() => router.back()}
       onNext={() => { useProfile.getState().set({ school: school.trim() }); router.push("/(onboarding)/topics"); }}>
       <SchoolPicker value={school} onChange={setSchool} />
     </OnboardingFrame>

@@ -38,6 +38,7 @@ export type CallableName =
   | "syncProgress"
   | "listFriendRequests"
   | "deleteAccount"
+  | "changeGrade"
   | "getDailyQuests"
   | "claimDailyQuest"
   // classroom.ts
@@ -68,6 +69,9 @@ export interface BootstrapProfileRequest {
   topicsLearnt: string[];
   psleDate: string; // yyyy-mm-dd or ""
   catName: string;
+  /** This device already synced and its grade was picked with the old free toggle: store it as the account's grade. Ignored
+   *  once the grade was changed with changeGrade. */
+  syncGrade?: boolean;
 }
 /** Sign-in on a new device: only look the account up, never create it. */
 export interface RestoreProfileRequest {
@@ -175,6 +179,16 @@ export interface GetLeaderboardResponse {
 export type DeleteAccountRequest = Record<string, never>;
 export interface DeleteAccountResponse {
   deleted: true;
+}
+
+// ---- changeGrade: another grade is a fresh start (client decision, Dec 2026, so every grade shares one leaderboard).
+//      Wiped: levels, maps, wrong answers, stars (spendable, this month's and lifetime). Kept: login, name, school,
+//      friends, cat items, claimed quests, medals, subscription. Same grade = no change. Safe to retry. ----
+export interface ChangeGradeRequest {
+  grade: Grade;
+}
+export interface ChangeGradeResponse extends AccountState {
+  profile: UserProfile;
 }
 
 // ---- reportQuestion: a student flags a problem with a question. Stored in question_reports/{questionId}__{uid} in

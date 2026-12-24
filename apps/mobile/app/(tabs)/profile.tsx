@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import { Platform, ScrollView, Text, TextInput, View } from "react-native";
 import { useRouter } from "expo-router";
-import { HEARTS_PER_AD, nameProblem, nameProblemMessage, REFERRAL_STARS, REFERRAL_WELCOME_STARS, SUBSCRIPTION_PRICE_LABEL, tidyName } from "@p6/shared";
+import { type Grade, HEARTS_PER_AD, nameProblem, nameProblemMessage, REFERRAL_STARS, REFERRAL_WELCOME_STARS, SUBSCRIPTION_PRICE_LABEL, tidyName } from "@p6/shared";
 import { Body, Button, Card, CenterModal, H1, H2, Screen, Columns } from "../../src/components/ui";
 import { CatAvatar } from "../../src/components/CatAvatar";
 import { DateField, isValidIso } from "../../src/components/DateStepper";
@@ -10,9 +10,10 @@ import { SchoolPicker } from "../../src/components/SchoolPicker";
 import { Paywall } from "../../src/components/Paywall";
 import { FriendRequests } from "../../src/components/FriendRequests";
 import { RemindersCard } from "../../src/components/RemindersCard";
-import { GradeToggle } from "../../src/components/GradeToggle";
-import { showGradeToggle } from "../../src/logic/grades";
-import { getAvailableGrades } from "../../src/services/grade";
+import { GradeButtons } from "../../src/components/GradeButtons";
+import { hasGradeChoice, hasPsle } from "../../src/logic/grades";
+import { changeGrade, getAvailableGrades } from "../../src/services/grade";
+import { subscriptionsOffered } from "../../src/services/purchases";
 import { TopBar } from "../../src/components/TopBar";
 import { useToast } from "../../src/components/Toast";
 import { copyText, openLink, shareText } from "../../src/services/share";
@@ -20,7 +21,7 @@ import { api, ApiError } from "../../src/services/api";
 import { signOut } from "../../src/services/auth";
 import { refreshFriends } from "../../src/services/bootstrap";
 import { pushProfile, startCloudSync, stopCloudSync } from "../../src/services/cloudSync";
-import { showRewardedAd } from "../../src/services/ads";
+import { rewardedReady, showRewardedAd } from "../../src/services/ads";
 import { extra } from "../../src/services/config";
 import { catPoses } from "../../src/theme/cats";
 import { daysToPsle, useProfile } from "../../src/store/profile";
@@ -33,8 +34,8 @@ import { resetAllStores } from "../../src/store/reset";
 import { colors, fonts, radius, space } from "../../src/theme/colors";
 import { useLayout } from "../../src/theme/layout";
 
-const PRIVACY_URL = "https://p6math.app/privacy"; // TODO(owner): real URLs
-const TERMS_URL = "https://p6math.app/terms";
+const PRIVACY_URL = "https://catapult-mathletes.web.app/privacy.html"; // apps/mobile/web-pages
+const TERMS_URL = "https://catapult-mathletes.web.app/terms.html";
 
 const field = { minHeight: 52, borderWidth: 3, borderColor: colors.border, borderRadius: radius.m, paddingHorizontal: 14, fontSize: 18, backgroundColor: "#fff", color: colors.ink, marginBottom: 10 } as const;
 
@@ -61,7 +62,7 @@ export default function ProfileTab() {
   const flash = (m: string) => { setMsg(m); toast.show(m); };
 
   const save = () => {
-    if (!isValidIso(psle)) return flash("PSLE date must look like 2026-10-01.");
+    if (hasPsle(profile.grade) && !isValidIso(psle)) return flash("PSLE date must look like 2026-10-01.");
     const problem = nameProblem(name, 60);
     if (problem) return flash(nameProblemMessage(problem));
     profile.set({ fullName: tidyName(name).slice(0, 60), school: school.trim().slice(0, 80), psleDate: psle });
@@ -78,7 +79,7 @@ export default function ProfileTab() {
     flash(`+${HEARTS_PER_AD} hearts!`);
   };
 
-  const referralLink = `${extra.referralBaseUrl ?? "https://p6math.app/r"}?code=${profile.friendCode}`;
+  const referralLink = `${extra.referralBaseUrl ?? "https://catapult-mathletes.web.app/"}?code=${profile.friendCode}`;
   const share = async () => {
     const r = await shareText(`Join me on Catapult Mathletes! Use my code ${profile.friendCode}: ${referralLink}`);
     if (r === "copied") flash("Invite link copied. Paste it in a message to your friend.");
@@ -148,6 +149,20 @@ export default function ProfileTab() {
     router.replace("/(onboarding)/login");
   };
 
+  // Another level: warning first, then the wipe (services/grade.ts).
+  const [newGrade, setNewGrade] = useState<Grade | null>(null);
+  const [gradeBusy, setGradeBusy] = useState(false);
+  const [gradeMsg, setGradeMsg] = useState<string | null>(null);
+  const confirmGrade = async () => {
+    if (!newGrade) return;
+    setGradeBusy(true); setGradeMsg(null);
+    const r = await changeGrade(newGrade);
+    setGradeBusy(false);
+    if (r !== "ok") return setGradeMsg(r === "offline" ? "You need an internet connection to change your level." : "Could not change your level. Please try again later.");
+    setNewGrade(null);
+    flash(`Welcome to ${newGrade}! Your new maps are ready.`);
+  };
+
   const openUrl = (url: string) => { void openLink(url).then((ok) => { if (!ok) flash(`Couldn't open the link. Visit ${url}`); }); };
 
   return (
@@ -159,25 +174,29 @@ export default function ProfileTab() {
           <View style={{ flex: 1 }}>
             <H1 style={{ fontSize: 24 }}>{profile.fullName || "Student"}</H1>
             <Body style={{ color: colors.inkSoft }}>{profile.catName ? `with ${profile.catName}` : ""}</Body>
-            <Text style={{ fontFamily: fonts.display, color: colors.primary }}>{daysToPsle(profile.psleDate)} days to PSLE</Text>
+            {hasPsle(profile.grade) ? <Text style={{ fontFamily: fonts.display, color: colors.primary }}>{daysToPsle(profile.psleDate)} days to PSLE</Text> : null}
           </View>
         </View>
         {msg ? <Text style={{ fontFamily: fonts.display, color: colors.ink, backgroundColor: colors.highlight, padding: 10, borderRadius: 12 }} onPress={() => setMsg(null)}>{msg}</Text> : null}
 
         <Columns columns={columns}>
-        {showGradeToggle(getAvailableGrades()) ? (
+        {hasGradeChoice(getAvailableGrades()) ? (
           <Card>
-            <H2>My grade</H2>
-            <Body style={{ color: colors.inkSoft, marginVertical: 6 }}>Pick the grade to practise. Each grade keeps its own stars, levels and wrong answers.</Body>
-            <GradeToggle />
+            <H2>My level</H2>
+            <Body style={{ color: colors.inkSoft, marginVertical: 6 }}>Changing your level is a fresh start: your stars and progress will be wiped.</Body>
+            <GradeButtons grades={getAvailableGrades()} value={profile.grade} onPick={(g) => { if (g !== profile.grade) { setGradeMsg(null); setNewGrade(g); } }} />
           </Card>
         ) : null}
         <Card>
           <H2>My details</H2>
           <TextInput style={[field, { marginTop: 8 }]} value={name} onChangeText={setName} placeholder="Full name" placeholderTextColor={colors.muted} accessibilityLabel="Full name" />
           <SchoolPicker value={school} onChange={setSchool} />
-          <Text style={{ fontWeight: "800", color: colors.inkSoft, marginBottom: 4 }}>PSLE date</Text>
-          <DateField value={psle} onChange={setPsle} />
+          {hasPsle(profile.grade) ? (
+            <>
+              <Text style={{ fontWeight: "800", color: colors.inkSoft, marginBottom: 4 }}>PSLE date</Text>
+              <DateField value={psle} onChange={setPsle} />
+            </>
+          ) : null}
           <Button title="Save changes" variant="good" onPress={save} style={{ marginTop: 12 }} />
         </Card>
 
@@ -222,6 +241,7 @@ export default function ProfileTab() {
           <Button title="Redeem code" variant="ghost" onPress={redeemCode} disabled={normalizeFriendCode(redeem).length < 4} />
         </Card>
 
+        {rewardedReady() ? (
         <Card>
           <H2>Free boosts</H2>
           <Body style={{ color: colors.inkSoft, marginVertical: 6 }}>Watch a short ad (suitable for children) for a boost.</Body>
@@ -229,14 +249,17 @@ export default function ProfileTab() {
             <Button title={`+${HEARTS_PER_AD} Hearts`} onPress={watch} disabled={adBusy || subscribed} style={{ flex: 1 }} />
           </View>
         </Card>
+        ) : null}
 
         {Platform.OS !== "web" ? <RemindersCard /> : null}
 
+        {subscriptionsOffered() || subscribed ? (
         <Card>
-          <H2>Unlimited hearts</H2>
+          <H2>Unlimited hearts, no ads</H2>
           <Body style={{ color: colors.inkSoft, marginVertical: 6 }}>{subscribed ? "You are subscribed. Thank you!" : `Subscribe for ${SUBSCRIPTION_PRICE_LABEL}.`}</Body>
           <Button title={subscribed ? "Manage subscription" : "Subscribe"} variant="gold" onPress={() => setParentNote(true)} />
         </Card>
+        ) : null}
 
         <Card>
           <H2>Account</H2>
@@ -249,6 +272,17 @@ export default function ProfileTab() {
         </Card>
         </Columns>
       </ScrollView>
+
+      <CenterModal visible={!!newGrade} onClose={() => !gradeBusy && setNewGrade(null)}>
+        <H2 style={{ textAlign: "center" }}>{`Start again as ${newGrade ?? ""}?`}</H2>
+        <Body style={{ textAlign: "center", color: colors.bad, fontWeight: "800", marginTop: 8 }}>
+          {`All your ${profile.grade} progress will be wiped: levels, stars, wrong answers and your place on the leaderboard. This cannot be undone.`}
+        </Body>
+        <Body style={{ textAlign: "center", color: colors.inkSoft, marginTop: 8 }}>You keep your name, friends and everything your cat owns.</Body>
+        {gradeMsg ? <Text style={{ color: colors.bad, fontWeight: "800", marginTop: 8, textAlign: "center" }}>{gradeMsg}</Text> : null}
+        <Button title={gradeBusy ? "Changing..." : `Wipe and start ${newGrade ?? ""}`} variant="bad" disabled={gradeBusy} onPress={() => void confirmGrade()} style={{ marginTop: 14 }} />
+        <Button title={`Stay in ${profile.grade}`} variant="ghost" disabled={gradeBusy} onPress={() => setNewGrade(null)} style={{ marginTop: 10 }} />
+      </CenterModal>
 
       <CenterModal visible={deleteOpen} onClose={() => !deleting && setDeleteOpen(false)}>
         <H2 style={{ textAlign: "center" }}>Delete account?</H2>

@@ -1,7 +1,7 @@
 // RevenueCat stub. Entitlement id "unlimited". Works without keys (returns "unavailable").
 import { Platform } from "react-native";
 import { SUBSCRIPTION_ENTITLEMENT, SUBSCRIPTION_PRICE_LABEL } from "@p6/shared";
-import { extra } from "./config";
+import { extra, isRelease } from "./config";
 import { usePlayer } from "../store/player";
 
 type PurchasesModule = typeof import("react-native-purchases");
@@ -19,6 +19,9 @@ function rc(): PurchasesModule | null {
   }
   return mod;
 }
+
+/** Show the subscription at all? A store build without RevenueCat keys must not offer a purchase that cannot work. */
+export const subscriptionsOffered = () => !isRelease || (!!rc() && !!(Platform.OS === "ios" ? extra.revenueCat?.ios : extra.revenueCat?.android));
 
 export async function initPurchases(uid: string | null): Promise<boolean> {
   const m = rc();

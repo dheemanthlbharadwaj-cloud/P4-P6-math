@@ -137,7 +137,7 @@ def main():
     atexit.register(lambda r=idx_reg: os.path.exists(r) and os.remove(r))
     try:
         shutil.rmtree(EXPORT, ignore_errors=True)
-        run(f"EXPO_PUBLIC_DEV_TOOLS=1 npx expo export --platform web --clear --output-dir {EXPORT}", APP)  # test build: Dev Tools on; --clear so config (Firebase keys, emulators) changes always apply
+        run(f"npx expo export --platform web --clear --output-dir {EXPORT}", APP)  # --clear so config (Firebase keys, emulators) changes always apply
     finally:
         for reg in web_registries:
             if os.path.exists(reg):
@@ -161,6 +161,13 @@ def main():
         else:
             shutil.copy(src, dst)
     entry = os.path.relpath(glob.glob(os.path.join(OUT, "js", "entry-*.js"))[0], OUT)
+
+    # Store pages (privacy, terms, delete-account). A page that still has a {{PLACEHOLDER}} is not published.
+    for page in glob.glob(os.path.join(APP, "web-pages", "*.html")):
+        if "{{" in open(page, encoding="utf8").read():
+            print("NOT published, still has placeholders:", os.path.basename(page))
+        else:
+            shutil.copy(page, OUT)
 
     # figure map (no figure bytes are written to the output)
     fm = json.dumps(figure_map, separators=(",", ":"), ensure_ascii=False)

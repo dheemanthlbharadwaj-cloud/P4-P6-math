@@ -30,7 +30,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   name: "Catapult Mathletes",
   slug: "catapult-math-athletes",
   scheme: "p6math",
-  version: "0.3.0",
+  version: "1.0.0",
   orientation: "default",
   userInterfaceStyle: "light",
   // Placeholder icon from the cat art (assets/ui/app-icon.png, adaptive-icon.png): replace the files to change it.
@@ -56,13 +56,16 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   android: {
     package: BUNDLE_ID,
     // Raise for every APK. The app `version` (= runtimeVersion) stays while no native code changes, so earlier APKs of the
-    // same version keep taking over-the-air updates. 2 = 0.3.0 with the Topics picker, format hints, re-cut figures; 3 = P3-P6 grades (7 Dec 2026); 4 = Google sign-in error codes shown; 5 = faster start, Google flow reset, open-all-levels dev tool.
-    versionCode: 6,
+    // same version keep taking over-the-air updates. 7 = 1.0.0, the first Play Store build (24 Dec 2026). Before: 2 = 0.3.0 with the Topics picker, format hints, re-cut figures; 3 = P3-P6 grades (7 Dec 2026); 4 = Google sign-in error codes shown; 5 = faster start, Google flow reset, open-all-levels dev tool.
+    versionCode: 7,
     adaptiveIcon: { foregroundImage: "./assets/ui/adaptive-icon.png", backgroundColor: "#12aecf" },
     // Children's app (Google Play Families policy): only internet + vibration; nothing the app doesn't use.
     blockedPermissions: [
       "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE",
       "android.permission.SYSTEM_ALERT_WINDOW", "android.permission.RECORD_AUDIO", "android.permission.CAMERA",
+      // Google Play Families policy: a children's app must not read the advertising id.
+      "com.google.android.gms.permission.AD_ID", "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION", "android.permission.ACCESS_ADSERVICES_TOPICS",
     ],
   },
   plugins: [
@@ -113,7 +116,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     admob: {
       rewardedAndroid: env("EXPO_PUBLIC_ADMOB_REWARDED_ANDROID", ""),
       rewardedIos: env("EXPO_PUBLIC_ADMOB_REWARDED_IOS", ""),
+      bannerAndroid: env("EXPO_PUBLIC_ADMOB_BANNER_ANDROID", ""),
+      bannerIos: env("EXPO_PUBLIC_ADMOB_BANNER_IOS", ""),
     },
+    appEnv: env("EXPO_PUBLIC_APP_ENV", ""),
     auth: {
       // TODO(owner): OAuth client ids from the Firebase/Google Cloud console.
       googleWebClientId: env("EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID", WEB.googleWebClientId ?? ""),
@@ -122,6 +128,6 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       googleAndroidClientId: env("EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID", "762269301954-dcr7c8vg19ravbjq0mnbdcun8sqno3fj.apps.googleusercontent.com"),
     },
     eas: { projectId: EAS_PROJECT_ID },
-    referralBaseUrl: env("EXPO_PUBLIC_REFERRAL_BASE_URL", "https://p6math.app/r"),
+    referralBaseUrl: env("EXPO_PUBLIC_REFERRAL_BASE_URL", "https://catapult-mathletes.web.app/"),
   },
 });

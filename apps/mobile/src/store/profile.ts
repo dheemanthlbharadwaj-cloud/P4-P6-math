@@ -10,6 +10,8 @@ export interface ProfileState {
   email: string | null;
   onboarded: boolean;
   grade: Grade;
+  /** last grade change this device knows of (server clock) */
+  gradeChangedAt?: number;
   fullName: string;
   school: string;
   topicsLearnt: string[];
@@ -28,7 +30,7 @@ export { defaultPsleDate } from "../logic/psle";
 import { defaultPsleDate } from "../logic/psle";
 
 const initial = () => ({
-  uid: null, lastUid: null, email: null, onboarded: false, grade: "P6" as Grade, fullName: "", school: "", topicsLearnt: [] as string[],
+  uid: null, lastUid: null, email: null, onboarded: false, grade: "P6" as Grade, gradeChangedAt: undefined as number | undefined, fullName: "", school: "", topicsLearnt: [] as string[],
   psleDate: defaultPsleDate(), catName: "", friendCode: "", starBalance: 0, monthlyStars: 0, serverSynced: false,
 });
 

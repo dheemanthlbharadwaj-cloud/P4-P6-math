@@ -2,6 +2,8 @@ import type { AccountState, BootstrapProfileResponse, UserProfile } from "@p6/sh
 import { api, ApiError } from "./api";
 import { applyBalances } from "./balances";
 import { useReferral } from "../store/referral";
+import { gradeChangedElsewhere } from "../logic/grades";
+import { startGradeFresh } from "./grade";
 import { pullAndMerge, pushProfile, startCloudSync } from "./cloudSync";
 import { useProfile } from "../store/profile";
 import { useCosmetics } from "../store/cosmetics";
@@ -21,7 +23,7 @@ function applyAccount(a: AccountState, friendCode: string) {
 /** Rebuild the local profile + look from the server copy (new device / reinstall). */
 function adoptServerProfile(profile: UserProfile, a: AccountState) {
   useProfile.getState().set({
-    fullName: profile.fullName, school: profile.school, grade: profile.grade, topicsLearnt: profile.topicsLearnt,
+    fullName: profile.fullName, school: profile.school, grade: profile.grade, gradeChangedAt: profile.gradeChangedAt, topicsLearnt: profile.topicsLearnt,
     psleDate: profile.psleDate || useProfile.getState().psleDate, catName: profile.cat.name, onboarded: true,
   });
   useCosmetics.getState().grantOwned(a.ownedItems);
@@ -65,9 +67,11 @@ export async function bootstrapServerProfile(): Promise<boolean> {
   try {
     const res = await api.bootstrapProfile({
       fullName: p.fullName, school: p.school, grade: p.grade, topicsLearnt: p.topicsLearnt, psleDate: p.psleDate, catName: p.catName,
+      syncGrade: p.serverSynced, // a grade picked with the old toggle becomes the account's grade
     });
     const profile = res.profile!;
     if (!res.created && !p.serverSynced) adoptServerProfile(profile, res);
+    else if (p.serverSynced && gradeChangedElsewhere(profile.gradeChangedAt, p.gradeChangedAt)) startGradeFresh(profile.grade, profile.gradeChangedAt);
     await finishSync(res, profile);
     if (res.created || p.serverSynced) void pushProfile();
     await redeemPendingReferral(res.created); // also retries a code left by an offline launch

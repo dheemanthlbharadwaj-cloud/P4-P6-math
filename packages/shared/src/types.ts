@@ -120,6 +120,8 @@ export interface UserProfile {
   cat: CatLook & { name: string };
   friendCode: string;
   createdAt: number;
+  /** Last grade change (ms, server clock). Devices holding an older value start the new grade fresh. */
+  gradeChangedAt?: number;
 }
 
 export interface PublicProfile {

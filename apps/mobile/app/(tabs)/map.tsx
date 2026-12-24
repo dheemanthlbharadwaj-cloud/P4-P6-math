@@ -3,7 +3,6 @@ import { FlatList, Pressable, Text, View, type NativeScrollEvent, type NativeSyn
 import { useRouter } from "expo-router";
 import type { LevelNo } from "@p6/shared";
 import { Body, Button, CenterModal, H2, Screen } from "../../src/components/ui";
-import { GradeToggle } from "../../src/components/GradeToggle";
 import { TopBar } from "../../src/components/TopBar";
 import { TopicMapPage } from "../../src/components/TopicMapPage";
 import { TopicPicker } from "../../src/components/TopicPicker";
@@ -18,7 +17,6 @@ import { useFriends } from "../../src/store/friends";
 import { usePlayer, computeMeters } from "../../src/store/player";
 import { isTopicUnlocked } from "../../src/logic/unlock";
 import { colors, fonts } from "../../src/theme/colors";
-import { useOpenAll } from "../../src/dev/devTools";
 import { useLayout } from "../../src/theme/layout";
 
 /** Narrowest map page on big screens (the maps are drawn for phone widths). */
@@ -42,7 +40,6 @@ function MapScreen() {
   const perView = wide ? Math.max(1, Math.min(4, Math.floor(areaWidth / MAP_MIN_WIDTH))) : 1;
   const width = areaWidth / perView;
   const grade = useProfile((s) => s.grade);
-  const openAll = useOpenAll();
   const topics = useMemo(() => getTopics(grade), [grade]);
   const progress = useProgress((s) => s.grades[grade]);
   const friends = useFriends((s) => s.friends);
@@ -98,7 +95,7 @@ function MapScreen() {
 
   return (
     <Screen>
-      <TopBar right={<View style={{ marginLeft: "auto" }}><GradeToggle compact /></View>} />
+      <TopBar />
       <View style={{ flexDirection: "row", alignItems: "center", paddingHorizontal: 8, paddingVertical: 4, backgroundColor: colors.bg, borderBottomWidth: 3, borderBottomColor: colors.border }}>
         <Pressable onPress={() => go(index - 1)} disabled={index === 0} accessibilityLabel="Previous topic" style={{ width: 48, height: 48, alignItems: "center", justifyContent: "center", opacity: index === 0 ? 0.3 : 1 }}>
           <Text style={{ fontSize: 30, fontFamily: fonts.display, color: colors.ink }}>‹</Text>
@@ -144,7 +141,7 @@ function MapScreen() {
         onMomentumScrollEnd={onEnd}
         windowSize={perView === 1 ? 3 : 2}
         initialNumToRender={perView}
-        extraData={`${width}${openAll}`}
+        extraData={width}
         renderItem={({ item }) => (
           // Side by side, a line between the maps keeps neighbouring topics apart.
           <View style={{ width, borderRightWidth: perView > 1 ? DIVIDER : 0, borderColor: colors.border }}>
@@ -153,9 +150,8 @@ function MapScreen() {
               width={width - (perView > 1 ? DIVIDER : 0)}
               height={pageHeight}
               grade={grade}
-              unlocked={isTopicUnlocked(progress, item.id, openAll)}
+              unlocked={isTopicUnlocked(progress, item.id)}
               progress={progress}
-              openAll={openAll}
               friends={friends}
               friendSpots={friendSpots}
               onNodePress={start}
@@ -173,7 +169,6 @@ function MapScreen() {
         topics={topics}
         grade={grade}
         progress={progress}
-        openAll={openAll}
         index={index}
         perView={perView}
       />

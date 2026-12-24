@@ -15,8 +15,8 @@ export default function NameStep() {
   // Everyone on the leaderboard sees it: same rule as the server (no links, numbers or rude words).
   const problem = name.trim() ? nameProblem(name, 60) : null;
   return (
-    <OnboardingFrame cat={catPoses.curious} step={1} title="What is your full name?" subtitle="Your friends will see this on the leaderboard." nextDisabled={name.trim().length < 2 || !!problem}
-      onNext={() => { useProfile.getState().set({ fullName: tidyName(name) }); router.push("/(onboarding)/school"); }}>
+    <OnboardingFrame cat={catPoses.curious} step="name" title="What is your full name?" subtitle="Your friends will see this on the leaderboard." nextDisabled={name.trim().length < 2 || !!problem}
+      onNext={() => { useProfile.getState().set({ fullName: tidyName(name) }); router.push("/(onboarding)/grade"); }}>
       <TextInput style={textInputStyle} value={name} onChangeText={setName} placeholder="Enter your full name" placeholderTextColor={colors.muted} autoCapitalize="words" autoComplete="name" accessibilityLabel="Full name" maxLength={60} />
       {problem ? <Text style={{ color: colors.bad, fontWeight: "800", marginTop: 8 }}>{nameProblemMessage(problem)}</Text> : null}
     </OnboardingFrame>

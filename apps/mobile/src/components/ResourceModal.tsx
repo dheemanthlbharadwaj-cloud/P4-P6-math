@@ -6,7 +6,7 @@ import { Image, Text, View } from "react-native";
 import { HEARTS_PER_AD } from "@p6/shared";
 import { Body, Button, CenterModal, H2 } from "./ui";
 import { uiAssets } from "../theme/assets";
-import { showRewardedAd } from "../services/ads";
+import { rewardedReady, showRewardedAd } from "../services/ads";
 import { usePlayer } from "../store/player";
 import { colors } from "../theme/colors";
 
@@ -15,6 +15,8 @@ export function ResourceModal({
 }: { visible: boolean; onRewarded: () => void; onGiveUp: () => void; giveUpLabel?: string }) {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
+
+  const canWatch = rewardedReady();
 
   const watch = async () => {
     setBusy(true); setMsg(null);
@@ -35,11 +37,11 @@ export function ResourceModal({
         <Image source={uiAssets.icons.heart} style={{ width: 44, height: 44, marginTop: -10 }} />
         <H2 style={{ marginTop: 8 }}>Out of hearts!</H2>
         <Body style={{ textAlign: "center", marginVertical: 8 }}>
-          Watch a short ad to get +{HEARTS_PER_AD} hearts, or give up this level. They refill at midnight.
+          {canWatch ? `Watch a short ad to get +${HEARTS_PER_AD} hearts, or give up this level. They refill at midnight.` : "Your hearts refill at midnight. Come back tomorrow for more!"}
         </Body>
         {msg ? <Text style={{ color: colors.bad, fontWeight: "700", marginBottom: 6 }}>{msg}</Text> : null}
       </View>
-      <Button title={busy ? "Loading ad..." : `Watch Ad (+${HEARTS_PER_AD})`} variant="good" onPress={watch} disabled={busy} />
+      {canWatch ? <Button title={busy ? "Loading ad..." : `Watch Ad (+${HEARTS_PER_AD})`} variant="good" onPress={watch} disabled={busy} /> : null}
       <Button title={giveUpLabel} variant="ghost" onPress={onGiveUp} disabled={busy} style={{ marginTop: 10 }} />
     </CenterModal>
   );

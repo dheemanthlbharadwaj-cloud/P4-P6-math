@@ -1,5 +1,5 @@
 import "./admin.js";
-export { bootstrapProfile, syncPublicProfile, refreshPublicProfile, deleteAccount } from "./profile.js";
+export { bootstrapProfile, syncPublicProfile, refreshPublicProfile, deleteAccount, changeGrade } from "./profile.js";
 export { submitLevelResult, submitMinigameResult, claimQuest, purchaseItem, redeemReferral } from "./game.js";
 export { sendFriendRequest, respondFriendRequest, getLeaderboard } from "./social.js";
 export { dailyBoardBuild, dailySnapshot, monthlyClose } from "./scheduled.js";

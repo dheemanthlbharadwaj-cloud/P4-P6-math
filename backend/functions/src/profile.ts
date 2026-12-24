@@ -2,12 +2,13 @@ import { randomInt } from "node:crypto";
 import { HttpsError, onCall } from "firebase-functions/v2/https";
 import { onDocumentWritten } from "firebase-functions/v2/firestore";
 import {
-  ACTIVE_GRADES, type BootstrapProfileRequest, type BootstrapProfileResponse, type DeleteAccountResponse, type Grade, type RefreshPublicProfileResponse, type UserProfile,
+  ACTIVE_GRADES, type BootstrapProfileRequest, type BootstrapProfileResponse, type ChangeGradeRequest, type ChangeGradeResponse, type DeleteAccountResponse, type Grade, type RefreshPublicProfileResponse, type UserProfile,
   nameProblem, nameProblemMessage, tidyName,
 } from "./shared/index.js";
 import { loadAccountState } from "./account.js";
-import { removeFromDailyBoard } from "./leaderboard.js";
-import { auth, col, db, editorDb, FieldValue, REGION, requireUid } from "./admin.js";
+import { lb, removeFromDailyBoard } from "./leaderboard.js";
+import { auth, col, dailyBoard as dailyBoardId, db, editorDb, entriesRef, FieldValue, monthlyBoard, REGION, requireUid } from "./admin.js";
+import { sgtDate, sgtMonth } from "./logic/dates.js";
 import { makeFriendCode } from "./logic/rules.js";
 import { leaveAllClasses } from "./classroom.js";
 
@@ -37,6 +38,11 @@ export const bootstrapProfile = onCall(async (req): Promise<BootstrapProfileResp
   const existing = await db.collection(col.users).doc(uid).get();
   if (existing.exists) {
     const profile = existing.data() as UserProfile;
+    // Grade picked with the old free toggle on this device (before changeGrade existed): make it the account's grade.
+    if (d.syncGrade === true && !profile.gradeChangedAt && ACTIVE_GRADES.includes(d.grade as Grade) && d.grade !== profile.grade) {
+      profile.grade = d.grade as Grade;
+      await Promise.all([existing.ref.update({ grade: profile.grade }), copyPublicProfile(uid, profile)]);
+    }
     return { profile, created: false, ...(await loadAccountState(uid, profile)) };
   }
   if (d.restoreOnly === true) return { profile: null, created: false, ...(await loadAccountState(uid, null)) };
@@ -104,6 +110,49 @@ export const refreshPublicProfile = onCall(async (req): Promise<RefreshPublicPro
   if (!snap.exists) return { ok: false };
   await copyPublicProfile(uid, snap.data() as UserProfile);
   return { ok: true };
+});
+
+/** What a grade change deletes under users/{uid}. Kept: attempts + minigames (so a result sent twice still counts once),
+ *  ledger (star history), dailyQuests (today's claims), reportQuota, homework. */
+const LEARNING_COLLECTIONS = ["progress", "wrong", "levelStars", "starredLevels", "attempted", "qstats"] as const;
+
+/**
+ * Another grade = a fresh start: levels, wrong answers and stars go; login, name, school, friends, cat items, claimed quests,
+ * medals and the subscription stay. The deletes run first and the grade is written last, so a call that fails half-way is
+ * simply repeated.
+ */
+export const changeGrade = onCall(async (req): Promise<ChangeGradeResponse> => {
+  const uid = requireUid(req);
+  const grade = (req.data as Partial<ChangeGradeRequest> | undefined)?.grade as Grade;
+  if (!ACTIVE_GRADES.includes(grade)) throw new HttpsError("invalid-argument", "bad grade");
+  const userRef = db.collection(col.users).doc(uid);
+  const snap = await userRef.get();
+  if (!snap.exists) throw new HttpsError("failed-precondition", "no profile yet");
+  const before = snap.data() as UserProfile;
+  if (before.grade === grade) return { profile: before, ...(await loadAccountState(uid, before)) };
+
+  await Promise.all(LEARNING_COLLECTIONS.map((c) => db.recursiveDelete(userRef.collection(c))));
+  const now = Date.now();
+  const walletRef = db.collection(col.wallets).doc(uid);
+  const monthRef = entriesRef(monthlyBoard(sgtMonth(now))).doc(uid);
+  const dayRef = entriesRef(dailyBoardId(sgtDate(now))).doc(uid);
+  const patch = { grade, topicsLearnt: [] as string[], gradeChangedAt: now };
+  await db.runTransaction(async (tx) => {
+    const [wallet, day] = await Promise.all([tx.get(walletRef), tx.get(dayRef)]);
+    tx.update(userRef, patch);
+    tx.set(db.collection(col.publicProfiles).doc(uid), publicProfileOf(uid, { ...before, ...patch }));
+    // wallet.grade: from now on only this grade's results earn stars (another device may still hold old ones)
+    tx.set(walletRef, { starBalance: 0, totalStars: 0, grade, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+    tx.delete(monthRef);
+    if (day.exists) tx.set(dayRef, { stars: 0 }, { merge: true }); // questionsDone stays: today's daily quests
+    tx.set(userRef.collection("ledger").doc(`grade_${now}`), {
+      type: "grade-change", from: before.grade, to: grade, delta: -((wallet.data()?.starBalance as number | undefined) ?? 0), balanceAfter: 0, createdAt: FieldValue.serverTimestamp(),
+    });
+  });
+  lb.invalidateUser(uid);
+  await removeFromDailyBoard(uid).catch((e) => console.warn("changeGrade: daily board", e)); // rebuilt at 23:55 anyway
+  const profile = { ...before, ...patch };
+  return { profile, ...(await loadAccountState(uid, profile)) };
 });
 
 /** Deletes the Auth user and every document that belongs to them. */

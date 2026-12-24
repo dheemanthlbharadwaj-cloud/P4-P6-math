@@ -7,7 +7,7 @@ import {
 import { col, dailyBoard, db, entriesRef, FieldValue, monthlyBoard, requireUid, throwFail } from "./admin.js";
 import { effectiveResultTime, sgtDate, sgtMonth } from "./logic/dates.js";
 import {
-  isContentVersionAccepted, minigameStars, normalizeFriendCode, pairId, validateClaimQuest, validateLevelResult,
+  gradeCounts, isContentVersionAccepted, minigameStars, normalizeFriendCode, pairId, validateClaimQuest, validateLevelResult,
   validateMinigameResult, validatePurchase, validateReferral,
 } from "./logic/rules.js";
 import { isCorrect } from "./logic/marking.js";
@@ -40,6 +40,12 @@ const attemptedRef = (uid: string, grade: string, questionId: string) =>
  *  whether the replay bonus was paid. */
 const levelStarsRef = (uid: string, grade: string, key: string) =>
   db.collection(col.users).doc(uid).collection("levelStars").doc(`${grade}_${key}`);
+
+/** After a grade change (profile.ts changeGrade) only the new grade earns stars: a result of the old grade, still queued on
+ *  another device, is refused (the app drops it). Accounts that never changed grade have no wallet grade: any grade counts. */
+function checkGrade(walletGrade: unknown, grade: string): void {
+  if (!gradeCounts(walletGrade, grade)) throw new HttpsError("failed-precondition", "This result is from another grade.");
+}
 
 /**
  * Idempotent per attemptId. The server marks every answer against its own key; stars follow stars.ts: +1 per question
@@ -86,6 +92,7 @@ export const submitLevelResult = onCall(async (req): Promise<LevelResultResponse
     const [attempt, wallet, month, levelDoc] = await Promise.all([tx.get(attemptRef), tx.get(walletRef), tx.get(monthRef), tx.get(starsRef)]);
     const balance = (wallet.data()?.starBalance as number | undefined) ?? 0;
     const total = (wallet.data()?.totalStars as number | undefined) ?? 0;
+    checkGrade(wallet.data()?.grade, result.grade);
     // stars.ts rules via the helper the teacher's paper marks use too (logic/levelStars.ts)
     const upd = resolveLevelStars(levelDoc.data() as LevelStarsDoc | undefined, bundleIds, levelIds, correctNow);
     const correctBefore = upd.correctBefore;
@@ -151,6 +158,7 @@ export const submitMinigameResult = onCall(async (req): Promise<MinigameResultRe
     const [round, wallet, month, ...seen] = await Promise.all([tx.get(roundRef), tx.get(walletRef), tx.get(monthRef), ...refs.map((r) => tx.get(r))]);
     const balance = (wallet.data()?.starBalance as number | undefined) ?? 0;
     const total = (wallet.data()?.totalStars as number | undefined) ?? 0;
+    checkGrade(wallet.data()?.grade, result.grade);
     const monthNow = (month.data()?.stars as number | undefined) ?? 0;
     if (round.exists) return { starsAwarded: round.data()!.stars as number, starBalance: balance, monthlyStars: monthNow, totalStars: total, duplicate: true };
     const before = new Set(questionIds.filter((_, i) => seen[i].exists));

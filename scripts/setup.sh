@@ -152,7 +152,7 @@ if [ "$ANDROID" = 1 ]; then
 
 Next, build an APK (docs/ANDROID.md):
   export ANDROID_HOME=$SDK
-  cd apps/mobile && EXPO_PUBLIC_APP_ENV=preview EXPO_PUBLIC_DEV_TOOLS=1 npx expo prebuild --platform android --no-install --clean
+  cd apps/mobile && EXPO_PUBLIC_APP_ENV=preview npx expo prebuild --platform android --no-install --clean
   cd android && eval ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a \\
       "\$(node ../../../scripts/android-key.mjs --gradle-props)"   # or: node scripts/android-key.mjs --write-gradle-props (undo: --remove-gradle-props)
   apksigner verify --print-certs <apk>     # SHA-256 must start 4D:FB:23:51

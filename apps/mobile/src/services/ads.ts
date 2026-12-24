@@ -1,11 +1,10 @@
 // Rewarded ads (child-directed). The native module is optional: in Expo Go / web / tests it is absent and we
 // fall back to a mock reward so the app and screens keep working.
 import { Platform } from "react-native";
-import { extra } from "./config";
+import { extra, isRelease } from "./config";
 
 type AdsModule = typeof import("react-native-google-mobile-ads");
 let mod: AdsModule | null | undefined;
-let initialised = false;
 
 function ads(): AdsModule | null {
   if (mod !== undefined) return mod;
@@ -19,32 +18,39 @@ function ads(): AdsModule | null {
   return mod;
 }
 
-export const adsAvailable = () => ads() !== null;
-
-export async function initAds(): Promise<void> {
+type AdKind = "rewarded" | "banner";
+/** The ad unit to use, or null when there is none. Google's test units only in development and tester (preview) builds: a store
+ *  build without its own AdMob ids shows no ads at all. */
+export function adUnit(kind: AdKind): string | null {
   const m = ads();
-  if (!m || initialised) return;
-  initialised = true;
-  try {
-    await m.default().setRequestConfiguration({
-      tagForChildDirectedTreatment: true,
-      tagForUnderAgeOfConsent: true,
-      maxAdContentRating: m.MaxAdContentRating.G,
-    });
-    await m.default().initialize();
-  } catch (e) {
-    console.warn("Ads init failed", e);
-  }
+  if (!m) return null;
+  const ios = Platform.OS === "ios";
+  const own = kind === "banner" ? (ios ? extra.admob?.bannerIos : extra.admob?.bannerAndroid) : (ios ? extra.admob?.rewardedIos : extra.admob?.rewardedAndroid);
+  if (!__DEV__ && own) return own;
+  if (isRelease) return null;
+  return kind === "banner" ? m.TestIds.ADAPTIVE_BANNER : m.TestIds.REWARDED;
 }
+/** Can this build offer the heart reward? (Expo Go / tests without the native module use a mock.) */
+export const rewardedReady = () => (ads() ? !!adUnit("rewarded") : !isRelease);
 
-function unitId(m: AdsModule): string {
-  if (__DEV__) return m.TestIds.REWARDED;
-  const id = Platform.OS === "ios" ? extra.admob?.rewardedIos : extra.admob?.rewardedAndroid;
-  if (!id) {
-    console.warn("TODO(owner): set EXPO_PUBLIC_ADMOB_REWARDED_* — using Google test ad unit");
-    return m.TestIds.REWARDED;
-  }
-  return id;
+let starting: Promise<void> | undefined;
+/** Child-directed settings first, then the SDK. Shared by every caller: no ad is asked for before it has finished. */
+export function initAds(): Promise<void> {
+  const m = ads();
+  if (!m || (!adUnit("rewarded") && !adUnit("banner"))) return Promise.resolve();
+  starting ??= (async () => {
+    try {
+      await m.default().setRequestConfiguration({
+        tagForChildDirectedTreatment: true,
+        tagForUnderAgeOfConsent: true,
+        maxAdContentRating: m.MaxAdContentRating.G,
+      });
+      await m.default().initialize();
+    } catch (e) {
+      console.warn("Ads init failed", e);
+    }
+  })();
+  return starting;
 }
 
 export interface AdResult {
@@ -56,11 +62,13 @@ export interface AdResult {
 /** Load and show one rewarded ad. Resolves once the ad is closed. Never throws. */
 export async function showRewardedAd(): Promise<AdResult> {
   const m = ads();
+  if (!rewardedReady()) return { rewarded: false, reason: "unavailable" };
   if (!m) {
     await new Promise((r) => setTimeout(r, 800));
     return { rewarded: true, mocked: true };
   }
   await initAds();
+  const unit = adUnit("rewarded")!;
   return new Promise<AdResult>((resolve) => {
     let earned = false;
     let settled = false;
@@ -72,7 +80,7 @@ export async function showRewardedAd(): Promise<AdResult> {
       unsubs.forEach((u) => u());
       resolve(r);
     };
-    const ad = m.RewardedAd.createForAdRequest(unitId(m), { requestNonPersonalizedAdsOnly: true });
+    const ad = m.RewardedAd.createForAdRequest(unit, { requestNonPersonalizedAdsOnly: true });
     const unsubs = [
       ad.addAdEventListener(m.RewardedAdEventType.LOADED, () => {
         if (loadTimer) clearTimeout(loadTimer); // the 20 s limit is for loading only, not for watching the ad

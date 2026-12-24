@@ -160,7 +160,7 @@ another account:
 - **The server marks every answer.** Level and mini-game results carry what the student entered; the backend checks it
   against its own answer key (generated from the app's question bundle at build time, `functions/scripts/copy-shared.mjs`
   → `functions/src/content`, `logic/marking.ts`). Only a level's own questions count, each star is paid once
-  (`users/{uid}/levelStars`), the replay bonus once per level. Dev Tools and a modified app only change their own device.
+  (`users/{uid}/levelStars`), the replay bonus once per level. A modified app only changes their own device.
 - **No direct database access.** The security rules deny students everything; all data goes through the backend.
 - **Limits.** Netlify's edge allows 300 API calls a minute per IP (`netlify/functions/api.mjs`); per account each
   function has its own per-minute limit (`functions/src/logic/rateLimit.ts`); requests over 64 KB are refused; answers

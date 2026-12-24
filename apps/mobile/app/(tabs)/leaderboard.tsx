@@ -15,6 +15,7 @@ import { CatAvatar } from "../../src/components/CatAvatar";
 import { RaceTrack } from "../../src/components/RaceTrack";
 import { QuestsCard } from "../../src/components/QuestsCard";
 import { DailyQuestsCard } from "../../src/components/DailyQuestsCard";
+import { AdBanner } from "../../src/components/AdBanner";
 import { api } from "../../src/services/api";
 import { colors, fonts, space } from "../../src/theme/colors";
 import { useLayout } from "../../src/theme/layout";
@@ -171,6 +172,7 @@ export default function LeaderboardTab() {
         </View>
         </View>
       </ScrollView>
+      {focused ? <AdBanner /> : null}
     </Screen>
   );
 }

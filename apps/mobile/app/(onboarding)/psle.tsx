@@ -5,7 +5,7 @@ import { OnboardingFrame } from "../../src/components/OnboardingFrame";
 import { catPoses } from "../../src/theme/cats";
 import { DateField, isValidIso } from "../../src/components/DateStepper";
 import { daysToPsle, useProfile } from "../../src/store/profile";
-import { useProgress } from "../../src/store/progress";
+import { finishSignup } from "../../src/services/grade";
 import { colors, fonts } from "../../src/theme/colors";
 
 export default function PsleStep() {
@@ -16,11 +16,10 @@ export default function PsleStep() {
   const valid = isValidIso(date);
   const days = valid ? daysToPsle(date) : null;
   return (
-    <OnboardingFrame cat={catPoses.chasing} step={5} title="" onBack={() => router.back()} nextLabel="Let's go!" nextDisabled={!valid}
+    <OnboardingFrame cat={catPoses.chasing} step="psle" title="" onBack={() => router.back()} nextLabel="Let's go!" nextDisabled={!valid}
       onNext={() => {
-        const p = useProfile.getState();
-        p.set({ psleDate: date, onboarded: true });
-        useProgress.getState().ensureGrade(p.grade, p.topicsLearnt);
+        useProfile.getState().set({ psleDate: date });
+        finishSignup();
         router.replace("/(tabs)/map");
       }}>
       <View style={{ alignItems: "center", marginTop: 10, marginBottom: 26 }}>

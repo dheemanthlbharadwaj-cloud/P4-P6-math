@@ -1,7 +1,7 @@
 // Typed wrappers for the backend API (backend/netlify/handler.mjs): POST <backendUrl>/api/<name> with the Firebase ID
 // token; errors carry the same codes as Firebase callables ("invalid-argument", "failed-precondition", ...).
 import type {
-  BootstrapProfileRequest, BootstrapProfileResponse, CallableName, ClaimQuestRequest, ClaimQuestResponse, DeleteAccountRequest,
+  BootstrapProfileRequest, BootstrapProfileResponse, CallableName, ClaimQuestRequest, ClaimQuestResponse, ChangeGradeRequest, ChangeGradeResponse, DeleteAccountRequest,
   DeleteAccountResponse, GetLeaderboardRequest, MinigameResult, MinigameResultResponse,
   GetLeaderboardResponse, LevelResult, LevelResultResponse, PurchaseItemRequest, PurchaseItemResponse, RedeemReferralRequest,
   RedeemReferralResponse, RefreshPublicProfileResponse, ReportQuestionRequest, ReportQuestionResponse, RespondFriendRequestRequest,
@@ -70,5 +70,6 @@ export const api = {
   getDailyQuests: () => call<GetDailyQuestsRequest, GetDailyQuestsResponse>("getDailyQuests", {}),
   claimDailyQuest: (r: ClaimDailyQuestRequest) => call<ClaimDailyQuestRequest, ClaimDailyQuestResponse>("claimDailyQuest", r),
   getQuestionPatches: (r: GetQuestionPatchesRequest) => call<GetQuestionPatchesRequest, GetQuestionPatchesResponse>("getQuestionPatches", r),
+  changeGrade: (r: ChangeGradeRequest) => call<ChangeGradeRequest, ChangeGradeResponse>("changeGrade", r),
   deleteAccount: () => call<DeleteAccountRequest, DeleteAccountResponse>("deleteAccount", {}),
 };

@@ -4,6 +4,8 @@ import { Button, H1, Screen } from "./ui";
 import { catHead } from "../theme/cats";
 import { colors, space } from "../theme/colors";
 import { useLayout } from "../theme/layout";
+import { signupSteps, type SignupStep } from "../logic/grades";
+import { useProfile } from "../store/profile";
 import { HeroSplit, formColumn } from "./HeroSplit";
 
 /** Progress as a row of cat heads: done and current are solid, the current one is bigger, the rest are faint. */
@@ -21,12 +23,15 @@ function CatHeads({ step, total }: { step: number; total: number }) {
 }
 
 export function OnboardingFrame({
-  step, total = 5, title, subtitle, children, onNext, nextLabel = "Next", nextDisabled, onBack, cat,
+  step: stepName, title, subtitle, children, onNext, nextLabel = "Next", nextDisabled, onBack, cat,
 }: {
-  step: number; total?: number; title: string; subtitle?: string; children: React.ReactNode; cat?: number;
+  step: SignupStep; title: string; subtitle?: string; children: React.ReactNode; cat?: number;
   onNext: () => void; nextLabel?: string; nextDisabled?: boolean; onBack?: () => void;
 }) {
   const { wide, splitScreen } = useLayout();
+  const steps = signupSteps(useProfile((s) => s.grade));
+  const step = steps.indexOf(stepName) + 1;
+  const total = steps.length;
   if (splitScreen) {
     return (
       <Screen edges={["top", "bottom"]}>

@@ -14,7 +14,7 @@ export default function TopicsStep() {
   const topics = getTopics(grade);
   const toggle = (id: string) => setSel((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
   return (
-    <OnboardingFrame cat={catPoses.wool} step={3} title="What have you learnt so far?" subtitle="Tap every topic you have learnt. Their maps start open; the rest stay under clouds until you find the key." onBack={() => router.back()}
+    <OnboardingFrame cat={catPoses.wool} step="topics" title="What have you learnt so far?" subtitle="Tap every topic you have learnt. Their maps start open; the rest stay under clouds until you find the key." onBack={() => router.back()}
       onNext={() => { useProfile.getState().set({ topicsLearnt: sel }); router.push("/(onboarding)/cat"); }}
       nextLabel={sel.length ? `Next (${sel.length} chosen)` : "Next (none yet)"}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>

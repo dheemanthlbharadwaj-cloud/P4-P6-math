@@ -24,12 +24,14 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_APP_ENV": "preview",
-        "EXPO_PUBLIC_DEV_TOOLS": "1"
+        "EXPO_PUBLIC_APP_ENV": "preview"
       },
       "channel": "preview"
     },
     "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_APP_ENV": "production"
